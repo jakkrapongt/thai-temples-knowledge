@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210313001",
+    "name": {
+      "th": "วัดดอนมะกอก",
+      "en": "Wat Don Makok"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Nam Krasae, Klaeng, Rayong, 21170",
+      "th_full": "หมู่ 3 ดอนกอกล่าง ปากน้ำกระแส แกลง ระยอง 21170",
+      "subdistrict": {
+        "th": "ปากน้ำกระแส",
+        "en": "Pak Nam Krasae",
+        "slug": "pak-nam-krasae"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-makok-02210313001"
+    }
+  },
+  {
+    "id": "02210313002",
+    "name": {
+      "th": "วัดตะเคียนงาม",
+      "en": "Wat Takhian Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Nam Krasae, Klaeng, Rayong, 21170",
+      "th_full": "หมู่ 2 ปากน้ำกระแส แกลง ระยอง 21170",
+      "subdistrict": {
+        "th": "ปากน้ำกระแส",
+        "en": "Pak Nam Krasae",
+        "slug": "pak-nam-krasae"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takhian-ngam-02210313002"
+    }
+  },
+  {
+    "id": "02210313003",
+    "name": {
+      "th": "วัดสมมติเทพฐาปนาราม",
+      "en": "Wat Sommot Thep Thapanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Pak Nam Krasae, Klaeng, Rayong, 21170",
+      "th_full": "หมู่ 6 ปากน้ำกระแส แกลง ระยอง 21170",
+      "subdistrict": {
+        "th": "ปากน้ำกระแส",
+        "en": "Pak Nam Krasae",
+        "slug": "pak-nam-krasae"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sommot-thep-thapanaram-02210313003"
+    }
+  }
+]

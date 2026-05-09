@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150607001",
+    "name": {
+      "th": "วัดบางจัก",
+      "en": "Wat Bang Chak"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Chak, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 2 บางจัก วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "บางจัก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-chak-02150607001"
+    }
+  },
+  {
+    "id": "02150614004",
+    "name": {
+      "th": "วัดคลองพูล",
+      "en": "Wat Khlong Phun"
+    },
+    "address": {
+      "en_full": "Moo 13, Bang Chak, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 13 บางจัก วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "บางจัก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phun-02150614004"
+    }
+  }
+]

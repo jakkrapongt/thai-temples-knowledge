@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200614001",
+    "name": {
+      "th": "วัดหนองขยาด",
+      "en": "Wat Nong Khayat"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Khayat, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 2 หนองขยาด พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "หนองขยาด",
+        "en": "Nong Khayat",
+        "slug": "nong-khayat"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khayat-02200614001"
+    }
+  },
+  {
+    "id": "02200614002",
+    "name": {
+      "th": "วัดหนองม่วงเก่า",
+      "en": "Wat Nong Muang Kao"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Khayat, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 6 หนองขยาด พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "หนองขยาด",
+        "en": "Nong Khayat",
+        "slug": "nong-khayat"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-muang-kao-02200614002"
+    }
+  },
+  {
+    "id": "02200614003",
+    "name": {
+      "th": "วัดหนองม่วงใหม่",
+      "en": "Wat Nong Muang Mai"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Khayat, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 5 หนองขยาด พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "หนองขยาด",
+        "en": "Nong Khayat",
+        "slug": "nong-khayat"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-muang-mai-02200614003"
+    }
+  }
+]

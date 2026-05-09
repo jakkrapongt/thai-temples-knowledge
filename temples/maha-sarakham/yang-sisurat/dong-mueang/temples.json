@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04441105001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 6, Dong Mueang, Yang Sisurat, Maha Sarakham, 44210",
+      "th_full": "หมู่ 6 ดงเมือง ยางสีสุราช มหาสารคาม 44210",
+      "subdistrict": {
+        "th": "ดงเมือง",
+        "en": "Dong Mueang",
+        "slug": "dong-mueang"
+      },
+      "district": {
+        "th": "ยางสีสุราช",
+        "en": "Yang Sisurat",
+        "slug": "yang-sisurat"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04441105001"
+    }
+  },
+  {
+    "id": "04441105002",
+    "name": {
+      "th": "วัดดงเมืองน้อย",
+      "en": "Wat Dong Mueang Noi"
+    },
+    "address": {
+      "en_full": "Moo 1, Dong Mueang, Yang Sisurat, Maha Sarakham, 44210",
+      "th_full": "หมู่ 1 ดงเมือง ยางสีสุราช มหาสารคาม 44210",
+      "subdistrict": {
+        "th": "ดงเมือง",
+        "en": "Dong Mueang",
+        "slug": "dong-mueang"
+      },
+      "district": {
+        "th": "ยางสีสุราช",
+        "en": "Yang Sisurat",
+        "slug": "yang-sisurat"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-mueang-noi-04441105002"
+    }
+  },
+  {
+    "id": "04441105003",
+    "name": {
+      "th": "วัดโนนจาน",
+      "en": "Wat Ban Non Chan"
+    },
+    "address": {
+      "en_full": "Moo 8, Dong Mueang, Yang Sisurat, Maha Sarakham, 44210",
+      "th_full": "หมู่ 8 ดงเมือง ยางสีสุราช มหาสารคาม 44210",
+      "subdistrict": {
+        "th": "ดงเมือง",
+        "en": "Dong Mueang",
+        "slug": "dong-mueang"
+      },
+      "district": {
+        "th": "ยางสีสุราช",
+        "en": "Yang Sisurat",
+        "slug": "yang-sisurat"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-chan-04441105003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02160404001",
+    "name": {
+      "th": "วัดห้วยดีเลิศศรีโสภณ",
+      "en": "Wat Huai Di Loet"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Hin, Chai Badan, Loburi, 15130",
+      "th_full": "หมู่ 4 ห้วยหิน ชัยบาดาล ลพบุรี 15130",
+      "subdistrict": {
+        "th": "ห้วยหิน",
+        "en": "Huai Hin",
+        "slug": "huai-hin"
+      },
+      "district": {
+        "th": "ชัยบาดาล",
+        "en": "Chai Badan",
+        "slug": "chai-badan"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-di-loet-02160404001"
+    }
+  },
+  {
+    "id": "02160404003",
+    "name": {
+      "th": "วัดหนองมนต์น้อย",
+      "en": "Wat Nong Mon Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Hin, Chai Badan, Loburi, 15130",
+      "th_full": "หมู่ 3 ห้วยหิน ชัยบาดาล ลพบุรี 15130",
+      "subdistrict": {
+        "th": "ห้วยหิน",
+        "en": "Huai Hin",
+        "slug": "huai-hin"
+      },
+      "district": {
+        "th": "ชัยบาดาล",
+        "en": "Chai Badan",
+        "slug": "chai-badan"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-mon-noi-02160404003"
+    }
+  },
+  {
+    "id": "02160404004",
+    "name": {
+      "th": "วัดศูนย์ศิลปาราม",
+      "en": "Wat Sun Silparam"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Hin, Chai Badan, Loburi, 15130",
+      "th_full": "หมู่ 2 ห้วยหิน ชัยบาดาล ลพบุรี 15130",
+      "subdistrict": {
+        "th": "ห้วยหิน",
+        "en": "Huai Hin",
+        "slug": "huai-hin"
+      },
+      "district": {
+        "th": "ชัยบาดาล",
+        "en": "Chai Badan",
+        "slug": "chai-badan"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sun-silparam-02160404004"
+    }
+  }
+]

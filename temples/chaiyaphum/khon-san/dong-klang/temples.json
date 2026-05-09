@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04361308001",
+    "name": {
+      "th": "วัดป่าชัยมงคล",
+      "en": "Wat Pa Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 6, Dong Klang, Khon San, Chaiyaphum, 36180",
+      "th_full": "หมู่ 6 ดงกลาง คอนสาร ชัยภูมิ 36180",
+      "subdistrict": {
+        "th": "ดงกลาง",
+        "en": "Dong Klang",
+        "slug": "dong-klang"
+      },
+      "district": {
+        "th": "คอนสาร",
+        "en": "Khon San",
+        "slug": "khon-san"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chai-mongkhon-04361308001"
+    }
+  },
+  {
+    "id": "63136130002",
+    "name": {
+      "th": "วัดหนองตะลุมพุก",
+      "en": "Wat Nong Talumphuk"
+    },
+    "address": {
+      "en_full": "Moo 9, Dong Klang, Khon San, Chaiyaphum, 36180",
+      "th_full": "หมู่ 9 ดงกลาง ดงกลาง คอนสาร ชัยภูมิ 36180",
+      "subdistrict": {
+        "th": "ดงกลาง",
+        "en": "Dong Klang",
+        "slug": "dong-klang"
+      },
+      "district": {
+        "th": "คอนสาร",
+        "en": "Khon San",
+        "slug": "khon-san"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-talumphuk-63136130002"
+    }
+  }
+]

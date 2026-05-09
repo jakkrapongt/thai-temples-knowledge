@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03500306001",
+    "name": {
+      "th": "วัดจันทร์",
+      "en": "Wat Chan"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Chan, Galyani Vadhana, Chiang Mai, 58130",
+      "th_full": "หมู่ 3 บ้านจันทร์ กัลยาณิวัฒนา เชียงใหม่ 58130",
+      "subdistrict": {
+        "th": "บ้านจันทร์",
+        "en": "Ban Chan",
+        "slug": "ban-chan"
+      },
+      "district": {
+        "th": "กัลยาณิวัฒนา",
+        "en": "Galyani Vadhana",
+        "slug": "galyani-vadhana"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-03500306001"
+    }
+  },
+  {
+    "id": "03502506001",
+    "name": {
+      "th": "วัดห้วยบง",
+      "en": "Wat Huai Bong Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Chan, Galyani Vadhana, Chiang Mai, 58130",
+      "th_full": "หมู่ 4 บ้านจันทร์ กัลยาณิวัฒนา เชียงใหม่ 58130",
+      "subdistrict": {
+        "th": "บ้านจันทร์",
+        "en": "Ban Chan",
+        "slug": "ban-chan"
+      },
+      "district": {
+        "th": "กัลยาณิวัฒนา",
+        "en": "Galyani Vadhana",
+        "slug": "galyani-vadhana"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-bong-watthanaram-03502506001"
+    }
+  },
+  {
+    "id": "03502506002",
+    "name": {
+      "th": "วัดบ้านเด่น",
+      "en": "Wat Ban Den"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Chan, Galyani Vadhana, Chiang Mai, 58130",
+      "th_full": "หมู่ 7 บ้านจันทร์ กัลยาณิวัฒนา เชียงใหม่ 58130",
+      "subdistrict": {
+        "th": "บ้านจันทร์",
+        "en": "Ban Chan",
+        "slug": "ban-chan"
+      },
+      "district": {
+        "th": "กัลยาณิวัฒนา",
+        "en": "Galyani Vadhana",
+        "slug": "galyani-vadhana"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-den-03502506002"
+    }
+  },
+  {
+    "id": "03502506003",
+    "name": {
+      "th": "วัดห้วยฮ่อม",
+      "en": "Wat Huai Hom"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Chan, Galyani Vadhana, Chiang Mai, 58130",
+      "th_full": "หมู่ 1 บ้านจันทร์ กัลยาณิวัฒนา เชียงใหม่ 58130",
+      "subdistrict": {
+        "th": "บ้านจันทร์",
+        "en": "Ban Chan",
+        "slug": "ban-chan"
+      },
+      "district": {
+        "th": "กัลยาณิวัฒนา",
+        "en": "Galyani Vadhana",
+        "slug": "galyani-vadhana"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-hom-03502506003"
+    }
+  }
+]

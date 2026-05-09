@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140606001",
+    "name": {
+      "th": "วัดวิเวกวายุพัด",
+      "en": "Wat Wiwek Wayuphat"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Chik, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 3 คลองจิก บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "คลองจิก",
+        "en": "Khlong Chik",
+        "slug": "khlong-chik"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiwek-wayuphat-02140606001"
+    }
+  }
+]

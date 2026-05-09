@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920407001",
+    "name": {
+      "th": "วัดหินคอกควาย",
+      "en": "Wat Hin Khok Khwai"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Na, Palian, Trang, 92140",
+      "th_full": "หมู่ 3 บ้านนา ปะเหลียน ตรัง 92140",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "ปะเหลียน",
+        "en": "Palian",
+        "slug": "palian"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hin-khok-khwai-05920407001"
+    }
+  },
+  {
+    "id": "05920407002",
+    "name": {
+      "th": "วัดธรรมนิมิต",
+      "en": "Wat Thammanimit"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Na, Palian, Trang, 92140",
+      "th_full": "หมู่ 8 บ้านนา ปะเหลียน ตรัง 92140",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "ปะเหลียน",
+        "en": "Palian",
+        "slug": "palian"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammanimit-05920407002"
+    }
+  }
+]

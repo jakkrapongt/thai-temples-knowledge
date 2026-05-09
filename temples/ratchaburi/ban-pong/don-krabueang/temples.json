@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700507001",
+    "name": {
+      "th": "วัดอริยวงศาราม",
+      "en": "Wat Ariyawongsaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Krabueang, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 3 ดอนกระเบื้อง บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "ดอนกระเบื้อง",
+        "en": "Don Krabueang",
+        "slug": "don-krabueang"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ariyawongsaram-02700507001"
+    }
+  },
+  {
+    "id": "02700507002",
+    "name": {
+      "th": "วัดป่าปลักประดู่",
+      "en": "Wat Pa Plak Pradu"
+    },
+    "address": {
+      "en_full": "Moo 7, Don Krabueang, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 7 ดอนกระเบื้อง บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "ดอนกระเบื้อง",
+        "en": "Don Krabueang",
+        "slug": "don-krabueang"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-plak-pradu-02700507002"
+    }
+  }
+]

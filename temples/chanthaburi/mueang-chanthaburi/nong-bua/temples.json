@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02220110001",
+    "name": {
+      "th": "วัดเสม็ดงาม",
+      "en": "Wat Samet Ngam"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Bua, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 10 หนองบัว เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samet-ngam-02220110001"
+    }
+  },
+  {
+    "id": "02220110002",
+    "name": {
+      "th": "วัดหนองบัว",
+      "en": "Wat Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Bua, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 4 หนองบัว เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-02220110002"
+    }
+  },
+  {
+    "id": "02220110003",
+    "name": {
+      "th": "วัดเนินโพธิ์",
+      "en": "Wat noen Pho"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Bua, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 9 หนองบัว เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-pho-02220110003"
+    }
+  },
+  {
+    "id": "02220110004",
+    "name": {
+      "th": "วัดทรายงาม",
+      "en": "Wat Sai Ngam "
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Bua, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 1 หนองบัว เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-02220110004"
+    }
+  }
+]

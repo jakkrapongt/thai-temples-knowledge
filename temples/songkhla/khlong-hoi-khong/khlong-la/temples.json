@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901604001",
+    "name": {
+      "th": "วัดโคกกอ",
+      "en": "Wat Khok Ko"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong La, Khlong Hoi Khong, Songkhla, 90115",
+      "th_full": "หมู่ 6 คลองหลา คลองหอยโข่ง สงขลา 90115",
+      "subdistrict": {
+        "th": "คลองหลา",
+        "en": "Khlong La",
+        "slug": "khlong-la"
+      },
+      "district": {
+        "th": "คลองหอยโข่ง",
+        "en": "Khlong Hoi Khong",
+        "slug": "khlong-hoi-khong"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90115"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-ko-05901604001"
+    }
+  },
+  {
+    "id": "05901604002",
+    "name": {
+      "th": "วัดเลียบ",
+      "en": "Wat Liap"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong La, Khlong Hoi Khong, Songkhla, 90115",
+      "th_full": "หมู่ 2 คลองหลา คลองหอยโข่ง สงขลา 90115",
+      "subdistrict": {
+        "th": "คลองหลา",
+        "en": "Khlong La",
+        "slug": "khlong-la"
+      },
+      "district": {
+        "th": "คลองหอยโข่ง",
+        "en": "Khlong Hoi Khong",
+        "slug": "khlong-hoi-khong"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90115"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-liap-05901604002"
+    }
+  }
+]

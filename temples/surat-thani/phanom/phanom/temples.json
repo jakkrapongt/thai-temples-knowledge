@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05841001001",
+    "name": {
+      "th": "วัดพนม",
+      "en": "Wat Phanom"
+    },
+    "address": {
+      "en_full": "Moo 2, Phanom, Phanom, Surat Thani, 84250",
+      "th_full": "หมู่ 2 พนม พนม สุราษฎร์ธานี 84250",
+      "subdistrict": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "district": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phanom-05841001001"
+    }
+  },
+  {
+    "id": "05841001002",
+    "name": {
+      "th": "วัดคีรีไพรสณฑ์",
+      "en": "Wat Khiri Phraison"
+    },
+    "address": {
+      "en_full": "Moo 8, Phanom, Phanom, Surat Thani, 84250",
+      "th_full": "หมู่ 8 พนม พนม สุราษฎร์ธานี 84250",
+      "subdistrict": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "district": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-phraison-05841001002"
+    }
+  }
+]

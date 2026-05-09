@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03510406001",
+    "name": {
+      "th": "วัดพระพุทธบาทดอยถ้ำ",
+      "en": "Wat Phra Phutthabat Doi Tham"
+    },
+    "address": {
+      "en_full": "Moo 4, Mae Lan, Li, Lamphun, 51110",
+      "th_full": "หมู่ 4 แม่ลาน ลี้ ลำพูน 51110",
+      "subdistrict": {
+        "th": "แม่ลาน",
+        "en": "Mae Lan",
+        "slug": "mae-lan"
+      },
+      "district": {
+        "th": "ลี้",
+        "en": "Li",
+        "slug": "li"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-phutthabat-doi-tham-03510406001"
+    }
+  },
+  {
+    "id": "62151040001",
+    "name": {
+      "th": "วัดแม่ลาน",
+      "en": "Wat Mae Lan"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Lan, Li, Lamphun, 51110",
+      "th_full": "หมู่ 3 แม่ลาน แม่ลาน ลี้ ลำพูน 51110",
+      "subdistrict": {
+        "th": "แม่ลาน",
+        "en": "Mae Lan",
+        "slug": "mae-lan"
+      },
+      "district": {
+        "th": "ลี้",
+        "en": "Li",
+        "slug": "li"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-lan-62151040001"
+    }
+  },
+  {
+    "id": "63151040003",
+    "name": {
+      "th": "วัดเด่นเหม้า",
+      "en": "Wat Den Mao"
+    },
+    "address": {
+      "en_full": "Moo 5, Mae Lan, Li, Lamphun, 51110",
+      "th_full": "หมู่ 5 เด่นเหม้า แม่ลาน ลี้ ลำพูน 51110",
+      "subdistrict": {
+        "th": "แม่ลาน",
+        "en": "Mae Lan",
+        "slug": "mae-lan"
+      },
+      "district": {
+        "th": "ลี้",
+        "en": "Li",
+        "slug": "li"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-den-mao-63151040003"
+    }
+  }
+]

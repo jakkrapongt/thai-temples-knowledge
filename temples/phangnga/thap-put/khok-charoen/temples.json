@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820705001",
+    "name": {
+      "th": "วัดโคกสวย",
+      "en": "Wat Khok Sai"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Charoen, Thap Put, Phangnga, 82180",
+      "th_full": "หมู่ 3 โคกเจริญ ทับปุด พังงา 82180",
+      "subdistrict": {
+        "th": "โคกเจริญ",
+        "en": "Khok Charoen",
+        "slug": "khok-charoen"
+      },
+      "district": {
+        "th": "ทับปุด",
+        "en": "Thap Put",
+        "slug": "thap-put"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sai-05820705001"
+    }
+  }
+]

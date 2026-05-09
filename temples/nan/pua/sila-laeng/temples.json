@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03550504001",
+    "name": {
+      "th": "วัดเฮี้ย",
+      "en": "Wat Hia"
+    },
+    "address": {
+      "en_full": "Moo 1, Sila Laeng, Pua, Nan, 55120",
+      "th_full": "หมู่ 1 ศิลาแลง ปัว น่าน 55120",
+      "subdistrict": {
+        "th": "ศิลาแลง",
+        "en": "Sila Laeng",
+        "slug": "sila-laeng"
+      },
+      "district": {
+        "th": "ปัว",
+        "en": "Pua",
+        "slug": "pua"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hia-03550504001"
+    }
+  },
+  {
+    "id": "03550504002",
+    "name": {
+      "th": "วัดศาลา",
+      "en": "Wat Sala"
+    },
+    "address": {
+      "en_full": "Moo 2, Sila Laeng, Pua, Nan, 55120",
+      "th_full": "หมู่ 2 ศิลาแลง ปัว น่าน 55120",
+      "subdistrict": {
+        "th": "ศิลาแลง",
+        "en": "Sila Laeng",
+        "slug": "sila-laeng"
+      },
+      "district": {
+        "th": "ปัว",
+        "en": "Pua",
+        "slug": "pua"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-03550504002"
+    }
+  },
+  {
+    "id": "03550504003",
+    "name": {
+      "th": "วัดป่าเหมือด",
+      "en": "Wat Pa Muat"
+    },
+    "address": {
+      "en_full": "Moo 4, Sila Laeng, Pua, Nan, 55120",
+      "th_full": "หมู่ 4 ศิลาแลง ปัว น่าน 55120",
+      "subdistrict": {
+        "th": "ศิลาแลง",
+        "en": "Sila Laeng",
+        "slug": "sila-laeng"
+      },
+      "district": {
+        "th": "ปัว",
+        "en": "Pua",
+        "slug": "pua"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-muat-03550504003"
+    }
+  },
+  {
+    "id": "03550504004",
+    "name": {
+      "th": "วัดดอนไชย",
+      "en": "Wat Don Chai"
+    },
+    "address": {
+      "en_full": "Moo 3, Sila Laeng, Pua, Nan, 55120",
+      "th_full": "หมู่ 3 ศิลาแลง ปัว น่าน 55120",
+      "subdistrict": {
+        "th": "ศิลาแลง",
+        "en": "Sila Laeng",
+        "slug": "sila-laeng"
+      },
+      "district": {
+        "th": "ปัว",
+        "en": "Pua",
+        "slug": "pua"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-chai-03550504004"
+    }
+  }
+]

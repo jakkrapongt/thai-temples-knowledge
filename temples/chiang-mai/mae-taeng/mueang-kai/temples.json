@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03500610001",
+    "name": {
+      "th": "วัดบ้านออบ",
+      "en": "Wat Ban Op"
+    },
+    "address": {
+      "en_full": "Moo 3, Mueang Kai, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 3 เมืองก๋าย แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "เมืองก๋าย",
+        "en": "Mueang Kai",
+        "slug": "mueang-kai"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-op-03500610001"
+    }
+  },
+  {
+    "id": "03500610002",
+    "name": {
+      "th": "วัดบ้านเหล่า",
+      "en": "Wat Ban Lao"
+    },
+    "address": {
+      "en_full": "Moo 4, Mueang Kai, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 4 เมืองก๋าย แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "เมืองก๋าย",
+        "en": "Mueang Kai",
+        "slug": "mueang-kai"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lao-03500610002"
+    }
+  },
+  {
+    "id": "03500610003",
+    "name": {
+      "th": "วัดเมืองก๋าย",
+      "en": "Wat Mueang Kai"
+    },
+    "address": {
+      "en_full": "Moo 2, Mueang Kai, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 2 เมืองก๋าย แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "เมืองก๋าย",
+        "en": "Mueang Kai",
+        "slug": "mueang-kai"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-kai-03500610003"
+    }
+  },
+  {
+    "id": "03500610004",
+    "name": {
+      "th": "วัดก๋ายน้อย",
+      "en": "Wat Kai Noi"
+    },
+    "address": {
+      "en_full": "Moo 1, Mueang Kai, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 1 เมืองก๋าย แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "เมืองก๋าย",
+        "en": "Mueang Kai",
+        "slug": "mueang-kai"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kai-noi-03500610004"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140607001",
+    "name": {
+      "th": "วัดบ้านหว้า",
+      "en": "Wat Ban Wa"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Wa, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 2 หว้า บ้านหว้า บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านหว้า",
+        "en": "Ban Wa",
+        "slug": "ban-wa"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wa-02140607001"
+    }
+  }
+]

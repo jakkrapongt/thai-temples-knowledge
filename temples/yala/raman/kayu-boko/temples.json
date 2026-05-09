@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950601001",
+    "name": {
+      "th": "วัดสุนทรประชาราม",
+      "en": "Wat Sunthon Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Kayu Boko, Raman, Yala, 95140",
+      "th_full": "หมู่ 1 กายูบอเกาะ รามัน ยะลา 95140",
+      "subdistrict": {
+        "th": "กายูบอเกาะ",
+        "en": "Kayu Boko",
+        "slug": "kayu-boko"
+      },
+      "district": {
+        "th": "รามัน",
+        "en": "Raman",
+        "slug": "raman"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunthon-pracharam-05950601001"
+    }
+  }
+]

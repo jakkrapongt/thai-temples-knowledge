@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600208001",
+    "name": {
+      "th": "วัดเนินกะพี้",
+      "en": "Wat Noen Kraphi"
+    },
+    "address": {
+      "en_full": "Moo 1, Noen Sala, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 1 เนินศาลา โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินศาลา",
+        "en": "Noen Sala",
+        "slug": "noen-sala"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-kraphi-02600208001"
+    }
+  },
+  {
+    "id": "02600208002",
+    "name": {
+      "th": "วัดทองคำอิง",
+      "en": "Wat Thong Kham Ing"
+    },
+    "address": {
+      "en_full": "Moo 3, Noen Sala, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 3 เนินศาลา โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินศาลา",
+        "en": "Noen Sala",
+        "slug": "noen-sala"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-kham-ing-02600208002"
+    }
+  },
+  {
+    "id": "02600208003",
+    "name": {
+      "th": "วัดเขาถ้ำพระ",
+      "en": "Wat Khao Tham Phra"
+    },
+    "address": {
+      "en_full": "Moo 8, Noen Sala, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 8 เนินศาลา โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินศาลา",
+        "en": "Noen Sala",
+        "slug": "noen-sala"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-tham-phra-02600208003"
+    }
+  }
+]

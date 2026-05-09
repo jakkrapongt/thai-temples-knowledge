@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841503001",
+    "name": {
+      "th": "วัดคลองฉนวน",
+      "en": "Wat Khlong Chanuan"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Chanuan, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 4 คลองฉนวน เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "คลองฉนวน",
+        "en": "Khlong Chanuan",
+        "slug": "khlong-chanuan"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-chanuan-05841503001"
+    }
+  },
+  {
+    "id": "05841503003",
+    "name": {
+      "th": "วัดสามัคคีธรรมาราม",
+      "en": "Wat Samakkhi Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Chanuan, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 3 คลองฉนวน เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "คลองฉนวน",
+        "en": "Khlong Chanuan",
+        "slug": "khlong-chanuan"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-thammaram-05841503003"
+    }
+  },
+  {
+    "id": "65184150001",
+    "name": {
+      "th": "วัดปากหานอภัยธรรม",
+      "en": "Wat Pak Han Aphai Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Chanuan, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 6 ปากหาน คลองฉนวน เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "คลองฉนวน",
+        "en": "Khlong Chanuan",
+        "slug": "khlong-chanuan"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-han-aphai-tham-65184150001"
+    }
+  }
+]

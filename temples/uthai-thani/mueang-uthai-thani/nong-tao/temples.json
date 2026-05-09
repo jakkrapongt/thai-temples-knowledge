@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02610110001",
+    "name": {
+      "th": "วัดหนองเต่า",
+      "en": "Wat Nong Tao"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Tao, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 5 หนองเต่า เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "หนองเต่า",
+        "en": "Nong Tao",
+        "slug": "nong-tao"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-tao-02610110001"
+    }
+  }
+]

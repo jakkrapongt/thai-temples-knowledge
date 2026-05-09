@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841713001",
+    "name": {
+      "th": "วัดหัวสวน",
+      "en": "Wat Hua Suan"
+    },
+    "address": {
+      "en_full": "Moo 3, Hua Toei, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 3 หัวเตย พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "หัวเตย",
+        "en": "Hua Toei",
+        "slug": "hua-toei"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-suan-05841713001"
+    }
+  },
+  {
+    "id": "05841713002",
+    "name": {
+      "th": "วัดหัวเตย",
+      "en": "Wat Hua Toei"
+    },
+    "address": {
+      "en_full": "Moo 2, Hua Toei, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 2 หัวเตย พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "หัวเตย",
+        "en": "Hua Toei",
+        "slug": "hua-toei"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-toei-05841713002"
+    }
+  },
+  {
+    "id": "65184170001",
+    "name": {
+      "th": "วัดเกาะเวียงทอง",
+      "en": "Wat Ko Wiang Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Hua Toei, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 1 หัวเกาะ หัวเตย พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "หัวเตย",
+        "en": "Hua Toei",
+        "slug": "hua-toei"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-wiang-thong-65184170001"
+    }
+  }
+]

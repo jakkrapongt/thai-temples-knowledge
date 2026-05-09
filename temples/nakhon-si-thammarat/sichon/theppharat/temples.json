@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801407001",
+    "name": {
+      "th": "วัดเทพราช",
+      "en": "Wat Thep Rat"
+    },
+    "address": {
+      "en_full": "Moo 6, Theppharat, Sichon, Nakhon Si Thammarat, 80340",
+      "th_full": "หมู่ 6 เทพราช สิชล นครศรีธรรมราช 80340",
+      "subdistrict": {
+        "th": "เทพราช",
+        "en": "Theppharat",
+        "slug": "theppharat"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80340"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-rat-05801407001"
+    }
+  },
+  {
+    "id": "05801407002",
+    "name": {
+      "th": "วัดธารน้ำฉา",
+      "en": "Wat Than Nam Cha"
+    },
+    "address": {
+      "en_full": "Moo 3, Theppharat, Sichon, Nakhon Si Thammarat, 80340",
+      "th_full": "หมู่ 3 เทพราช สิชล นครศรีธรรมราช 80340",
+      "subdistrict": {
+        "th": "เทพราช",
+        "en": "Theppharat",
+        "slug": "theppharat"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80340"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-than-nam-cha-05801407002"
+    }
+  },
+  {
+    "id": "64180140002",
+    "name": {
+      "th": "วัดเขายวนเฒ่า",
+      "en": "Wat Khao Yuan Thao"
+    },
+    "address": {
+      "en_full": "Moo 4, Theppharat, Sichon, Nakhon Si Thammarat, 80340",
+      "th_full": "หมู่ 4 เขายวนเฒ่า เทพราช สิชล นครศรีธรรมราช 80340",
+      "subdistrict": {
+        "th": "เทพราช",
+        "en": "Theppharat",
+        "slug": "theppharat"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80340"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-yuan-thao-64180140002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02710803001",
+    "name": {
+      "th": "วัดเสน่ห์พ่อง",
+      "en": "Sa-nae-pong Temple"
+    },
+    "address": {
+      "en_full": "Moo 1, Lai Wo, Sangkhla Buri, Kanchanaburi, 71240",
+      "th_full": "หมู่ 1 ไล่โว่ สังขละบุรี กาญจนบุรี 71240",
+      "subdistrict": {
+        "th": "ไล่โว่",
+        "en": "Lai Wo",
+        "slug": "lai-wo"
+      },
+      "district": {
+        "th": "สังขละบุรี",
+        "en": "Sangkhla Buri",
+        "slug": "sangkhla-buri"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/sa-nae-pong-temple-02710803001"
+    }
+  },
+  {
+    "id": "02710803002",
+    "name": {
+      "th": "วัดบ้านจะแก",
+      "en": "Wat Ban Chakae"
+    },
+    "address": {
+      "en_full": "Moo 6, Lai Wo, Sangkhla Buri, Kanchanaburi, 71240",
+      "th_full": "หมู่ 6 ไล่โว่ สังขละบุรี กาญจนบุรี 71240",
+      "subdistrict": {
+        "th": "ไล่โว่",
+        "en": "Lai Wo",
+        "slug": "lai-wo"
+      },
+      "district": {
+        "th": "สังขละบุรี",
+        "en": "Sangkhla Buri",
+        "slug": "sangkhla-buri"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chakae-02710803002"
+    }
+  },
+  {
+    "id": "02710803003",
+    "name": {
+      "th": "วัดทิไร่ป้า",
+      "en": "Wat Thi Rai Pa"
+    },
+    "address": {
+      "en_full": "Moo 5, Lai Wo, Sangkhla Buri, Kanchanaburi, 71240",
+      "th_full": "หมู่ 5 ไล่โว่ สังขละบุรี กาญจนบุรี 71240",
+      "subdistrict": {
+        "th": "ไล่โว่",
+        "en": "Lai Wo",
+        "slug": "lai-wo"
+      },
+      "district": {
+        "th": "สังขละบุรี",
+        "en": "Sangkhla Buri",
+        "slug": "sangkhla-buri"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thi-rai-pa-02710803003"
+    }
+  }
+]

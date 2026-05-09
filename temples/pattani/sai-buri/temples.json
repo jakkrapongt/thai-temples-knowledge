@@ -1,0 +1,335 @@
+[
+  {
+    "id": "05940701001",
+    "name": {
+      "th": "วัดเลียบ",
+      "en": "Wat Liap"
+    },
+    "address": {
+      "en_full": "Moo 2, Talu Ban, Sai Buri, Pattani, 94110",
+      "th_full": "หมู่ 2 ตะลุปัน สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "ตะลุปัน",
+        "en": "Talu Ban",
+        "slug": "talu-ban"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-liap-05940701001"
+    }
+  },
+  {
+    "id": "05940701002",
+    "name": {
+      "th": "วัดวิมลวัฒนาราม",
+      "en": "Wat Wimon Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Talu Ban, Sai Buri, Pattani, 94110",
+      "th_full": "หมู่ 1 ตะลุปัน สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "ตะลุปัน",
+        "en": "Talu Ban",
+        "slug": "talu-ban"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wimon-watthanaram-05940701002"
+    }
+  },
+  {
+    "id": "05940703001",
+    "name": {
+      "th": "วัดถัมภาวาส",
+      "en": "Wat Thamphawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Pase Yawo, Sai Buri, Pattani, 94110",
+      "th_full": "หมู่ 3 ปะเสยะวอ สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "ปะเสยะวอ",
+        "en": "Pase Yawo",
+        "slug": "pase-yawo"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamphawat-05940703001"
+    }
+  },
+  {
+    "id": "05940706001",
+    "name": {
+      "th": "วัดประทุมวารี",
+      "en": "Wat Prathum Wari"
+    },
+    "address": {
+      "en_full": "Moo 1, Tro Bon, Sai Buri, Pattani, 94110",
+      "th_full": "หมู่ 1 เตราะบอน สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "เตราะบอน",
+        "en": "Tro Bon",
+        "slug": "tro-bon"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prathum-wari-05940706001"
+    }
+  },
+  {
+    "id": "05940708001",
+    "name": {
+      "th": "วัดสุทธิกาวาส",
+      "en": "Wat Sutthikawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Lahan, Sai Buri, Pattani, 94110",
+      "th_full": "หมู่ 1 ละหาร สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "ละหาร",
+        "en": "Lahan",
+        "slug": "lahan"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthikawat-05940708001"
+    }
+  },
+  {
+    "id": "05940710001",
+    "name": {
+      "th": "วัดโบกขรณี",
+      "en": "Wat Bok Khorani"
+    },
+    "address": {
+      "en_full": "1, Moo 5, Paen, Sai Buri, Pattani, 94110",
+      "th_full": "1 หมู่ 5 เตราะบอน แป้น สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "แป้น",
+        "en": "Paen",
+        "slug": "paen"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bok-khorani-05940710001"
+    }
+  },
+  {
+    "id": "05940710002",
+    "name": {
+      "th": "วัดจุฬามณี",
+      "en": "Wat Chula Mani"
+    },
+    "address": {
+      "en_full": "Moo 6, Paen, Sai Buri, Pattani, 94110",
+      "th_full": "หมู่ 6 แป้น แป้น สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "แป้น",
+        "en": "Paen",
+        "slug": "paen"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chula-mani-05940710002"
+    }
+  },
+  {
+    "id": "05940711001",
+    "name": {
+      "th": "วัดทุ่งคล้า",
+      "en": "Wat Thung Khla"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Khla, Sai Buri, Pattani, 94190",
+      "th_full": "หมู่ 1 ทุ่งคล้า สายบุรี ปัตตานี 94190",
+      "subdistrict": {
+        "th": "ทุ่งคล้า",
+        "en": "Thung Khla",
+        "slug": "thung-khla"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-khla-05940711001"
+    }
+  },
+  {
+    "id": "63194070001",
+    "name": {
+      "th": "วัดเตราะปลิง",
+      "en": "Wat Tro Ping"
+    },
+    "address": {
+      "en_full": "Moo 4, Thung Khla, Sai Buri, Pattani, 94190",
+      "th_full": "หมู่ 4 เตราะปลิง ทุ่งคล้า สายบุรี ปัตตานี 94190",
+      "subdistrict": {
+        "th": "ทุ่งคล้า",
+        "en": "Thung Khla",
+        "slug": "thung-khla"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tro-ping-63194070001"
+    }
+  }
+]

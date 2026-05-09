@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04451017001",
+    "name": {
+      "th": "วัดโพธิ์ไทรดงประเสริฐ",
+      "en": "Wat Pho Sai Dong Prasoet"
+    },
+    "address": {
+      "en_full": "Moo 2, Khwan Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 2 ขวัญเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "ขวัญเมือง",
+        "en": "Khwan Mueang",
+        "slug": "khwan-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-sai-dong-prasoet-04451017001"
+    }
+  },
+  {
+    "id": "04451017002",
+    "name": {
+      "th": "วัดเสลภูมิวนาราม",
+      "en": "Wat Salephum Wanaram"
+    },
+    "address": {
+      "en_full": "247, Moo 1, Khwan Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "247 หมู่ 1 ขวัญเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "ขวัญเมือง",
+        "en": "Khwan Mueang",
+        "slug": "khwan-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-salephum-wanaram-04451017002"
+    }
+  },
+  {
+    "id": "04451017008",
+    "name": {
+      "th": "วัดขวัญเมือง",
+      "en": "Wat Khwan Mueang"
+    },
+    "address": {
+      "en_full": "Moo 7, Khwan Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 7 ขวัญเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "ขวัญเมือง",
+        "en": "Khwan Mueang",
+        "slug": "khwan-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khwan-mueang-04451017008"
+    }
+  },
+  {
+    "id": "66145100002",
+    "name": {
+      "th": "วัดป่าดงประเสริฐ",
+      "en": "Wat Pa Dong Prasoet"
+    },
+    "address": {
+      "en_full": "Moo 10, Khwan Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 10 ดงประเสริฐเหนือ ขวัญเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "ขวัญเมือง",
+        "en": "Khwan Mueang",
+        "slug": "khwan-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-dong-prasoet-66145100002"
+    }
+  }
+]

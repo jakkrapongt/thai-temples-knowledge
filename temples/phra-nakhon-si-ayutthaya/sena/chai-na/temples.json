@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141212001",
+    "name": {
+      "th": "วัดไชยภูมิ",
+      "en": "Wat Chaiyapoom"
+    },
+    "address": {
+      "en_full": "Moo 2, Chai Na, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 2 ชายนา เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "ชายนา",
+        "en": "Chai Na",
+        "slug": "chai-na"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaiyapoom-02141212001"
+    }
+  },
+  {
+    "id": "02141212002",
+    "name": {
+      "th": "วัดปิ่นแก้ว",
+      "en": "Wat Pin Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 5, Chai Na, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 5 ชายนา เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "ชายนา",
+        "en": "Chai Na",
+        "slug": "chai-na"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pin-kaeo-02141212002"
+    }
+  },
+  {
+    "id": "02141212003",
+    "name": {
+      "th": "วัดแก้วสุวรรณ",
+      "en": "Wat Keawsuwan"
+    },
+    "address": {
+      "en_full": "Moo 3, Chai Na, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 3 ชายนา เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "ชายนา",
+        "en": "Chai Na",
+        "slug": "chai-na"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-keawsuwan-02141212003"
+    }
+  }
+]

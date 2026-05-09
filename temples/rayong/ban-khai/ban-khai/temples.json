@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210501001",
+    "name": {
+      "th": "วัดบ้านค่าย",
+      "en": "Wat Ban Khai"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Khai, Ban Khai, Rayong, 21120",
+      "th_full": "หมู่ 5 บ้านค่าย บ้านค่าย ระยอง 21120",
+      "subdistrict": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "district": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khai-02210501001"
+    }
+  },
+  {
+    "id": "02210501002",
+    "name": {
+      "th": "วัดกระบกขึ้นผึ้ง",
+      "en": "Wat Krabok Khuen Phueng"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Khai, Ban Khai, Rayong, 21120",
+      "th_full": "หมู่ 3 บ้านค่าย บ้านค่าย ระยอง 21120",
+      "subdistrict": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "district": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krabok-khuen-phueng-02210501002"
+    }
+  },
+  {
+    "id": "02210501003",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Khai, Ban Khai, Rayong, 21120",
+      "th_full": "หมู่ 1 บ้านค่าย บ้านค่าย ระยอง 21120",
+      "subdistrict": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "district": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-02210501003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141511001",
+    "name": {
+      "th": "วัดท่าตอ",
+      "en": "Tha Tor Temple"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha To, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 3 ท่าตอ ท่าตอ มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "ท่าตอ",
+        "en": "Tha To",
+        "slug": "tha-to"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/tha-tor-temple-02141511001"
+    }
+  },
+  {
+    "id": "02141511002",
+    "name": {
+      "th": "วัดใหม่ปากบาง",
+      "en": "Wat Mai Pak Bang"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha To, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 1 ท่าตอ มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "ท่าตอ",
+        "en": "Tha To",
+        "slug": "tha-to"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pak-bang-02141511002"
+    }
+  }
+]

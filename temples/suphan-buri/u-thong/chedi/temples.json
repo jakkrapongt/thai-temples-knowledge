@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720911001",
+    "name": {
+      "th": "วัดปากแสก",
+      "en": "Wat Pak Saek"
+    },
+    "address": {
+      "en_full": "Moo 5, Chedi, U Thong, Suphan Buri, 72160",
+      "th_full": "หมู่ 5 เจดีย์ อู่ทอง สุพรรณบุรี 72160",
+      "subdistrict": {
+        "th": "เจดีย์",
+        "en": "Chedi",
+        "slug": "chedi"
+      },
+      "district": {
+        "th": "อู่ทอง",
+        "en": "U Thong",
+        "slug": "u-thong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-saek-02720911001"
+    }
+  },
+  {
+    "id": "02720911002",
+    "name": {
+      "th": "วัดไผ่แอกสามัคคีธรรม",
+      "en": "Wat Phai Aek Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Chedi, U Thong, Suphan Buri, 72160",
+      "th_full": "หมู่ 6 เจดีย์ อู่ทอง สุพรรณบุรี 72160",
+      "subdistrict": {
+        "th": "เจดีย์",
+        "en": "Chedi",
+        "slug": "chedi"
+      },
+      "district": {
+        "th": "อู่ทอง",
+        "en": "U Thong",
+        "slug": "u-thong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-aek-samakkhi-tham-02720911002"
+    }
+  }
+]

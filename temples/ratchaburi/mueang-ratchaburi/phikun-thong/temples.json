@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02700111001",
+    "name": {
+      "th": "วัดพิกุลทอง",
+      "en": "Wat Phikun Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Phikun Thong, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 3 พิกุลทอง เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "พิกุลทอง",
+        "en": "Phikun Thong",
+        "slug": "phikun-thong"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-thong-02700111001"
+    }
+  }
+]

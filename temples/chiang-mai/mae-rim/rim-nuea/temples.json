@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03500702001",
+    "name": {
+      "th": "วัดเจดีย์สถาน",
+      "en": "Wat Chedi Sathan"
+    },
+    "address": {
+      "en_full": "Moo 1, Rim Nuea, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 1 ริมเหนือ แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ริมเหนือ",
+        "en": "Rim Nuea",
+        "slug": "rim-nuea"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chedi-sathan-03500702001"
+    }
+  },
+  {
+    "id": "03500702002",
+    "name": {
+      "th": "วัดหัวดง",
+      "en": "Wat Hua Dong Samakkhitham"
+    },
+    "address": {
+      "en_full": "Moo 3, Rim Nuea, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 3 ริมเหนือ แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ริมเหนือ",
+        "en": "Rim Nuea",
+        "slug": "rim-nuea"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-dong-samakkhitham-03500702002"
+    }
+  },
+  {
+    "id": "03500702003",
+    "name": {
+      "th": "วัดธรรมสันติเจดีย์",
+      "en": "Wat Thamma Santi Chedi"
+    },
+    "address": {
+      "en_full": "Moo 3, Rim Nuea, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 3 ริมเหนือ แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ริมเหนือ",
+        "en": "Rim Nuea",
+        "slug": "rim-nuea"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamma-santi-chedi-03500702003"
+    }
+  }
+]

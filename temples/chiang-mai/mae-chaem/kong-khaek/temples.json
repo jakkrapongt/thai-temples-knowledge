@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03500308001",
+    "name": {
+      "th": "วัดหัวดอย",
+      "en": "Wat Hua Doi"
+    },
+    "address": {
+      "en_full": "Moo 3, Kong Khaek, Mae Chaem, Chiang Mai, 50270",
+      "th_full": "หมู่ 3 กองแขก แม่แจ่ม เชียงใหม่ 50270",
+      "subdistrict": {
+        "th": "กองแขก",
+        "en": "Kong Khaek",
+        "slug": "kong-khaek"
+      },
+      "district": {
+        "th": "แม่แจ่ม",
+        "en": "Mae Chaem",
+        "slug": "mae-chaem"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-doi-03500308001"
+    }
+  },
+  {
+    "id": "03500308002",
+    "name": {
+      "th": "วัดอมขูด",
+      "en": "Wat Om Khut"
+    },
+    "address": {
+      "en_full": "Moo 1, Kong Khaek, Mae Chaem, Chiang Mai, 50270",
+      "th_full": "หมู่ 1 กองแขก แม่แจ่ม เชียงใหม่ 50270",
+      "subdistrict": {
+        "th": "กองแขก",
+        "en": "Kong Khaek",
+        "slug": "kong-khaek"
+      },
+      "district": {
+        "th": "แม่แจ่ม",
+        "en": "Mae Chaem",
+        "slug": "mae-chaem"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-om-khut-03500308002"
+    }
+  },
+  {
+    "id": "03500308003",
+    "name": {
+      "th": "วัดกองแขกใต้",
+      "en": "Wat Kong Khaek Tai"
+    },
+    "address": {
+      "en_full": "Moo 11, Kong Khaek, Mae Chaem, Chiang Mai, 50270",
+      "th_full": "หมู่ 11 กองแขก แม่แจ่ม เชียงใหม่ 50270",
+      "subdistrict": {
+        "th": "กองแขก",
+        "en": "Kong Khaek",
+        "slug": "kong-khaek"
+      },
+      "district": {
+        "th": "แม่แจ่ม",
+        "en": "Mae Chaem",
+        "slug": "mae-chaem"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kong-khaek-tai-03500308003"
+    }
+  }
+]

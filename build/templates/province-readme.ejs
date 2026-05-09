@@ -1,0 +1,53 @@
+# <%= province.name.th %> (<%= province.name.en %>) — Buddhist Temples
+
+[Home](../../) > [Provinces](../) > **<%= province.name.en %>**
+
+List of **<%= totalTemples.toLocaleString() %> Buddhist temples** in <%= province.name.th %> (<%= province.name.en %>), Thailand, with postal addresses in Thai and English.
+<% if (province.stats.by_type.royal_temple) { -%>
+<%= province.name.en %> has **<%= province.stats.by_type.royal_temple %> royal temples** (พระอารามหลวง) and **<%= province.stats.by_type.common_temple || 0 %> common temples** (วัดราษฎร์).
+<% } -%>
+
+## Overview / ภาพรวม
+
+| รายการ / Item | จำนวน / Count |
+|---------------|--------------|
+| วัดทั้งหมด / Total Temples | <%= totalTemples.toLocaleString() %> |
+| อำเภอ / Districts | <%= districts.length %> |
+<% if (province.stats.by_type.royal_temple) { -%>
+| พระอารามหลวง / Royal Temples | <%= province.stats.by_type.royal_temple %> |
+<% } -%>
+<% if (province.stats.by_type.common_temple) { -%>
+| วัดราษฎร์ / Common Temples | <%= province.stats.by_type.common_temple %> |
+<% } -%>
+<% for (const [denom, count] of Object.entries(province.stats.by_denomination)) { -%>
+<% const denomLabels = { maha_nikaya: 'มหานิกาย / Maha Nikaya', dhammayuttika_nikaya: 'ธรรมยุต / Dhammayuttika', annam_nikaya: 'อนัมนิกาย / Annam Nikaya', chinese_nikaya: 'จีนนิกาย / Chinese Nikaya' }; -%>
+| <%= denomLabels[denom] || denom %> | <%= count %> |
+<% } -%>
+
+## Districts / อำเภอ
+
+| # | อำเภอ / District | จำนวนวัด / Temples | Link |
+|---|------------------|--------------------|------|
+<% districts.forEach((d, i) => { -%>
+| <%= i + 1 %> | <%= d.name.th %> (<%= d.name.en %>) | <%= d.temple_count %> | [Browse](<%= d.slug %>/) |
+<% }) -%>
+
+## All Temples in <%= province.name.en %> / วัดทั้งหมดใน<%= province.name.th %>
+
+| # | วัด / Temple | อำเภอ / District | ประเภท / Type | นิกาย / Denomination |
+|---|-------------|------------------|---------------|---------------------|
+<% temples.forEach((t, i) => { -%>
+| <%= i + 1 %> | <%= t.name.th %> (<%= t.name.en %>) | <%= t.address.district.th %> | <%= t.classification.type %> | <%= t.classification.denomination %> |
+<% }) -%>
+
+## Data Files / ไฟล์ข้อมูล
+
+- [temples.json](temples.json) — All temples in <%= province.name.en %> (JSON)
+- [temples.csv](temples.csv) — CSV format
+- [temples.ndjson](temples.ndjson) — NDJSON streaming format
+<% if (aiContext) { %>
+
+## About / เกี่ยวกับจังหวัด
+
+<%- aiContext %>
+<% } -%>

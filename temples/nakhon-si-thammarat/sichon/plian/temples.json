@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801405001",
+    "name": {
+      "th": "วัดชนสังขรณพิจิตร",
+      "en": "Wat Chon Sangkharan Phichit"
+    },
+    "address": {
+      "en_full": "Moo 4, Plian, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 4 เปลี่ยน สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "เปลี่ยน",
+        "en": "Plian",
+        "slug": "plian"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chon-sangkharan-phichit-05801405001"
+    }
+  },
+  {
+    "id": "05801405002",
+    "name": {
+      "th": "วัดศิลาชลเขต",
+      "en": "Wat Silacholakate"
+    },
+    "address": {
+      "en_full": "Moo 10, Plian, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 10 เปลี่ยน สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "เปลี่ยน",
+        "en": "Plian",
+        "slug": "plian"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-silacholakate-05801405002"
+    }
+  },
+  {
+    "id": "05801405003",
+    "name": {
+      "th": "วัดวังหลวง",
+      "en": "Wat Bang Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Plian, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 1 เปลี่ยน สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "เปลี่ยน",
+        "en": "Plian",
+        "slug": "plian"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-luang-05801405003"
+    }
+  }
+]

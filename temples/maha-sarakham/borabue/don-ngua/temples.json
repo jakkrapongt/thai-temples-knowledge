@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04440620001",
+    "name": {
+      "th": "วัดดอนงัว(บ้านดอนงัว)",
+      "en": "Wat Don Ngua"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Ngua, Borabue, Maha Sarakham, 44130",
+      "th_full": "หมู่ 1 ดอนงัว บรบือ มหาสารคาม 44130",
+      "subdistrict": {
+        "th": "ดอนงัว",
+        "en": "Don Ngua",
+        "slug": "don-ngua"
+      },
+      "district": {
+        "th": "บรบือ",
+        "en": "Borabue",
+        "slug": "borabue"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-ngua-04440620001"
+    }
+  },
+  {
+    "id": "04440620002",
+    "name": {
+      "th": "วัดหนองขาม",
+      "en": "Wat Ban Nong Kham"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Ngua, Borabue, Maha Sarakham, 44130",
+      "th_full": "หมู่ 5 ดอนงัว บรบือ มหาสารคาม 44130",
+      "subdistrict": {
+        "th": "ดอนงัว",
+        "en": "Don Ngua",
+        "slug": "don-ngua"
+      },
+      "district": {
+        "th": "บรบือ",
+        "en": "Borabue",
+        "slug": "borabue"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-kham-04440620002"
+    }
+  },
+  {
+    "id": "04440620003",
+    "name": {
+      "th": "วัดมงคลสามัคคี",
+      "en": "Wat Mongkhon Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 8, Don Ngua, Borabue, Maha Sarakham, 44130",
+      "th_full": "หมู่ 8 ดอนงัว บรบือ มหาสารคาม 44130",
+      "subdistrict": {
+        "th": "ดอนงัว",
+        "en": "Don Ngua",
+        "slug": "don-ngua"
+      },
+      "district": {
+        "th": "บรบือ",
+        "en": "Borabue",
+        "slug": "borabue"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-samakkhi-04440620003"
+    }
+  }
+]

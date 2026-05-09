@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05930508001",
+    "name": {
+      "th": "วัดสุนทราวาส",
+      "en": "Wat Sunthrawat"
+    },
+    "address": {
+      "en_full": "35, Moo 8, Pan Tae, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "35 หมู่ 8 สุนทราออก ปันแต ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "ปันแต",
+        "en": "Pan Tae",
+        "slug": "pan-tae"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunthrawat-05930508001"
+    }
+  },
+  {
+    "id": "05930508002",
+    "name": {
+      "th": "วัดควนปันตาราม",
+      "en": "Wat Khuan Pantaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Pan Tae, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 6 ปันแต ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "ปันแต",
+        "en": "Pan Tae",
+        "slug": "pan-tae"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-pantaram-05930508002"
+    }
+  },
+  {
+    "id": "05930508003",
+    "name": {
+      "th": "วัดปากสระ",
+      "en": "Wat Pak Sa"
+    },
+    "address": {
+      "en_full": "Moo 4, Pan Tae, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 4 ปันแต ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "ปันแต",
+        "en": "Pan Tae",
+        "slug": "pan-tae"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-sa-05930508003"
+    }
+  },
+  {
+    "id": "05930508004",
+    "name": {
+      "th": "วัดเวฬุวัน",
+      "en": "Wat Weluwan"
+    },
+    "address": {
+      "en_full": "Moo 12, Pan Tae, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 12 ปันแต ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "ปันแต",
+        "en": "Pan Tae",
+        "slug": "pan-tae"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-weluwan-05930508004"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02220410001",
+    "name": {
+      "th": "วัดผักกาด",
+      "en": "Wat Phakkat"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Yai, Pong Nam Ron, Chanthaburi, 22140",
+      "th_full": "หมู่ 3 คลองใหญ่ โป่งน้ำร้อน จันทบุรี 22140",
+      "subdistrict": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "district": {
+        "th": "โป่งน้ำร้อน",
+        "en": "Pong Nam Ron",
+        "slug": "pong-nam-ron"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phakkat-02220410001"
+    }
+  },
+  {
+    "id": "02220410002",
+    "name": {
+      "th": "วัดมหาคงคาราม",
+      "en": "Wat Maha Khongkharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Yai, Pong Nam Ron, Chanthaburi, 22140",
+      "th_full": "หมู่ 6 คลองใหญ่ โป่งน้ำร้อน จันทบุรี 22140",
+      "subdistrict": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "district": {
+        "th": "โป่งน้ำร้อน",
+        "en": "Pong Nam Ron",
+        "slug": "pong-nam-ron"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-khongkharam-02220410002"
+    }
+  },
+  {
+    "id": "02220410003",
+    "name": {
+      "th": "วัดหนองบอน",
+      "en": "Wat Nong Bon"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Yai, Pong Nam Ron, Chanthaburi, 22140",
+      "th_full": "หมู่ 1 คลองใหญ่ โป่งน้ำร้อน จันทบุรี 22140",
+      "subdistrict": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "district": {
+        "th": "โป่งน้ำร้อน",
+        "en": "Pong Nam Ron",
+        "slug": "pong-nam-ron"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bon-02220410003"
+    }
+  }
+]

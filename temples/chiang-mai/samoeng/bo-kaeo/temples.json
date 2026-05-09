@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03500804001",
+    "name": {
+      "th": "วัดศรีรัตนวาฏคีรี",
+      "en": "Wat Si Rattana Watakhiri"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Kaeo, Samoeng, Chiang Mai, 50250",
+      "th_full": "หมู่ 5 บ่อแก้ว สะเมิง เชียงใหม่ 50250",
+      "subdistrict": {
+        "th": "บ่อแก้ว",
+        "en": "Bo Kaeo",
+        "slug": "bo-kaeo"
+      },
+      "district": {
+        "th": "สะเมิง",
+        "en": "Samoeng",
+        "slug": "samoeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-rattana-watakhiri-03500804001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02740312001",
+    "name": {
+      "th": "วัดคลองตันราษฎร์บำรุง",
+      "en": "Wat Khlong Tan Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 3, Kaset Phatthana, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 3 เกษตรพัฒนา บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "เกษตรพัฒนา",
+        "en": "Kaset Phatthana",
+        "slug": "kaset-phatthana"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-tan-rat-bamrung-02740312001"
+    }
+  }
+]

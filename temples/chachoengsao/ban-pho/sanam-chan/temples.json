@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240515001",
+    "name": {
+      "th": "วัดกระทุ่ม",
+      "en": "Wat Krathum"
+    },
+    "address": {
+      "en_full": "Moo 1, Sanam Chan, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 1 สนามจันทร์ บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "สนามจันทร์",
+        "en": "Sanam Chan",
+        "slug": "sanam-chan"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krathum-02240515001"
+    }
+  }
+]

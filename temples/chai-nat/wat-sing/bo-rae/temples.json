@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02180307001",
+    "name": {
+      "th": "วัดราษฎร์นิธิยาวาส",
+      "en": "Wat Rat Niriyawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Rae, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 3 บ่อแร่ วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "บ่อแร่",
+        "en": "Bo Rae",
+        "slug": "bo-rae"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-niriyawat-02180307001"
+    }
+  },
+  {
+    "id": "02180307002",
+    "name": {
+      "th": "วัดบ่อแร่",
+      "en": "Wat Bo Rae"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Rae, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 1 บ่อแร่ วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "บ่อแร่",
+        "en": "Bo Rae",
+        "slug": "bo-rae"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-rae-02180307002"
+    }
+  },
+  {
+    "id": "02180307003",
+    "name": {
+      "th": "วัดดงไร",
+      "en": "Wat Dong Rai"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Rae, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 4 บ่อแร่ วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "บ่อแร่",
+        "en": "Bo Rae",
+        "slug": "bo-rae"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-rai-02180307003"
+    }
+  },
+  {
+    "id": "02180307004",
+    "name": {
+      "th": "วัดหนองจิก",
+      "en": "Wat Nong Chik"
+    },
+    "address": {
+      "en_full": "Moo 6, Bo Rae, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 6 บ่อแร่ วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "บ่อแร่",
+        "en": "Bo Rae",
+        "slug": "bo-rae"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-chik-02180307004"
+    }
+  }
+]

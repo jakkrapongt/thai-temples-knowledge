@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310309001",
+    "name": {
+      "th": "วัดกุดโคลน",
+      "en": "Wat Khut Khlon"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Samran, Krasang, Buri Ram, 31160",
+      "th_full": "หมู่ 3 ห้วยสำราญ กระสัง บุรีรัมย์ 31160",
+      "subdistrict": {
+        "th": "ห้วยสำราญ",
+        "en": "Huai Samran",
+        "slug": "huai-samran"
+      },
+      "district": {
+        "th": "กระสัง",
+        "en": "Krasang",
+        "slug": "krasang"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khut-khlon-04310309001"
+    }
+  },
+  {
+    "id": "04310309002",
+    "name": {
+      "th": "วัดห้วยสำราญ",
+      "en": "Wat Ban Huai Samran"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Samran, Krasang, Buri Ram, 31160",
+      "th_full": "หมู่ 1 ห้วยสำราญ กระสัง บุรีรัมย์ 31160",
+      "subdistrict": {
+        "th": "ห้วยสำราญ",
+        "en": "Huai Samran",
+        "slug": "huai-samran"
+      },
+      "district": {
+        "th": "กระสัง",
+        "en": "Krasang",
+        "slug": "krasang"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-huai-samran-04310309002"
+    }
+  },
+  {
+    "id": "04310309004",
+    "name": {
+      "th": "วัดป่าครองธรรม",
+      "en": "Wat Pa Khrong Tham"
+    },
+    "address": {
+      "en_full": "Moo 12, Huai Samran, Krasang, Buri Ram, 31160",
+      "th_full": "หมู่ 12 ห้วยสำราญ กระสัง บุรีรัมย์ 31160",
+      "subdistrict": {
+        "th": "ห้วยสำราญ",
+        "en": "Huai Samran",
+        "slug": "huai-samran"
+      },
+      "district": {
+        "th": "กระสัง",
+        "en": "Krasang",
+        "slug": "krasang"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khrong-tham-04310309004"
+    }
+  }
+]

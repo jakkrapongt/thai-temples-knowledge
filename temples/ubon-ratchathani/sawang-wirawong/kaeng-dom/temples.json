@@ -1,0 +1,335 @@
+[
+  {
+    "id": "04343201001",
+    "name": {
+      "th": "วัดผึ้งโดม",
+      "en": "Wat Ban Phueng Dom"
+    },
+    "address": {
+      "en_full": "Moo 4, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 4 แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phueng-dom-04343201001"
+    }
+  },
+  {
+    "id": "04343201002",
+    "name": {
+      "th": "วัดแก่งโดม",
+      "en": "Wat Kaeng Dom"
+    },
+    "address": {
+      "en_full": "Moo 6, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 6 แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeng-dom-04343201002"
+    }
+  },
+  {
+    "id": "04343201003",
+    "name": {
+      "th": "วัดทุ่งศรีเจริญ",
+      "en": "Wat Thung Si Charoen"
+    },
+    "address": {
+      "en_full": "Moo 5, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 5 แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-si-charoen-04343201003"
+    }
+  },
+  {
+    "id": "04343201004",
+    "name": {
+      "th": "วัดป่าสว่างวีรวงศ์",
+      "en": "Wat Pa Sawang Wirawong"
+    },
+    "address": {
+      "en_full": "Moo 8, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 8 แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sawang-wirawong-04343201004"
+    }
+  },
+  {
+    "id": "04343201005",
+    "name": {
+      "th": "วัดป่าคำกลาง",
+      "en": "Wat Pa Kham Klang"
+    },
+    "address": {
+      "en_full": "Moo 12, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 12 แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kham-klang-04343201005"
+    }
+  },
+  {
+    "id": "04343201007",
+    "name": {
+      "th": "วัดเที่ยงธรรมวนาราม",
+      "en": "Wat Thiang Tham Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 2 แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thiang-tham-wanaram-04343201007"
+    }
+  },
+  {
+    "id": "04343302004",
+    "name": {
+      "th": "วัดศรีเจริญ",
+      "en": "Wat Si Charoen"
+    },
+    "address": {
+      "en_full": "Moo 9, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 9 แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-charoen-04343302004"
+    }
+  },
+  {
+    "id": "64134320001",
+    "name": {
+      "th": "วัดบ้านแก่งโดม",
+      "en": "Wat Ban Kaeng Dom"
+    },
+    "address": {
+      "en_full": "Moo 7, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 7 ใหม่ศรีเจริญ แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kaeng-dom-64134320001"
+    }
+  },
+  {
+    "id": "65234320001",
+    "name": {
+      "th": "วัดป่าธรรมสว่าง",
+      "en": "Wat Pa Thamma Sawang"
+    },
+    "address": {
+      "en_full": "Moo 3, Kaeng Dom, Sawang Wirawong, Ubon Ratchathani, 34190",
+      "th_full": "หมู่ 3 นาคำ แก่งโดม สว่างวีระวงศ์ อุบลราชธานี 34190",
+      "subdistrict": {
+        "th": "แก่งโดม",
+        "en": "Kaeng Dom",
+        "slug": "kaeng-dom"
+      },
+      "district": {
+        "th": "สว่างวีระวงศ์",
+        "en": "Sawang Wirawong",
+        "slug": "sawang-wirawong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thamma-sawang-65234320001"
+    }
+  }
+]

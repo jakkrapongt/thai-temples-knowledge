@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02220102001",
+    "name": {
+      "th": "วัดกลาง",
+      "en": "Wat Klang"
+    },
+    "address": {
+      "en_full": "Wat Mai, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "วัดใหม่ เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "วัดใหม่",
+        "en": "Wat Mai",
+        "slug": "wat-mai"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-02220102001"
+    }
+  },
+  {
+    "id": "02220102002",
+    "name": {
+      "th": "วัดสวนมะม่วง",
+      "en": "Wat Suan Ma Muang"
+    },
+    "address": {
+      "en_full": "Wat Mai, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "วัดใหม่ เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "วัดใหม่",
+        "en": "Wat Mai",
+        "slug": "wat-mai"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-ma-muang-02220102002"
+    }
+  },
+  {
+    "id": "02220102003",
+    "name": {
+      "th": "วัดเขตร์นาบุญญาราม",
+      "en": "Khet Na Bunyaram Temple"
+    },
+    "address": {
+      "en_full": "Wat Mai, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "วัดใหม่ เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "วัดใหม่",
+        "en": "Wat Mai",
+        "slug": "wat-mai"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/khet-na-bunyaram-temple-02220102003"
+    }
+  }
+]

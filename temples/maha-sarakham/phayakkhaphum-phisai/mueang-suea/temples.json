@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04440819001",
+    "name": {
+      "th": "วัดหนองแคน(บ้านหนองแคน)",
+      "en": "Wat Nong Khaen (Ban Nong Khaen)"
+    },
+    "address": {
+      "en_full": "Moo 4, Mueang Suea, Phayakkhaphum Phisai, Maha Sarakham, 44110",
+      "th_full": "หมู่ 4 เมืองเสือ พยัคฆภูมิพิสัย มหาสารคาม 44110",
+      "subdistrict": {
+        "th": "เมืองเสือ",
+        "en": "Mueang Suea",
+        "slug": "mueang-suea"
+      },
+      "district": {
+        "th": "พยัคฆภูมิพิสัย",
+        "en": "Phayakkhaphum Phisai",
+        "slug": "phayakkhaphum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khaen-ban-nong-khaen-04440819001"
+    }
+  },
+  {
+    "id": "04440819002",
+    "name": {
+      "th": "วัดหนองกก(บ้านหนองกก)",
+      "en": "Wat Nong Kok (Ban Nong Kok)"
+    },
+    "address": {
+      "en_full": "Moo 1, Mueang Suea, Phayakkhaphum Phisai, Maha Sarakham, 44110",
+      "th_full": "หมู่ 1 เมืองเสือ พยัคฆภูมิพิสัย มหาสารคาม 44110",
+      "subdistrict": {
+        "th": "เมืองเสือ",
+        "en": "Mueang Suea",
+        "slug": "mueang-suea"
+      },
+      "district": {
+        "th": "พยัคฆภูมิพิสัย",
+        "en": "Phayakkhaphum Phisai",
+        "slug": "phayakkhaphum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kok-ban-nong-kok-04440819002"
+    }
+  },
+  {
+    "id": "04440819003",
+    "name": {
+      "th": "วัดเมืองเสือ(เมืองเสือสุขุมาราม)",
+      "en": "Wat Mueng Suea Sukharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Mueang Suea, Phayakkhaphum Phisai, Maha Sarakham, 44110",
+      "th_full": "หมู่ 6 เมืองเสือ พยัคฆภูมิพิสัย มหาสารคาม 44110",
+      "subdistrict": {
+        "th": "เมืองเสือ",
+        "en": "Mueang Suea",
+        "slug": "mueang-suea"
+      },
+      "district": {
+        "th": "พยัคฆภูมิพิสัย",
+        "en": "Phayakkhaphum Phisai",
+        "slug": "phayakkhaphum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueng-suea-sukharam-04440819003"
+    }
+  },
+  {
+    "id": "65244080001",
+    "name": {
+      "th": "วัดป่าจริยาพร",
+      "en": "Wat Pa Chariyaphon"
+    },
+    "address": {
+      "en_full": "Moo 1, Mueang Suea, Phayakkhaphum Phisai, Maha Sarakham, 44110",
+      "th_full": "หมู่ 1 หนองกก เมืองเสือ พยัคฆภูมิพิสัย มหาสารคาม 44110",
+      "subdistrict": {
+        "th": "เมืองเสือ",
+        "en": "Mueang Suea",
+        "slug": "mueang-suea"
+      },
+      "district": {
+        "th": "พยัคฆภูมิพิสัย",
+        "en": "Phayakkhaphum Phisai",
+        "slug": "phayakkhaphum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chariyaphon-65244080001"
+    }
+  }
+]

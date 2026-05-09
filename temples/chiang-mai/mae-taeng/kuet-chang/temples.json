@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03500612001",
+    "name": {
+      "th": "วัดแม่ตะมาน",
+      "en": "Wat Mae Ta-man"
+    },
+    "address": {
+      "en_full": "Moo 2, Kuet Chang, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 2 กื้ดช้าง แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "กื้ดช้าง",
+        "en": "Kuet Chang",
+        "slug": "kuet-chang"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-ta-man-03500612001"
+    }
+  },
+  {
+    "id": "03500612002",
+    "name": {
+      "th": "วัดเมืองกื้ด",
+      "en": "Wat Mueang Kuat"
+    },
+    "address": {
+      "en_full": "Moo 1, Kuet Chang, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 1 กื้ดช้าง แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "กื้ดช้าง",
+        "en": "Kuet Chang",
+        "slug": "kuet-chang"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-kuat-03500612002"
+    }
+  }
+]

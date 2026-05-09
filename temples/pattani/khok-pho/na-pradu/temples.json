@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940206001",
+    "name": {
+      "th": "วัดนิคมสถิตย์ (ยางแดง)",
+      "en": "Wat Nikhom Sathit"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Pradu, Khok Pho, Pattani, 94180",
+      "th_full": "หมู่ 4 นาประดู่ โคกโพธิ์ ปัตตานี 94180",
+      "subdistrict": {
+        "th": "นาประดู่",
+        "en": "Na Pradu",
+        "slug": "na-pradu"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-sathit-05940206001"
+    }
+  },
+  {
+    "id": "05940206002",
+    "name": {
+      "th": "วัดนาประดู่",
+      "en": "Wat Na Pradu"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Pradu, Khok Pho, Pattani, 94180",
+      "th_full": "หมู่ 1 นาประดู่ โคกโพธิ์ ปัตตานี 94180",
+      "subdistrict": {
+        "th": "นาประดู่",
+        "en": "Na Pradu",
+        "slug": "na-pradu"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-pradu-05940206002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04420602001",
+    "name": {
+      "th": "วัดศรีโพธิ์ชัย",
+      "en": "Wat Si Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 3, Saeng Pha, Na Haeo, Loei, 42170",
+      "th_full": "หมู่ 3 บ้านหัวนา แสงภา นาแห้ว เลย 42170",
+      "subdistrict": {
+        "th": "แสงภา",
+        "en": "Saeng Pha",
+        "slug": "saeng-pha"
+      },
+      "district": {
+        "th": "นาแห้ว",
+        "en": "Na Haeo",
+        "slug": "na-haeo"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-pho-chai-04420602001"
+    }
+  },
+  {
+    "id": "04420602002",
+    "name": {
+      "th": "วัดธาตุดินแทน",
+      "en": "Wat That Din Thaen"
+    },
+    "address": {
+      "en_full": "Moo 3, Saeng Pha, Na Haeo, Loei, 42170",
+      "th_full": "หมู่ 3 แสงภา นาแห้ว เลย 42170",
+      "subdistrict": {
+        "th": "แสงภา",
+        "en": "Saeng Pha",
+        "slug": "saeng-pha"
+      },
+      "district": {
+        "th": "นาแห้ว",
+        "en": "Na Haeo",
+        "slug": "na-haeo"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-that-din-thaen-04420602002"
+    }
+  }
+]

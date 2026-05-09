@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02160107001",
+    "name": {
+      "th": "วัดโคกกะเทียม",
+      "en": "Wat Khok Krathiam"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Kathiam, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 3 โคกกระเทียม เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "โคกกระเทียม",
+        "en": "Khok Kathiam",
+        "slug": "khok-kathiam"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-krathiam-02160107001"
+    }
+  },
+  {
+    "id": "02160107002",
+    "name": {
+      "th": "วัดคอกกระบือ",
+      "en": "Wat Khok Krabue"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Kathiam, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 6 โคกกระเทียม เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "โคกกระเทียม",
+        "en": "Khok Kathiam",
+        "slug": "khok-kathiam"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-krabue-02160107002"
+    }
+  },
+  {
+    "id": "02160107003",
+    "name": {
+      "th": "วัดหนองปลิง",
+      "en": "Wat Nong Pling Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 8, Khok Kathiam, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 8 โคกกระเทียม เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "โคกกระเทียม",
+        "en": "Khok Kathiam",
+        "slug": "khok-kathiam"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pling-rat-bamrung-02160107003"
+    }
+  }
+]

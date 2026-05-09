@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02700806001",
+    "name": {
+      "th": "วัดป่าไก่",
+      "en": "Wat Pa Kai"
+    },
+    "address": {
+      "en_full": "Moo 3, Pa Kai, Pak Tho, Ratchaburi, 70140",
+      "th_full": "หมู่ 3 ป่าไก่ ป่าไก่ ปากท่อ ราชบุรี 70140",
+      "subdistrict": {
+        "th": "ป่าไก่",
+        "en": "Pa Kai",
+        "slug": "pa-kai"
+      },
+      "district": {
+        "th": "ปากท่อ",
+        "en": "Pak Tho",
+        "slug": "pak-tho"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kai-02700806001"
+    }
+  }
+]

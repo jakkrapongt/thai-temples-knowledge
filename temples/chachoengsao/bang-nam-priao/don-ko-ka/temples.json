@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240306001",
+    "name": {
+      "th": "วัดโพธิ์เฉลิมรักษ์",
+      "en": "Wat Pho Chaloem Rak"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Ko Ka, Bang Nam Priao, Chachoengsao, 24170",
+      "th_full": "หมู่ 2 ดอนเกาะกา บางน้ำเปรี้ยว ฉะเชิงเทรา 24170",
+      "subdistrict": {
+        "th": "ดอนเกาะกา",
+        "en": "Don Ko Ka",
+        "slug": "don-ko-ka"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chaloem-rak-02240306001"
+    }
+  },
+  {
+    "id": "02240306002",
+    "name": {
+      "th": "วัดราษฎร์บำรุงศักดิ์",
+      "en": "Wat Rat Bamrung Sak"
+    },
+    "address": {
+      "en_full": "Moo 8, Don Ko Ka, Bang Nam Priao, Chachoengsao, 24170",
+      "th_full": "หมู่ 8 ดอนเกาะกา บางน้ำเปรี้ยว ฉะเชิงเทรา 24170",
+      "subdistrict": {
+        "th": "ดอนเกาะกา",
+        "en": "Don Ko Ka",
+        "slug": "don-ko-ka"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-bamrung-sak-02240306002"
+    }
+  }
+]

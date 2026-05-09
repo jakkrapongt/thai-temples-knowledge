@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740305001",
+    "name": {
+      "th": "วัดหนองสองห้อง",
+      "en": "Wat Nong Song Hong"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Song Hong, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 8 หนองสองห้อง บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หนองสองห้อง",
+        "en": "Nong Song Hong",
+        "slug": "nong-song-hong"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-song-hong-02740305001"
+    }
+  },
+  {
+    "id": "02740305002",
+    "name": {
+      "th": "วัดปทุมทองรัตนาราม",
+      "en": "Wat Pathum Thong Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Song Hong, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 2 หนองสองห้อง บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หนองสองห้อง",
+        "en": "Nong Song Hong",
+        "slug": "nong-song-hong"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-thong-rattanaram-02740305002"
+    }
+  }
+]

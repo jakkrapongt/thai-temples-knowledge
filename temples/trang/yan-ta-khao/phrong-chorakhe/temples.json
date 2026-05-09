@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920305001",
+    "name": {
+      "th": "วัดโหละคล้า",
+      "en": "Wat Lo Kha"
+    },
+    "address": {
+      "en_full": "Moo 7, Phrong Chorakhe, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 7 โพรงจรเข้ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "โพรงจรเข้",
+        "en": "Phrong Chorakhe",
+        "slug": "phrong-chorakhe"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lo-kha-05920305001"
+    }
+  },
+  {
+    "id": "05920305002",
+    "name": {
+      "th": "วัดลำไห",
+      "en": "Wat Lam Hai"
+    },
+    "address": {
+      "en_full": "Moo 3, Phrong Chorakhe, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 3 โพรงจรเข้ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "โพรงจรเข้",
+        "en": "Phrong Chorakhe",
+        "slug": "phrong-chorakhe"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-hai-05920305002"
+    }
+  },
+  {
+    "id": "05920305003",
+    "name": {
+      "th": "วัดห้วยสอ",
+      "en": "Wat Huai So"
+    },
+    "address": {
+      "en_full": "Moo 2, Phrong Chorakhe, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 2 โพรงจรเข้ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "โพรงจรเข้",
+        "en": "Phrong Chorakhe",
+        "slug": "phrong-chorakhe"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-so-05920305003"
+    }
+  }
+]

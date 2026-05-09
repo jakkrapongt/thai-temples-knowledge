@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02700413001",
+    "name": {
+      "th": "วัดเวฬุวนาราม",
+      "en": "Wat Werunaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Phai, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 3 ดอนไผ่ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ดอนไผ่",
+        "en": "Don Phai",
+        "slug": "don-phai"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-werunaram-02700413001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141101001",
+    "name": {
+      "th": "วัดบ้านช้าง",
+      "en": "Wat Ban Chang"
+    },
+    "address": {
+      "en_full": "Moo 10, Lam Ta Sao, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 10 ลำตาเสา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "ลำตาเสา",
+        "en": "Lam Ta Sao",
+        "slug": "lam-ta-sao"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chang-02141101001"
+    }
+  },
+  {
+    "id": "02141101002",
+    "name": {
+      "th": "วัดศิวาราม",
+      "en": "Wat Siwaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Lam Ta Sao, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 5 ลำตาเสา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "ลำตาเสา",
+        "en": "Lam Ta Sao",
+        "slug": "lam-ta-sao"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siwaram-02141101002"
+    }
+  },
+  {
+    "id": "02141101003",
+    "name": {
+      "th": "วัดราษฎรบรรจง",
+      "en": "Wat Rat Banchong (Tadong)"
+    },
+    "address": {
+      "en_full": "Moo 1, Lam Ta Sao, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 1 ลำตาเสา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "ลำตาเสา",
+        "en": "Lam Ta Sao",
+        "slug": "lam-ta-sao"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-banchong-tadong-02141101003"
+    }
+  }
+]

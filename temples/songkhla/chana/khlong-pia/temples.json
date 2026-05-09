@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05900313001",
+    "name": {
+      "th": "วัดควนมิตร",
+      "en": "Wat Khuan Mit"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Pia, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 2 คลองเปียะ จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "คลองเปียะ",
+        "en": "Khlong Pia",
+        "slug": "khlong-pia"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-mit-05900313001"
+    }
+  },
+  {
+    "id": "05900313002",
+    "name": {
+      "th": "วัดช่องเขา",
+      "en": "Wat Chong Khao"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Pia, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 4 คลองเปียะ จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "คลองเปียะ",
+        "en": "Khlong Pia",
+        "slug": "khlong-pia"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chong-khao-05900313002"
+    }
+  },
+  {
+    "id": "05900313003",
+    "name": {
+      "th": "วัดทุ่งแนะ",
+      "en": "Wat Thung Nae"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Pia, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 1 คลองเปียะ จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "คลองเปียะ",
+        "en": "Khlong Pia",
+        "slug": "khlong-pia"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-nae-05900313003"
+    }
+  },
+  {
+    "id": "63190030001",
+    "name": {
+      "th": "วัดนิมิตรธนสุข",
+      "en": "Wat Nimit Thana Suk"
+    },
+    "address": {
+      "en_full": "Moo 11, Khlong Pia, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 11 ใหม่ผาสุก คลองเปียะ จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "คลองเปียะ",
+        "en": "Khlong Pia",
+        "slug": "khlong-pia"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nimit-thana-suk-63190030001"
+    }
+  }
+]

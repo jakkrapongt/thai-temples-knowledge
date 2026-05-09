@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940503001",
+    "name": {
+      "th": "วัดประเวศน์ภูผา",
+      "en": "Wat Prawet Phupha"
+    },
+    "address": {
+      "en_full": "Moo 2, Trang, Mayo, Pattani, 94140",
+      "th_full": "หมู่ 2 ตรัง มายอ ปัตตานี 94140",
+      "subdistrict": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang"
+      },
+      "district": {
+        "th": "มายอ",
+        "en": "Mayo",
+        "slug": "mayo"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prawet-phupha-05940503001"
+    }
+  }
+]

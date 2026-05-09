@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02141105001",
+    "name": {
+      "th": "วัดธรรมาราม",
+      "en": "Wat Thammaram"
+    },
+    "address": {
+      "en_full": "28/1, Moo 6, Sanap Thuep, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "28/1 หมู่ 6 สนับทึบ วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "สนับทึบ",
+        "en": "Sanap Thuep",
+        "slug": "sanap-thuep"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammaram-02141105001"
+    }
+  },
+  {
+    "id": "02141105002",
+    "name": {
+      "th": "วัดชูจิตธรรมาราม",
+      "en": "Wat Chuchit Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Sanap Thuep, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 1 สนับทึบ วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "สนับทึบ",
+        "en": "Sanap Thuep",
+        "slug": "sanap-thuep"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chuchit-thammaram-02141105002"
+    }
+  },
+  {
+    "id": "02141105003",
+    "name": {
+      "th": "วัดสหกรณ์ธรรมนิมิต",
+      "en": "Wat Sahakon Thammanimit"
+    },
+    "address": {
+      "en_full": "Moo 7, Sanap Thuep, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 7 สนับทึบ วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "สนับทึบ",
+        "en": "Sanap Thuep",
+        "slug": "sanap-thuep"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sahakon-thammanimit-02141105003"
+    }
+  },
+  {
+    "id": "02141105004",
+    "name": {
+      "th": "วัดหนองโสน",
+      "en": "Wat Nong Sono"
+    },
+    "address": {
+      "en_full": "Moo 4, Sanap Thuep, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 4 สนับทึบ วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "สนับทึบ",
+        "en": "Sanap Thuep",
+        "slug": "sanap-thuep"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sono-02141105004"
+    }
+  }
+]

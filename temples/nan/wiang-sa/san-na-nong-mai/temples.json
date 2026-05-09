@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03550712001",
+    "name": {
+      "th": "วัดหาดไร่",
+      "en": "Wat Hat Rai"
+    },
+    "address": {
+      "en_full": "Moo 1, San Na Nong Mai, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 1 ส้านนาหนองใหม่ เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "ส้านนาหนองใหม่",
+        "en": "San Na Nong Mai",
+        "slug": "san-na-nong-mai"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-rai-03550712001"
+    }
+  },
+  {
+    "id": "03550712002",
+    "name": {
+      "th": "วัดส้านนาหนองใหม่",
+      "en": "Wat San Na Nong Mai"
+    },
+    "address": {
+      "en_full": "Moo 2, San Na Nong Mai, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 2 ส้านนาหนองใหม่ เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "ส้านนาหนองใหม่",
+        "en": "San Na Nong Mai",
+        "slug": "san-na-nong-mai"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-na-nong-mai-03550712002"
+    }
+  }
+]

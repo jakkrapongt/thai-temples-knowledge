@@ -1,0 +1,742 @@
+[
+  {
+    "id": "04470101001",
+    "name": {
+      "th": "วัดพระธาตุเชิงชุมวรวิหาร",
+      "en": "Wat Phra That Choeng Chum Worawihan"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-choeng-chum-worawihan-04470101001"
+    }
+  },
+  {
+    "id": "04470101002",
+    "name": {
+      "th": "วัดศรีสระเกษ",
+      "en": "Wat Si Sa Ket"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sa-ket-04470101002"
+    }
+  },
+  {
+    "id": "04470101003",
+    "name": {
+      "th": "วัดศรีสุมังคล์",
+      "en": "Wat Si Sumang"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sumang-04470101003"
+    }
+  },
+  {
+    "id": "04470101004",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04470101004"
+    }
+  },
+  {
+    "id": "04470101005",
+    "name": {
+      "th": "วัดสะพานคำ",
+      "en": "Wat Saphan Kham"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saphan-kham-04470101005"
+    }
+  },
+  {
+    "id": "04470101006",
+    "name": {
+      "th": "วัดแจ้งแสงอรุณ",
+      "en": "Wat Chaeng Saeng Arun"
+    },
+    "address": {
+      "en_full": "Moo 12, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 12 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-saeng-arun-04470101006"
+    }
+  },
+  {
+    "id": "04470101007",
+    "name": {
+      "th": "วัดศรีชมพู",
+      "en": "Wat Si Chomphu"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chomphu-04470101007"
+    }
+  },
+  {
+    "id": "04470101008",
+    "name": {
+      "th": "วัดบ้านกกส้มโฮง",
+      "en": "Wat Ban Kok Som Hong"
+    },
+    "address": {
+      "en_full": "Moo 14, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 14 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kok-som-hong-04470101008"
+    }
+  },
+  {
+    "id": "04470101009",
+    "name": {
+      "th": "วัดบ้านนาอ้อย(นาอ้อย)",
+      "en": "Wat Ban Na Oi"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-oi-04470101009"
+    }
+  },
+  {
+    "id": "04470101010",
+    "name": {
+      "th": "วัดพระธาตุนารายณ์เจงเวง",
+      "en": "Wat Phra That Narai Chaeng Waeng"
+    },
+    "address": {
+      "en_full": "Moo 3, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 3 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-narai-chaeng-waeng-04470101010"
+    }
+  },
+  {
+    "id": "04470101011",
+    "name": {
+      "th": "วัดเหนือ",
+      "en": "Wat Nuea"
+    },
+    "address": {
+      "en_full": "Moo 12, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 12 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nuea-04470101011"
+    }
+  },
+  {
+    "id": "04470101012",
+    "name": {
+      "th": "วัดศรีโพนเมือง",
+      "en": "Wat Si Phon Mueang"
+    },
+    "address": {
+      "en_full": "Moo 3, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 3 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phon-mueang-04470101012"
+    }
+  },
+  {
+    "id": "04470101013",
+    "name": {
+      "th": "วัดป่าสุทธาวาส(สุทธาวาส)",
+      "en": "Wat Pa Sutthawat (Sutthawat)"
+    },
+    "address": {
+      "en_full": "That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sutthawat-sutthawat-04470101013"
+    }
+  },
+  {
+    "id": "04470101014",
+    "name": {
+      "th": "วัดป่าภูธรพิทักษ์",
+      "en": "Wat Pa Phuthon Phithak"
+    },
+    "address": {
+      "en_full": "Moo 3, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 3 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phuthon-phithak-04470101014"
+    }
+  },
+  {
+    "id": "04470101015",
+    "name": {
+      "th": "วัดนาเวง",
+      "en": "Wat Na Weng"
+    },
+    "address": {
+      "en_full": "Moo 1, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 1 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-weng-04470101015"
+    }
+  },
+  {
+    "id": "04470101016",
+    "name": {
+      "th": "วัดหนองทรายขาว",
+      "en": "Wat Ban Nong Sai Khao"
+    },
+    "address": {
+      "en_full": "250, Moo 13, Sukhawdi Road, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "250 หมู่ 13 ถนนสุขาวดี หนองทรายขาว ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-sai-khao-04470101016"
+    }
+  },
+  {
+    "id": "04470101017",
+    "name": {
+      "th": "วัดสว่างเต็กสมบูรณ์",
+      "en": "Wat Sawang Tek Sombun"
+    },
+    "address": {
+      "en_full": "Moo 13, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 13 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-tek-sombun-04470101017"
+    }
+  },
+  {
+    "id": "04470101018",
+    "name": {
+      "th": "วัดกกส้มโฮง",
+      "en": "Wat Pa Kok Som Hong"
+    },
+    "address": {
+      "en_full": "Moo 3, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 3 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kok-som-hong-04470101018"
+    }
+  },
+  {
+    "id": "04470101019",
+    "name": {
+      "th": "วัดป่าธาราธรรมาราม",
+      "en": "Wat Pa Thara Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 3, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 3 ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thara-thammaram-04470101019"
+    }
+  },
+  {
+    "id": "04470101020",
+    "name": {
+      "th": "วัดหนองสิม",
+      "en": "Wat Nong Sim"
+    },
+    "address": {
+      "en_full": "Moo 2, That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 2 ชุมชนแวงใหญ่ ธาตุเชิงชุม เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุเชิงชุม",
+        "en": "That Choeng Chum",
+        "slug": "that-choeng-chum"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sim-04470101020"
+    }
+  }
+]

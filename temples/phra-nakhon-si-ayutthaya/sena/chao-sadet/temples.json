@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02141217001",
+    "name": {
+      "th": "วัดกลางคลองวัฒนาราม",
+      "en": "Wat Klang Khlong Wattanram , Ayuthaya, Thailand"
+    },
+    "address": {
+      "en_full": "Moo 1, Chao Sadet, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 1 เจ้าเสด็จ เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "เจ้าเสด็จ",
+        "en": "Chao Sadet",
+        "slug": "chao-sadet"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-khlong-wattanram-ayuthaya-thailand-02141217001"
+    }
+  }
+]

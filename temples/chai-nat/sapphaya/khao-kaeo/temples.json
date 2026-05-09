@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02180403001",
+    "name": {
+      "th": "วัดนมโฑ",
+      "en": "Wat Khao Nom Tho"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Kaeo, Sapphaya, Chai Nat, 17150",
+      "th_full": "หมู่ 4 เขาแก้ว สรรพยา ชัยนาท 17150",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "สรรพยา",
+        "en": "Sapphaya",
+        "slug": "sapphaya"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-nom-tho-02180403001"
+    }
+  },
+  {
+    "id": "02180403002",
+    "name": {
+      "th": "วัดเขาแก้ว",
+      "en": "Wat Khao Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Kaeo, Sapphaya, Chai Nat, 17150",
+      "th_full": "หมู่ 3 เขาแก้ว สรรพยา ชัยนาท 17150",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "สรรพยา",
+        "en": "Sapphaya",
+        "slug": "sapphaya"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kaeo-02180403002"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02180303001",
+    "name": {
+      "th": "วัดดอนตาล",
+      "en": "Wat Don Tan"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Noi, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 4 หนองน้อย วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองน้อย",
+        "en": "Nong Noi",
+        "slug": "nong-noi"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tan-02180303001"
+    }
+  },
+  {
+    "id": "02180303002",
+    "name": {
+      "th": "วัดทรงเสวย",
+      "en": "Wat Song Sawoei"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Noi, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 1 หนองน้อย วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองน้อย",
+        "en": "Nong Noi",
+        "slug": "nong-noi"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-sawoei-02180303002"
+    }
+  },
+  {
+    "id": "02180303003",
+    "name": {
+      "th": "วัดโคกสุก",
+      "en": "Wat Khok Suk"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Noi, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 3 หนองน้อย วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองน้อย",
+        "en": "Nong Noi",
+        "slug": "nong-noi"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-suk-02180303003"
+    }
+  },
+  {
+    "id": "02180303004",
+    "name": {
+      "th": "วัดบ้านโคกสุก",
+      "en": "Wat Ban Khok Suk"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Noi, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 3 หนองน้อย วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองน้อย",
+        "en": "Nong Noi",
+        "slug": "nong-noi"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-suk-02180303004"
+    }
+  }
+]

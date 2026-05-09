@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02240409001",
+    "name": {
+      "th": "วัดพิมพาวาส (เหนือ)",
+      "en": "Wat Phimphawat (Nuea)"
+    },
+    "address": {
+      "en_full": "Moo 2, Phimpha, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 2 พิมพา บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "พิมพา",
+        "en": "Phimpha",
+        "slug": "phimpha"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phimphawat-nuea-02240409001"
+    }
+  },
+  {
+    "id": "02240409002",
+    "name": {
+      "th": "วัดพิมพาวาส (ใต้)",
+      "en": "Wat Phimphawat (Nuea)"
+    },
+    "address": {
+      "en_full": "Moo 2, Phimpha, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 2 พิมพา บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "พิมพา",
+        "en": "Phimpha",
+        "slug": "phimpha"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phimphawat-nuea-02240409002"
+    }
+  },
+  {
+    "id": "02240409003",
+    "name": {
+      "th": "วัดสุนีย์ศรัทธาธรรม",
+      "en": "Wat Suni Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Phimpha, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 1 พิมพา บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "พิมพา",
+        "en": "Phimpha",
+        "slug": "phimpha"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suni-sattharam-02240409003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700606001",
+    "name": {
+      "th": "วัดดอนพรหม",
+      "en": "Wat Don Phrom"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Kha, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 2 ดอนคา บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "ดอนคา",
+        "en": "Don Kha",
+        "slug": "don-kha"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phrom-02700606001"
+    }
+  },
+  {
+    "id": "02700606002",
+    "name": {
+      "th": "วัดดอนคา",
+      "en": "Wat Don Kha"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Kha, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 4 ดอนคา บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "ดอนคา",
+        "en": "Don Kha",
+        "slug": "don-kha"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-kha-02700606002"
+    }
+  },
+  {
+    "id": "02700606003",
+    "name": {
+      "th": "วัดตากแดด",
+      "en": "Wat Tak Daet"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Kha, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 5 ดอนคา บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "ดอนคา",
+        "en": "Don Kha",
+        "slug": "don-kha"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tak-daet-02700606003"
+    }
+  }
+]

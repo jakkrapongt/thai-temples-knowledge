@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04430102001",
+    "name": {
+      "th": "วัดจันทรสามัคคี",
+      "en": "Wat Chan Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 7, Mi Chai, Mueang Nong Khai, Nong Khai, 43000",
+      "th_full": "หมู่ 7 มีชัย เมืองหนองคาย หนองคาย 43000",
+      "subdistrict": {
+        "th": "มีชัย",
+        "en": "Mi Chai",
+        "slug": "mi-chai"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-samakkhi-04430102001"
+    }
+  },
+  {
+    "id": "04430102002",
+    "name": {
+      "th": "วัดจอมมณี",
+      "en": "Wat Chom Mani (Mani Chettharam)"
+    },
+    "address": {
+      "en_full": "Moo 1, Mi Chai, Mueang Nong Khai, Nong Khai, 43000",
+      "th_full": "หมู่ 1 มีชัย เมืองหนองคาย หนองคาย 43000",
+      "subdistrict": {
+        "th": "มีชัย",
+        "en": "Mi Chai",
+        "slug": "mi-chai"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-mani-mani-chettharam-04430102002"
+    }
+  },
+  {
+    "id": "04430102003",
+    "name": {
+      "th": "วัดมีชัยทุ่ง",
+      "en": "Wat Mi Chai Thung"
+    },
+    "address": {
+      "en_full": "Moo 2, Mi Chai, Mueang Nong Khai, Nong Khai, 43000",
+      "th_full": "หมู่ 2 มีชัย เมืองหนองคาย หนองคาย 43000",
+      "subdistrict": {
+        "th": "มีชัย",
+        "en": "Mi Chai",
+        "slug": "mi-chai"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mi-chai-thung-04430102003"
+    }
+  },
+  {
+    "id": "04430102004",
+    "name": {
+      "th": "วัดเหล่ามีชัย",
+      "en": "Wat Lao Mi Chai"
+    },
+    "address": {
+      "en_full": "Moo 6, Mi Chai, Mueang Nong Khai, Nong Khai, 43000",
+      "th_full": "หมู่ 6 มีชัย เมืองหนองคาย หนองคาย 43000",
+      "subdistrict": {
+        "th": "มีชัย",
+        "en": "Mi Chai",
+        "slug": "mi-chai"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-mi-chai-04430102004"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600209001",
+    "name": {
+      "th": "วัดตากแดด",
+      "en": "Wat Tak Daet"
+    },
+    "address": {
+      "en_full": "Moo 5, Hat Sung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 5 หาดสูง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "หาดสูง",
+        "en": "Hat Sung",
+        "slug": "hat-sung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tak-daet-02600209001"
+    }
+  },
+  {
+    "id": "02600209002",
+    "name": {
+      "th": "วัดหาดสูง",
+      "en": "Wat Hat Sung"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Sung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 2 หาดสูง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "หาดสูง",
+        "en": "Hat Sung",
+        "slug": "hat-sung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-sung-02600209002"
+    }
+  },
+  {
+    "id": "02600209003",
+    "name": {
+      "th": "วัดเนินหญ้าคา",
+      "en": "Wat Noen Ya Kha"
+    },
+    "address": {
+      "en_full": "Moo 6, Hat Sung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 6 หาดสูง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "หาดสูง",
+        "en": "Hat Sung",
+        "slug": "hat-sung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-ya-kha-02600209003"
+    }
+  }
+]

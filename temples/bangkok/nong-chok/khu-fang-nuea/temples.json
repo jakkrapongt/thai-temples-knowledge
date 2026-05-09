@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100306001",
+    "name": {
+      "th": "วัดสามง่าม",
+      "en": "Wat Sam Ngam"
+    },
+    "address": {
+      "en_full": "Moo 8, Khu Fang Nuea, Nong Chok, Bangkok, 10530",
+      "th_full": "หมู่ 8 แขวง คู้ฝั่งเหนือ เขต หนองจอก กรุงเทพมหานคร 10530",
+      "subdistrict": {
+        "th": "แขวง คู้ฝั่งเหนือ",
+        "en": "Khu Fang Nuea",
+        "slug": "khu-fang-nuea"
+      },
+      "district": {
+        "th": "เขต หนองจอก",
+        "en": "Nong Chok",
+        "slug": "nong-chok"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10530"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-ngam-01100306001"
+    }
+  }
+]

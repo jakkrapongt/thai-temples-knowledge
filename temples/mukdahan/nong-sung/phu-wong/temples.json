@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04490703001",
+    "name": {
+      "th": "วัดอรัญญวาสี",
+      "en": "Wat Aran Wasi"
+    },
+    "address": {
+      "en_full": "Moo 2, Phu Wong, Nong Sung, Mukdahan, 49160",
+      "th_full": "หมู่ 2 ภูวง หนองสูง มุกดาหาร 49160",
+      "subdistrict": {
+        "th": "ภูวง",
+        "en": "Phu Wong",
+        "slug": "phu-wong"
+      },
+      "district": {
+        "th": "หนองสูง",
+        "en": "Nong Sung",
+        "slug": "nong-sung"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aran-wasi-04490703001"
+    }
+  },
+  {
+    "id": "04490703002",
+    "name": {
+      "th": "วัดโพธิ์ศรีพันธ์",
+      "en": "Wat Pho Si Phan"
+    },
+    "address": {
+      "en_full": "Moo 6, Phu Wong, Nong Sung, Mukdahan, 49160",
+      "th_full": "หมู่ 6 ภูวง หนองสูง มุกดาหาร 49160",
+      "subdistrict": {
+        "th": "ภูวง",
+        "en": "Phu Wong",
+        "slug": "phu-wong"
+      },
+      "district": {
+        "th": "หนองสูง",
+        "en": "Nong Sung",
+        "slug": "nong-sung"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-phan-04490703002"
+    }
+  },
+  {
+    "id": "04490703003",
+    "name": {
+      "th": "วัดธรรมรังษี",
+      "en": "Wat Thammarangsi"
+    },
+    "address": {
+      "en_full": "Moo 5, Phu Wong, Nong Sung, Mukdahan, 49160",
+      "th_full": "หมู่ 5 ภูวง หนองสูง มุกดาหาร 49160",
+      "subdistrict": {
+        "th": "ภูวง",
+        "en": "Phu Wong",
+        "slug": "phu-wong"
+      },
+      "district": {
+        "th": "หนองสูง",
+        "en": "Nong Sung",
+        "slug": "nong-sung"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammarangsi-04490703003"
+    }
+  },
+  {
+    "id": "04490703004",
+    "name": {
+      "th": "วัดศรีสุวรรณาราม",
+      "en": "Wat Si Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Phu Wong, Nong Sung, Mukdahan, 49160",
+      "th_full": "หมู่ 1 ภูวง หนองสูง มุกดาหาร 49160",
+      "subdistrict": {
+        "th": "ภูวง",
+        "en": "Phu Wong",
+        "slug": "phu-wong"
+      },
+      "district": {
+        "th": "หนองสูง",
+        "en": "Nong Sung",
+        "slug": "nong-sung"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suwannaram-04490703004"
+    }
+  }
+]

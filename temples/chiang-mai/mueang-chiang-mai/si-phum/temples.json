@@ -1,0 +1,964 @@
+[
+  {
+    "id": "03500101001",
+    "name": {
+      "th": "วัดควรค่าม้า",
+      "en": "Wat Khuan Kha Ma"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-kha-ma-03500101001"
+    }
+  },
+  {
+    "id": "03500101002",
+    "name": {
+      "th": "วัดป่าพร้าวใน",
+      "en": "Wat Pa Phrao Nai"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phrao-nai-03500101002"
+    }
+  },
+  {
+    "id": "03500101003",
+    "name": {
+      "th": "วัดดับภัย",
+      "en": "Wat Dap Phai"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "หมู่ 1 ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dap-phai-03500101003"
+    }
+  },
+  {
+    "id": "03500101004",
+    "name": {
+      "th": "วัดปราสาท",
+      "en": "Wat Prasat"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-03500101004"
+    }
+  },
+  {
+    "id": "03500101005",
+    "name": {
+      "th": "วัดราชมณเฑียร",
+      "en": "Wat Monthian"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-monthian-03500101005"
+    }
+  },
+  {
+    "id": "03500101006",
+    "name": {
+      "th": "วัดหม้อคำตวง",
+      "en": "Wat Mo Kham Tuang"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-kham-tuang-03500101006"
+    }
+  },
+  {
+    "id": "03500101007",
+    "name": {
+      "th": "วัดชัยพระเกียรติ",
+      "en": "Wat Chai Phra Kiat"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-phra-kiat-03500101007"
+    }
+  },
+  {
+    "id": "03500101008",
+    "name": {
+      "th": "วัดทุงยู",
+      "en": "Wat Thung Yung"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-yung-03500101008"
+    }
+  },
+  {
+    "id": "03500101009",
+    "name": {
+      "th": "วัดสำเภา",
+      "en": "Wat Samphao"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samphao-03500101009"
+    }
+  },
+  {
+    "id": "03500101010",
+    "name": {
+      "th": "วัดดวงดี",
+      "en": "Wat Duang dee "
+    },
+    "address": {
+      "en_full": "Moo 2, Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "หมู่ 2 ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-duang-dee-03500101010"
+    }
+  },
+  {
+    "id": "03500101011",
+    "name": {
+      "th": "วัดดอกคำ",
+      "en": "Wat Dok Kham"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dok-kham-03500101011"
+    }
+  },
+  {
+    "id": "03500101012",
+    "name": {
+      "th": "วัดอุโมงค์",
+      "en": "Wat Umong"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-umong-03500101012"
+    }
+  },
+  {
+    "id": "03500101013",
+    "name": {
+      "th": "วัดหมื่นล้าน",
+      "en": "Wat Muen Lan"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muen-lan-03500101013"
+    }
+  },
+  {
+    "id": "03500101014",
+    "name": {
+      "th": "วัดป้านปิง",
+      "en": "Wat Pan Ping"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pan-ping-03500101014"
+    }
+  },
+  {
+    "id": "03500101015",
+    "name": {
+      "th": "วัดดอกเอื้อง",
+      "en": "Wat Dok Ueang"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dok-ueang-03500101015"
+    }
+  },
+  {
+    "id": "03500101016",
+    "name": {
+      "th": "วัดเชียงมั่น",
+      "en": "Wat Chiang Man"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chiang-man-03500101016"
+    }
+  },
+  {
+    "id": "03500101017",
+    "name": {
+      "th": "วัดกู่เต้า",
+      "en": "Wat Ku Tao"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ku-tao-03500101017"
+    }
+  },
+  {
+    "id": "03500101018",
+    "name": {
+      "th": "วัดป่าเป้า",
+      "en": "Wat Pa Pao"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pao-03500101018"
+    }
+  },
+  {
+    "id": "03500101019",
+    "name": {
+      "th": "วัดผาบ่อง",
+      "en": "Wat Pha Bong"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-bong-03500101019"
+    }
+  },
+  {
+    "id": "03500101020",
+    "name": {
+      "th": "วัดเชียงยืน",
+      "en": "Wat Chiang Yuen"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chiang-yuen-03500101020"
+    }
+  },
+  {
+    "id": "03500101021",
+    "name": {
+      "th": "วัดโลกโมฬี",
+      "en": "Wat Lok Mori"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lok-mori-03500101021"
+    }
+  },
+  {
+    "id": "03500101022",
+    "name": {
+      "th": "วัดล่ามช้าง",
+      "en": "Wat Lam Chang"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-chang-03500101022"
+    }
+  },
+  {
+    "id": "03500101023",
+    "name": {
+      "th": "วัดบ้านปิง",
+      "en": "Wat Ban Ping"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ping-03500101023"
+    }
+  },
+  {
+    "id": "03500101024",
+    "name": {
+      "th": "วัดอินทขิน",
+      "en": "Wat Inthakhin"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "หมู่ 2 ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-inthakhin-03500101024"
+    }
+  },
+  {
+    "id": "03500101028",
+    "name": {
+      "th": "วัดแสนเมืองมาหลวง",
+      "en": "Wat Saen Mueang Ma Luang"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saen-mueang-ma-luang-03500101028"
+    }
+  },
+  {
+    "id": "03500101031",
+    "name": {
+      "th": "วัดพระครู",
+      "en": "Wat Phra Khru"
+    },
+    "address": {
+      "en_full": "Si Phum, Mueang Chiang Mai, Chiang Mai, 50200",
+      "th_full": "ศรีภูมิ เมืองเชียงใหม่ เชียงใหม่ 50200",
+      "subdistrict": {
+        "th": "ศรีภูมิ",
+        "en": "Si Phum",
+        "slug": "si-phum"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-khru-03500101031"
+    }
+  }
+]

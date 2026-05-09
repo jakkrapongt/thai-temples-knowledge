@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760703001",
+    "name": {
+      "th": "วัดในปากทะเล",
+      "en": "Wat Nai Pak Thale"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Thale, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 3 ปากทะเล บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "ปากทะเล",
+        "en": "Pak Thale",
+        "slug": "pak-thale"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nai-pak-thale-02760703001"
+    }
+  },
+  {
+    "id": "02760703002",
+    "name": {
+      "th": "วัดนอกปากทะเล",
+      "en": "Wat Nok Pak Thale"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Thale, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 2 ปากทะเล บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "ปากทะเล",
+        "en": "Pak Thale",
+        "slug": "pak-thale"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nok-pak-thale-02760703002"
+    }
+  }
+]

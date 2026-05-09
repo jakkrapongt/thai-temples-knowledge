@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05801610001",
+    "name": {
+      "th": "วัดคลองแดน",
+      "en": "Wat Khlong Daen"
+    },
+    "address": {
+      "en_full": "Moo 1, Ram Kaeo, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 1 รามแก้ว หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "รามแก้ว",
+        "en": "Ram Kaeo",
+        "slug": "ram-kaeo"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-daen-05801610001"
+    }
+  },
+  {
+    "id": "05801610002",
+    "name": {
+      "th": "วัดรามแก้ว",
+      "en": "Wat Ram Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Ram Kaeo, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 2 รามแก้ว หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "รามแก้ว",
+        "en": "Ram Kaeo",
+        "slug": "ram-kaeo"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ram-kaeo-05801610002"
+    }
+  }
+]

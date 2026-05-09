@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02711002010",
+    "name": {
+      "th": "วัดชุมนุมพระ",
+      "en": "Wat Chumnum Phra"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Fai, Lao Khwan, Kanchanaburi, 71210",
+      "th_full": "หมู่ 8 หนองฝ้าย เลาขวัญ กาญจนบุรี 71210",
+      "subdistrict": {
+        "th": "หนองฝ้าย",
+        "en": "Nong Fai",
+        "slug": "nong-fai"
+      },
+      "district": {
+        "th": "เลาขวัญ",
+        "en": "Lao Khwan",
+        "slug": "lao-khwan"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chumnum-phra-02711002010"
+    }
+  },
+  {
+    "id": "02711007001",
+    "name": {
+      "th": "วัดเขาน้อยศรีน้ำเงิน",
+      "en": "Wat Khao Noi Si Nam Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 14, Nong Fai, Lao Khwan, Kanchanaburi, 71210",
+      "th_full": "หมู่ 14 หนองฝ้าย เลาขวัญ กาญจนบุรี 71210",
+      "subdistrict": {
+        "th": "หนองฝ้าย",
+        "en": "Nong Fai",
+        "slug": "nong-fai"
+      },
+      "district": {
+        "th": "เลาขวัญ",
+        "en": "Lao Khwan",
+        "slug": "lao-khwan"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-si-nam-ngoen-02711007001"
+    }
+  },
+  {
+    "id": "02711007004",
+    "name": {
+      "th": "วัดหนองฝ้าย",
+      "en": "Wat Nong Fai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Fai, Lao Khwan, Kanchanaburi, 71210",
+      "th_full": "หมู่ 1 หนองฝ้าย เลาขวัญ กาญจนบุรี 71210",
+      "subdistrict": {
+        "th": "หนองฝ้าย",
+        "en": "Nong Fai",
+        "slug": "nong-fai"
+      },
+      "district": {
+        "th": "เลาขวัญ",
+        "en": "Lao Khwan",
+        "slug": "lao-khwan"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-fai-02711007004"
+    }
+  }
+]

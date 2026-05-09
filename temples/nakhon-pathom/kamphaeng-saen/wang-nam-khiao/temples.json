@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730215001",
+    "name": {
+      "th": "วัดวังน้ำเขียว",
+      "en": "Wat Wang Nam Khiao"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Nam Khiao, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 3 วังน้ำเขียว กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "วังน้ำเขียว",
+        "en": "Wang Nam Khiao",
+        "slug": "wang-nam-khiao"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-nam-khiao-02730215001"
+    }
+  },
+  {
+    "id": "02730215002",
+    "name": {
+      "th": "วัดคลองตัน",
+      "en": "Wat Khlong Tan"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Nam Khiao, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 2 วังน้ำเขียว กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "วังน้ำเขียว",
+        "en": "Wang Nam Khiao",
+        "slug": "wang-nam-khiao"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-tan-02730215002"
+    }
+  }
+]

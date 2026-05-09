@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141407001",
+    "name": {
+      "th": "วัดอุทัย",
+      "en": "Wat Uthai"
+    },
+    "address": {
+      "en_full": "Moo 2, Sena, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 2 เสนา อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthai-02141407001"
+    }
+  },
+  {
+    "id": "02141407002",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Sena, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 1 เสนา อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-02141407002"
+    }
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "id": "03500704001",
+    "name": {
+      "th": "วัดอินทาราม",
+      "en": "Wat Inthraram"
+    },
+    "address": {
+      "en_full": "Moo 6, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 6 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-inthraram-03500704001"
+    }
+  },
+  {
+    "id": "03500704002",
+    "name": {
+      "th": "วัดคุณานุสรณ์",
+      "en": "Wat Khuna Nuson (Sankhayom)"
+    },
+    "address": {
+      "en_full": "Moo 2, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 2 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuna-nuson-sankhayom-03500704002"
+    }
+  },
+  {
+    "id": "03500704003",
+    "name": {
+      "th": "วัดมงคลประสิทธิ์",
+      "en": "Wat Mongkhon Prasit"
+    },
+    "address": {
+      "en_full": "Moo 5, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 5 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-prasit-03500704003"
+    }
+  },
+  {
+    "id": "03500704004",
+    "name": {
+      "th": "วัดศรีชลธาร",
+      "en": "Wat Si Chonlathan"
+    },
+    "address": {
+      "en_full": "Moo 3, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 3 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chonlathan-03500704004"
+    }
+  },
+  {
+    "id": "03500704005",
+    "name": {
+      "th": "วัดป่าน้ำริน",
+      "en": "Wat Pa Nam Rin"
+    },
+    "address": {
+      "en_full": "Moo 3, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 3 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nam-rin-03500704005"
+    }
+  },
+  {
+    "id": "03500704006",
+    "name": {
+      "th": "วัดหนองปันเจียง",
+      "en": "Wat Nong Han Chiang"
+    },
+    "address": {
+      "en_full": "Moo 7, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 7 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-han-chiang-03500704006"
+    }
+  },
+  {
+    "id": "03500704007",
+    "name": {
+      "th": "วัดสุรินทราษฎร์",
+      "en": "Wat Surintharat"
+    },
+    "address": {
+      "en_full": "Moo 7, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 7 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-surintharat-03500704007"
+    }
+  },
+  {
+    "id": "03500704008",
+    "name": {
+      "th": "วัดสามัคคีธรรม",
+      "en": "Wat Pa Pradit Samakkhitham"
+    },
+    "address": {
+      "en_full": "Moo 4, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 4 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pradit-samakkhitham-03500704008"
+    }
+  },
+  {
+    "id": "03500704009",
+    "name": {
+      "th": "วัดอุดมชัยราษฎร์",
+      "en": "Wat Udom Chai Rat"
+    },
+    "address": {
+      "en_full": "Moo 1, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 1 ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-udom-chai-rat-03500704009"
+    }
+  },
+  {
+    "id": "62150070001",
+    "name": {
+      "th": "วัดจันทรังษีรุ่งเรือง",
+      "en": "Wat Chantharangsi Rungrueang"
+    },
+    "address": {
+      "en_full": "Moo 2, Khilek, Mae Rim, Chiang Mai, 50180",
+      "th_full": "หมู่ 2 สันคะยอม ขี้เหล็ก แม่ริม เชียงใหม่ 50180",
+      "subdistrict": {
+        "th": "ขี้เหล็ก",
+        "en": "Khilek",
+        "slug": "khilek"
+      },
+      "district": {
+        "th": "แม่ริม",
+        "en": "Mae Rim",
+        "slug": "mae-rim"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chantharangsi-rungrueang-62150070001"
+    }
+  }
+]

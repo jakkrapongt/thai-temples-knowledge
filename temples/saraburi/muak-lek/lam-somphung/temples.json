@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02191105001",
+    "name": {
+      "th": "วัดลำสมพุง",
+      "en": "Wat Lam Somphung"
+    },
+    "address": {
+      "en_full": "Moo 1, Lam Somphung, Muak Lek, Saraburi, 18180",
+      "th_full": "หมู่ 1 ลำสมพุง มวกเหล็ก สระบุรี 18180",
+      "subdistrict": {
+        "th": "ลำสมพุง",
+        "en": "Lam Somphung",
+        "slug": "lam-somphung"
+      },
+      "district": {
+        "th": "มวกเหล็ก",
+        "en": "Muak Lek",
+        "slug": "muak-lek"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-somphung-02191105001"
+    }
+  },
+  {
+    "id": "02191105002",
+    "name": {
+      "th": "วัดซับดินดำ",
+      "en": "Wat Sap Din Dam"
+    },
+    "address": {
+      "en_full": "Moo 6, Lam Somphung, Muak Lek, Saraburi, 18180",
+      "th_full": "หมู่ 6 ลำสมพุง มวกเหล็ก สระบุรี 18180",
+      "subdistrict": {
+        "th": "ลำสมพุง",
+        "en": "Lam Somphung",
+        "slug": "lam-somphung"
+      },
+      "district": {
+        "th": "มวกเหล็ก",
+        "en": "Muak Lek",
+        "slug": "muak-lek"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-din-dam-02191105002"
+    }
+  }
+]

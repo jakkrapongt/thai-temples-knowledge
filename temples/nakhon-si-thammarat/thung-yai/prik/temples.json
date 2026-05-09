@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05801105001",
+    "name": {
+      "th": "วัดควนอุโบสถ",
+      "en": "Wat Khuan Ubosot"
+    },
+    "address": {
+      "en_full": "Moo 3, Prik, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 3 ปริก ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-ubosot-05801105001"
+    }
+  },
+  {
+    "id": "05801105002",
+    "name": {
+      "th": "วัดสระมโนราห์ภูผาราม",
+      "en": "Wat Sa Manorah Phupha Ram"
+    },
+    "address": {
+      "en_full": "Moo 5, Prik, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 5 ปริก ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-manorah-phupha-ram-05801105002"
+    }
+  },
+  {
+    "id": "63180110001",
+    "name": {
+      "th": "วัดไสใหญ่",
+      "en": "Wat Sai Yai"
+    },
+    "address": {
+      "en_full": "Moo 4, Prik, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 4 ไสใหญ่ ปริก ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-yai-63180110001"
+    }
+  },
+  {
+    "id": "66180110001",
+    "name": {
+      "th": "วัดทับกระบือ",
+      "en": "Wat Thap Krabue"
+    },
+    "address": {
+      "en_full": "Moo 7, Prik, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 7 ทับควาย ปริก ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-krabue-66180110001"
+    }
+  }
+]

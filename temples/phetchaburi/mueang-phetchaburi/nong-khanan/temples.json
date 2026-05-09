@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760123001",
+    "name": {
+      "th": "วัดหนองหว้า",
+      "en": "Wat Nong Wa"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Khanan, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 8 หนองขนาน เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หนองขนาน",
+        "en": "Nong Khanan",
+        "slug": "nong-khanan"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-wa-02760123001"
+    }
+  },
+  {
+    "id": "02760123002",
+    "name": {
+      "th": "วัดลุ่มโพธิ์ทอง",
+      "en": "Wat Lum Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Khanan, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 11 หนองขนาน เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หนองขนาน",
+        "en": "Nong Khanan",
+        "slug": "nong-khanan"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lum-pho-thong-02760123002"
+    }
+  }
+]

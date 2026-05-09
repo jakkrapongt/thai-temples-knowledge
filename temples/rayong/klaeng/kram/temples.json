@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210305001",
+    "name": {
+      "th": "วัดป่ากร่ำ",
+      "en": "Wat Pa Kram"
+    },
+    "address": {
+      "en_full": "Moo 2, Kram, Klaeng, Rayong, 21190",
+      "th_full": "หมู่ 2 กร่ำ แกลง ระยอง 21190",
+      "subdistrict": {
+        "th": "กร่ำ",
+        "en": "Kram",
+        "slug": "kram"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kram-02210305001"
+    }
+  },
+  {
+    "id": "02210305002",
+    "name": {
+      "th": "วัดกลางกร่ำ",
+      "en": "Wat Klang Klam"
+    },
+    "address": {
+      "en_full": "Moo 5, Kram, Klaeng, Rayong, 21190",
+      "th_full": "หมู่ 5 กร่ำ แกลง ระยอง 21190",
+      "subdistrict": {
+        "th": "กร่ำ",
+        "en": "Kram",
+        "slug": "kram"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-klam-02210305002"
+    }
+  },
+  {
+    "id": "02210305003",
+    "name": {
+      "th": "วัดชากมะกรูด",
+      "en": "Wat Chak Markrut"
+    },
+    "address": {
+      "en_full": "Moo 3, Kram, Klaeng, Rayong, 21190",
+      "th_full": "หมู่ 3 กร่ำ แกลง ระยอง 21190",
+      "subdistrict": {
+        "th": "กร่ำ",
+        "en": "Kram",
+        "slug": "kram"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chak-markrut-02210305003"
+    }
+  }
+]

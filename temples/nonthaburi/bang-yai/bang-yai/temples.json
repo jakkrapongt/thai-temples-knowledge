@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02120305001",
+    "name": {
+      "th": "วัดเอนกดิษฐาราม",
+      "en": "Wat A Nake Dit Ta Ram"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Yai, Bang Yai, Nonthaburi, 11140",
+      "th_full": "หมู่ 3 บางใหญ่ บางใหญ่ นนทบุรี 11140",
+      "subdistrict": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "district": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-a-nake-dit-ta-ram-02120305001"
+    }
+  },
+  {
+    "id": "02120305002",
+    "name": {
+      "th": "วัดท่าบันเทิงธรรม",
+      "en": "Thabantherngtham Temple"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Yai, Bang Yai, Nonthaburi, 11140",
+      "th_full": "หมู่ 1 บางใหญ่ บางใหญ่ นนทบุรี 11140",
+      "subdistrict": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "district": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/thabantherngtham-temple-02120305002"
+    }
+  },
+  {
+    "id": "02120305003",
+    "name": {
+      "th": "วัดโตนด",
+      "en": "Wat Ta Nod (Bang Yai)"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Yai, Bang Yai, Nonthaburi, 11140",
+      "th_full": "หมู่ 1 บางใหญ่ บางใหญ่ นนทบุรี 11140",
+      "subdistrict": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "district": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-nod-bang-yai-02120305003"
+    }
+  }
+]

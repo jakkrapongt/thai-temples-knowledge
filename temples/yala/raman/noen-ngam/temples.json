@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950609001",
+    "name": {
+      "th": "วัดสารพฤกษาวาส",
+      "en": "Wat San Phrueksawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Noen Ngam, Raman, Yala, 95140",
+      "th_full": "หมู่ 2 เนินงาม รามัน ยะลา 95140",
+      "subdistrict": {
+        "th": "เนินงาม",
+        "en": "Noen Ngam",
+        "slug": "noen-ngam"
+      },
+      "district": {
+        "th": "รามัน",
+        "en": "Raman",
+        "slug": "raman"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-phrueksawat-05950609001"
+    }
+  }
+]

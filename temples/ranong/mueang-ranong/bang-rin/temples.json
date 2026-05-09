@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05850104001",
+    "name": {
+      "th": "วัดป่าชัยมงคล",
+      "en": "Wat Pachaymngkhl"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Rin, Mueang Ranong, Ranong, 85000",
+      "th_full": "หมู่ 3 บางริ้น เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "บางริ้น",
+        "en": "Bang Rin",
+        "slug": "bang-rin"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pachaymngkhl-05850104001"
+    }
+  },
+  {
+    "id": "66185010001",
+    "name": {
+      "th": "วัดบางริ้นสามัคคีธรรม",
+      "en": "Wat Bangrinsamakhkhithrrm"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Rin, Mueang Ranong, Ranong, 85000",
+      "th_full": "หมู่ 2 บางริ้น บางริ้น เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "บางริ้น",
+        "en": "Bang Rin",
+        "slug": "bang-rin"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bangrinsamakhkhithrrm-66185010001"
+    }
+  },
+  {
+    "id": "66285010001",
+    "name": {
+      "th": "วัดศรีถาวรวนาราม",
+      "en": "Wat Srithawrwnaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Rin, Mueang Ranong, Ranong, 85000",
+      "th_full": "หมู่ 1 บางกลาง บางริ้น เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "บางริ้น",
+        "en": "Bang Rin",
+        "slug": "bang-rin"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-srithawrwnaram-66285010001"
+    }
+  }
+]

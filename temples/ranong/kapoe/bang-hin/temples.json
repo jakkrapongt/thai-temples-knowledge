@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850305001",
+    "name": {
+      "th": "วัดป่าตะเคียนงาม",
+      "en": "Wat Pa Takian Ngam"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Hin, Kapoe, Ranong, 85120",
+      "th_full": "หมู่ 3 บางหิน กะเปอร์ ระนอง 85120",
+      "subdistrict": {
+        "th": "บางหิน",
+        "en": "Bang Hin",
+        "slug": "bang-hin"
+      },
+      "district": {
+        "th": "กะเปอร์",
+        "en": "Kapoe",
+        "slug": "kapoe"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-takian-ngam-05850305001"
+    }
+  }
+]

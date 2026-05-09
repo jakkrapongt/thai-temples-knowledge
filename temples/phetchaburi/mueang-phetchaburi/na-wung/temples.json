@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760114001",
+    "name": {
+      "th": "วัดไสกระดาน",
+      "en": "Wat Sai Kradan"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Wung, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 3 นาวุ้ง เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "นาวุ้ง",
+        "en": "Na Wung",
+        "slug": "na-wung"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-kradan-02760114001"
+    }
+  }
+]

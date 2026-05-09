@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820506001",
+    "name": {
+      "th": "วัดโคกเคียน",
+      "en": "Wat Khok Khian"
+    },
+    "address": {
+      "en_full": "Moo 8, Khok Khian, Takua Pa, Phangnga, 82110",
+      "th_full": "หมู่ 8 โคกเคียน ตะกั่วป่า พังงา 82110",
+      "subdistrict": {
+        "th": "โคกเคียน",
+        "en": "Khok Khian",
+        "slug": "khok-khian"
+      },
+      "district": {
+        "th": "ตะกั่วป่า",
+        "en": "Takua Pa",
+        "slug": "takua-pa"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-khian-05820506001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730407001",
+    "name": {
+      "th": "วัดกงลาด",
+      "en": "Wat Klang"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Duan, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 5 ห้วยด้วน ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ห้วยด้วน",
+        "en": "Huai Duan",
+        "slug": "huai-duan"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-02730407001"
+    }
+  },
+  {
+    "id": "02730407002",
+    "name": {
+      "th": "วัดทุ่งผักกูด",
+      "en": "Wat Thung Phak Kut"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Duan, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 2 ห้วยด้วน ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ห้วยด้วน",
+        "en": "Huai Duan",
+        "slug": "huai-duan"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-phak-kut-02730407002"
+    }
+  }
+]

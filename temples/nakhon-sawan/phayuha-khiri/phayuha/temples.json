@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02601001001",
+    "name": {
+      "th": "วัดเขาแก้ว",
+      "en": "Wat Khao Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Phayuha, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 4 พยุหะ พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "พยุหะ",
+        "en": "Phayuha",
+        "slug": "phayuha"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kaeo-02601001001"
+    }
+  },
+  {
+    "id": "02601001002",
+    "name": {
+      "th": "วัดอินทาราม",
+      "en": "Wat Intharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Phayuha, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 2 พยุหะ พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "พยุหะ",
+        "en": "Phayuha",
+        "slug": "phayuha"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-intharam-02601001002"
+    }
+  }
+]

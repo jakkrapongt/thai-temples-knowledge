@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01101105001",
+    "name": {
+      "th": "วัดสุทธาโภชน์",
+      "en": "Wat Sutthaphot"
+    },
+    "address": {
+      "en_full": "Moo 7, Thap Yao, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 7 แขวง ทับยาว เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ทับยาว",
+        "en": "Thap Yao",
+        "slug": "thap-yao"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthaphot-01101105001"
+    }
+  },
+  {
+    "id": "01101105002",
+    "name": {
+      "th": "วัดพลมานีย์",
+      "en": "Wat Phon Mani"
+    },
+    "address": {
+      "en_full": "Moo 2, Thap Yao, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 2 แขวง ทับยาว เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ทับยาว",
+        "en": "Thap Yao",
+        "slug": "thap-yao"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-mani-01101105002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "63291010001",
+    "name": {
+      "th": "วัดป่าวังพลับพลาชัย",
+      "en": "Wat Pa Wang Phlapphla Chai"
+    },
+    "address": {
+      "en_full": "Moo 5, Ketri, Mueang Satun, Satun, 91140",
+      "th_full": "หมู่ 5 วังพะเนียด เกตรี เมืองสตูล สตูล 91140",
+      "subdistrict": {
+        "th": "เกตรี",
+        "en": "Ketri",
+        "slug": "ketri"
+      },
+      "district": {
+        "th": "เมืองสตูล",
+        "en": "Mueang Satun",
+        "slug": "mueang-satun"
+      },
+      "province": {
+        "th": "สตูล",
+        "en": "Satun",
+        "slug": "satun",
+        "code": "91"
+      },
+      "postal_code": "91140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wang-phlapphla-chai-63291010001"
+    }
+  }
+]

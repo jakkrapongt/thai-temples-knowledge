@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03550908001",
+    "name": {
+      "th": "วัดน้ำคา",
+      "en": "Wat Nam Phu"
+    },
+    "address": {
+      "en_full": "Moo 1, Phaya Kaeo, Chiang Klang, Nan, 55160",
+      "th_full": "หมู่ 1 พญาแก้ว เชียงกลาง น่าน 55160",
+      "subdistrict": {
+        "th": "พญาแก้ว",
+        "en": "Phaya Kaeo",
+        "slug": "phaya-kaeo"
+      },
+      "district": {
+        "th": "เชียงกลาง",
+        "en": "Chiang Klang",
+        "slug": "chiang-klang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-phu-03550908001"
+    }
+  },
+  {
+    "id": "03550908002",
+    "name": {
+      "th": "วัดคันนา",
+      "en": "Wat Khan Na"
+    },
+    "address": {
+      "en_full": "Moo 2, Phaya Kaeo, Chiang Klang, Nan, 55160",
+      "th_full": "หมู่ 2 พญาแก้ว เชียงกลาง น่าน 55160",
+      "subdistrict": {
+        "th": "พญาแก้ว",
+        "en": "Phaya Kaeo",
+        "slug": "phaya-kaeo"
+      },
+      "district": {
+        "th": "เชียงกลาง",
+        "en": "Chiang Klang",
+        "slug": "chiang-klang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khan-na-03550908002"
+    }
+  },
+  {
+    "id": "03550908003",
+    "name": {
+      "th": "วัดพญาแก้ว",
+      "en": "Wat Phaya Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Phaya Kaeo, Chiang Klang, Nan, 55160",
+      "th_full": "หมู่ 4 พญาแก้ว เชียงกลาง น่าน 55160",
+      "subdistrict": {
+        "th": "พญาแก้ว",
+        "en": "Phaya Kaeo",
+        "slug": "phaya-kaeo"
+      },
+      "district": {
+        "th": "เชียงกลาง",
+        "en": "Chiang Klang",
+        "slug": "chiang-klang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phaya-kaeo-03550908003"
+    }
+  },
+  {
+    "id": "63255090001",
+    "name": {
+      "th": "วัดป่าเชียงกลาง",
+      "en": "Wat Pa Chiang Klang"
+    },
+    "address": {
+      "en_full": "Moo 1, Phaya Kaeo, Chiang Klang, Nan, 55160",
+      "th_full": "หมู่ 1 น้ำคา พญาแก้ว เชียงกลาง น่าน 55160",
+      "subdistrict": {
+        "th": "พญาแก้ว",
+        "en": "Phaya Kaeo",
+        "slug": "phaya-kaeo"
+      },
+      "district": {
+        "th": "เชียงกลาง",
+        "en": "Chiang Klang",
+        "slug": "chiang-klang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chiang-klang-63255090001"
+    }
+  }
+]

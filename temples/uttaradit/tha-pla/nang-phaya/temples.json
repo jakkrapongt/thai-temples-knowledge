@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03530307001",
+    "name": {
+      "th": "วัดน้ำพร้า",
+      "en": "Wat Nam Phra"
+    },
+    "address": {
+      "en_full": "Moo 1, Nang Phaya, Tha Pla, Uttaradit, 53150",
+      "th_full": "หมู่ 1 นางพญา ท่าปลา อุตรดิตถ์ 53150",
+      "subdistrict": {
+        "th": "นางพญา",
+        "en": "Nang Phaya",
+        "slug": "nang-phaya"
+      },
+      "district": {
+        "th": "ท่าปลา",
+        "en": "Tha Pla",
+        "slug": "tha-pla"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-phra-03530307001"
+    }
+  },
+  {
+    "id": "03530307002",
+    "name": {
+      "th": "วัดห้วยต้าเหนือ",
+      "en": "Wat Huai Ta"
+    },
+    "address": {
+      "en_full": "Moo 4, Nang Phaya, Tha Pla, Uttaradit, 53150",
+      "th_full": "หมู่ 4 นางพญา ท่าปลา อุตรดิตถ์ 53150",
+      "subdistrict": {
+        "th": "นางพญา",
+        "en": "Nang Phaya",
+        "slug": "nang-phaya"
+      },
+      "district": {
+        "th": "ท่าปลา",
+        "en": "Tha Pla",
+        "slug": "tha-pla"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-ta-03530307002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700122001",
+    "name": {
+      "th": "วัดใหม่ราษฎร์เจริญธรรม",
+      "en": "Wat Mai Rat Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Rai, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 6 บ้านไร่ เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-rat-charoen-tham-02700122001"
+    }
+  },
+  {
+    "id": "02700122002",
+    "name": {
+      "th": "วัดบ้านไร่อู่เรือ",
+      "en": "Wat Ban Rai U Ruea"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Rai, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 2 บ้านไร่ เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rai-u-ruea-02700122002"
+    }
+  }
+]

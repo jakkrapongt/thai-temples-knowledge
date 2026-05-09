@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04400903001",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 2, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 2 กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04400903001"
+    }
+  },
+  {
+    "id": "04400903002",
+    "name": {
+      "th": "วัดยางใย",
+      "en": "Wat Yang Yai"
+    },
+    "address": {
+      "en_full": "Moo 3, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 3 กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-yai-04400903002"
+    }
+  },
+  {
+    "id": "04402204005",
+    "name": {
+      "th": "วัดมารวิชัย",
+      "en": "Wat Mara Wichai"
+    },
+    "address": {
+      "en_full": "Moo 1, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 1 กระนวน กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mara-wichai-04402204005"
+    }
+  },
+  {
+    "id": "63240210001",
+    "name": {
+      "th": "วัดป่าซำสูงวนาราม",
+      "en": "Wat Pa Sam Sung Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 3 โคกสูง กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sam-sung-wanaram-63240210001"
+    }
+  }
+]

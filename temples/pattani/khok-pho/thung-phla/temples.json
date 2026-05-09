@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940208001",
+    "name": {
+      "th": "วัดอรัญวาสิการาม",
+      "en": "Wat Aranyawa Sikaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Phla, Khok Pho, Pattani, 94180",
+      "th_full": "หมู่ 5 ทุ่งพลา โคกโพธิ์ ปัตตานี 94180",
+      "subdistrict": {
+        "th": "ทุ่งพลา",
+        "en": "Thung Phla",
+        "slug": "thung-phla"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyawa-sikaram-05940208001"
+    }
+  },
+  {
+    "id": "05940208002",
+    "name": {
+      "th": "วัดพลานุภาพ",
+      "en": "Wat Phalanuphap"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Phla, Khok Pho, Pattani, 94180",
+      "th_full": "หมู่ 1 ทุ่งพลา โคกโพธิ์ ปัตตานี 94180",
+      "subdistrict": {
+        "th": "ทุ่งพลา",
+        "en": "Thung Phla",
+        "slug": "thung-phla"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phalanuphap-05940208002"
+    }
+  }
+]

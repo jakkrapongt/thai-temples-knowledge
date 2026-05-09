@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01102802001",
+    "name": {
+      "th": "วัดยานนาวา",
+      "en": "Wat Yannawa"
+    },
+    "address": {
+      "en_full": "Yan Nawa, Khet Sathon, Bangkok, 10120",
+      "th_full": "แขวง ยานนาวา เขต สาทร กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "district": {
+        "th": "เขต สาทร",
+        "en": "Khet Sathon",
+        "slug": "khet-sathon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yannawa-01102802001"
+    }
+  },
+  {
+    "id": "01102802002",
+    "name": {
+      "th": "วัดบรมสถล",
+      "en": "Wat Borom Sakon (Wat Don)"
+    },
+    "address": {
+      "en_full": "Yan Nawa, Khet Sathon, Bangkok, 10120",
+      "th_full": "แขวง ยานนาวา เขต สาทร กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "district": {
+        "th": "เขต สาทร",
+        "en": "Khet Sathon",
+        "slug": "khet-sathon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-borom-sakon-wat-don-01102802002"
+    }
+  },
+  {
+    "id": "01102802003",
+    "name": {
+      "th": "วัดลุ่มเจริญศรัทธา",
+      "en": "Wat Lum Charoen Sattha"
+    },
+    "address": {
+      "en_full": "Yan Nawa, Khet Sathon, Bangkok, 10120",
+      "th_full": "แขวง ยานนาวา เขต สาทร กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "district": {
+        "th": "เขต สาทร",
+        "en": "Khet Sathon",
+        "slug": "khet-sathon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lum-charoen-sattha-01102802003"
+    }
+  },
+  {
+    "id": "01102802004",
+    "name": {
+      "th": "วัดสุทธิวราราม",
+      "en": "Wat Sutthi Wararam"
+    },
+    "address": {
+      "en_full": "Yan Nawa, Khet Sathon, Bangkok, 10120",
+      "th_full": "แขวง ยานนาวา เขต สาทร กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "district": {
+        "th": "เขต สาทร",
+        "en": "Khet Sathon",
+        "slug": "khet-sathon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthi-wararam-01102802004"
+    }
+  }
+]

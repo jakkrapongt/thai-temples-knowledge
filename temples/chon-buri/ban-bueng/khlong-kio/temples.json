@@ -1,0 +1,483 @@
+[
+  {
+    "id": "02200202001",
+    "name": {
+      "th": "วัดกุณฑีธาร",
+      "en": "Wat Khunthithan"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 1 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khunthithan-02200202001"
+    }
+  },
+  {
+    "id": "02200202002",
+    "name": {
+      "th": "วัดหนองน้ำเขียว",
+      "en": "Wat Nong Nam Khieo"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 2 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-nam-khieo-02200202002"
+    }
+  },
+  {
+    "id": "02200202003",
+    "name": {
+      "th": "วัดราษฎร์เรืองสุข",
+      "en": "Wat Rat Rueangsuk (Map Lambit)"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 7 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-rueangsuk-map-lambit-02200202003"
+    }
+  },
+  {
+    "id": "02200202004",
+    "name": {
+      "th": "วัดมาบคล้า",
+      "en": "Wat Map Khla"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 4 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-khla-02200202004"
+    }
+  },
+  {
+    "id": "02200202005",
+    "name": {
+      "th": "วัดตะเคียนคู่",
+      "en": "Wat Takhian Khu"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 6 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takhian-khu-02200202005"
+    }
+  },
+  {
+    "id": "02200202006",
+    "name": {
+      "th": "วัดเขาหาดทราย(ป่าธรรมชาติ)",
+      "en": "Wat Khao Hat Sai (Pa Thammachat)"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 2 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-hat-sai-pa-thammachat-02200202006"
+    }
+  },
+  {
+    "id": "02200202007",
+    "name": {
+      "th": "วัดเขาน้อยคีรีวัน",
+      "en": "Wat Khao Noi Khiri Wan"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 3 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-khiri-wan-02200202007"
+    }
+  },
+  {
+    "id": "02200202008",
+    "name": {
+      "th": "วัดเดือนเพ็ญ",
+      "en": "Wat Duean Pen "
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 7 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-duean-pen-02200202008"
+    }
+  },
+  {
+    "id": "02200202009",
+    "name": {
+      "th": "วัดเขาดินร่มโพธิ์ทอง",
+      "en": "Wat Khao Din Rom Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 8 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-din-rom-pho-thong-02200202009"
+    }
+  },
+  {
+    "id": "02200202010",
+    "name": {
+      "th": "วัดหนองอ้อ",
+      "en": "Wat Nong O"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 1 คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-o-02200202010"
+    }
+  },
+  {
+    "id": "02200202012",
+    "name": {
+      "th": "วัดสุวัฑฒนาราม",
+      "en": "Wat Suwatthana Ram"
+    },
+    "address": {
+      "en_full": "Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwatthana-ram-02200202012"
+    }
+  },
+  {
+    "id": "02200202013",
+    "name": {
+      "th": "วัดป่าอัมพโรปัญญาวนาราม",
+      "en": "Wat Pa Ampharopanyawanaram"
+    },
+    "address": {
+      "en_full": "999, Moo 9, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "999 หมู่ 9 หนองกลางดอน คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ampharopanyawanaram-02200202013"
+    }
+  },
+  {
+    "id": "65120020001",
+    "name": {
+      "th": "วัดเนื่องสุวรรณาราม",
+      "en": "Wat Nueang Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Kio, Ban Bueng, Chon Buri, 20220",
+      "th_full": "หมู่ 5 หมื่นจิต คลองกิ่ว บ้านบึง ชลบุรี 20220",
+      "subdistrict": {
+        "th": "คลองกิ่ว",
+        "en": "Khlong Kio",
+        "slug": "khlong-kio"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nueang-suwannaram-65120020001"
+    }
+  }
+]

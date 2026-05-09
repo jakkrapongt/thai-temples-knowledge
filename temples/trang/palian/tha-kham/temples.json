@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920401001",
+    "name": {
+      "th": "วัดภูมิประสิทธิ์",
+      "en": "Wat Phum Prasit"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kham, Palian, Trang, 92120",
+      "th_full": "หมู่ 1 ท่าข้าม ปะเหลียน ตรัง 92120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "ปะเหลียน",
+        "en": "Palian",
+        "slug": "palian"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phum-prasit-05920401001"
+    }
+  }
+]

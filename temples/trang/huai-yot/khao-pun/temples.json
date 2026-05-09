@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920609001",
+    "name": {
+      "th": "วัดเขาห้วยแห้ง",
+      "en": "Wat Huai Haeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Pun, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 1 เขาปูน ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "เขาปูน",
+        "en": "Khao Pun",
+        "slug": "khao-pun"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-haeng-05920609001"
+    }
+  },
+  {
+    "id": "05920609002",
+    "name": {
+      "th": "วัดวังสมบูรณ์",
+      "en": "Wat Wang Sombun"
+    },
+    "address": {
+      "en_full": "Moo 5, Khao Pun, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 5 เขาปูน ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "เขาปูน",
+        "en": "Khao Pun",
+        "slug": "khao-pun"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-sombun-05920609002"
+    }
+  }
+]

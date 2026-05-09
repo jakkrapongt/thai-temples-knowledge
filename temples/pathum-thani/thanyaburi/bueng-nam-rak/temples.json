@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02130306001",
+    "name": {
+      "th": "วัดพิชิตปิตยาราม",
+      "en": "Wat Phichit Pitayaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Bueng Nam Rak, Thanyaburi, Pathum Thani, 12110",
+      "th_full": "หมู่ 4 บึงน้ำรักษ์ ธัญบุรี ปทุมธานี 12110",
+      "subdistrict": {
+        "th": "บึงน้ำรักษ์",
+        "en": "Bueng Nam Rak",
+        "slug": "bueng-nam-rak"
+      },
+      "district": {
+        "th": "ธัญบุรี",
+        "en": "Thanyaburi",
+        "slug": "thanyaburi"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phichit-pitayaram-02130306001"
+    }
+  }
+]

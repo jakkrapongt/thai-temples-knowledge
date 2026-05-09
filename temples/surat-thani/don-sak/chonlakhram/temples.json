@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05840302001",
+    "name": {
+      "th": "วัดเนาวรัตนาราม",
+      "en": "Wat Naowarat Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Chonlakhram, Don Sak, Surat Thani, 84160",
+      "th_full": "หมู่ 5 ชลคราม ดอนสัก สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ชลคราม",
+        "en": "Chonlakhram",
+        "slug": "chonlakhram"
+      },
+      "district": {
+        "th": "ดอนสัก",
+        "en": "Don Sak",
+        "slug": "don-sak"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-naowarat-wanaram-05840302001"
+    }
+  },
+  {
+    "id": "05840302002",
+    "name": {
+      "th": "วัดชลคราม",
+      "en": "Wat Chon Khram"
+    },
+    "address": {
+      "en_full": "Moo 2, Chonlakhram, Don Sak, Surat Thani, 84160",
+      "th_full": "หมู่ 2 ชลคราม ดอนสัก สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ชลคราม",
+        "en": "Chonlakhram",
+        "slug": "chonlakhram"
+      },
+      "district": {
+        "th": "ดอนสัก",
+        "en": "Don Sak",
+        "slug": "don-sak"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chon-khram-05840302002"
+    }
+  },
+  {
+    "id": "05840302003",
+    "name": {
+      "th": "วัดนทีวัฒนาราม",
+      "en": "Wat Nathi Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Chonlakhram, Don Sak, Surat Thani, 84160",
+      "th_full": "หมู่ 1 ชลคราม ดอนสัก สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ชลคราม",
+        "en": "Chonlakhram",
+        "slug": "chonlakhram"
+      },
+      "district": {
+        "th": "ดอนสัก",
+        "en": "Don Sak",
+        "slug": "don-sak"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nathi-watthanaram-05840302003"
+    }
+  }
+]

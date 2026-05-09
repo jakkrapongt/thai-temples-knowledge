@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03570505011",
+    "name": {
+      "th": "วัดสันป่าหนาด",
+      "en": "Wat San Pa Nat (Wiang Hao)"
+    },
+    "address": {
+      "en_full": "Moo 2, Wiang Hao, Mueang Phan, Chiang Rai, 57120",
+      "th_full": "หมู่ 2 สันป่าหนาด เวียงห้าว พาน เชียงราย 57120",
+      "subdistrict": {
+        "th": "เวียงห้าว",
+        "en": "Wiang Hao",
+        "slug": "wiang-hao"
+      },
+      "district": {
+        "th": "พาน",
+        "en": "Mueang Phan",
+        "slug": "mueang-phan"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-pa-nat-wiang-hao-03570505011"
+    }
+  },
+  {
+    "id": "03570515001",
+    "name": {
+      "th": "วัดทุ่งสามเหลี่ยม",
+      "en": "Wat Thung Sam Liam"
+    },
+    "address": {
+      "en_full": "Moo 3, Wiang Hao, Mueang Phan, Chiang Rai, 57120",
+      "th_full": "หมู่ 3 เวียงห้าว พาน เชียงราย 57120",
+      "subdistrict": {
+        "th": "เวียงห้าว",
+        "en": "Wiang Hao",
+        "slug": "wiang-hao"
+      },
+      "district": {
+        "th": "พาน",
+        "en": "Mueang Phan",
+        "slug": "mueang-phan"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sam-liam-03570515001"
+    }
+  },
+  {
+    "id": "03570515002",
+    "name": {
+      "th": "วัดดงก้อม",
+      "en": "Wat Dong Kom"
+    },
+    "address": {
+      "en_full": "Moo 6, Wiang Hao, Mueang Phan, Chiang Rai, 57120",
+      "th_full": "หมู่ 6 เวียงห้าว พาน เชียงราย 57120",
+      "subdistrict": {
+        "th": "เวียงห้าว",
+        "en": "Wiang Hao",
+        "slug": "wiang-hao"
+      },
+      "district": {
+        "th": "พาน",
+        "en": "Mueang Phan",
+        "slug": "mueang-phan"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-kom-03570515002"
+    }
+  }
+]

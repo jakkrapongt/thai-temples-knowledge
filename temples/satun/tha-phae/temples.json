@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05910402001",
+    "name": {
+      "th": "วัดสวนเทศ",
+      "en": "Wat Suan Thet"
+    },
+    "address": {
+      "en_full": "Moo 5, Paera, Tha Phae, Satun, 91150",
+      "th_full": "หมู่ 5 แป-ระ ท่าแพ สตูล 91150",
+      "subdistrict": {
+        "th": "แป-ระ",
+        "en": "Paera",
+        "slug": "paera"
+      },
+      "district": {
+        "th": "ท่าแพ",
+        "en": "Tha Phae",
+        "slug": "tha-phae"
+      },
+      "province": {
+        "th": "สตูล",
+        "en": "Satun",
+        "slug": "satun",
+        "code": "91"
+      },
+      "postal_code": "91150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-thet-05910402001"
+    }
+  },
+  {
+    "id": "05910403001",
+    "name": {
+      "th": "วัดทุ่งริ้น",
+      "en": "Wat Thung Rin"
+    },
+    "address": {
+      "en_full": "Moo 1, Sakhon, Tha Phae, Satun, 91150",
+      "th_full": "หมู่ 1 สาคร ท่าแพ สตูล 91150",
+      "subdistrict": {
+        "th": "สาคร",
+        "en": "Sakhon",
+        "slug": "sakhon"
+      },
+      "district": {
+        "th": "ท่าแพ",
+        "en": "Tha Phae",
+        "slug": "tha-phae"
+      },
+      "province": {
+        "th": "สตูล",
+        "en": "Satun",
+        "slug": "satun",
+        "code": "91"
+      },
+      "postal_code": "91150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-rin-05910403001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02220301001",
+    "name": {
+      "th": "วัดบุญญวาสวิหาร",
+      "en": "Wat Bunyawat Wihan"
+    },
+    "address": {
+      "en_full": "Tha Mai, Tha Mai, Chanthaburi, 22120",
+      "th_full": "ท่าใหม่ ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunyawat-wihan-02220301001"
+    }
+  },
+  {
+    "id": "02220301002",
+    "name": {
+      "th": "วัดหนองบัว",
+      "en": "Wat Nong Bua"
+    },
+    "address": {
+      "en_full": "Tha Mai, Tha Mai, Chanthaburi, 22120",
+      "th_full": "ท่าใหม่ ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-02220301002"
+    }
+  },
+  {
+    "id": "02220301003",
+    "name": {
+      "th": "วัดกลางทุ่งท่าระแนะ",
+      "en": "Wat Klang Thung Tha Ra Nae"
+    },
+    "address": {
+      "en_full": "Moo 10, Tha Mai, Tha Mai, Chanthaburi, 22120",
+      "th_full": "หมู่ 10 ท่าใหม่ ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-thung-tha-ra-nae-02220301003"
+    }
+  }
+]

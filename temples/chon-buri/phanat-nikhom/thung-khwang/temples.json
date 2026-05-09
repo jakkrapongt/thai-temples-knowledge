@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200615001",
+    "name": {
+      "th": "วัดนากระรอก",
+      "en": "Wat Na Krarok"
+    },
+    "address": {
+      "en_full": "Moo 9, Thung Khwang, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 9 ทุ่งขวาง พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "ทุ่งขวาง",
+        "en": "Thung Khwang",
+        "slug": "thung-khwang"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-krarok-02200615001"
+    }
+  },
+  {
+    "id": "02200615002",
+    "name": {
+      "th": "วัดทุ่งขวาง",
+      "en": "Wat Thung Khwang"
+    },
+    "address": {
+      "en_full": "Moo 7, Thung Khwang, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 7 ทุ่งขวาง พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "ทุ่งขวาง",
+        "en": "Thung Khwang",
+        "slug": "thung-khwang"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-khwang-02200615002"
+    }
+  },
+  {
+    "id": "02200615003",
+    "name": {
+      "th": "วัดหนองกระดูกควาย",
+      "en": "Wat Nong Kraduk Khwai"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Khwang, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 2 ทุ่งขวาง พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "ทุ่งขวาง",
+        "en": "Thung Khwang",
+        "slug": "thung-khwang"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kraduk-khwai-02200615003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940917001",
+    "name": {
+      "th": "วัดมะปริงวารีราม",
+      "en": "Wat Ma Pring Wariram"
+    },
+    "address": {
+      "en_full": "Moo 6, Charang, Yaring, Pattani, 94150",
+      "th_full": "หมู่ 6 จะรัง ยะหริ่ง ปัตตานี 94150",
+      "subdistrict": {
+        "th": "จะรัง",
+        "en": "Charang",
+        "slug": "charang"
+      },
+      "district": {
+        "th": "ยะหริ่ง",
+        "en": "Yaring",
+        "slug": "yaring"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ma-pring-wariram-05940917001"
+    }
+  }
+]

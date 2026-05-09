@@ -1,0 +1,520 @@
+[
+  {
+    "id": "02670115001",
+    "name": {
+      "th": "วัดใหม่ชัยมงคล",
+      "en": "Wat Mai Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 1 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-chai-mongkhon-02670115001"
+    }
+  },
+  {
+    "id": "02670115002",
+    "name": {
+      "th": "วัดชนะชิงชัย",
+      "en": "Wat Chana Chingchai"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 5 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chana-chingchai-02670115002"
+    }
+  },
+  {
+    "id": "02670115003",
+    "name": {
+      "th": "วัดพิกุลทอง",
+      "en": "Wat Phikun Thong Suttharam"
+    },
+    "address": {
+      "en_full": "Moo 13, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 13 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-thong-suttharam-02670115003"
+    }
+  },
+  {
+    "id": "02670115004",
+    "name": {
+      "th": "วัดจิรวัฒนาราม",
+      "en": "Wat Chirawatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 5 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chirawatthanaram-02670115004"
+    }
+  },
+  {
+    "id": "02670115005",
+    "name": {
+      "th": "วัดเนินสบาย",
+      "en": "Wat Noen Sabai"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 5 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sabai-02670115005"
+    }
+  },
+  {
+    "id": "02670115006",
+    "name": {
+      "th": "วัดวังขอน",
+      "en": "Wat Wang Khon"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 6 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-khon-02670115006"
+    }
+  },
+  {
+    "id": "02670115007",
+    "name": {
+      "th": "วัดเนินสง่า",
+      "en": "Wat Noen Sanga Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 9, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 9 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sanga-satthatham-02670115007"
+    }
+  },
+  {
+    "id": "02670115008",
+    "name": {
+      "th": "วัดละหาน",
+      "en": "Wat Lahan"
+    },
+    "address": {
+      "en_full": "Moo 10, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 10 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lahan-02670115008"
+    }
+  },
+  {
+    "id": "02670115009",
+    "name": {
+      "th": "วัดห้วยนาค",
+      "en": "Wat Huai Nak"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 4 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-nak-02670115009"
+    }
+  },
+  {
+    "id": "02670115010",
+    "name": {
+      "th": "วัดถ้ำเนินสมบูรณ์",
+      "en": "Wat Tham Noen Sombun"
+    },
+    "address": {
+      "en_full": "Moo 8, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 8 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-noen-sombun-02670115010"
+    }
+  },
+  {
+    "id": "02670115011",
+    "name": {
+      "th": "วัดกองมูลสามัคคีธรรม",
+      "en": "Wat Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 7 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-tham-02670115011"
+    }
+  },
+  {
+    "id": "02670115012",
+    "name": {
+      "th": "วัดหนองคล้าธรรมาราม",
+      "en": "Wat Nong Khla Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 3 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khla-thammaram-02670115012"
+    }
+  },
+  {
+    "id": "02670115013",
+    "name": {
+      "th": "วัดรัตนวนาราม",
+      "en": "Wat Rattana Wararam"
+    },
+    "address": {
+      "en_full": "Moo 8, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 8 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rattana-wararam-02670115013"
+    }
+  },
+  {
+    "id": "02670115014",
+    "name": {
+      "th": "วัดหนองแหวน",
+      "en": "Wat Nong Waen"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Sakae, Mueang Phetchabun, Phetchabun, 67210",
+      "th_full": "หมู่ 2 ห้วยสะแก เมืองเพชรบูรณ์ เพชรบูรณ์ 67210",
+      "subdistrict": {
+        "th": "ห้วยสะแก",
+        "en": "Huai Sakae",
+        "slug": "huai-sakae"
+      },
+      "district": {
+        "th": "เมืองเพชรบูรณ์",
+        "en": "Mueang Phetchabun",
+        "slug": "mueang-phetchabun"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-waen-02670115014"
+    }
+  }
+]

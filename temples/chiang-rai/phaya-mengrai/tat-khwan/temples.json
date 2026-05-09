@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03571205001",
+    "name": {
+      "th": "วัดแม่ต๋ำหลวง",
+      "en": "Wat Mae Tam Luang"
+    },
+    "address": {
+      "en_full": "Moo 3, Tat Khwan, Phaya Mengrai, Chiang Rai, 57290",
+      "th_full": "หมู่ 3 ตาดควัน พญาเม็งราย เชียงราย 57290",
+      "subdistrict": {
+        "th": "ตาดควัน",
+        "en": "Tat Khwan",
+        "slug": "tat-khwan"
+      },
+      "district": {
+        "th": "พญาเม็งราย",
+        "en": "Phaya Mengrai",
+        "slug": "phaya-mengrai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-tam-luang-03571205001"
+    }
+  },
+  {
+    "id": "03571205004",
+    "name": {
+      "th": "วัดสุวรรณคีรี",
+      "en": "Wat Suwan Khiri"
+    },
+    "address": {
+      "en_full": "Moo 3, Tat Khwan, Phaya Mengrai, Chiang Rai, 57290",
+      "th_full": "หมู่ 3 ตาดควัน พญาเม็งราย เชียงราย 57290",
+      "subdistrict": {
+        "th": "ตาดควัน",
+        "en": "Tat Khwan",
+        "slug": "tat-khwan"
+      },
+      "district": {
+        "th": "พญาเม็งราย",
+        "en": "Phaya Mengrai",
+        "slug": "phaya-mengrai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khiri-03571205004"
+    }
+  },
+  {
+    "id": "03571205005",
+    "name": {
+      "th": "วัดใหม่โชคชัย",
+      "en": "Wat Mai Chok Chai"
+    },
+    "address": {
+      "en_full": "Tat Khwan, Phaya Mengrai, Chiang Rai, 57290",
+      "th_full": "ตาดควัน พญาเม็งราย เชียงราย 57290",
+      "subdistrict": {
+        "th": "ตาดควัน",
+        "en": "Tat Khwan",
+        "slug": "tat-khwan"
+      },
+      "district": {
+        "th": "พญาเม็งราย",
+        "en": "Phaya Mengrai",
+        "slug": "phaya-mengrai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-chok-chai-03571205005"
+    }
+  }
+]

@@ -1,0 +1,705 @@
+[
+  {
+    "id": "04430110001",
+    "name": {
+      "th": "วัดศรีบัวบาน",
+      "en": "Wat Si Bua Ban"
+    },
+    "address": {
+      "en_full": "Moo 2, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 2 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bua-ban-04430110001"
+    }
+  },
+  {
+    "id": "04430110002",
+    "name": {
+      "th": "วัดพระประดิษฐ์",
+      "en": "Wat Phra Pradit"
+    },
+    "address": {
+      "en_full": "Moo 1, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 1 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-pradit-04430110002"
+    }
+  },
+  {
+    "id": "04430110003",
+    "name": {
+      "th": "วัดดงพระเจ้าพรหมวิหาร",
+      "en": "Wat Dong Phrachao Phrom Wihan"
+    },
+    "address": {
+      "en_full": "Moo 8, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 8 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-phrachao-phrom-wihan-04430110003"
+    }
+  },
+  {
+    "id": "04430110004",
+    "name": {
+      "th": "วัดศิลาโบราณ",
+      "en": "Wat Sila Boran"
+    },
+    "address": {
+      "en_full": "Moo 7, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 7 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-boran-04430110004"
+    }
+  },
+  {
+    "id": "04430110005",
+    "name": {
+      "th": "วัดวรเขตวนาราม",
+      "en": "Wat Worakhet Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 9 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-worakhet-wanaram-04430110005"
+    }
+  },
+  {
+    "id": "04430110006",
+    "name": {
+      "th": "วัดเทพนิมิตวนาราม",
+      "en": "Wat Thep Nimit Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 5 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-wanaram-04430110006"
+    }
+  },
+  {
+    "id": "04430110007",
+    "name": {
+      "th": "วัดโชคอำนวยพร",
+      "en": "Wat Chok Amnuaiphon"
+    },
+    "address": {
+      "en_full": "Moo 4, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 4 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chok-amnuaiphon-04430110007"
+    }
+  },
+  {
+    "id": "04430110008",
+    "name": {
+      "th": "วัดศิลาเขตอุดม",
+      "en": "Wat Sila Khet Udom"
+    },
+    "address": {
+      "en_full": "Moo 6, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 6 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-khet-udom-04430110008"
+    }
+  },
+  {
+    "id": "04430110009",
+    "name": {
+      "th": "วัดโพธิสมภาร",
+      "en": "Wat Pho Sombhan"
+    },
+    "address": {
+      "en_full": "Moo 3, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 3 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-sombhan-04430110009"
+    }
+  },
+  {
+    "id": "04430110010",
+    "name": {
+      "th": "วัดอรัญญิกาวาส",
+      "en": "Wat Aran Yikawat"
+    },
+    "address": {
+      "en_full": "Moo 13, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 13 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aran-yikawat-04430110010"
+    }
+  },
+  {
+    "id": "04430110011",
+    "name": {
+      "th": "วัดบุญเรืองสุวรรณณาราม",
+      "en": "Wat Bunrueang Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 7 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunrueang-suwannaram-04430110011"
+    }
+  },
+  {
+    "id": "04430110012",
+    "name": {
+      "th": "วัดตนเย็นนา",
+      "en": "Wat Ton Yen Na"
+    },
+    "address": {
+      "en_full": "Moo 7, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 7 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-yen-na-04430110012"
+    }
+  },
+  {
+    "id": "04430110013",
+    "name": {
+      "th": "วัดป่าหนองสองห้อง",
+      "en": "Wat Pa Nong Song Hong"
+    },
+    "address": {
+      "en_full": "Moo 11, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 11 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-song-hong-04430110013"
+    }
+  },
+  {
+    "id": "04430110014",
+    "name": {
+      "th": "วัดป่าดอนแท่นทราย",
+      "en": "Wat Pa Don Thaen Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 1 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-don-thaen-sai-04430110014"
+    }
+  },
+  {
+    "id": "04430110018",
+    "name": {
+      "th": "วัดป่าอินทชัย",
+      "en": "Wat Pa Inthachai"
+    },
+    "address": {
+      "en_full": "Moo 10, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 10 หนองสองห้อง ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-inthachai-04430110018"
+    }
+  },
+  {
+    "id": "04430110019",
+    "name": {
+      "th": "วัดป่าหนองบุญเพียง",
+      "en": "Wat Pa Nong Bun Phian"
+    },
+    "address": {
+      "en_full": "Moo 15, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 15 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-bun-phian-04430110019"
+    }
+  },
+  {
+    "id": "04430110020",
+    "name": {
+      "th": "วัดเทพศรีเมืองไชยาราม",
+      "en": "Wat Thep Si Mueang Chaiyaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 5 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-si-mueang-chaiyaram-04430110020"
+    }
+  },
+  {
+    "id": "04430110021",
+    "name": {
+      "th": "วัดป่าดอนท่าม่วง",
+      "en": "Wat Pa Don Tha Muang"
+    },
+    "address": {
+      "en_full": "Moo 1, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 1 ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-don-tha-muang-04430110021"
+    }
+  },
+  {
+    "id": "64143010001",
+    "name": {
+      "th": "วัดป่าบูรพาเจริญธรรม",
+      "en": "Wat Pa Burapha Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 12, Khai Bok Wan, Mueang Nong Khai, Nong Khai, 43100",
+      "th_full": "หมู่ 12 ค่ายนคร ค่ายบกหวาน เมืองหนองคาย หนองคาย 43100",
+      "subdistrict": {
+        "th": "ค่ายบกหวาน",
+        "en": "Khai Bok Wan",
+        "slug": "khai-bok-wan"
+      },
+      "district": {
+        "th": "เมืองหนองคาย",
+        "en": "Mueang Nong Khai",
+        "slug": "mueang-nong-khai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-burapha-charoen-tham-64143010001"
+    }
+  }
+]

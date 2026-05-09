@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03580503001",
+    "name": {
+      "th": "วัดท่าผาปุ้ม",
+      "en": "Wat Tha Pha Pum"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Pha Pum, Mae La Noi, Mae Hong Son, 58120",
+      "th_full": "หมู่ 4 ท่าผาปุ้ม แม่ลาน้อย แม่ฮ่องสอน 58120",
+      "subdistrict": {
+        "th": "ท่าผาปุ้ม",
+        "en": "Tha Pha Pum",
+        "slug": "tha-pha-pum"
+      },
+      "district": {
+        "th": "แม่ลาน้อย",
+        "en": "Mae La Noi",
+        "slug": "mae-la-noi"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-pha-pum-03580503001"
+    }
+  }
+]

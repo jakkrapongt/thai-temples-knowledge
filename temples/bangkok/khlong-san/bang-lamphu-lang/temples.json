@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01101803001",
+    "name": {
+      "th": "วัดเศวตฉัตร",
+      "en": "Wat Sawettachat"
+    },
+    "address": {
+      "en_full": "Bang Lamphu Lang, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง บางลำภูล่าง เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง บางลำภูล่าง",
+        "en": "Bang Lamphu Lang",
+        "slug": "bang-lamphu-lang"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawettachat-01101803001"
+    }
+  },
+  {
+    "id": "01101803002",
+    "name": {
+      "th": "วัดสุทธาราม",
+      "en": "Wat Suttharam"
+    },
+    "address": {
+      "en_full": "Bang Lamphu Lang, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง บางลำภูล่าง เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง บางลำภูล่าง",
+        "en": "Bang Lamphu Lang",
+        "slug": "bang-lamphu-lang"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suttharam-01101803002"
+    }
+  }
+]

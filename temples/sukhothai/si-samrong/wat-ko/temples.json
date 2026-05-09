@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640608001",
+    "name": {
+      "th": "วัดเกาะ",
+      "en": "Wat Ko Sum"
+    },
+    "address": {
+      "en_full": "Wat Ko, Si Samrong, Sukhothai, 64120",
+      "th_full": "วัดเกาะ ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "วัดเกาะ",
+        "en": "Wat Ko",
+        "slug": "wat-ko"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-sum-03640608001"
+    }
+  },
+  {
+    "id": "03640608002",
+    "name": {
+      "th": "วัดหนองแหน",
+      "en": "Wat Nong Haen"
+    },
+    "address": {
+      "en_full": "Moo 1, Wat Ko, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 1 วัดเกาะ ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "วัดเกาะ",
+        "en": "Wat Ko",
+        "slug": "wat-ko"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-haen-03640608002"
+    }
+  },
+  {
+    "id": "03640608003",
+    "name": {
+      "th": "วัดหนองฝาด",
+      "en": "Wat Nong Fat"
+    },
+    "address": {
+      "en_full": "Moo 4, Wat Ko, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 4 วัดเกาะ ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "วัดเกาะ",
+        "en": "Wat Ko",
+        "slug": "wat-ko"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-fat-03640608003"
+    }
+  }
+]

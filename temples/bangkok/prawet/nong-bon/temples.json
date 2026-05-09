@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01103202001",
+    "name": {
+      "th": "วัดตะกล่ำ",
+      "en": "Wat Ta Klam"
+    },
+    "address": {
+      "en_full": "Nong Bon, Prawet, Bangkok, 10250",
+      "th_full": "แขวง หนองบอน เขต ประเวศ กรุงเทพมหานคร 10250",
+      "subdistrict": {
+        "th": "แขวง หนองบอน",
+        "en": "Nong Bon",
+        "slug": "nong-bon"
+      },
+      "district": {
+        "th": "เขต ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-klam-01103202001"
+    }
+  }
+]

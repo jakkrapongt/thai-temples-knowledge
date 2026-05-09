@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04420705001",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai Wanaram"
+    },
+    "address": {
+      "en_full": "Lat Khang, Phu Ruea, Loei, 42160",
+      "th_full": "ลาดค่าง ภูเรือ เลย 42160",
+      "subdistrict": {
+        "th": "ลาดค่าง",
+        "en": "Lat Khang",
+        "slug": "lat-khang"
+      },
+      "district": {
+        "th": "ภูเรือ",
+        "en": "Phu Ruea",
+        "slug": "phu-ruea"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-wanaram-04420705001"
+    }
+  },
+  {
+    "id": "04420705002",
+    "name": {
+      "th": "วัดโพนงาม",
+      "en": "Wat Pa Ban Phon Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Lat Khang, Phu Ruea, Loei, 42160",
+      "th_full": "หมู่ 4 ลาดค่าง ภูเรือ เลย 42160",
+      "subdistrict": {
+        "th": "ลาดค่าง",
+        "en": "Lat Khang",
+        "slug": "lat-khang"
+      },
+      "district": {
+        "th": "ภูเรือ",
+        "en": "Phu Ruea",
+        "slug": "phu-ruea"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ban-phon-ngam-04420705002"
+    }
+  },
+  {
+    "id": "04420705003",
+    "name": {
+      "th": "วัดศรีทองพัฒนาราม",
+      "en": "Wat Si Thong Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 5, Lat Khang, Phu Ruea, Loei, 42160",
+      "th_full": "หมู่ 5 ลาดค่าง ภูเรือ เลย 42160",
+      "subdistrict": {
+        "th": "ลาดค่าง",
+        "en": "Lat Khang",
+        "slug": "lat-khang"
+      },
+      "district": {
+        "th": "ภูเรือ",
+        "en": "Phu Ruea",
+        "slug": "phu-ruea"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-thong-phatthana-04420705003"
+    }
+  }
+]

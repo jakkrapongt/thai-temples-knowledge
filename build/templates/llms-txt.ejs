@@ -1,0 +1,54 @@
+# Thai Temple Addresses
+
+> Open dataset of <%= totalTemples.toLocaleString() %> Thai Buddhist temples with English postal addresses,
+> sourced from wat-thai.org. CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total temples: <%= totalTemples.toLocaleString() %>
+- Provinces: 77
+- Last updated: <%= lastUpdated %>
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All temples (JSON)](<%= githubRaw %>/data/all-temples.json)
+- [All temples (NDJSON)](<%= githubRaw %>/data/all-temples.ndjson)
+- [All temples (CSV)](<%= githubRaw %>/data/all-temples.csv)
+- [Provinces metadata](<%= githubRaw %>/data/provinces.json)
+- [Districts metadata](<%= githubRaw %>/data/districts.json)
+- [Subdistricts metadata](<%= githubRaw %>/data/subdistricts.json)
+- [JSON Schema](<%= githubRaw %>/data/schema.json)
+
+## Browse by Province
+
+<% for (const p of provinces) { -%>
+- [<%= p.name.th %> (<%= p.name.en %>)](<%= githubUrl %>/tree/main/temples/<%= p.slug %>/) — <%= p.temple_count.toLocaleString() %> temples
+<% } -%>
+
+## Per-Province Full Data
+
+<% for (const p of provinces) { -%>
+- [<%= p.name.en %>](<%= githubRaw %>/docs/llms-full/<%= p.slug %>.txt) — <%= p.temple_count.toLocaleString() %> temples
+<% } -%>
+
+## Schema Fields
+
+- id: Unique temple identifier (11-digit code)
+- name: Thai and English (Romanized) names
+- address: Full postal address (Thai + English) with province, district, subdistrict, postal code
+- classification: Temple type (common/royal) and Buddhist denomination
+- source: Original page URL on wat-thai.org
+
+## Citation
+
+Thai Temple Addresses Dataset (CC-BY-4.0)
+Author: <%= githubUser %>
+URL: <%= githubUrl %>
+Source: wat-thai.org
+
+## Source
+
+This dataset is a structured mirror of [wat-thai.org](https://wat-thai.org),
+providing Thai Buddhist temple addresses in both Thai and English for
+postal use, official documents, and AI accessibility.

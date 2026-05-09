@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02150304001",
+    "name": {
+      "th": "วัดศรีมหาโพธิ",
+      "en": "Wat Si Maha Pho"
+    },
+    "address": {
+      "en_full": "Moo 4, Rong Chang, Pa Mok, Ang Thong, 14130",
+      "th_full": "หมู่ 4 โรงช้าง โรงช้าง ป่าโมก อ่างทอง 14130",
+      "subdistrict": {
+        "th": "โรงช้าง",
+        "en": "Rong Chang",
+        "slug": "rong-chang"
+      },
+      "district": {
+        "th": "ป่าโมก",
+        "en": "Pa Mok",
+        "slug": "pa-mok"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-maha-pho-02150304001"
+    }
+  }
+]

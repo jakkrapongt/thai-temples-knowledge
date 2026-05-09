@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02110302001",
+    "name": {
+      "th": "วัดหนามแดง",
+      "en": "Wat Nam Daeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Kaeo, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 3 บางแก้ว บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-daeng-02110302001"
+    }
+  },
+  {
+    "id": "02110302002",
+    "name": {
+      "th": "วัดคลองปลัดเปรียง",
+      "en": "Wat Khlong Palat Priang"
+    },
+    "address": {
+      "en_full": "Moo 12, Bang Kaeo, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 12 บางแก้ว บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-palat-priang-02110302002"
+    }
+  },
+  {
+    "id": "02110302003",
+    "name": {
+      "th": "วัดบางแก้ว",
+      "en": "Wat Bang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 14, Bang Kaeo, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 14 บางแก้ว บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kaeo-02110302003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04321208001",
+    "name": {
+      "th": "วัดหนองม้า",
+      "en": "Wat Ban Nong Ma"
+    },
+    "address": {
+      "en_full": "Moo 2, Samet, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 2 เสม็จ สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "เสม็จ",
+        "en": "Samet",
+        "slug": "samet"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-ma-04321208001"
+    }
+  },
+  {
+    "id": "04321208002",
+    "name": {
+      "th": "วัดเสม็จ",
+      "en": "Wat Samet"
+    },
+    "address": {
+      "en_full": "Moo 1, Samet, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 1 เสม็จ สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "เสม็จ",
+        "en": "Samet",
+        "slug": "samet"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samet-04321208002"
+    }
+  },
+  {
+    "id": "04321208003",
+    "name": {
+      "th": "วัดสหมิตรบำรุง",
+      "en": "Wat Sahamit Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 3, Samet, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 3 เสม็จ สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "เสม็จ",
+        "en": "Samet",
+        "slug": "samet"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sahamit-bamrung-04321208003"
+    }
+  }
+]

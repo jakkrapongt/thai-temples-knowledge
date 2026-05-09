@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540117001",
+    "name": {
+      "th": "วัดนันทาราม",
+      "en": "Wat Nantharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Yom, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 3 แม่ยม เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "แม่ยม",
+        "en": "Mae Yom",
+        "slug": "mae-yom"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nantharam-03540117001"
+    }
+  },
+  {
+    "id": "03540117002",
+    "name": {
+      "th": "วัดหนองกลาง",
+      "en": "Wat Nong Klang"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Yom, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 3 แม่ยม เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "แม่ยม",
+        "en": "Mae Yom",
+        "slug": "mae-yom"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-klang-03540117002"
+    }
+  }
+]

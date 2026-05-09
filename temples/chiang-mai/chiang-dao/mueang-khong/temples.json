@@ -1,0 +1,113 @@
+[
+  {
+    "id": "63150040002",
+    "name": {
+      "th": "วัดใหม่มงคลธรรม",
+      "en": "Wat Mai Mongkhontham"
+    },
+    "address": {
+      "en_full": "Moo 1, Mueang Khong, Chiang Dao, Chiang Mai, 50170",
+      "th_full": "หมู่ 1 ใหม่ เมืองคอง เชียงดาว เชียงใหม่ 50170",
+      "subdistrict": {
+        "th": "เมืองคอง",
+        "en": "Mueang Khong",
+        "slug": "mueang-khong"
+      },
+      "district": {
+        "th": "เชียงดาว",
+        "en": "Chiang Dao",
+        "slug": "chiang-dao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-mongkhontham-63150040002"
+    }
+  },
+  {
+    "id": "63150040003",
+    "name": {
+      "th": "วัดวังมะริว",
+      "en": "Wat Wang Mario"
+    },
+    "address": {
+      "en_full": "Moo 2, Mueang Khong, Chiang Dao, Chiang Mai, 50170",
+      "th_full": "หมู่ 2 วังมะริว เมืองคอง เชียงดาว เชียงใหม่ 50170",
+      "subdistrict": {
+        "th": "เมืองคอง",
+        "en": "Mueang Khong",
+        "slug": "mueang-khong"
+      },
+      "district": {
+        "th": "เชียงดาว",
+        "en": "Chiang Dao",
+        "slug": "chiang-dao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-mario-63150040003"
+    }
+  },
+  {
+    "id": "63150040005",
+    "name": {
+      "th": "วัดศรีกลางเมือง",
+      "en": "Wat Si Klang Mueang"
+    },
+    "address": {
+      "en_full": "Moo 4, Mueang Khong, Chiang Dao, Chiang Mai, 50170",
+      "th_full": "หมู่ 4 หลวง เมืองคอง เชียงดาว เชียงใหม่ 50170",
+      "subdistrict": {
+        "th": "เมืองคอง",
+        "en": "Mueang Khong",
+        "slug": "mueang-khong"
+      },
+      "district": {
+        "th": "เชียงดาว",
+        "en": "Chiang Dao",
+        "slug": "chiang-dao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-klang-mueang-63150040005"
+    }
+  }
+]

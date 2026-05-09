@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02220305001",
+    "name": {
+      "th": "วัดเขาพลอยแหวน",
+      "en": "Wat Khao Phloi"
+    },
+    "address": {
+      "en_full": "Moo 4, Phloi Waen, Tha Mai, Chanthaburi, 22120",
+      "th_full": "หมู่ 4 พลอยแหวน ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "พลอยแหวน",
+        "en": "Phloi Waen",
+        "slug": "phloi-waen"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-phloi-02220305001"
+    }
+  },
+  {
+    "id": "02220305002",
+    "name": {
+      "th": "วัดสระแก้ว",
+      "en": "Wat Sa Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 5, Phloi Waen, Tha Mai, Chanthaburi, 22120",
+      "th_full": "หมู่ 5 พลอยแหวน ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "พลอยแหวน",
+        "en": "Phloi Waen",
+        "slug": "phloi-waen"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-02220305002"
+    }
+  }
+]

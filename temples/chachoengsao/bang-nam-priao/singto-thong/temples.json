@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240303001",
+    "name": {
+      "th": "วัดพุทธอุดมวิหาร",
+      "en": "Wat Phuttha Udom Wihan"
+    },
+    "address": {
+      "en_full": "Moo 2, Singto Thong, Bang Nam Priao, Chachoengsao, 24150",
+      "th_full": "หมู่ 2 สิงโตทอง บางน้ำเปรี้ยว ฉะเชิงเทรา 24150",
+      "subdistrict": {
+        "th": "สิงโตทอง",
+        "en": "Singto Thong",
+        "slug": "singto-thong"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-udom-wihan-02240303001"
+    }
+  },
+  {
+    "id": "02240303002",
+    "name": {
+      "th": "วัดโพธิ์แสงกาญจนราษฏร์",
+      "en": "Wat Pho Saeng Kanchana Rat"
+    },
+    "address": {
+      "en_full": "Moo 3, Singto Thong, Bang Nam Priao, Chachoengsao, 24150",
+      "th_full": "หมู่ 3 สิงโตทอง บางน้ำเปรี้ยว ฉะเชิงเทรา 24150",
+      "subdistrict": {
+        "th": "สิงโตทอง",
+        "en": "Singto Thong",
+        "slug": "singto-thong"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-saeng-kanchana-rat-02240303002"
+    }
+  }
+]

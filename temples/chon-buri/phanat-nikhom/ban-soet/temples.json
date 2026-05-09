@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02200604001",
+    "name": {
+      "th": "วัดเซิดสำราญ",
+      "en": "Wat Sert Samran"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Soet, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 8 บ้านเชิด พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "บ้านเชิด",
+        "en": "Ban Soet",
+        "slug": "ban-soet"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sert-samran-02200604001"
+    }
+  },
+  {
+    "id": "02200604002",
+    "name": {
+      "th": "วัดบ้านศาลา",
+      "en": "Wad Ban Sala"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Soet, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 4 บ้านเชิด พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "บ้านเชิด",
+        "en": "Ban Soet",
+        "slug": "ban-soet"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wad-ban-sala-02200604002"
+    }
+  }
+]

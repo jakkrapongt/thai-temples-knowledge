@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05930106001",
+    "name": {
+      "th": "วัดนาท่อม",
+      "en": "Wat Na Thom"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Thom, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 7 นาท่อม เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "นาท่อม",
+        "en": "Na Thom",
+        "slug": "na-thom"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-thom-05930106001"
+    }
+  },
+  {
+    "id": "05930106002",
+    "name": {
+      "th": "วัดโคกแย้ม",
+      "en": "Wat Khok Yaem"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Thom, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 2 นาท่อม เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "นาท่อม",
+        "en": "Na Thom",
+        "slug": "na-thom"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-yaem-05930106002"
+    }
+  },
+  {
+    "id": "05930106003",
+    "name": {
+      "th": "วัดหนองปราง",
+      "en": "Wat Nong Prang"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Thom, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 4 นาท่อม เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "นาท่อม",
+        "en": "Na Thom",
+        "slug": "na-thom"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-prang-05930106003"
+    }
+  }
+]

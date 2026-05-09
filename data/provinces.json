@@ -1,0 +1,1567 @@
+[
+  {
+    "code": "10",
+    "slug": "bangkok",
+    "name": {
+      "th": "กรุงเทพมหานคร",
+      "en": "Bangkok"
+    },
+    "temple_count": 451,
+    "district_count": 50,
+    "stats": {
+      "by_type": {
+        "royal_temple": 96,
+        "common_temple": 355
+      },
+      "by_denomination": {
+        "maha_nikaya": 397,
+        "dhammayuttika_nikaya": 43,
+        "chinese_nikaya": 4,
+        "annam_nikaya": 7
+      }
+    }
+  },
+  {
+    "code": "11",
+    "slug": "samut-prakan",
+    "name": {
+      "th": "สมุทรปราการ",
+      "en": "Samut Prakan"
+    },
+    "temple_count": 112,
+    "district_count": 6,
+    "stats": {
+      "by_type": {
+        "common_temple": 108,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "maha_nikaya": 105,
+        "dhammayuttika_nikaya": 7
+      }
+    }
+  },
+  {
+    "code": "12",
+    "slug": "nonthaburi",
+    "name": {
+      "th": "นนทบุรี",
+      "en": "Nonthaburi"
+    },
+    "temple_count": 198,
+    "district_count": 6,
+    "stats": {
+      "by_type": {
+        "royal_temple": 6,
+        "common_temple": 192
+      },
+      "by_denomination": {
+        "dhammayuttika_nikaya": 9,
+        "maha_nikaya": 188,
+        "chinese_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "13",
+    "slug": "pathum-thani",
+    "name": {
+      "th": "ปทุมธานี",
+      "en": "Pathum Thani"
+    },
+    "temple_count": 200,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "common_temple": 197,
+        "royal_temple": 3
+      },
+      "by_denomination": {
+        "maha_nikaya": 172,
+        "dhammayuttika_nikaya": 27,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "14",
+    "slug": "phra-nakhon-si-ayutthaya",
+    "name": {
+      "th": "พระนครศรีอยุธยา",
+      "en": "Phra Nakhon Si Ayutthaya"
+    },
+    "temple_count": 522,
+    "district_count": 16,
+    "stats": {
+      "by_type": {
+        "common_temple": 506,
+        "royal_temple": 16
+      },
+      "by_denomination": {
+        "maha_nikaya": 499,
+        "dhammayuttika_nikaya": 23
+      }
+    }
+  },
+  {
+    "code": "15",
+    "slug": "ang-thong",
+    "name": {
+      "th": "อ่างทอง",
+      "en": "Ang Thong"
+    },
+    "temple_count": 221,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "common_temple": 218,
+        "royal_temple": 3
+      },
+      "by_denomination": {
+        "maha_nikaya": 213,
+        "dhammayuttika_nikaya": 8
+      }
+    }
+  },
+  {
+    "code": "16",
+    "slug": "loburi",
+    "name": {
+      "th": "ลพบุรี",
+      "en": "Loburi"
+    },
+    "temple_count": 714,
+    "district_count": 11,
+    "stats": {
+      "by_type": {
+        "common_temple": 710,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "dhammayuttika_nikaya": 76,
+        "maha_nikaya": 638
+      }
+    }
+  },
+  {
+    "code": "17",
+    "slug": "sing-buri",
+    "name": {
+      "th": "สิงห์บุรี",
+      "en": "Sing Buri"
+    },
+    "temple_count": 186,
+    "district_count": 6,
+    "stats": {
+      "by_type": {
+        "common_temple": 183,
+        "royal_temple": 3
+      },
+      "by_denomination": {
+        "maha_nikaya": 172,
+        "dhammayuttika_nikaya": 14
+      }
+    }
+  },
+  {
+    "code": "18",
+    "slug": "chai-nat",
+    "name": {
+      "th": "ชัยนาท",
+      "en": "Chai Nat"
+    },
+    "temple_count": 285,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "common_temple": 283,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 271,
+        "dhammayuttika_nikaya": 14
+      }
+    }
+  },
+  {
+    "code": "19",
+    "slug": "saraburi",
+    "name": {
+      "th": "สระบุรี",
+      "en": "Saraburi"
+    },
+    "temple_count": 517,
+    "district_count": 13,
+    "stats": {
+      "by_type": {
+        "common_temple": 512,
+        "royal_temple": 5
+      },
+      "by_denomination": {
+        "maha_nikaya": 483,
+        "dhammayuttika_nikaya": 34
+      }
+    }
+  },
+  {
+    "code": "20",
+    "slug": "chon-buri",
+    "name": {
+      "th": "ชลบุรี",
+      "en": "Chon Buri"
+    },
+    "temple_count": 415,
+    "district_count": 11,
+    "stats": {
+      "by_type": {
+        "royal_temple": 7,
+        "common_temple": 408
+      },
+      "by_denomination": {
+        "maha_nikaya": 386,
+        "chinese_nikaya": 3,
+        "dhammayuttika_nikaya": 26
+      }
+    }
+  },
+  {
+    "code": "21",
+    "slug": "rayong",
+    "name": {
+      "th": "ระยอง",
+      "en": "Rayong"
+    },
+    "temple_count": 269,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "common_temple": 267,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 248,
+        "dhammayuttika_nikaya": 21
+      }
+    }
+  },
+  {
+    "code": "22",
+    "slug": "chanthaburi",
+    "name": {
+      "th": "จันทบุรี",
+      "en": "Chanthaburi"
+    },
+    "temple_count": 389,
+    "district_count": 10,
+    "stats": {
+      "by_type": {
+        "common_temple": 387,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 332,
+        "dhammayuttika_nikaya": 54,
+        "annam_nikaya": 2,
+        "chinese_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "23",
+    "slug": "trat",
+    "name": {
+      "th": "ตราด",
+      "en": "Trat"
+    },
+    "temple_count": 148,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "common_temple": 146,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 131,
+        "dhammayuttika_nikaya": 17
+      }
+    }
+  },
+  {
+    "code": "24",
+    "slug": "chachoengsao",
+    "name": {
+      "th": "ฉะเชิงเทรา",
+      "en": "Chachoengsao"
+    },
+    "temple_count": 382,
+    "district_count": 11,
+    "stats": {
+      "by_type": {
+        "royal_temple": 2,
+        "common_temple": 380
+      },
+      "by_denomination": {
+        "maha_nikaya": 356,
+        "dhammayuttika_nikaya": 24,
+        "chinese_nikaya": 1,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "25",
+    "slug": "prachin-buri",
+    "name": {
+      "th": "ปราจีนบุรี",
+      "en": "Prachin Buri"
+    },
+    "temple_count": 412,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "common_temple": 410,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 381,
+        "dhammayuttika_nikaya": 31
+      }
+    }
+  },
+  {
+    "code": "26",
+    "slug": "nakhon-nayok",
+    "name": {
+      "th": "นครนายก",
+      "en": "Nakhon Nayok"
+    },
+    "temple_count": 213,
+    "district_count": 4,
+    "stats": {
+      "by_type": {
+        "common_temple": 211,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 199,
+        "dhammayuttika_nikaya": 14
+      }
+    }
+  },
+  {
+    "code": "27",
+    "slug": "sa-kaeo",
+    "name": {
+      "th": "สระแก้ว",
+      "en": "Sa Kaeo"
+    },
+    "temple_count": 446,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "common_temple": 445,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 433,
+        "dhammayuttika_nikaya": 13
+      }
+    }
+  },
+  {
+    "code": "30",
+    "slug": "nakhon-ratchasima",
+    "name": {
+      "th": "นครราชสีมา",
+      "en": "Nakhon Ratchasima"
+    },
+    "temple_count": 2185,
+    "district_count": 32,
+    "stats": {
+      "by_type": {
+        "common_temple": 2184,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 2002,
+        "dhammayuttika_nikaya": 182,
+        "chinese_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "31",
+    "slug": "buri-ram",
+    "name": {
+      "th": "บุรีรัมย์",
+      "en": "Buri Ram"
+    },
+    "temple_count": 1144,
+    "district_count": 23,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 1143
+      },
+      "by_denomination": {
+        "maha_nikaya": 1043,
+        "dhammayuttika_nikaya": 101
+      }
+    }
+  },
+  {
+    "code": "32",
+    "slug": "surin",
+    "name": {
+      "th": "สุรินทร์",
+      "en": "Surin"
+    },
+    "temple_count": 1055,
+    "district_count": 17,
+    "stats": {
+      "by_type": {
+        "common_temple": 1053,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 902,
+        "dhammayuttika_nikaya": 152,
+        "chinese_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "33",
+    "slug": "si-sa-ket",
+    "name": {
+      "th": "ศรีสะเกษ",
+      "en": "Si Sa Ket"
+    },
+    "temple_count": 1511,
+    "district_count": 22,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 1510
+      },
+      "by_denomination": {
+        "maha_nikaya": 1355,
+        "dhammayuttika_nikaya": 156
+      }
+    }
+  },
+  {
+    "code": "34",
+    "slug": "ubon-ratchathani",
+    "name": {
+      "th": "อุบลราชธานี",
+      "en": "Ubon Ratchathani"
+    },
+    "temple_count": 1948,
+    "district_count": 25,
+    "stats": {
+      "by_type": {
+        "common_temple": 1945,
+        "royal_temple": 3
+      },
+      "by_denomination": {
+        "maha_nikaya": 1798,
+        "dhammayuttika_nikaya": 150
+      }
+    }
+  },
+  {
+    "code": "35",
+    "slug": "yasothon",
+    "name": {
+      "th": "ยโสธร",
+      "en": "Yasothon"
+    },
+    "temple_count": 740,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "royal_temple": 2,
+        "common_temple": 738
+      },
+      "by_denomination": {
+        "maha_nikaya": 621,
+        "dhammayuttika_nikaya": 119
+      }
+    }
+  },
+  {
+    "code": "36",
+    "slug": "chaiyaphum",
+    "name": {
+      "th": "ชัยภูมิ",
+      "en": "Chaiyaphum"
+    },
+    "temple_count": 1137,
+    "district_count": 16,
+    "stats": {
+      "by_type": {
+        "common_temple": 1135,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 1011,
+        "dhammayuttika_nikaya": 126
+      }
+    }
+  },
+  {
+    "code": "37",
+    "slug": "amnat-charoen",
+    "name": {
+      "th": "อำนาจเจริญ",
+      "en": "Amnat Charoen"
+    },
+    "temple_count": 418,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "common_temple": 417,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 350,
+        "dhammayuttika_nikaya": 68
+      }
+    }
+  },
+  {
+    "code": "38",
+    "slug": "buogkan",
+    "name": {
+      "th": "บึงกาฬ",
+      "en": "Buogkan"
+    },
+    "temple_count": 409,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "common_temple": 408,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 341,
+        "dhammayuttika_nikaya": 68
+      }
+    }
+  },
+  {
+    "code": "39",
+    "slug": "nong-bua-lam-phu",
+    "name": {
+      "th": "หนองบัวลำภู",
+      "en": "Nong Bua Lam Phu"
+    },
+    "temple_count": 554,
+    "district_count": 6,
+    "stats": {
+      "by_type": {
+        "common_temple": 552,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 423,
+        "dhammayuttika_nikaya": 131
+      }
+    }
+  },
+  {
+    "code": "40",
+    "slug": "khon-kaen",
+    "name": {
+      "th": "ขอนแก่น",
+      "en": "Khon Kaen"
+    },
+    "temple_count": 1664,
+    "district_count": 26,
+    "stats": {
+      "by_type": {
+        "royal_temple": 3,
+        "common_temple": 1661
+      },
+      "by_denomination": {
+        "maha_nikaya": 1379,
+        "dhammayuttika_nikaya": 285
+      }
+    }
+  },
+  {
+    "code": "41",
+    "slug": "udon-thani",
+    "name": {
+      "th": "อุดรธานี",
+      "en": "Udon Thani"
+    },
+    "temple_count": 1616,
+    "district_count": 20,
+    "stats": {
+      "by_type": {
+        "royal_temple": 2,
+        "common_temple": 1614
+      },
+      "by_denomination": {
+        "maha_nikaya": 1207,
+        "dhammayuttika_nikaya": 408,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "42",
+    "slug": "loei",
+    "name": {
+      "th": "เลย",
+      "en": "Loei"
+    },
+    "temple_count": 794,
+    "district_count": 14,
+    "stats": {
+      "by_type": {
+        "common_temple": 793,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "dhammayuttika_nikaya": 170,
+        "maha_nikaya": 623,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "43",
+    "slug": "nong-khai",
+    "name": {
+      "th": "หนองคาย",
+      "en": "Nong Khai"
+    },
+    "temple_count": 710,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "common_temple": 709,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 602,
+        "dhammayuttika_nikaya": 108
+      }
+    }
+  },
+  {
+    "code": "44",
+    "slug": "maha-sarakham",
+    "name": {
+      "th": "มหาสารคาม",
+      "en": "Maha Sarakham"
+    },
+    "temple_count": 1154,
+    "district_count": 13,
+    "stats": {
+      "by_type": {
+        "common_temple": 1153,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 1054,
+        "dhammayuttika_nikaya": 100
+      }
+    }
+  },
+  {
+    "code": "45",
+    "slug": "roi-et",
+    "name": {
+      "th": "ร้อยเอ็ด",
+      "en": "Roi Et"
+    },
+    "temple_count": 1719,
+    "district_count": 20,
+    "stats": {
+      "by_type": {
+        "royal_temple": 3,
+        "common_temple": 1716
+      },
+      "by_denomination": {
+        "maha_nikaya": 1523,
+        "dhammayuttika_nikaya": 196
+      }
+    }
+  },
+  {
+    "code": "46",
+    "slug": "kalasin",
+    "name": {
+      "th": "กาฬสินธุ์",
+      "en": "Kalasin"
+    },
+    "temple_count": 1020,
+    "district_count": 18,
+    "stats": {
+      "by_type": {
+        "common_temple": 1018,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 794,
+        "dhammayuttika_nikaya": 226
+      }
+    }
+  },
+  {
+    "code": "47",
+    "slug": "sakon-nakhon",
+    "name": {
+      "th": "สกลนคร",
+      "en": "Sakon Nakhon"
+    },
+    "temple_count": 1335,
+    "district_count": 18,
+    "stats": {
+      "by_type": {
+        "royal_temple": 2,
+        "common_temple": 1333
+      },
+      "by_denomination": {
+        "maha_nikaya": 934,
+        "dhammayuttika_nikaya": 401
+      }
+    }
+  },
+  {
+    "code": "48",
+    "slug": "nakhon-phanom",
+    "name": {
+      "th": "นครพนม",
+      "en": "Nakhon Phanom"
+    },
+    "temple_count": 865,
+    "district_count": 12,
+    "stats": {
+      "by_type": {
+        "common_temple": 863,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "dhammayuttika_nikaya": 124,
+        "maha_nikaya": 741
+      }
+    }
+  },
+  {
+    "code": "49",
+    "slug": "mukdahan",
+    "name": {
+      "th": "มุกดาหาร",
+      "en": "Mukdahan"
+    },
+    "temple_count": 408,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 407
+      },
+      "by_denomination": {
+        "maha_nikaya": 319,
+        "dhammayuttika_nikaya": 89
+      }
+    }
+  },
+  {
+    "code": "50",
+    "slug": "chiang-mai",
+    "name": {
+      "th": "เชียงใหม่",
+      "en": "Chiang Mai"
+    },
+    "temple_count": 1447,
+    "district_count": 25,
+    "stats": {
+      "by_type": {
+        "common_temple": 1437,
+        "royal_temple": 10
+      },
+      "by_denomination": {
+        "maha_nikaya": 1349,
+        "dhammayuttika_nikaya": 97,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "51",
+    "slug": "lamphun",
+    "name": {
+      "th": "ลำพูน",
+      "en": "Lamphun"
+    },
+    "temple_count": 461,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "common_temple": 459,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 450,
+        "dhammayuttika_nikaya": 11
+      }
+    }
+  },
+  {
+    "code": "52",
+    "slug": "lampang",
+    "name": {
+      "th": "ลำปาง",
+      "en": "Lampang"
+    },
+    "temple_count": 763,
+    "district_count": 13,
+    "stats": {
+      "by_type": {
+        "common_temple": 761,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 721,
+        "dhammayuttika_nikaya": 42
+      }
+    }
+  },
+  {
+    "code": "53",
+    "slug": "uttaradit",
+    "name": {
+      "th": "อุตรดิตถ์",
+      "en": "Uttaradit"
+    },
+    "temple_count": 356,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "common_temple": 354,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 345,
+        "dhammayuttika_nikaya": 11
+      }
+    }
+  },
+  {
+    "code": "54",
+    "slug": "phrae",
+    "name": {
+      "th": "แพร่",
+      "en": "Phrae"
+    },
+    "temple_count": 380,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "common_temple": 378,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 370,
+        "dhammayuttika_nikaya": 10
+      }
+    }
+  },
+  {
+    "code": "55",
+    "slug": "nan",
+    "name": {
+      "th": "น่าน",
+      "en": "Nan"
+    },
+    "temple_count": 481,
+    "district_count": 15,
+    "stats": {
+      "by_type": {
+        "common_temple": 477,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "maha_nikaya": 465,
+        "dhammayuttika_nikaya": 16
+      }
+    }
+  },
+  {
+    "code": "56",
+    "slug": "phayao",
+    "name": {
+      "th": "พะเยา",
+      "en": "Phayao"
+    },
+    "temple_count": 471,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "common_temple": 470,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 451,
+        "dhammayuttika_nikaya": 20
+      }
+    }
+  },
+  {
+    "code": "57",
+    "slug": "chiang-rai",
+    "name": {
+      "th": "เชียงราย",
+      "en": "Chiang Rai"
+    },
+    "temple_count": 1098,
+    "district_count": 18,
+    "stats": {
+      "by_type": {
+        "common_temple": 1095,
+        "royal_temple": 3
+      },
+      "by_denomination": {
+        "maha_nikaya": 1048,
+        "dhammayuttika_nikaya": 49,
+        "chinese_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "58",
+    "slug": "mae-hong-son",
+    "name": {
+      "th": "แม่ฮ่องสอน",
+      "en": "Mae Hong Son"
+    },
+    "temple_count": 146,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "common_temple": 145,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 137,
+        "dhammayuttika_nikaya": 9
+      }
+    }
+  },
+  {
+    "code": "60",
+    "slug": "nakhon-sawan",
+    "name": {
+      "th": "นครสวรรค์",
+      "en": "Nakhon Sawan"
+    },
+    "temple_count": 807,
+    "district_count": 15,
+    "stats": {
+      "by_type": {
+        "common_temple": 803,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "maha_nikaya": 786,
+        "dhammayuttika_nikaya": 21
+      }
+    }
+  },
+  {
+    "code": "61",
+    "slug": "uthai-thani",
+    "name": {
+      "th": "อุทัยธานี",
+      "en": "Uthai Thani"
+    },
+    "temple_count": 322,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 321
+      },
+      "by_denomination": {
+        "maha_nikaya": 308,
+        "dhammayuttika_nikaya": 14
+      }
+    }
+  },
+  {
+    "code": "62",
+    "slug": "kamphaeng-phet",
+    "name": {
+      "th": "กำแพงเพชร",
+      "en": "Kamphaeng Phet"
+    },
+    "temple_count": 635,
+    "district_count": 11,
+    "stats": {
+      "by_type": {
+        "royal_temple": 3,
+        "common_temple": 632
+      },
+      "by_denomination": {
+        "maha_nikaya": 597,
+        "dhammayuttika_nikaya": 38
+      }
+    }
+  },
+  {
+    "code": "63",
+    "slug": "tak",
+    "name": {
+      "th": "ตาก",
+      "en": "Tak"
+    },
+    "temple_count": 282,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "common_temple": 281,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 263,
+        "dhammayuttika_nikaya": 19
+      }
+    }
+  },
+  {
+    "code": "64",
+    "slug": "sukhothai",
+    "name": {
+      "th": "สุโขทัย",
+      "en": "Sukhothai"
+    },
+    "temple_count": 390,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "common_temple": 386,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "maha_nikaya": 374,
+        "dhammayuttika_nikaya": 16
+      }
+    }
+  },
+  {
+    "code": "65",
+    "slug": "phitsanulok",
+    "name": {
+      "th": "พิษณุโลก",
+      "en": "Phitsanulok"
+    },
+    "temple_count": 638,
+    "district_count": 9,
+    "stats": {
+      "by_type": {
+        "common_temple": 636,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 607,
+        "dhammayuttika_nikaya": 31
+      }
+    }
+  },
+  {
+    "code": "66",
+    "slug": "phichit",
+    "name": {
+      "th": "พิจิตร",
+      "en": "Phichit"
+    },
+    "temple_count": 477,
+    "district_count": 12,
+    "stats": {
+      "by_type": {
+        "common_temple": 475,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 472,
+        "dhammayuttika_nikaya": 5
+      }
+    }
+  },
+  {
+    "code": "67",
+    "slug": "phetchabun",
+    "name": {
+      "th": "เพชรบูรณ์",
+      "en": "Phetchabun"
+    },
+    "temple_count": 953,
+    "district_count": 11,
+    "stats": {
+      "by_type": {
+        "common_temple": 951,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 819,
+        "dhammayuttika_nikaya": 134
+      }
+    }
+  },
+  {
+    "code": "70",
+    "slug": "ratchaburi",
+    "name": {
+      "th": "ราชบุรี",
+      "en": "Ratchaburi"
+    },
+    "temple_count": 459,
+    "district_count": 10,
+    "stats": {
+      "by_type": {
+        "royal_temple": 8,
+        "common_temple": 451
+      },
+      "by_denomination": {
+        "maha_nikaya": 407,
+        "dhammayuttika_nikaya": 48,
+        "annam_nikaya": 3,
+        "chinese_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "71",
+    "slug": "kanchanaburi",
+    "name": {
+      "th": "กาญจนบุรี",
+      "en": "Kanchanaburi"
+    },
+    "temple_count": 609,
+    "district_count": 13,
+    "stats": {
+      "by_type": {
+        "common_temple": 608,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "dhammayuttika_nikaya": 30,
+        "maha_nikaya": 575,
+        "annam_nikaya": 2,
+        "chinese_nikaya": 2
+      }
+    }
+  },
+  {
+    "code": "72",
+    "slug": "suphan-buri",
+    "name": {
+      "th": "สุพรรณบุรี",
+      "en": "Suphan Buri"
+    },
+    "temple_count": 601,
+    "district_count": 10,
+    "stats": {
+      "by_type": {
+        "common_temple": 599,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 586,
+        "dhammayuttika_nikaya": 14,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "73",
+    "slug": "nakhon-pathom",
+    "name": {
+      "th": "นครปฐม",
+      "en": "Nakhon Pathom"
+    },
+    "temple_count": 234,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "royal_temple": 7,
+        "common_temple": 227
+      },
+      "by_denomination": {
+        "maha_nikaya": 208,
+        "dhammayuttika_nikaya": 24,
+        "annam_nikaya": 2
+      }
+    }
+  },
+  {
+    "code": "74",
+    "slug": "samut-sakhon",
+    "name": {
+      "th": "สมุทรสาคร",
+      "en": "Samut Sakhon"
+    },
+    "temple_count": 110,
+    "district_count": 3,
+    "stats": {
+      "by_type": {
+        "common_temple": 107,
+        "royal_temple": 3
+      },
+      "by_denomination": {
+        "maha_nikaya": 98,
+        "dhammayuttika_nikaya": 11,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "75",
+    "slug": "samut-songkhram",
+    "name": {
+      "th": "สมุทรสงคราม",
+      "en": "Samut Songkhram"
+    },
+    "temple_count": 116,
+    "district_count": 3,
+    "stats": {
+      "by_type": {
+        "royal_temple": 5,
+        "common_temple": 111
+      },
+      "by_denomination": {
+        "maha_nikaya": 106,
+        "dhammayuttika_nikaya": 10
+      }
+    }
+  },
+  {
+    "code": "76",
+    "slug": "phetchaburi",
+    "name": {
+      "th": "เพชรบุรี",
+      "en": "Phetchaburi"
+    },
+    "temple_count": 281,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "common_temple": 277,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "maha_nikaya": 254,
+        "dhammayuttika_nikaya": 27
+      }
+    }
+  },
+  {
+    "code": "77",
+    "slug": "prachuap-khiri-khan",
+    "name": {
+      "th": "ประจวบคีรีขันธ์",
+      "en": "Prachuap Khiri Khan"
+    },
+    "temple_count": 251,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "royal_temple": 4,
+        "common_temple": 247
+      },
+      "by_denomination": {
+        "maha_nikaya": 229,
+        "dhammayuttika_nikaya": 22
+      }
+    }
+  },
+  {
+    "code": "80",
+    "slug": "nakhon-si-thammarat",
+    "name": {
+      "th": "นครศรีธรรมราช",
+      "en": "Nakhon Si Thammarat"
+    },
+    "temple_count": 663,
+    "district_count": 23,
+    "stats": {
+      "by_type": {
+        "common_temple": 659,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "maha_nikaya": 578,
+        "dhammayuttika_nikaya": 85
+      }
+    }
+  },
+  {
+    "code": "81",
+    "slug": "krabi",
+    "name": {
+      "th": "กระบี่",
+      "en": "Krabi"
+    },
+    "temple_count": 96,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "royal_temple": 2,
+        "common_temple": 94
+      },
+      "by_denomination": {
+        "maha_nikaya": 91,
+        "dhammayuttika_nikaya": 5
+      }
+    }
+  },
+  {
+    "code": "82",
+    "slug": "phangnga",
+    "name": {
+      "th": "พังงา",
+      "en": "Phangnga"
+    },
+    "temple_count": 94,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 93
+      },
+      "by_denomination": {
+        "maha_nikaya": 80,
+        "dhammayuttika_nikaya": 14
+      }
+    }
+  },
+  {
+    "code": "83",
+    "slug": "phuket",
+    "name": {
+      "th": "ภูเก็ต",
+      "en": "Phuket"
+    },
+    "temple_count": 43,
+    "district_count": 3,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 42
+      },
+      "by_denomination": {
+        "maha_nikaya": 33,
+        "dhammayuttika_nikaya": 10
+      }
+    }
+  },
+  {
+    "code": "84",
+    "slug": "surat-thani",
+    "name": {
+      "th": "สุราษฎร์ธานี",
+      "en": "Surat Thani"
+    },
+    "temple_count": 374,
+    "district_count": 19,
+    "stats": {
+      "by_type": {
+        "common_temple": 370,
+        "royal_temple": 4
+      },
+      "by_denomination": {
+        "maha_nikaya": 358,
+        "dhammayuttika_nikaya": 16
+      }
+    }
+  },
+  {
+    "code": "85",
+    "slug": "ranong",
+    "name": {
+      "th": "ระนอง",
+      "en": "Ranong"
+    },
+    "temple_count": 46,
+    "district_count": 5,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 45
+      },
+      "by_denomination": {
+        "maha_nikaya": 41,
+        "dhammayuttika_nikaya": 5
+      }
+    }
+  },
+  {
+    "code": "86",
+    "slug": "chumphon",
+    "name": {
+      "th": "ชุมพร",
+      "en": "Chumphon"
+    },
+    "temple_count": 255,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "common_temple": 252,
+        "royal_temple": 3
+      },
+      "by_denomination": {
+        "maha_nikaya": 219,
+        "dhammayuttika_nikaya": 36
+      }
+    }
+  },
+  {
+    "code": "90",
+    "slug": "songkhla",
+    "name": {
+      "th": "สงขลา",
+      "en": "Songkhla"
+    },
+    "temple_count": 451,
+    "district_count": 16,
+    "stats": {
+      "by_type": {
+        "royal_temple": 5,
+        "common_temple": 446
+      },
+      "by_denomination": {
+        "maha_nikaya": 390,
+        "dhammayuttika_nikaya": 58,
+        "chinese_nikaya": 1,
+        "annam_nikaya": 2
+      }
+    }
+  },
+  {
+    "code": "91",
+    "slug": "satun",
+    "name": {
+      "th": "สตูล",
+      "en": "Satun"
+    },
+    "temple_count": 43,
+    "district_count": 7,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 42
+      },
+      "by_denomination": {
+        "maha_nikaya": 40,
+        "dhammayuttika_nikaya": 3
+      }
+    }
+  },
+  {
+    "code": "92",
+    "slug": "trang",
+    "name": {
+      "th": "ตรัง",
+      "en": "Trang"
+    },
+    "temple_count": 179,
+    "district_count": 10,
+    "stats": {
+      "by_type": {
+        "common_temple": 177,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "maha_nikaya": 177,
+        "dhammayuttika_nikaya": 2
+      }
+    }
+  },
+  {
+    "code": "93",
+    "slug": "phatthalung",
+    "name": {
+      "th": "พัทลุง",
+      "en": "Phatthalung"
+    },
+    "temple_count": 243,
+    "district_count": 11,
+    "stats": {
+      "by_type": {
+        "royal_temple": 1,
+        "common_temple": 242
+      },
+      "by_denomination": {
+        "maha_nikaya": 225,
+        "dhammayuttika_nikaya": 18
+      }
+    }
+  },
+  {
+    "code": "94",
+    "slug": "pattani",
+    "name": {
+      "th": "ปัตตานี",
+      "en": "Pattani"
+    },
+    "temple_count": 87,
+    "district_count": 12,
+    "stats": {
+      "by_type": {
+        "common_temple": 85,
+        "royal_temple": 2
+      },
+      "by_denomination": {
+        "dhammayuttika_nikaya": 6,
+        "maha_nikaya": 81
+      }
+    }
+  },
+  {
+    "code": "95",
+    "slug": "yala",
+    "name": {
+      "th": "ยะลา",
+      "en": "Yala"
+    },
+    "temple_count": 53,
+    "district_count": 8,
+    "stats": {
+      "by_type": {
+        "royal_temple": 3,
+        "common_temple": 50
+      },
+      "by_denomination": {
+        "maha_nikaya": 45,
+        "dhammayuttika_nikaya": 7,
+        "annam_nikaya": 1
+      }
+    }
+  },
+  {
+    "code": "96",
+    "slug": "narathiwat",
+    "name": {
+      "th": "นราธิวาส",
+      "en": "Narathiwat"
+    },
+    "temple_count": 80,
+    "district_count": 13,
+    "stats": {
+      "by_type": {
+        "common_temple": 79,
+        "royal_temple": 1
+      },
+      "by_denomination": {
+        "maha_nikaya": 75,
+        "dhammayuttika_nikaya": 5
+      }
+    }
+  }
+]

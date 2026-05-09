@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04400108001",
+    "name": {
+      "th": "วัดสำราญ",
+      "en": "Wat Samran"
+    },
+    "address": {
+      "en_full": "Moo 19, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 19 งิ้ว สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samran-04400108001"
+    }
+  },
+  {
+    "id": "04400108002",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 7, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 7 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04400108002"
+    }
+  },
+  {
+    "id": "04400108004",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 11, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 11 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04400108004"
+    }
+  },
+  {
+    "id": "04400108005",
+    "name": {
+      "th": "วัดบูรพาทิศ",
+      "en": "Wat Burapha Thit"
+    },
+    "address": {
+      "en_full": "Moo 10, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 10 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burapha-thit-04400108005"
+    }
+  },
+  {
+    "id": "04400108006",
+    "name": {
+      "th": "วัดไชยศรี",
+      "en": "Wat Chaiyasi"
+    },
+    "address": {
+      "en_full": "Moo 8, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 8 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaiyasi-04400108006"
+    }
+  },
+  {
+    "id": "04400108007",
+    "name": {
+      "th": "วัดศรีชมบาล",
+      "en": "Wat Si Chom Ban"
+    },
+    "address": {
+      "en_full": "Moo 4, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 4 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chom-ban-04400108007"
+    }
+  },
+  {
+    "id": "04400108008",
+    "name": {
+      "th": "วัดเทพสุวรรณ",
+      "en": "Wat Thep Suwan"
+    },
+    "address": {
+      "en_full": "Moo 2, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 2 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-suwan-04400108008"
+    }
+  },
+  {
+    "id": "04400108009",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "83, Moo 17, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "83 หมู่ 17 หนองตาไก้ สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-04400108009"
+    }
+  },
+  {
+    "id": "04400108010",
+    "name": {
+      "th": "วัดราษฎร์สังขรณ์",
+      "en": "Wat Rat Sangkhon"
+    },
+    "address": {
+      "en_full": "Moo 13, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 13 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-sangkhon-04400108010"
+    }
+  },
+  {
+    "id": "04400108011",
+    "name": {
+      "th": "วัดดวงจันทราราม",
+      "en": "Wat Duang Chanthraram"
+    },
+    "address": {
+      "en_full": "Moo 24, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 24 โนนกู่ สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-duang-chanthraram-04400108011"
+    }
+  },
+  {
+    "id": "04400108012",
+    "name": {
+      "th": "วัดเสมอภาพ",
+      "en": "Wat Samoephap"
+    },
+    "address": {
+      "en_full": "Moo 14, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 14 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samoephap-04400108012"
+    }
+  },
+  {
+    "id": "04400108013",
+    "name": {
+      "th": "วัดป่าสามัคคีธรรม",
+      "en": "Wat Pa Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 5, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 5 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samakkhi-tham-04400108013"
+    }
+  },
+  {
+    "id": "04400108014",
+    "name": {
+      "th": "วัดหนองห้าง",
+      "en": "Wat Nong Hang"
+    },
+    "address": {
+      "en_full": "Moo 3, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 3 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hang-04400108014"
+    }
+  },
+  {
+    "id": "04400108015",
+    "name": {
+      "th": "วัดสระแก้ว",
+      "en": "Wat Sa Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 12, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 12 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-04400108015"
+    }
+  },
+  {
+    "id": "04400108016",
+    "name": {
+      "th": "วัดหนองปิง",
+      "en": "Wat Nong Ping"
+    },
+    "address": {
+      "en_full": "Moo 10, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 10 สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ping-04400108016"
+    }
+  },
+  {
+    "id": "63240010001",
+    "name": {
+      "th": "วัดศิริญาณวนาราม",
+      "en": "Wat Siri Yanawanaram"
+    },
+    "address": {
+      "en_full": "Moo 15, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 15 หินขาว สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-yanawanaram-63240010001"
+    }
+  },
+  {
+    "id": "66140010002",
+    "name": {
+      "th": "วัดโคกวิริยาราม",
+      "en": "Wat Khok Wiriyaram"
+    },
+    "address": {
+      "en_full": "Moo 16, Sawathi, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 16 โนนรัง สาวะถี เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "สาวะถี",
+        "en": "Sawathi",
+        "slug": "sawathi"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-wiriyaram-66140010002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03540306006",
+    "name": {
+      "th": "วัดต้นม่วงคีรี",
+      "en": "Wat Ton Muang Khiri"
+    },
+    "address": {
+      "en_full": "15/2, Moo 7, Bo Lek Long, Long, Phrae, 54150",
+      "th_full": "15/2 หมู่ 7 ต้นม่วง บ่อเหล็กลอง ลอง แพร่ 54150",
+      "subdistrict": {
+        "th": "บ่อเหล็กลอง",
+        "en": "Bo Lek Long",
+        "slug": "bo-lek-long"
+      },
+      "district": {
+        "th": "ลอง",
+        "en": "Long",
+        "slug": "long"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-muang-khiri-03540306006"
+    }
+  },
+  {
+    "id": "03540308001",
+    "name": {
+      "th": "วัดแม่ลอง",
+      "en": "Wat Mae Long"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Lek Long, Long, Phrae, 54150",
+      "th_full": "หมู่ 4 บ่อเหล็กลอง ลอง แพร่ 54150",
+      "subdistrict": {
+        "th": "บ่อเหล็กลอง",
+        "en": "Bo Lek Long",
+        "slug": "bo-lek-long"
+      },
+      "district": {
+        "th": "ลอง",
+        "en": "Long",
+        "slug": "long"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-long-03540308001"
+    }
+  },
+  {
+    "id": "03540308002",
+    "name": {
+      "th": "วัดแขมบัณฑิตตะนาราม",
+      "en": "Wat Khaem Bandit Tanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Lek Long, Long, Phrae, 54150",
+      "th_full": "หมู่ 5 บ่อเหล็กลอง ลอง แพร่ 54150",
+      "subdistrict": {
+        "th": "บ่อเหล็กลอง",
+        "en": "Bo Lek Long",
+        "slug": "bo-lek-long"
+      },
+      "district": {
+        "th": "ลอง",
+        "en": "Long",
+        "slug": "long"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khaem-bandit-tanaram-03540308002"
+    }
+  }
+]

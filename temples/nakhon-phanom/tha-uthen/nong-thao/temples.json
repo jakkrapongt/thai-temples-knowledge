@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04480306008",
+    "name": {
+      "th": "วัดท่าสว่าง",
+      "en": "Wat Tha Sawang"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Thao, Tha Uthen, Nakhon Phanom, 48120",
+      "th_full": "หมู่ 8 น้อยลวงมอง หนองเทา ท่าอุเทน นครพนม 48120",
+      "subdistrict": {
+        "th": "หนองเทา",
+        "en": "Nong Thao",
+        "slug": "nong-thao"
+      },
+      "district": {
+        "th": "ท่าอุเทน",
+        "en": "Tha Uthen",
+        "slug": "tha-uthen"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sawang-04480306008"
+    }
+  },
+  {
+    "id": "04480306014",
+    "name": {
+      "th": "วัดพุทธนิมิต",
+      "en": "Wat Phutthanimit"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Thao, Tha Uthen, Nakhon Phanom, 48120",
+      "th_full": "หมู่ 1 หนองเทา ท่าอุเทน นครพนม 48120",
+      "subdistrict": {
+        "th": "หนองเทา",
+        "en": "Nong Thao",
+        "slug": "nong-thao"
+      },
+      "district": {
+        "th": "ท่าอุเทน",
+        "en": "Tha Uthen",
+        "slug": "tha-uthen"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutthanimit-04480306014"
+    }
+  }
+]

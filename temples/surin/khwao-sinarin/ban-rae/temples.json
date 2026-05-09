@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04321605001",
+    "name": {
+      "th": "วัดปราสาทแก้ว",
+      "en": "Wat Prasat Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Rae, Khwao Sinarin, Surin, 32000",
+      "th_full": "หมู่ 2 บ้านแร่ เขวาสินรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "บ้านแร่",
+        "en": "Ban Rae",
+        "slug": "ban-rae"
+      },
+      "district": {
+        "th": "เขวาสินรินทร์",
+        "en": "Khwao Sinarin",
+        "slug": "khwao-sinarin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-kaeo-04321605001"
+    }
+  },
+  {
+    "id": "04321605002",
+    "name": {
+      "th": "วัดวังบึงน้ำเย็น",
+      "en": "Wat Wang Bueng Nam Yen"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Rae, Khwao Sinarin, Surin, 32000",
+      "th_full": "หมู่ 6 บ้านแร่ เขวาสินรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "บ้านแร่",
+        "en": "Ban Rae",
+        "slug": "ban-rae"
+      },
+      "district": {
+        "th": "เขวาสินรินทร์",
+        "en": "Khwao Sinarin",
+        "slug": "khwao-sinarin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-bueng-nam-yen-04321605002"
+    }
+  },
+  {
+    "id": "04321605003",
+    "name": {
+      "th": "วัดบ้านแร่",
+      "en": "Wat Ban Thaen"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Rae, Khwao Sinarin, Surin, 32000",
+      "th_full": "หมู่ 1 บ้านแร่ เขวาสินรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "บ้านแร่",
+        "en": "Ban Rae",
+        "slug": "ban-rae"
+      },
+      "district": {
+        "th": "เขวาสินรินทร์",
+        "en": "Khwao Sinarin",
+        "slug": "khwao-sinarin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thaen-04321605003"
+    }
+  },
+  {
+    "id": "04321605005",
+    "name": {
+      "th": "วัดป่าเบาะอุ่น",
+      "en": "Wat Pa Boe Un"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Rae, Khwao Sinarin, Surin, 32000",
+      "th_full": "หมู่ 8 บ้านแร่ เขวาสินรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "บ้านแร่",
+        "en": "Ban Rae",
+        "slug": "ban-rae"
+      },
+      "district": {
+        "th": "เขวาสินรินทร์",
+        "en": "Khwao Sinarin",
+        "slug": "khwao-sinarin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-boe-un-04321605005"
+    }
+  }
+]

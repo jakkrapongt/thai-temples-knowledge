@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841005001",
+    "name": {
+      "th": "วัดพังกาญจน์",
+      "en": "Wat Phang Kan"
+    },
+    "address": {
+      "en_full": "Moo 2, Phang Kan, Phanom, Surat Thani, 84250",
+      "th_full": "หมู่ 2 พังกาญจน์ พนม สุราษฎร์ธานี 84250",
+      "subdistrict": {
+        "th": "พังกาญจน์",
+        "en": "Phang Kan",
+        "slug": "phang-kan"
+      },
+      "district": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phang-kan-05841005001"
+    }
+  }
+]

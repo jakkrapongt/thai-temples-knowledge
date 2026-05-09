@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02670902001",
+    "name": {
+      "th": "วัดหลักด่าน",
+      "en": "Wat Lak Dan"
+    },
+    "address": {
+      "en_full": "Moo 2, Lak Dan, Nam Nao, Phetchabun, 67260",
+      "th_full": "หมู่ 2 หลักด่าน น้ำหนาว เพชรบูรณ์ 67260",
+      "subdistrict": {
+        "th": "หลักด่าน",
+        "en": "Lak Dan",
+        "slug": "lak-dan"
+      },
+      "district": {
+        "th": "น้ำหนาว",
+        "en": "Nam Nao",
+        "slug": "nam-nao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-dan-02670902001"
+    }
+  },
+  {
+    "id": "02670902002",
+    "name": {
+      "th": "วัดโนนชาติสามัคคี",
+      "en": "Wat Non Chat Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 4, Lak Dan, Nam Nao, Phetchabun, 67260",
+      "th_full": "หมู่ 4 หลักด่าน น้ำหนาว เพชรบูรณ์ 67260",
+      "subdistrict": {
+        "th": "หลักด่าน",
+        "en": "Lak Dan",
+        "slug": "lak-dan"
+      },
+      "district": {
+        "th": "น้ำหนาว",
+        "en": "Nam Nao",
+        "slug": "nam-nao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-chat-samakkhi-02670902002"
+    }
+  },
+  {
+    "id": "02670902003",
+    "name": {
+      "th": "วัดครองยุต",
+      "en": "Wat Khrong Yut"
+    },
+    "address": {
+      "en_full": "Moo 5, Lak Dan, Nam Nao, Phetchabun, 67260",
+      "th_full": "หมู่ 5 หลักด่าน น้ำหนาว เพชรบูรณ์ 67260",
+      "subdistrict": {
+        "th": "หลักด่าน",
+        "en": "Lak Dan",
+        "slug": "lak-dan"
+      },
+      "district": {
+        "th": "น้ำหนาว",
+        "en": "Nam Nao",
+        "slug": "nam-nao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khrong-yut-02670902003"
+    }
+  }
+]

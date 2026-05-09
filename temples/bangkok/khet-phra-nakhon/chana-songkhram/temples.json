@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100109001",
+    "name": {
+      "th": "วัดชนะสงคราม",
+      "en": "Wat Chana Songkhram Ratchawora Maha Wihan"
+    },
+    "address": {
+      "en_full": "Chana Songkhram, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "แขวง ชนะสงคราม เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง ชนะสงคราม",
+        "en": "Chana Songkhram",
+        "slug": "chana-songkhram"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chana-songkhram-ratchawora-maha-wihan-01100109001"
+    }
+  }
+]

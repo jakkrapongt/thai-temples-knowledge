@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02130503001",
+    "name": {
+      "th": "วัดจันทาราม",
+      "en": "Wat Chan Thraram (Pathum Than)"
+    },
+    "address": {
+      "en_full": "Moo 1, Khu Bang Luang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 1 คูบางหลวง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูบางหลวง",
+        "en": "Khu Bang Luang",
+        "slug": "khu-bang-luang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-thraram-pathum-than-02130503001"
+    }
+  },
+  {
+    "id": "02130503002",
+    "name": {
+      "th": "วัดสุวรรณจินดาราม",
+      "en": "Wat Suwan Chindaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Khu Bang Luang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 6 คูบางหลวง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูบางหลวง",
+        "en": "Khu Bang Luang",
+        "slug": "khu-bang-luang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-chindaram-02130503002"
+    }
+  },
+  {
+    "id": "02130503003",
+    "name": {
+      "th": "วัดคูบางหลวงอนุกิจวิธูร",
+      "en": "Wat Khu Bang Luang"
+    },
+    "address": {
+      "en_full": "Moo 5, Khu Bang Luang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 5 คูบางหลวง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูบางหลวง",
+        "en": "Khu Bang Luang",
+        "slug": "khu-bang-luang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-bang-luang-02130503003"
+    }
+  }
+]

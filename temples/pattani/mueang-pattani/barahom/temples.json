@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940108001",
+    "name": {
+      "th": "วัดบ้านดี",
+      "en": "Wat Ban Di"
+    },
+    "address": {
+      "en_full": "Moo 3, Barahom, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 3 บาราโหม เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "บาราโหม",
+        "en": "Barahom",
+        "slug": "barahom"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-di-05940108001"
+    }
+  }
+]

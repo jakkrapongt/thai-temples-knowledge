@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01104347001",
+    "name": {
+      "th": "วัดจินดิตวิหาร",
+      "en": "Wat Chindit Wihan"
+    },
+    "address": {
+      "en_full": "Moo 8, Sai Kong Din, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 8 แขวง ทรายกองดิน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง ทรายกองดิน",
+        "en": "Sai Kong Din",
+        "slug": "sai-kong-din"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chindit-wihan-01104347001"
+    }
+  },
+  {
+    "id": "01104604001",
+    "name": {
+      "th": "วัดบัวแก้วศรัทธาธรรม",
+      "en": "Wat Bua Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Sai Kong Din, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 2 แขวง ทรายกองดิน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง ทรายกองดิน",
+        "en": "Sai Kong Din",
+        "slug": "sai-kong-din"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-kaeo-01104604001"
+    }
+  }
+]

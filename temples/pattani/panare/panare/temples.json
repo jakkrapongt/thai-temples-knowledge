@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940401001",
+    "name": {
+      "th": "วัดสำเภาเชย",
+      "en": "Wat Samphao Chai"
+    },
+    "address": {
+      "en_full": "Moo 2, Panare, Panare, Pattani, 94130",
+      "th_full": "หมู่ 2 ปะนาเระ ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samphao-chai-05940401001"
+    }
+  }
+]

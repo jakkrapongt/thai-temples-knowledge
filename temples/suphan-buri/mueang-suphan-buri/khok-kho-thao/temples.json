@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720106001",
+    "name": {
+      "th": "วัดโคกโคเฒ่า",
+      "en": "Wat Khok Kho Thao"
+    },
+    "address": {
+      "en_full": "Moo 1, Khok Kho Thao, Mueang Suphan Buri, Suphan Buri, 72000",
+      "th_full": "หมู่ 1 โคกโคเฒ่า เมืองสุพรรณบุรี สุพรรณบุรี 72000",
+      "subdistrict": {
+        "th": "โคกโคเฒ่า",
+        "en": "Khok Kho Thao",
+        "slug": "khok-kho-thao"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-kho-thao-02720106001"
+    }
+  },
+  {
+    "id": "02720106002",
+    "name": {
+      "th": "วัดหน่อสุวรรณ",
+      "en": "Wat No Suwan"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Kho Thao, Mueang Suphan Buri, Suphan Buri, 72000",
+      "th_full": "หมู่ 3 โคกโคเฒ่า เมืองสุพรรณบุรี สุพรรณบุรี 72000",
+      "subdistrict": {
+        "th": "โคกโคเฒ่า",
+        "en": "Khok Kho Thao",
+        "slug": "khok-kho-thao"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-no-suwan-02720106002"
+    }
+  }
+]

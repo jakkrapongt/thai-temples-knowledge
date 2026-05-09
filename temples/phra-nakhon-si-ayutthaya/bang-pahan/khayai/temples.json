@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140702001",
+    "name": {
+      "th": "วัดจอมเกษ",
+      "en": "Wat Chom Ket"
+    },
+    "address": {
+      "en_full": "Moo 2, Khayai, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 2 ขยาย ขยาย บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "ขยาย",
+        "en": "Khayai",
+        "slug": "khayai"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-ket-02140702001"
+    }
+  },
+  {
+    "id": "02140702002",
+    "name": {
+      "th": "วัดต้นสะตือ",
+      "en": "Wat Ton Satue"
+    },
+    "address": {
+      "en_full": "Moo 5, Khayai, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 5 ขยาย บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "ขยาย",
+        "en": "Khayai",
+        "slug": "khayai"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-satue-02140702002"
+    }
+  }
+]

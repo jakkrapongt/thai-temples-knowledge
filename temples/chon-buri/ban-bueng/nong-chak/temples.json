@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200206001",
+    "name": {
+      "th": "วัดหนองเขิน",
+      "en": "Wat Nong Khoen"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Chak, Ban Bueng, Chon Buri, 20170",
+      "th_full": "หมู่ 4 หนองชาก บ้านบึง ชลบุรี 20170",
+      "subdistrict": {
+        "th": "หนองชาก",
+        "en": "Nong Chak",
+        "slug": "nong-chak"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khoen-02200206001"
+    }
+  },
+  {
+    "id": "02200206002",
+    "name": {
+      "th": "วัดสิงห์ทองพรหมาวาส",
+      "en": "Wat Sing Thong Phrommawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Chak, Ban Bueng, Chon Buri, 20170",
+      "th_full": "หมู่ 1 หนองชาก บ้านบึง ชลบุรี 20170",
+      "subdistrict": {
+        "th": "หนองชาก",
+        "en": "Nong Chak",
+        "slug": "nong-chak"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-thong-phrommawat-02200206002"
+    }
+  },
+  {
+    "id": "02200206003",
+    "name": {
+      "th": "วัดเนื่องจำนงค์",
+      "en": "Wat Nueang Chamnong"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Chak, Ban Bueng, Chon Buri, 20170",
+      "th_full": "หมู่ 3 หนองชาก บ้านบึง ชลบุรี 20170",
+      "subdistrict": {
+        "th": "หนองชาก",
+        "en": "Nong Chak",
+        "slug": "nong-chak"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nueang-chamnong-02200206003"
+    }
+  }
+]

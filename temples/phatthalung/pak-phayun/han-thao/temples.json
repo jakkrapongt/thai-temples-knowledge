@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05930606001",
+    "name": {
+      "th": "วัดขุนหลวงนิมิต",
+      "en": "Wat Khun Luang Nimit"
+    },
+    "address": {
+      "en_full": "Moo 5, Han Thao, Pak Phayun, Phatthalung, 93120",
+      "th_full": "หมู่ 5 หารเทา ปากพะยูน พัทลุง 93120",
+      "subdistrict": {
+        "th": "หารเทา",
+        "en": "Han Thao",
+        "slug": "han-thao"
+      },
+      "district": {
+        "th": "ปากพะยูน",
+        "en": "Pak Phayun",
+        "slug": "pak-phayun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-luang-nimit-05930606001"
+    }
+  },
+  {
+    "id": "05930606002",
+    "name": {
+      "th": "วัดหารเทา",
+      "en": "Wat Han Thao"
+    },
+    "address": {
+      "en_full": "Moo 7, Han Thao, Pak Phayun, Phatthalung, 93120",
+      "th_full": "หมู่ 7 หารเทา ปากพะยูน พัทลุง 93120",
+      "subdistrict": {
+        "th": "หารเทา",
+        "en": "Han Thao",
+        "slug": "han-thao"
+      },
+      "district": {
+        "th": "ปากพะยูน",
+        "en": "Pak Phayun",
+        "slug": "pak-phayun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-han-thao-05930606002"
+    }
+  },
+  {
+    "id": "05930606003",
+    "name": {
+      "th": "วัดห้วยเรือ",
+      "en": "Wat Mae Huai Ruea"
+    },
+    "address": {
+      "en_full": "Moo 4, Han Thao, Pak Phayun, Phatthalung, 93120",
+      "th_full": "หมู่ 4 หารเทา ปากพะยูน พัทลุง 93120",
+      "subdistrict": {
+        "th": "หารเทา",
+        "en": "Han Thao",
+        "slug": "han-thao"
+      },
+      "district": {
+        "th": "ปากพะยูน",
+        "en": "Pak Phayun",
+        "slug": "pak-phayun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-huai-ruea-05930606003"
+    }
+  }
+]

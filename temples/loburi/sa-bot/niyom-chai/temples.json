@@ -1,0 +1,372 @@
+[
+  {
+    "id": "02160805001",
+    "name": {
+      "th": "วัดนิยมชัย",
+      "en": "Wat Niyom Chai"
+    },
+    "address": {
+      "en_full": "Moo 10, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 10 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-niyom-chai-02160805001"
+    }
+  },
+  {
+    "id": "02160805002",
+    "name": {
+      "th": "วัดธรรมวงษ์",
+      "en": "Wat Thammawong"
+    },
+    "address": {
+      "en_full": "Moo 7, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 7 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammawong-02160805002"
+    }
+  },
+  {
+    "id": "02160805007",
+    "name": {
+      "th": "วัดห้วยเขว้าเจริญธรรม",
+      "en": "Wat Huai Khwao Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 9 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-khwao-charoen-tham-02160805007"
+    }
+  },
+  {
+    "id": "02160805008",
+    "name": {
+      "th": "วัดซับตะกั่ว",
+      "en": "Wat Sap Takua"
+    },
+    "address": {
+      "en_full": "Moo 1, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 1 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-takua-02160805008"
+    }
+  },
+  {
+    "id": "02160805009",
+    "name": {
+      "th": "วัดดงน้อยสุนทราราม",
+      "en": "Wat Dong Noi Sunthonaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 2 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-noi-sunthonaram-02160805009"
+    }
+  },
+  {
+    "id": "02160805010",
+    "name": {
+      "th": "วัดวังมโนราห์",
+      "en": "Wat Ban Wang Manora"
+    },
+    "address": {
+      "en_full": "Moo 12, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 12 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wang-manora-02160805010"
+    }
+  },
+  {
+    "id": "02160805011",
+    "name": {
+      "th": "วัดวังไทร",
+      "en": "Wat Wang Sai"
+    },
+    "address": {
+      "en_full": "Moo 2, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 2 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-sai-02160805011"
+    }
+  },
+  {
+    "id": "02160805012",
+    "name": {
+      "th": "วัดเนินศิลาวงษ์",
+      "en": "Wat Noen Silawong"
+    },
+    "address": {
+      "en_full": "Moo 5, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 5 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-silawong-02160805012"
+    }
+  },
+  {
+    "id": "02160805013",
+    "name": {
+      "th": "วัดประดู่งาม",
+      "en": "Wat Pradu Ngam"
+    },
+    "address": {
+      "en_full": "Moo 11, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 11 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradu-ngam-02160805013"
+    }
+  },
+  {
+    "id": "02160805014",
+    "name": {
+      "th": "วัดชัยมงคลวนาราม",
+      "en": "Wat Chai Mongkhon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Niyom Chai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 3 นิยมชัย สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "นิยมชัย",
+        "en": "Niyom Chai",
+        "slug": "niyom-chai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-wanaram-02160805014"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02200105001",
+    "name": {
+      "th": "วัดธรรมนิมิตต์",
+      "en": "Wat Tham Nimit"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Suan, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 9 บ้านสวน เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "บ้านสวน",
+        "en": "Ban Suan",
+        "slug": "ban-suan"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-nimit-02200105001"
+    }
+  },
+  {
+    "id": "02200105002",
+    "name": {
+      "th": "วัดอรัญญิกาวาส",
+      "en": "Wat Aranyikawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Suan, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 3 บ้านสวน เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "บ้านสวน",
+        "en": "Ban Suan",
+        "slug": "ban-suan"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyikawat-02200105002"
+    }
+  },
+  {
+    "id": "02200105003",
+    "name": {
+      "th": "วัดชมภูแก้ว",
+      "en": "Wat Chomphu Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Suan, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 6 บ้านสวน เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "บ้านสวน",
+        "en": "Ban Suan",
+        "slug": "ban-suan"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chomphu-kaeo-02200105003"
+    }
+  },
+  {
+    "id": "67220010001",
+    "name": {
+      "th": "วัดใหม่บ้านสวน",
+      "en": "Wat Mai Ban Suan"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Suan, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 1 หนองตะโก บ้านสวน เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "บ้านสวน",
+        "en": "Ban Suan",
+        "slug": "ban-suan"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-ban-suan-67220010001"
+    }
+  }
+]

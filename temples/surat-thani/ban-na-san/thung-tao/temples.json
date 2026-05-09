@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05841203001",
+    "name": {
+      "th": "วัดวิเวการาม",
+      "en": "Wat Wiwekaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Tao, Ban Na San, Surat Thani, 84120",
+      "th_full": "หมู่ 1 ทุ่งเตา บ้านนาสาร สุราษฎร์ธานี 84120",
+      "subdistrict": {
+        "th": "ทุ่งเตา",
+        "en": "Thung Tao",
+        "slug": "thung-tao"
+      },
+      "district": {
+        "th": "บ้านนาสาร",
+        "en": "Ban Na San",
+        "slug": "ban-na-san"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiwekaram-05841203001"
+    }
+  },
+  {
+    "id": "05841203002",
+    "name": {
+      "th": "วัดคลองขนุน",
+      "en": "Wat Mai Khlong Khanun"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Tao, Ban Na San, Surat Thani, 84120",
+      "th_full": "หมู่ 5 ทุ่งเตา บ้านนาสาร สุราษฎร์ธานี 84120",
+      "subdistrict": {
+        "th": "ทุ่งเตา",
+        "en": "Thung Tao",
+        "slug": "thung-tao"
+      },
+      "district": {
+        "th": "บ้านนาสาร",
+        "en": "Ban Na San",
+        "slug": "ban-na-san"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-khlong-khanun-05841203002"
+    }
+  }
+]

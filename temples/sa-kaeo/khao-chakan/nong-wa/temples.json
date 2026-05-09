@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04270701001",
+    "name": {
+      "th": "วัดโคกข้าวเหนียว",
+      "en": "Wat Khok Khao Niao"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 2 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-khao-niao-04270701001"
+    }
+  },
+  {
+    "id": "04270701002",
+    "name": {
+      "th": "วัดทุ่งหลวง",
+      "en": "Wat Thung Mok"
+    },
+    "address": {
+      "en_full": "Moo 25, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 25 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-mok-04270701002"
+    }
+  },
+  {
+    "id": "04270701003",
+    "name": {
+      "th": "วัดซับสมบูรณ์",
+      "en": "Wat Sap Sombun"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 9 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-sombun-04270701003"
+    }
+  },
+  {
+    "id": "04270701004",
+    "name": {
+      "th": "วัดคลองเจริญ",
+      "en": "Wat Khlong Charoen"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 1 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-charoen-04270701004"
+    }
+  },
+  {
+    "id": "04270701005",
+    "name": {
+      "th": "วัดธารนพเก้า",
+      "en": "Wat Than Nopphakao"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 6 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-than-nopphakao-04270701005"
+    }
+  },
+  {
+    "id": "04270701006",
+    "name": {
+      "th": "วัดเขาน้อย",
+      "en": "Wat Khao Noi"
+    },
+    "address": {
+      "en_full": "44, Moo 27, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "44 หมู่ 27 เขาน้อยสามัคคี หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-04270701006"
+    }
+  },
+  {
+    "id": "04270701007",
+    "name": {
+      "th": "วัดเกาะรัง",
+      "en": "Wat Ko Rang Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 10 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-rang-wanaram-04270701007"
+    }
+  },
+  {
+    "id": "04270701008",
+    "name": {
+      "th": "วัดคลองสามัคคี",
+      "en": "Wat Khlong Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 6 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-samakkhi-04270701008"
+    }
+  },
+  {
+    "id": "04270702006",
+    "name": {
+      "th": "วัดหนองหว้า",
+      "en": "Wat Ban Nong Wa"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 5 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-wa-04270702006"
+    }
+  },
+  {
+    "id": "04270702007",
+    "name": {
+      "th": "วัดหนองโสน",
+      "en": "Wat Nong Sano"
+    },
+    "address": {
+      "en_full": "Moo 13, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 13 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sano-04270702007"
+    }
+  },
+  {
+    "id": "04270702008",
+    "name": {
+      "th": "วัดซับมะนาว",
+      "en": "Wat Sap Manao"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 7 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-manao-04270702008"
+    }
+  },
+  {
+    "id": "04270702009",
+    "name": {
+      "th": "วัดคลองสำราญ",
+      "en": "Wat Khlong Samran"
+    },
+    "address": {
+      "en_full": "Moo 17, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 17 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-samran-04270702009"
+    }
+  },
+  {
+    "id": "04270702010",
+    "name": {
+      "th": "วัดใหม่มงคลธรรม",
+      "en": "Wat Mai Mongkhon Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 9 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-mongkhon-tham-04270702010"
+    }
+  },
+  {
+    "id": "04270702012",
+    "name": {
+      "th": "วัดเนินมะกอก",
+      "en": "Wat Noen Makok"
+    },
+    "address": {
+      "en_full": "Moo 26, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 26 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-makok-04270702012"
+    }
+  },
+  {
+    "id": "04270702013",
+    "name": {
+      "th": "วัดเขาสำพุง",
+      "en": "Wat Khao Samphung"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 12 หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-samphung-04270702013"
+    }
+  },
+  {
+    "id": "63127070001",
+    "name": {
+      "th": "วัดคลองธรรมชาติ",
+      "en": "Wat Khlong Thammachat"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 4 คลองธรรมชาติ หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-thammachat-63127070001"
+    }
+  },
+  {
+    "id": "66127070001",
+    "name": {
+      "th": "วัดลานไผ่พัฒนาราม",
+      "en": "Wat Lan Phai Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 24, Nong Wa, Khao Chakan, Sa Kaeo, 27000",
+      "th_full": "หมู่ 24 ลานไผ่ หนองหว้า เขาฉกรรจ์ สระแก้ว 27000",
+      "subdistrict": {
+        "th": "หนองหว้า",
+        "en": "Nong Wa",
+        "slug": "nong-wa"
+      },
+      "district": {
+        "th": "เขาฉกรรจ์",
+        "en": "Khao Chakan",
+        "slug": "khao-chakan"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lan-phai-phatthanaram-66127070001"
+    }
+  }
+]

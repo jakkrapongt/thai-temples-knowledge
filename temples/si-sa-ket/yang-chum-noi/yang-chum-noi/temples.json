@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04330201002",
+    "name": {
+      "th": "วัดยางชุมน้อย",
+      "en": "Wat Ban Yang Chum Noi"
+    },
+    "address": {
+      "en_full": "Moo 6, Yang Chum Noi, Yang Chum Noi, Si Sa Ket, 33190",
+      "th_full": "หมู่ 6 ยางชุมน้อย ยางชุมน้อย ศรีสะเกษ 33190",
+      "subdistrict": {
+        "th": "ยางชุมน้อย",
+        "en": "Yang Chum Noi",
+        "slug": "yang-chum-noi"
+      },
+      "district": {
+        "th": "ยางชุมน้อย",
+        "en": "Yang Chum Noi",
+        "slug": "yang-chum-noi"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-yang-chum-noi-04330201002"
+    }
+  },
+  {
+    "id": "04330201003",
+    "name": {
+      "th": "วัดเขวาน้อย",
+      "en": "Wat Khwao Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Yang Chum Noi, Yang Chum Noi, Si Sa Ket, 33190",
+      "th_full": "หมู่ 2 ยางชุมน้อย ยางชุมน้อย ศรีสะเกษ 33190",
+      "subdistrict": {
+        "th": "ยางชุมน้อย",
+        "en": "Yang Chum Noi",
+        "slug": "yang-chum-noi"
+      },
+      "district": {
+        "th": "ยางชุมน้อย",
+        "en": "Yang Chum Noi",
+        "slug": "yang-chum-noi"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khwao-noi-04330201003"
+    }
+  }
+]

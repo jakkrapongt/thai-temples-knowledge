@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02191007001",
+    "name": {
+      "th": "วัดท่าช้างเหนือ",
+      "en": "Wat Tha Chang Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Chang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 4 ท่าช้าง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-chang-nuea-02191007001"
+    }
+  },
+  {
+    "id": "02191007002",
+    "name": {
+      "th": "วัดท่าช้างใต้",
+      "en": "Wat Tha Chang Tai"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Chang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 6 ท่าช้าง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-chang-tai-02191007002"
+    }
+  },
+  {
+    "id": "02191007003",
+    "name": {
+      "th": "วัดห้วยบุญ",
+      "en": "Wat Huai Bun"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Chang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 8 ท่าช้าง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-bun-02191007003"
+    }
+  }
+]

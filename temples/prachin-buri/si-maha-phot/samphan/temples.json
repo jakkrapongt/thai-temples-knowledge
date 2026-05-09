@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02250802001",
+    "name": {
+      "th": "วัดสัมพันธ์",
+      "en": "Wat Samphan"
+    },
+    "address": {
+      "en_full": "Moo 1, Samphan, Si Maha Phot, Prachin Buri, 25140",
+      "th_full": "หมู่ 1 สัมพันธ์ ศรีมหาโพธิ ปราจีนบุรี 25140",
+      "subdistrict": {
+        "th": "สัมพันธ์",
+        "en": "Samphan",
+        "slug": "samphan"
+      },
+      "district": {
+        "th": "ศรีมหาโพธิ",
+        "en": "Si Maha Phot",
+        "slug": "si-maha-phot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samphan-02250802001"
+    }
+  },
+  {
+    "id": "02250802002",
+    "name": {
+      "th": "วัดบ้านกุดตาเสก",
+      "en": "Wat Kut Ta Sek"
+    },
+    "address": {
+      "en_full": "Moo 6, Samphan, Si Maha Phot, Prachin Buri, 25140",
+      "th_full": "หมู่ 6 สัมพันธ์ ศรีมหาโพธิ ปราจีนบุรี 25140",
+      "subdistrict": {
+        "th": "สัมพันธ์",
+        "en": "Samphan",
+        "slug": "samphan"
+      },
+      "district": {
+        "th": "ศรีมหาโพธิ",
+        "en": "Si Maha Phot",
+        "slug": "si-maha-phot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-ta-sek-02250802002"
+    }
+  }
+]

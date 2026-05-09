@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700402001",
+    "name": {
+      "th": "วัดปราสาทสิทธิ์",
+      "en": "Wat Prasat Sit"
+    },
+    "address": {
+      "en_full": "Moo 5, Prasat Sit, Damnoen Saduak, Ratchaburi, 70210",
+      "th_full": "หมู่ 5 ประสาทสิทธิ์ ดำเนินสะดวก ราชบุรี 70210",
+      "subdistrict": {
+        "th": "ประสาทสิทธิ์",
+        "en": "Prasat Sit",
+        "slug": "prasat-sit"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-sit-02700402001"
+    }
+  },
+  {
+    "id": "63270040001",
+    "name": {
+      "th": "วัดประสิทธาราม",
+      "en": "Wat Prasittharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Prasat Sit, Damnoen Saduak, Ratchaburi, 70210",
+      "th_full": "หมู่ 3 หนองงูเหลือม ประสาทสิทธิ์ ดำเนินสะดวก ราชบุรี 70210",
+      "subdistrict": {
+        "th": "ประสาทสิทธิ์",
+        "en": "Prasat Sit",
+        "slug": "prasat-sit"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasittharam-63270040001"
+    }
+  }
+]

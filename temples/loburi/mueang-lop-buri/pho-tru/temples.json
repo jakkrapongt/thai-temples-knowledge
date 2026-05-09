@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02160123001",
+    "name": {
+      "th": "วัดไผ่แตร",
+      "en": "Wat Phai Trae"
+    },
+    "address": {
+      "en_full": "Moo 5, Pho Tru, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 5 โพธิ์ตรุ เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "โพธิ์ตรุ",
+        "en": "Pho Tru",
+        "slug": "pho-tru"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-trae-02160123001"
+    }
+  },
+  {
+    "id": "02160123002",
+    "name": {
+      "th": "วัดพลอยสุวรรณ",
+      "en": "Wat Phloi Suwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Tru, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 1 โพธิ์ตรุ เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "โพธิ์ตรุ",
+        "en": "Pho Tru",
+        "slug": "pho-tru"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phloi-suwan-02160123002"
+    }
+  }
+]

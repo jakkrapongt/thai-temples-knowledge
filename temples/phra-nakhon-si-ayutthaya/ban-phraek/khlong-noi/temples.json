@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141604001",
+    "name": {
+      "th": "วัดนครโปรดสัตว์",
+      "en": "Wat Nakhon Prot Sat"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Noi, Ban Phraek, Phra Nakhon Si Ayutthaya, 13240",
+      "th_full": "หมู่ 3 คลองน้อย บ้านแพรก พระนครศรีอยุธยา 13240",
+      "subdistrict": {
+        "th": "คลองน้อย",
+        "en": "Khlong Noi",
+        "slug": "khlong-noi"
+      },
+      "district": {
+        "th": "บ้านแพรก",
+        "en": "Ban Phraek",
+        "slug": "ban-phraek"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nakhon-prot-sat-02141604001"
+    }
+  },
+  {
+    "id": "02141604002",
+    "name": {
+      "th": "วัดไก่เตี้ย",
+      "en": "Wat Kai Tia"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Noi, Ban Phraek, Phra Nakhon Si Ayutthaya, 13240",
+      "th_full": "หมู่ 5 คลองน้อย บ้านแพรก พระนครศรีอยุธยา 13240",
+      "subdistrict": {
+        "th": "คลองน้อย",
+        "en": "Khlong Noi",
+        "slug": "khlong-noi"
+      },
+      "district": {
+        "th": "บ้านแพรก",
+        "en": "Ban Phraek",
+        "slug": "ban-phraek"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kai-tia-02141604002"
+    }
+  }
+]

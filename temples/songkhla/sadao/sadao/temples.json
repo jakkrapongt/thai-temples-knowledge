@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901001001",
+    "name": {
+      "th": "วัดปัจจันตาราม",
+      "en": "Wat Patchantaram"
+    },
+    "address": {
+      "en_full": "Sadao, Sadao, Songkhla, 90120",
+      "th_full": "สะเดา สะเดา สงขลา 90120",
+      "subdistrict": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-patchantaram-05901001001"
+    }
+  },
+  {
+    "id": "05901001002",
+    "name": {
+      "th": "วัดอมฤตวราราม",
+      "en": "Wat Ammarit Wararam"
+    },
+    "address": {
+      "en_full": "Moo 2, Sadao, Sadao, Songkhla, 90120",
+      "th_full": "หมู่ 2 สะเดา สะเดา สงขลา 90120",
+      "subdistrict": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ammarit-wararam-05901001002"
+    }
+  }
+]

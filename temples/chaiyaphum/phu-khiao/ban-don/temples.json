@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04361006004",
+    "name": {
+      "th": "วัดสระเวียน",
+      "en": "Wat Sa Wian"
+    },
+    "address": {
+      "en_full": "155, Moo 11, Ban Don, Phu Khiao, Chaiyaphum, 36110",
+      "th_full": "155 หมู่ 11 ดอน บ้านดอน ภูเขียว ชัยภูมิ 36110",
+      "subdistrict": {
+        "th": "บ้านดอน",
+        "en": "Ban Don",
+        "slug": "ban-don"
+      },
+      "district": {
+        "th": "ภูเขียว",
+        "en": "Phu Khiao",
+        "slug": "phu-khiao"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-wian-04361006004"
+    }
+  }
+]

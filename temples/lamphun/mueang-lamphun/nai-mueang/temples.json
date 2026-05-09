@@ -1,0 +1,705 @@
+[
+  {
+    "id": "03510101001",
+    "name": {
+      "th": "วัดมหาวัน",
+      "en": "Wat Maha Wan"
+    },
+    "address": {
+      "en_full": "Moo 3, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 3 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-wan-03510101001"
+    }
+  },
+  {
+    "id": "03510101002",
+    "name": {
+      "th": "วัดจามเทวี",
+      "en": "Wat Cham Thewi"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 5 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cham-thewi-03510101002"
+    }
+  },
+  {
+    "id": "03510101003",
+    "name": {
+      "th": "วัดสังฆาราม",
+      "en": "Wat Sangkharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sangkharam-03510101003"
+    }
+  },
+  {
+    "id": "03510101004",
+    "name": {
+      "th": "วัดพระธาตุหริภุญชัย",
+      "en": "Wat Phra That Hari Phun Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-hari-phun-chai-03510101004"
+    }
+  },
+  {
+    "id": "03510101005",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-03510101005"
+    }
+  },
+  {
+    "id": "03510101006",
+    "name": {
+      "th": "วัดช้างรอง",
+      "en": "Wat Chang Rong"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-rong-03510101006"
+    }
+  },
+  {
+    "id": "03510101007",
+    "name": {
+      "th": "วัดธงสัจจะ",
+      "en": "Wat Thong Satcha"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-satcha-03510101007"
+    }
+  },
+  {
+    "id": "03510101008",
+    "name": {
+      "th": "วัดสันดอนรอม",
+      "en": "Wat San Don Ron"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 2 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-don-ron-03510101008"
+    }
+  },
+  {
+    "id": "03510101009",
+    "name": {
+      "th": "วัดบ้านหลวย",
+      "en": "Wat Ban Lhuai"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 2 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lhuai-03510101009"
+    }
+  },
+  {
+    "id": "03510101010",
+    "name": {
+      "th": "วัดสุพรรณรังษี",
+      "en": "Wat Suphan Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suphan-rangsi-03510101010"
+    }
+  },
+  {
+    "id": "03510101011",
+    "name": {
+      "th": "วัดพระคงฤาษี",
+      "en": "Wat Phra Khong Ruesi"
+    },
+    "address": {
+      "en_full": "Moo 6, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 6 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-khong-ruesi-03510101011"
+    }
+  },
+  {
+    "id": "03510101012",
+    "name": {
+      "th": "วัดช้างสี",
+      "en": "Wat Chang Si"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-si-03510101012"
+    }
+  },
+  {
+    "id": "03510101013",
+    "name": {
+      "th": "วัดสวนดอก",
+      "en": "Wat Suan Dok"
+    },
+    "address": {
+      "en_full": "Moo 6, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 6 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-dok-03510101013"
+    }
+  },
+  {
+    "id": "03510101014",
+    "name": {
+      "th": "วัดหนองเส้ง",
+      "en": "Wat Nong Seng"
+    },
+    "address": {
+      "en_full": "Moo 4, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 4 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-seng-03510101014"
+    }
+  },
+  {
+    "id": "03510101015",
+    "name": {
+      "th": "วัดช่างฆ้อง",
+      "en": "Wat Khang Khong"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 5 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khang-khong-03510101015"
+    }
+  },
+  {
+    "id": "03510101016",
+    "name": {
+      "th": "วัดมงคลปุญชยาราม",
+      "en": "Wat Mongkhon Punyachayaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 6 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-punyachayaram-03510101016"
+    }
+  },
+  {
+    "id": "03510101017",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 1 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-03510101017"
+    }
+  },
+  {
+    "id": "03510101018",
+    "name": {
+      "th": "วัดสันป่ายางหลวง",
+      "en": "Wat Sanpayangluang"
+    },
+    "address": {
+      "en_full": "Moo 6, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 6 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanpayangluang-03510101018"
+    }
+  },
+  {
+    "id": "03510101019",
+    "name": {
+      "th": "วัดไก่แก้ว",
+      "en": "Wat Kai Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Mueang, Mueang Lamphun, Lamphun, 51000",
+      "th_full": "หมู่ 5 ในเมือง เมืองลำพูน ลำพูน 51000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองลำพูน",
+        "en": "Mueang Lamphun",
+        "slug": "mueang-lamphun"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kai-kaeo-03510101019"
+    }
+  }
+]

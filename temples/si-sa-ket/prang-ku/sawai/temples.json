@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04330709001",
+    "name": {
+      "th": "วัดสวาย",
+      "en": "Wat Sawai"
+    },
+    "address": {
+      "en_full": "86, Moo 1, Sawai, Prang Ku, Si Sa Ket, 33170",
+      "th_full": "86 หมู่ 1 สวาย สวาย ปรางค์กู่ ศรีสะเกษ 33170",
+      "subdistrict": {
+        "th": "สวาย",
+        "en": "Sawai",
+        "slug": "sawai"
+      },
+      "district": {
+        "th": "ปรางค์กู่",
+        "en": "Prang Ku",
+        "slug": "prang-ku"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawai-04330709001"
+    }
+  },
+  {
+    "id": "04330709002",
+    "name": {
+      "th": "วัดท่าคอยนาง",
+      "en": "Wat Tha Khoi Nang"
+    },
+    "address": {
+      "en_full": "Moo 5, Sawai, Prang Ku, Si Sa Ket, 33170",
+      "th_full": "หมู่ 5 สวาย ปรางค์กู่ ศรีสะเกษ 33170",
+      "subdistrict": {
+        "th": "สวาย",
+        "en": "Sawai",
+        "slug": "sawai"
+      },
+      "district": {
+        "th": "ปรางค์กู่",
+        "en": "Prang Ku",
+        "slug": "prang-ku"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-khoi-nang-04330709002"
+    }
+  },
+  {
+    "id": "04330709003",
+    "name": {
+      "th": "วัดป่ากุญชรวนาราม",
+      "en": "Wat Pa Kunchon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Sawai, Prang Ku, Si Sa Ket, 33170",
+      "th_full": "หมู่ 4 สวาย ปรางค์กู่ ศรีสะเกษ 33170",
+      "subdistrict": {
+        "th": "สวาย",
+        "en": "Sawai",
+        "slug": "sawai"
+      },
+      "district": {
+        "th": "ปรางค์กู่",
+        "en": "Prang Ku",
+        "slug": "prang-ku"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kunchon-wanaram-04330709003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03640104001",
+    "name": {
+      "th": "วัดบางคลอง",
+      "en": "Wat Bang Khlong"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Khwae, Mueang Sukhothai, Sukhothai, 64000",
+      "th_full": "หมู่ 3 ปากแคว เมืองสุโขทัย สุโขทัย 64000",
+      "subdistrict": {
+        "th": "ปากแคว",
+        "en": "Pak Khwae",
+        "slug": "pak-khwae"
+      },
+      "district": {
+        "th": "เมืองสุโขทัย",
+        "en": "Mueang Sukhothai",
+        "slug": "mueang-sukhothai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khlong-03640104001"
+    }
+  },
+  {
+    "id": "03640104002",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Khwae, Mueang Sukhothai, Sukhothai, 64000",
+      "th_full": "หมู่ 4 ปากแคว เมืองสุโขทัย สุโขทัย 64000",
+      "subdistrict": {
+        "th": "ปากแคว",
+        "en": "Pak Khwae",
+        "slug": "pak-khwae"
+      },
+      "district": {
+        "th": "เมืองสุโขทัย",
+        "en": "Mueang Sukhothai",
+        "slug": "mueang-sukhothai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-satthatham-03640104002"
+    }
+  }
+]

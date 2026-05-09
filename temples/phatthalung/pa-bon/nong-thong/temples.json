@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930803001",
+    "name": {
+      "th": "วัดหนองนก",
+      "en": "Wat Nong Nok"
+    },
+    "address": {
+      "en_full": "251, Moo 7, Nong Thong, Pa Bon, Phatthalung, 93170",
+      "th_full": "251 หมู่ 7 หนองนก หนองธง ป่าบอน พัทลุง 93170",
+      "subdistrict": {
+        "th": "หนองธง",
+        "en": "Nong Thong",
+        "slug": "nong-thong"
+      },
+      "district": {
+        "th": "ป่าบอน",
+        "en": "Pa Bon",
+        "slug": "pa-bon"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-nok-05930803001"
+    }
+  },
+  {
+    "id": "05930803002",
+    "name": {
+      "th": "วัดหลักสิบ",
+      "en": "Wat Lak Sip"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Thong, Pa Bon, Phatthalung, 93170",
+      "th_full": "หมู่ 5 หนองธง ป่าบอน พัทลุง 93170",
+      "subdistrict": {
+        "th": "หนองธง",
+        "en": "Nong Thong",
+        "slug": "nong-thong"
+      },
+      "district": {
+        "th": "ป่าบอน",
+        "en": "Pa Bon",
+        "slug": "pa-bon"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-sip-05930803002"
+    }
+  }
+]

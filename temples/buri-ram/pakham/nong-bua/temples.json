@@ -1,0 +1,187 @@
+[
+  {
+    "id": "04311203001",
+    "name": {
+      "th": "วัดดอนนางงาม",
+      "en": "Wat Don Nang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Bua, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 5 หนองบัว ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-nang-ngam-04311203001"
+    }
+  },
+  {
+    "id": "04311203002",
+    "name": {
+      "th": "วัดหนองน้ำขุ่น",
+      "en": "Wat Nong Nam Khun"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Bua, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 1 หนองบัว ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-nam-khun-04311203002"
+    }
+  },
+  {
+    "id": "04311203003",
+    "name": {
+      "th": "วัดโคกกลาง",
+      "en": "Wat Khok Klang"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Bua, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 7 หนองบัว ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-klang-04311203003"
+    }
+  },
+  {
+    "id": "62131120001",
+    "name": {
+      "th": "วัดหนองบัว",
+      "en": "Wat Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Bua, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 3 หนองบัว หนองบัว ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-62131120001"
+    }
+  },
+  {
+    "id": "65131120001",
+    "name": {
+      "th": "วัดป่าบ่อทอง",
+      "en": "Wat Pa Bo Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Bua, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 4 บ่อทอง หนองบัว ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bo-thong-65131120001"
+    }
+  }
+]

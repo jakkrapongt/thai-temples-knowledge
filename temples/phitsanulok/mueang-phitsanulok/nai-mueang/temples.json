@@ -1,0 +1,520 @@
+[
+  {
+    "id": "03650101001",
+    "name": {
+      "th": "วัดอรัญญิก",
+      "en": "Wat Aranyik"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyik-03650101001"
+    }
+  },
+  {
+    "id": "03650101002",
+    "name": {
+      "th": "วัดพระศรีรัตนมหาธาตุ",
+      "en": "Wat Phra Si Rattana Mahathat Wora Maha Wihan"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-si-rattana-mahathat-wora-maha-wihan-03650101002"
+    }
+  },
+  {
+    "id": "03650101003",
+    "name": {
+      "th": "วัดนางพระยา (นางพญา)",
+      "en": "Wat Nang Phaya (Nang Phraya)"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-phaya-nang-phraya-03650101003"
+    }
+  },
+  {
+    "id": "03650101004",
+    "name": {
+      "th": "วัดท่ามะปราง",
+      "en": "Wat Tha Maprang"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-maprang-03650101004"
+    }
+  },
+  {
+    "id": "03650101005",
+    "name": {
+      "th": "วัดใหม่อภัยยาราม",
+      "en": "Wat Mai Aphai Yaram"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-aphai-yaram-03650101005"
+    }
+  },
+  {
+    "id": "03650101006",
+    "name": {
+      "th": "วัดจันทร์ตะวันออก",
+      "en": "Wat Chan Tawan Ok"
+    },
+    "address": {
+      "en_full": "Moo 3, Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 3 ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-tawan-ok-03650101006"
+    }
+  },
+  {
+    "id": "03650101007",
+    "name": {
+      "th": "วัดธรรมจักร",
+      "en": "Wat Thammachak"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammachak-03650101007"
+    }
+  },
+  {
+    "id": "03650101008",
+    "name": {
+      "th": "วัดจันทร์ตะวันตก",
+      "en": "Wat Chan Tawan Tok"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-tawan-tok-03650101008"
+    }
+  },
+  {
+    "id": "03650101009",
+    "name": {
+      "th": "วัดคูหาสวรรค์",
+      "en": "Wat Khuha Sawan"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 1 ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuha-sawan-03650101009"
+    }
+  },
+  {
+    "id": "03650101010",
+    "name": {
+      "th": "วัดศรีวิสุทธาราม",
+      "en": "Wat Si Wisuttharam"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-wisuttharam-03650101010"
+    }
+  },
+  {
+    "id": "03650101011",
+    "name": {
+      "th": "วัดพันปี",
+      "en": "Wat Phan Pi"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 5 ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phan-pi-03650101011"
+    }
+  },
+  {
+    "id": "03650101012",
+    "name": {
+      "th": "วัดหนองบัว",
+      "en": "Wat Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 7, Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 7 ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-03650101012"
+    }
+  },
+  {
+    "id": "03650101013",
+    "name": {
+      "th": "วัดสระแก้วปทุมทอง",
+      "en": "Wat Sa Kaeo Pathum Thong"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-pathum-thong-03650101013"
+    }
+  },
+  {
+    "id": "03650101014",
+    "name": {
+      "th": "วัดราชบูรณะ",
+      "en": "Wat Rat Burana"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "ในเมือง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-burana-03650101014"
+    }
+  }
+]

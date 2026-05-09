@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03550903001",
+    "name": {
+      "th": "วัดดอนแท่น",
+      "en": "Wat Don Thaen"
+    },
+    "address": {
+      "en_full": "Moo 3, Chiang Khan, Chiang Klang, Nan, 55160",
+      "th_full": "หมู่ 3 เชียงคาน เชียงกลาง น่าน 55160",
+      "subdistrict": {
+        "th": "เชียงคาน",
+        "en": "Chiang Khan",
+        "slug": "chiang-khan"
+      },
+      "district": {
+        "th": "เชียงกลาง",
+        "en": "Chiang Klang",
+        "slug": "chiang-klang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-thaen-03550903001"
+    }
+  },
+  {
+    "id": "03550903002",
+    "name": {
+      "th": "วัดใหม่วังเคียน",
+      "en": "Wat Mai Wang Khian"
+    },
+    "address": {
+      "en_full": "Moo 2, Chiang Khan, Chiang Klang, Nan, 55160",
+      "th_full": "หมู่ 2 เชียงคาน เชียงกลาง น่าน 55160",
+      "subdistrict": {
+        "th": "เชียงคาน",
+        "en": "Chiang Khan",
+        "slug": "chiang-khan"
+      },
+      "district": {
+        "th": "เชียงกลาง",
+        "en": "Chiang Klang",
+        "slug": "chiang-klang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-wang-khian-03550903002"
+    }
+  },
+  {
+    "id": "03550903004",
+    "name": {
+      "th": "วัดป่าศรัทธาสามัคคีธรรม",
+      "en": "Wat Pa Sattha Samakkhitham"
+    },
+    "address": {
+      "en_full": "Moo 1, Chiang Khan, Chiang Klang, Nan, 55160",
+      "th_full": "หมู่ 1 เชียงคาน เชียงกลาง น่าน 55160",
+      "subdistrict": {
+        "th": "เชียงคาน",
+        "en": "Chiang Khan",
+        "slug": "chiang-khan"
+      },
+      "district": {
+        "th": "เชียงกลาง",
+        "en": "Chiang Klang",
+        "slug": "chiang-klang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sattha-samakkhitham-03550903004"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05830103001",
+    "name": {
+      "th": "วัดสะปำธรรมาราม",
+      "en": "Wat Sapam Thanmaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Ko Kaeo, Mueang Phuket, Phuket, 83000",
+      "th_full": "หมู่ 1 เกาะแก้ว เมืองภูเก็ต ภูเก็ต 83000",
+      "subdistrict": {
+        "th": "เกาะแก้ว",
+        "en": "Ko Kaeo",
+        "slug": "ko-kaeo"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sapam-thanmaram-05830103001"
+    }
+  }
+]

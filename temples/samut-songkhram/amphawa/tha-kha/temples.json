@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02750303001",
+    "name": {
+      "th": "วัดมณีสรรค์",
+      "en": "Wat Mani San"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Kha, Amphawa, Samut Songkhram, 75110",
+      "th_full": "หมู่ 4 ท่าคา อัมพวา สมุทรสงคราม 75110",
+      "subdistrict": {
+        "th": "ท่าคา",
+        "en": "Tha Kha",
+        "slug": "tha-kha"
+      },
+      "district": {
+        "th": "อัมพวา",
+        "en": "Amphawa",
+        "slug": "amphawa"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-san-02750303001"
+    }
+  },
+  {
+    "id": "02750303002",
+    "name": {
+      "th": "วัดเทพประสิทธิ์คณาวาส",
+      "en": "Wat Thep Prasit"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kha, Amphawa, Samut Songkhram, 75110",
+      "th_full": "หมู่ 1 ท่าคา อัมพวา สมุทรสงคราม 75110",
+      "subdistrict": {
+        "th": "ท่าคา",
+        "en": "Tha Kha",
+        "slug": "tha-kha"
+      },
+      "district": {
+        "th": "อัมพวา",
+        "en": "Amphawa",
+        "slug": "amphawa"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-prasit-02750303002"
+    }
+  }
+]

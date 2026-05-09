@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740209001",
+    "name": {
+      "th": "วัดสุวรรณรัตนาราม",
+      "en": "Wat Suwan Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khae Rai, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 4 แคราย กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "แคราย",
+        "en": "Khae Rai",
+        "slug": "khae-rai"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-rattanaram-02740209001"
+    }
+  },
+  {
+    "id": "02740209002",
+    "name": {
+      "th": "วัดเกษตรพันธาราม",
+      "en": "Wat Kaset Phantharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Khae Rai, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 2 แคราย กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "แคราย",
+        "en": "Khae Rai",
+        "slug": "khae-rai"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaset-phantharam-02740209002"
+    }
+  }
+]

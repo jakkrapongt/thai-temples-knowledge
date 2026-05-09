@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150506001",
+    "name": {
+      "th": "วัดเขาบวช",
+      "en": "Wat Khao Buat"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Phai, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 2 ห้วยไผ่ แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ห้วยไผ่",
+        "en": "Huai Phai",
+        "slug": "huai-phai"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-buat-02150506001"
+    }
+  },
+  {
+    "id": "02150506002",
+    "name": {
+      "th": "วัดยาง",
+      "en": "Wat Yang (Sawaeng Ha)"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Phai, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 4 ห้วยไผ่ แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ห้วยไผ่",
+        "en": "Huai Phai",
+        "slug": "huai-phai"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-sawaeng-ha-02150506002"
+    }
+  },
+  {
+    "id": "02150506003",
+    "name": {
+      "th": "วัดหลวงวัง",
+      "en": "Wat Luang Wang"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Phai, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 4 ห้วยไผ่ แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ห้วยไผ่",
+        "en": "Huai Phai",
+        "slug": "huai-phai"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-wang-02150506003"
+    }
+  }
+]

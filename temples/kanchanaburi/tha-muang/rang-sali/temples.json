@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710612001",
+    "name": {
+      "th": "วัดสระกลอย",
+      "en": "Wat Sakloi"
+    },
+    "address": {
+      "en_full": "Moo 5, Rang Sali, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 5 รางสาลี่ ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "รางสาลี่",
+        "en": "Rang Sali",
+        "slug": "rang-sali"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sakloi-02710612001"
+    }
+  },
+  {
+    "id": "02710612002",
+    "name": {
+      "th": "วัดขุนไทยธาราม",
+      "en": "Wat Khun Thai Tharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Rang Sali, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 1 รางสาลี่ ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "รางสาลี่",
+        "en": "Rang Sali",
+        "slug": "rang-sali"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-thai-tharam-02710612002"
+    }
+  }
+]

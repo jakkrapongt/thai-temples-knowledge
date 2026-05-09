@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950303001",
+    "name": {
+      "th": "วัดกม. ๒๖ ใน",
+      "en": "Wat Ko Mo 26 Nai"
+    },
+    "address": {
+      "en_full": "Moo 2, Tano Pute, Bannang Sata, Yala, 95130",
+      "th_full": "หมู่ 2 ตาเนาะปูเต๊ะ บันนังสตา ยะลา 95130",
+      "subdistrict": {
+        "th": "ตาเนาะปูเต๊ะ",
+        "en": "Tano Pute",
+        "slug": "tano-pute"
+      },
+      "district": {
+        "th": "บันนังสตา",
+        "en": "Bannang Sata",
+        "slug": "bannang-sata"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-mo-26-nai-05950303001"
+    }
+  }
+]

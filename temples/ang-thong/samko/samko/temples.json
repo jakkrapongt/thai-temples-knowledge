@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150701001",
+    "name": {
+      "th": "วัดสามโก้",
+      "en": "Wat Samko"
+    },
+    "address": {
+      "en_full": "Moo 5, Samko, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 5 สามโก้ สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samko-02150701001"
+    }
+  },
+  {
+    "id": "02150701002",
+    "name": {
+      "th": "วัดเกษทอง",
+      "en": "Wat Ket Thong"
+    },
+    "address": {
+      "en_full": "Moo 10, Samko, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 10 สามโก้ สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ket-thong-02150701002"
+    }
+  }
+]

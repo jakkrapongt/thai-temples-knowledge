@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841402001",
+    "name": {
+      "th": "วัดควนสามัคคี",
+      "en": "Wat Khuan Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 1, Phuang Phromkhon, Khian Sa, Surat Thani, 84210",
+      "th_full": "หมู่ 1 พ่วงพรมคร เคียนซา สุราษฎร์ธานี 84210",
+      "subdistrict": {
+        "th": "พ่วงพรมคร",
+        "en": "Phuang Phromkhon",
+        "slug": "phuang-phromkhon"
+      },
+      "district": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-samakkhi-05841402001"
+    }
+  }
+]

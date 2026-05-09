@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03540107001",
+    "name": {
+      "th": "วัดเวียงตั้ง",
+      "en": "Wat Wiang Tang"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Thong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 1 วังธง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "วังธง",
+        "en": "Wang Thong",
+        "slug": "wang-thong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiang-tang-03540107001"
+    }
+  },
+  {
+    "id": "03540107002",
+    "name": {
+      "th": "วัดปากห้วย",
+      "en": "Wat Pak Huai"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Thong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 3 วังธง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "วังธง",
+        "en": "Wang Thong",
+        "slug": "wang-thong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-huai-03540107002"
+    }
+  },
+  {
+    "id": "03540107003",
+    "name": {
+      "th": "วัดวังธง",
+      "en": "Wat Wang Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Wang Thong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 7 วังธง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "วังธง",
+        "en": "Wang Thong",
+        "slug": "wang-thong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-thong-03540107003"
+    }
+  }
+]

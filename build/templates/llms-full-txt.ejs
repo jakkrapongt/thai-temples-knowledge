@@ -1,0 +1,27 @@
+# Thai Temple Addresses — Full Reference
+
+> Complete dataset of <%= totalTemples.toLocaleString() %> Thai Buddhist temples organized by province.
+> Last updated: <%= lastUpdated %>. License: CC-BY-4.0.
+
+## Per-Province Data Files
+
+Each file below contains all temple records for that province, including
+full Thai and English addresses, classification, and denomination.
+
+<% for (const p of provinces) { -%>
+- [<%= p.name.th %> (<%= p.name.en %>)](<%= githubUrl %>/blob/main/docs/llms-full/<%= p.slug %>.txt) — <%= p.temple_count.toLocaleString() %> temples, <%= p.district_count %> districts
+<% } -%>
+
+## Summary Statistics
+
+| Province | Thai Name | Temples | Royal | Districts |
+|----------|-----------|---------|-------|-----------|
+<% for (const p of provinces) { -%>
+| <%= p.name.en %> | <%= p.name.th %> | <%= p.temple_count.toLocaleString() %> | <%= p.stats.by_type.royal_temple || 0 %> | <%= p.district_count %> |
+<% } -%>
+
+## Source
+
+- Dataset: <%= githubUrl %>
+- Original: https://wat-thai.org
+- License: CC-BY-4.0

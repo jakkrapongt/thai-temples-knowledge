@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05860412001",
+    "name": {
+      "th": "วัดขันเงิน",
+      "en": "Wat Khan Ngoen "
+    },
+    "address": {
+      "en_full": "Wang Tako, Lang Suan, Chumphon, 86110",
+      "th_full": "วังตะกอ หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "วังตะกอ",
+        "en": "Wang Tako",
+        "slug": "wang-tako"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khan-ngoen-05860412001"
+    }
+  },
+  {
+    "id": "05860412002",
+    "name": {
+      "th": "วัดสมุหเขตตาราม",
+      "en": "Wat Smuhekhttaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Tako, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 3 วังตะกอ หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "วังตะกอ",
+        "en": "Wang Tako",
+        "slug": "wang-tako"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-smuhekhttaram-05860412002"
+    }
+  },
+  {
+    "id": "05860412003",
+    "name": {
+      "th": "วัดเสกขาราม",
+      "en": "Wat Eskkharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Wang Tako, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 4 วังตะกอ หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "วังตะกอ",
+        "en": "Wang Tako",
+        "slug": "wang-tako"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-eskkharam-05860412003"
+    }
+  },
+  {
+    "id": "05860412004",
+    "name": {
+      "th": "วัดเทพวงศ์วราราม",
+      "en": "Wat Ethphwngswraram"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Tako, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 5 วังตะกอ หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "วังตะกอ",
+        "en": "Wang Tako",
+        "slug": "wang-tako"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ethphwngswraram-05860412004"
+    }
+  }
+]

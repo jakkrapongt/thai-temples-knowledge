@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920202001",
+    "name": {
+      "th": "วัดควนธานี",
+      "en": "Wat Khuan Thani"
+    },
+    "address": {
+      "en_full": "Moo 2, Khuan Thani, Kantang, Trang, 92110",
+      "th_full": "หมู่ 2 ควนธานี กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "ควนธานี",
+        "en": "Khuan Thani",
+        "slug": "khuan-thani"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-thani-05920202001"
+    }
+  }
+]

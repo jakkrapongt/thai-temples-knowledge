@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03650207001",
+    "name": {
+      "th": "วัดโพธิ์ไทร",
+      "en": "Wat Pho Sai Yoi Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 2, Nam Kum, Nakhon Thai, Phitsanulok, 65120",
+      "th_full": "หมู่ 2 น้ำกุ่ม นครไทย พิษณุโลก 65120",
+      "subdistrict": {
+        "th": "น้ำกุ่ม",
+        "en": "Nam Kum",
+        "slug": "nam-kum"
+      },
+      "district": {
+        "th": "นครไทย",
+        "en": "Nakhon Thai",
+        "slug": "nakhon-thai"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-sai-yoi-samakkhi-03650207001"
+    }
+  },
+  {
+    "id": "03650207002",
+    "name": {
+      "th": "วัดศรีโพธาราม",
+      "en": "Wat Si Photharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Kum, Nakhon Thai, Phitsanulok, 65120",
+      "th_full": "หมู่ 4 น้ำกุ่ม นครไทย พิษณุโลก 65120",
+      "subdistrict": {
+        "th": "น้ำกุ่ม",
+        "en": "Nam Kum",
+        "slug": "nam-kum"
+      },
+      "district": {
+        "th": "นครไทย",
+        "en": "Nakhon Thai",
+        "slug": "nakhon-thai"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-photharam-03650207002"
+    }
+  }
+]

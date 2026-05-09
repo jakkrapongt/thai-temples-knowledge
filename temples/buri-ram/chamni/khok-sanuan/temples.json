@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04311806001",
+    "name": {
+      "th": "วัดโคกสนวน",
+      "en": "Wat Khok Sanuan"
+    },
+    "address": {
+      "en_full": "Moo 1, Khok Sanuan, Chamni, Buri Ram, 31110",
+      "th_full": "หมู่ 1 โคกสนวน ชำนิ บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "โคกสนวน",
+        "en": "Khok Sanuan",
+        "slug": "khok-sanuan"
+      },
+      "district": {
+        "th": "ชำนิ",
+        "en": "Chamni",
+        "slug": "chamni"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sanuan-04311806001"
+    }
+  },
+  {
+    "id": "63131180002",
+    "name": {
+      "th": "วัดหนองตะลุมปุ๊ก",
+      "en": "Wat Nong Talum Puk"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Sanuan, Chamni, Buri Ram, 31110",
+      "th_full": "หมู่ 3 หนองตะลุมปุ๊ก โคกสนวน ชำนิ บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "โคกสนวน",
+        "en": "Khok Sanuan",
+        "slug": "khok-sanuan"
+      },
+      "district": {
+        "th": "ชำนิ",
+        "en": "Chamni",
+        "slug": "chamni"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-talum-puk-63131180002"
+    }
+  }
+]

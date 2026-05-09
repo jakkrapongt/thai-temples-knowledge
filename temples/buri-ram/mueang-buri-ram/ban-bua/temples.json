@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310104001",
+    "name": {
+      "th": "วัดบ้านบัว",
+      "en": "Wat Ban Bua"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Bua, Mueang Buri Ram, Buri Ram, 31000",
+      "th_full": "หมู่ 1 บ้านบัว เมืองบุรีรัมย์ บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "บ้านบัว",
+        "en": "Ban Bua",
+        "slug": "ban-bua"
+      },
+      "district": {
+        "th": "เมืองบุรีรัมย์",
+        "en": "Mueang Buri Ram",
+        "slug": "mueang-buri-ram"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-bua-04310104001"
+    }
+  },
+  {
+    "id": "04310104002",
+    "name": {
+      "th": "วัดทุ่งสว่างศรี",
+      "en": "Wat Thung Sawang Si"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Bua, Mueang Buri Ram, Buri Ram, 31000",
+      "th_full": "หมู่ 8 บ้านบัว เมืองบุรีรัมย์ บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "บ้านบัว",
+        "en": "Ban Bua",
+        "slug": "ban-bua"
+      },
+      "district": {
+        "th": "เมืองบุรีรัมย์",
+        "en": "Mueang Buri Ram",
+        "slug": "mueang-buri-ram"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-si-04310104002"
+    }
+  },
+  {
+    "id": "04310104005",
+    "name": {
+      "th": "วัดธงไชยสว่างอรุณ",
+      "en": "Wat Thong Chai Sawang Arun"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Bua, Mueang Buri Ram, Buri Ram, 31000",
+      "th_full": "หมู่ 4 บ้านบัว เมืองบุรีรัมย์ บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "บ้านบัว",
+        "en": "Ban Bua",
+        "slug": "ban-bua"
+      },
+      "district": {
+        "th": "เมืองบุรีรัมย์",
+        "en": "Mueang Buri Ram",
+        "slug": "mueang-buri-ram"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-chai-sawang-arun-04310104005"
+    }
+  }
+]

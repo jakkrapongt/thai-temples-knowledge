@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05820402001",
+    "name": {
+      "th": "วัดสุวรรณคูหา",
+      "en": "Wat Suwan Khuha"
+    },
+    "address": {
+      "en_full": "Moo 2, Krasom, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 กระโสม ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กระโสม",
+        "en": "Krasom",
+        "slug": "krasom"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khuha-05820402001"
+    }
+  },
+  {
+    "id": "05820402002",
+    "name": {
+      "th": "วัดมาตุคุณาราม",
+      "en": "Wat Matu Khunaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Krasom, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 1 กระโสม ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กระโสม",
+        "en": "Krasom",
+        "slug": "krasom"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-matu-khunaram-05820402002"
+    }
+  },
+  {
+    "id": "05820402003",
+    "name": {
+      "th": "วัดสันติวราราม",
+      "en": "Wat Santi Wararam"
+    },
+    "address": {
+      "en_full": "Moo 4, Krasom, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 4 พรุใหญ่ กระโสม ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กระโสม",
+        "en": "Krasom",
+        "slug": "krasom"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santi-wararam-05820402003"
+    }
+  }
+]

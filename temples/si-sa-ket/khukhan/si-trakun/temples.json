@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04330508002",
+    "name": {
+      "th": "วัดเคาะ",
+      "en": "Wat Khao"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Trakun, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 6 ศรีตระกูล ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ศรีตระกูล",
+        "en": "Si Trakun",
+        "slug": "si-trakun"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-04330508002"
+    }
+  },
+  {
+    "id": "67133050007",
+    "name": {
+      "th": "วัดสนวนตะวันออก",
+      "en": "Wat Sanuan Tawan Ok"
+    },
+    "address": {
+      "en_full": "Moo 3, Si Trakun, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 3 สนวนตะวันออก ศรีตระกูล ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ศรีตระกูล",
+        "en": "Si Trakun",
+        "slug": "si-trakun"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanuan-tawan-ok-67133050007"
+    }
+  }
+]

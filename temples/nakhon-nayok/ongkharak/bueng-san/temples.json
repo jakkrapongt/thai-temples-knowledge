@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02260402001",
+    "name": {
+      "th": "วัดธรรมสโรชวนาราม",
+      "en": "Wat Thammasarot Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Bueng San, Ongkharak, Nakhon Nayok, 26120",
+      "th_full": "หมู่ 4 บึงศาล องครักษ์ นครนายก 26120",
+      "subdistrict": {
+        "th": "บึงศาล",
+        "en": "Bueng San",
+        "slug": "bueng-san"
+      },
+      "district": {
+        "th": "องครักษ์",
+        "en": "Ongkharak",
+        "slug": "ongkharak"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammasarot-wanaram-02260402001"
+    }
+  }
+]

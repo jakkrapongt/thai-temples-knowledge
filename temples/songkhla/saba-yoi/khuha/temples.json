@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05900606001",
+    "name": {
+      "th": "วัดคูหา",
+      "en": "Wat Khuha"
+    },
+    "address": {
+      "en_full": "Moo 4, Khuha, Saba Yoi, Songkhla, 90210",
+      "th_full": "หมู่ 4 คูหา สะบ้าย้อย สงขลา 90210",
+      "subdistrict": {
+        "th": "คูหา",
+        "en": "Khuha",
+        "slug": "khuha"
+      },
+      "district": {
+        "th": "สะบ้าย้อย",
+        "en": "Saba Yoi",
+        "slug": "saba-yoi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuha-05900606001"
+    }
+  }
+]

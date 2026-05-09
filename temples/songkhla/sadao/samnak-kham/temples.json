@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05901008001",
+    "name": {
+      "th": "วัดศรีวิเทศสังฆาราม",
+      "en": "Wat Si Withet Sangkharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Samnak Kham, Sadao, Songkhla, 90320",
+      "th_full": "หมู่ 6 สำนักขาม สะเดา สงขลา 90320",
+      "subdistrict": {
+        "th": "สำนักขาม",
+        "en": "Samnak Kham",
+        "slug": "samnak-kham"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-withet-sangkharam-05901008001"
+    }
+  },
+  {
+    "id": "05901008002",
+    "name": {
+      "th": "วัดสันติวรคุณ",
+      "en": "-"
+    },
+    "address": {
+      "en_full": "Moo 1, Samnak Kham, Sadao, Songkhla, 90320",
+      "th_full": "หมู่ 1 สำนักขาม สะเดา สงขลา 90320",
+      "subdistrict": {
+        "th": "สำนักขาม",
+        "en": "Samnak Kham",
+        "slug": "samnak-kham"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/-05901008002"
+    }
+  },
+  {
+    "id": "05901008003",
+    "name": {
+      "th": "วัดหลักเขต",
+      "en": "Wat Lak Khet"
+    },
+    "address": {
+      "en_full": "Moo 7, Samnak Kham, Sadao, Songkhla, 90320",
+      "th_full": "หมู่ 7 สำนักขาม สะเดา สงขลา 90320",
+      "subdistrict": {
+        "th": "สำนักขาม",
+        "en": "Samnak Kham",
+        "slug": "samnak-kham"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-khet-05901008003"
+    }
+  },
+  {
+    "id": "66290100001",
+    "name": {
+      "th": "วัดสุดเขตสยาม",
+      "en": "Wat Sut Khet Siam"
+    },
+    "address": {
+      "en_full": "Moo 4, Samnak Kham, Sadao, Songkhla, 90320",
+      "th_full": "หมู่ 4 ทับโกบ สำนักขาม สะเดา สงขลา 90320",
+      "subdistrict": {
+        "th": "สำนักขาม",
+        "en": "Samnak Kham",
+        "slug": "samnak-kham"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sut-khet-siam-66290100001"
+    }
+  }
+]

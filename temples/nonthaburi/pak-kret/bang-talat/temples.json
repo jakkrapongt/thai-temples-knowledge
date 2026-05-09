@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02120602001",
+    "name": {
+      "th": "วัดกลางเกร็ด",
+      "en": "Wat Klang Kret"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Talat, Pak Kret, Nonthaburi, 11120",
+      "th_full": "หมู่ 1 คลองลัดเกร็ด บางตลาด ปากเกร็ด นนทบุรี 11120",
+      "subdistrict": {
+        "th": "บางตลาด",
+        "en": "Bang Talat",
+        "slug": "bang-talat"
+      },
+      "district": {
+        "th": "ปากเกร็ด",
+        "en": "Pak Kret",
+        "slug": "pak-kret"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-kret-02120602001"
+    }
+  },
+  {
+    "id": "02120602002",
+    "name": {
+      "th": "วัดชลประทานรังสฤษดิ์",
+      "en": "Wat Chonprathan Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Talat, Pak Kret, Nonthaburi, 11120",
+      "th_full": "หมู่ 1 บางตลาด ปากเกร็ด นนทบุรี 11120",
+      "subdistrict": {
+        "th": "บางตลาด",
+        "en": "Bang Talat",
+        "slug": "bang-talat"
+      },
+      "district": {
+        "th": "ปากเกร็ด",
+        "en": "Pak Kret",
+        "slug": "pak-kret"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chonprathan-rangsarit-02120602002"
+    }
+  }
+]

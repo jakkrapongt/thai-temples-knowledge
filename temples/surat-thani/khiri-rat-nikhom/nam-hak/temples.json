@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05840803001",
+    "name": {
+      "th": "วัดน้ำหัก",
+      "en": "Wat Nam Hak"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Hak, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 4 น้ำหัก คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "น้ำหัก",
+        "en": "Nam Hak",
+        "slug": "nam-hak"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-hak-05840803001"
+    }
+  }
+]

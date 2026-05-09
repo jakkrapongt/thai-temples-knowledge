@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02160612001",
+    "name": {
+      "th": "วัดบ้านหมี่ใหญ่",
+      "en": "Wat Ban Mi Yai"
+    },
+    "address": {
+      "en_full": "Moo 5, Phon Thong, Ban Mi, Loburi, 15110",
+      "th_full": "หมู่ 5 โพนทอง บ้านหมี่ ลพบุรี 15110",
+      "subdistrict": {
+        "th": "โพนทอง",
+        "en": "Phon Thong",
+        "slug": "phon-thong"
+      },
+      "district": {
+        "th": "บ้านหมี่",
+        "en": "Ban Mi",
+        "slug": "ban-mi"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mi-yai-02160612001"
+    }
+  },
+  {
+    "id": "02160612002",
+    "name": {
+      "th": "วัดทุ่งทะเลหญ้า",
+      "en": "Wat Thung Thale Ya"
+    },
+    "address": {
+      "en_full": "Moo 2, Phon Thong, Ban Mi, Loburi, 15110",
+      "th_full": "หมู่ 2 โพนทอง บ้านหมี่ ลพบุรี 15110",
+      "subdistrict": {
+        "th": "โพนทอง",
+        "en": "Phon Thong",
+        "slug": "phon-thong"
+      },
+      "district": {
+        "th": "บ้านหมี่",
+        "en": "Ban Mi",
+        "slug": "ban-mi"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-thale-ya-02160612002"
+    }
+  },
+  {
+    "id": "02160612003",
+    "name": {
+      "th": "วัดหัวเขา",
+      "en": "Wat Hua Khao"
+    },
+    "address": {
+      "en_full": "Moo 1, Phon Thong, Ban Mi, Loburi, 15110",
+      "th_full": "หมู่ 1 โพนทอง บ้านหมี่ ลพบุรี 15110",
+      "subdistrict": {
+        "th": "โพนทอง",
+        "en": "Phon Thong",
+        "slug": "phon-thong"
+      },
+      "district": {
+        "th": "บ้านหมี่",
+        "en": "Ban Mi",
+        "slug": "ban-mi"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-khao-02160612003"
+    }
+  }
+]

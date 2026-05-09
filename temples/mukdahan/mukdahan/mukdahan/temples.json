@@ -1,0 +1,816 @@
+[
+  {
+    "id": "04490101001",
+    "name": {
+      "th": "วัดศรีมงคลใต้",
+      "en": "Wat Si Mongkhon Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 1 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mongkhon-tai-04490101001"
+    }
+  },
+  {
+    "id": "04490101002",
+    "name": {
+      "th": "วัดยอดแก้วศรีวิชัย",
+      "en": "Wat Yot Kaeo Si Wichai"
+    },
+    "address": {
+      "en_full": "Moo 3, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 3 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yot-kaeo-si-wichai-04490101002"
+    }
+  },
+  {
+    "id": "04490101003",
+    "name": {
+      "th": "วัดเกษมสุข",
+      "en": "Wat Kasem Suk"
+    },
+    "address": {
+      "en_full": "Moo 5, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 5 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasem-suk-04490101003"
+    }
+  },
+  {
+    "id": "04490101004",
+    "name": {
+      "th": "วัดโพธิ์ศรีแก้ว",
+      "en": "Wat Pho Si Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 6, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 6 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-kaeo-04490101004"
+    }
+  },
+  {
+    "id": "04490101005",
+    "name": {
+      "th": "วัดแจ้ง",
+      "en": "Wat Chaeng Ban Khae"
+    },
+    "address": {
+      "en_full": "Moo 7, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 7 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-ban-khae-04490101005"
+    }
+  },
+  {
+    "id": "04490101006",
+    "name": {
+      "th": "วัดศรีมงคลเหนือ",
+      "en": "Wat Si Mongkhon Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 2 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mongkhon-nuea-04490101006"
+    }
+  },
+  {
+    "id": "04490101007",
+    "name": {
+      "th": "วัดกุดโง้งน้อย",
+      "en": "Wat Kut Ngo Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 4 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-ngo-noi-04490101007"
+    }
+  },
+  {
+    "id": "04490101008",
+    "name": {
+      "th": "วัดนาคำน้อย",
+      "en": "Wat Na Kham Noi"
+    },
+    "address": {
+      "en_full": "Moo 10, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 10 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-kham-noi-04490101008"
+    }
+  },
+  {
+    "id": "04490101009",
+    "name": {
+      "th": "วัดป่าบำเพ็ญธรรม",
+      "en": "Wat Pa Bamphen Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 2 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bamphen-tham-04490101009"
+    }
+  },
+  {
+    "id": "04490101010",
+    "name": {
+      "th": "วัดอรุณรังษี",
+      "en": "Wat Arun Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 17, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 17 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-arun-rangsi-04490101010"
+    }
+  },
+  {
+    "id": "04490101011",
+    "name": {
+      "th": "วัดคำสายทอง",
+      "en": "Wat Kham Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 13, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 13 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-sai-thong-04490101011"
+    }
+  },
+  {
+    "id": "04490101012",
+    "name": {
+      "th": "วัดศรีมุกดาหาร",
+      "en": "Wat Si Mukdahan"
+    },
+    "address": {
+      "en_full": "Moo 12, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 12 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mukdahan-04490101012"
+    }
+  },
+  {
+    "id": "04490101013",
+    "name": {
+      "th": "วัดศรีประทุม",
+      "en": "Wat Si Prathum"
+    },
+    "address": {
+      "en_full": "Moo 13, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 13 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-prathum-04490101013"
+    }
+  },
+  {
+    "id": "04490101014",
+    "name": {
+      "th": "วัดกุดโง้งน้อย",
+      "en": "Wat Kut Ngong Noi"
+    },
+    "address": {
+      "en_full": "Moo 5, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 5 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-ngong-noi-04490101014"
+    }
+  },
+  {
+    "id": "04490101015",
+    "name": {
+      "th": "วัดนิรมิตร(ตาดแคน)",
+      "en": "Wat Niramit"
+    },
+    "address": {
+      "en_full": "Moo 16, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 16 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-niramit-04490101015"
+    }
+  },
+  {
+    "id": "04490101016",
+    "name": {
+      "th": "วัดศูนย์ไหม",
+      "en": "Wat Sun Mai"
+    },
+    "address": {
+      "en_full": "Moo 3, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 3 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sun-mai-04490101016"
+    }
+  },
+  {
+    "id": "04490101018",
+    "name": {
+      "th": "วัดศรีสุวรรณมงคล",
+      "en": "Wat Si Suwan Mongkhon"
+    },
+    "address": {
+      "en_full": "Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suwan-mongkhon-04490101018"
+    }
+  },
+  {
+    "id": "04490101019",
+    "name": {
+      "th": "วัดป่าศรัทธาธรรม",
+      "en": "Wat Pa Sattha Tham"
+    },
+    "address": {
+      "en_full": "Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sattha-tham-04490101019"
+    }
+  },
+  {
+    "id": "04490101020",
+    "name": {
+      "th": "วัดเวฬุวนาราม",
+      "en": "Wat Weluwanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 5 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-weluwanaram-04490101020"
+    }
+  },
+  {
+    "id": "04490101021",
+    "name": {
+      "th": "วัดป่าสุนันทาวัน",
+      "en": "Wat Pa Su Nan Tha  Wan"
+    },
+    "address": {
+      "en_full": "Moo 6, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 6 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-su-nan-tha-wan-04490101021"
+    }
+  },
+  {
+    "id": "04490101022",
+    "name": {
+      "th": "วัดคำตุนาง",
+      "en": "Wat Kham Tu Nang"
+    },
+    "address": {
+      "en_full": "Moo 1, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 1 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-tu-nang-04490101022"
+    }
+  },
+  {
+    "id": "04490114001",
+    "name": {
+      "th": "วัดด่านฆ้องมุกดาวาส",
+      "en": "Wat Dan Khong Mukdawat"
+    },
+    "address": {
+      "en_full": "Moo 6, Mukdahan, Mukdahan, Mukdahan, 49000",
+      "th_full": "หมู่ 6 มุกดาหาร เมืองมุกดาหาร มุกดาหาร 49000",
+      "subdistrict": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "district": {
+        "th": "เมืองมุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dan-khong-mukdawat-04490114001"
+    }
+  }
+]

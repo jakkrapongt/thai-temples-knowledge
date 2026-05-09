@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640711001",
+    "name": {
+      "th": "วัดปากน้ำ",
+      "en": "Wat Pak Nam"
+    },
+    "address": {
+      "en_full": "Moo 5, Pak Nam, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "หมู่ 5 ปากน้ำ สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-nam-03640711001"
+    }
+  },
+  {
+    "id": "03640711002",
+    "name": {
+      "th": "วัดมาบป่าเลา",
+      "en": "Wat Map Pa Lao"
+    },
+    "address": {
+      "en_full": "Moo 7, Pak Nam, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "หมู่ 7 ปากน้ำ สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-pa-lao-03640711002"
+    }
+  },
+  {
+    "id": "03640711003",
+    "name": {
+      "th": "วัดเกาะ",
+      "en": "Wat Ko Noi Pa Yang Fang Tawan Tok"
+    },
+    "address": {
+      "en_full": "Moo 5, Pak Nam, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "หมู่ 5 ปากน้ำ สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-noi-pa-yang-fang-tawan-tok-03640711003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05801208001",
+    "name": {
+      "th": "วัดสองพี่น้อง",
+      "en": "Wat Song Phi Nong"
+    },
+    "address": {
+      "en_full": "Moo 6, Hu Long, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 6 หูล่อง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "หูล่อง",
+        "en": "Hu Long",
+        "slug": "hu-long"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-phi-nong-05801208001"
+    }
+  },
+  {
+    "id": "05801208002",
+    "name": {
+      "th": "วัดสุวรรณาราม",
+      "en": "Wat Suwan Naram"
+    },
+    "address": {
+      "en_full": "Moo 7, Hu Long, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 7 หูล่อง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "หูล่อง",
+        "en": "Hu Long",
+        "slug": "hu-long"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-naram-05801208002"
+    }
+  }
+]

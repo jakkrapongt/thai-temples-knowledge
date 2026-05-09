@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05810803001",
+    "name": {
+      "th": "วัดคลองขนาน",
+      "en": "Wat Khlong Khanan"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Khanan, Nuea Khlong, Krabi, 81130",
+      "th_full": "หมู่ 5 คลองขนาน เหนือคลอง กระบี่ 81130",
+      "subdistrict": {
+        "th": "คลองขนาน",
+        "en": "Khlong Khanan",
+        "slug": "khlong-khanan"
+      },
+      "district": {
+        "th": "เหนือคลอง",
+        "en": "Nuea Khlong",
+        "slug": "nuea-khlong"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khanan-05810803001"
+    }
+  }
+]

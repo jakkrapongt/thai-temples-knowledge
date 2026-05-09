@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02200302001",
+    "name": {
+      "th": "วัดคลองพลู",
+      "en": "Wat Khlong Phlu Kao"
+    },
+    "address": {
+      "en_full": "239, Moo 1, Khlong Phlu, Nong Yai, Chon Buri, 20190",
+      "th_full": "239 หมู่ 1 คลองพลู คลองพลู หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "คลองพลู",
+        "en": "Khlong Phlu",
+        "slug": "khlong-phlu"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phlu-kao-02200302001"
+    }
+  },
+  {
+    "id": "02200302002",
+    "name": {
+      "th": "วัดคลองพลูราษฎร์ประสงค์",
+      "en": "Wat Khlong Phlu Ratprasong"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Phlu, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 1 คลองพลู หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "คลองพลู",
+        "en": "Khlong Phlu",
+        "slug": "khlong-phlu"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phlu-ratprasong-02200302002"
+    }
+  },
+  {
+    "id": "02200302003",
+    "name": {
+      "th": "วัดคลองตะเคียน",
+      "en": "Wat Mai Khlong Takhian"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Phlu, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 3 คลองพลู หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "คลองพลู",
+        "en": "Khlong Phlu",
+        "slug": "khlong-phlu"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-khlong-takhian-02200302003"
+    }
+  },
+  {
+    "id": "02200302004",
+    "name": {
+      "th": "วัดโพธิญาณรังสี",
+      "en": "Wat Phothi Yan Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Phlu, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 3 คลองพลู หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "คลองพลู",
+        "en": "Khlong Phlu",
+        "slug": "khlong-phlu"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phothi-yan-rangsi-02200302004"
+    }
+  }
+]

@@ -1,0 +1,668 @@
+[
+  {
+    "id": "01103501001",
+    "name": {
+      "th": "วัดไทร",
+      "en": "Wat Ton Sai"
+    },
+    "address": {
+      "en_full": "Bang Khun Thian, Chom Thong, Bangkok, 10150",
+      "th_full": "แขวง บางขุนเทียน เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-sai-01103501001"
+    }
+  },
+  {
+    "id": "01103501002",
+    "name": {
+      "th": "วัดสิงห์",
+      "en": "Wat Sing"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Khun Thian, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 3 แขวง บางขุนเทียน เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-01103501002"
+    }
+  },
+  {
+    "id": "01103501003",
+    "name": {
+      "th": "วัดแก้วไพฑูรย์",
+      "en": "Wat Kaeo Phithun"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Khun Thian, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 10 แขวง บางขุนเทียน เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-phithun-01103501003"
+    }
+  },
+  {
+    "id": "01103501004",
+    "name": {
+      "th": "วัดบางประทุนนอก",
+      "en": "Wat Bang Prathun Nok"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khun Thian, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 2 แขวง บางขุนเทียน เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-prathun-nok-01103501004"
+    }
+  },
+  {
+    "id": "01103502001",
+    "name": {
+      "th": "วัดหนัง",
+      "en": "Wat Nang"
+    },
+    "address": {
+      "en_full": "Bang Kho, Chom Thong, Bangkok, 10150",
+      "th_full": "แขวง บางค้อ เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางค้อ",
+        "en": "Bang Kho",
+        "slug": "bang-kho"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-01103502001"
+    }
+  },
+  {
+    "id": "01103502002",
+    "name": {
+      "th": "วัดนางนอง",
+      "en": "Wat Nang Nong Worawihan"
+    },
+    "address": {
+      "en_full": "Bang Kho, Chom Thong, Bangkok, 10150",
+      "th_full": "แขวง บางค้อ เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางค้อ",
+        "en": "Bang Kho",
+        "slug": "bang-kho"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-nong-worawihan-01103502002"
+    }
+  },
+  {
+    "id": "01103502003",
+    "name": {
+      "th": "วัดราชโอรสาราม",
+      "en": "Wat Ratcha Orot"
+    },
+    "address": {
+      "en_full": "Bang Kho, Chom Thong, Bangkok, 10150",
+      "th_full": "แขวง บางค้อ เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางค้อ",
+        "en": "Bang Kho",
+        "slug": "bang-kho"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ratcha-orot-01103502003"
+    }
+  },
+  {
+    "id": "01103502004",
+    "name": {
+      "th": "วัดศาลาครืน",
+      "en": "Wat Sala Khruen"
+    },
+    "address": {
+      "en_full": "Bang Kho, Chom Thong, Bangkok, 10150",
+      "th_full": "แขวง บางค้อ เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางค้อ",
+        "en": "Bang Kho",
+        "slug": "bang-kho"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-khruen-01103502004"
+    }
+  },
+  {
+    "id": "01103502005",
+    "name": {
+      "th": "วัดมงคลวราราม",
+      "en": "Wat Mongkhon Wararam"
+    },
+    "address": {
+      "en_full": "Bang Kho, Chom Thong, Bangkok, 10150",
+      "th_full": "แขวง บางค้อ เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางค้อ",
+        "en": "Bang Kho",
+        "slug": "bang-kho"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-wararam-01103502005"
+    }
+  },
+  {
+    "id": "01103503001",
+    "name": {
+      "th": "วัดยายร่ม",
+      "en": "Wat Yai Rom"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Mot, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 6 แขวง บางมด เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางมด",
+        "en": "Bang Mot",
+        "slug": "bang-mot"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-rom-01103503001"
+    }
+  },
+  {
+    "id": "01103503002",
+    "name": {
+      "th": "วัดสีสุก",
+      "en": "Wat Sisuk"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Mot, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 6 แขวง บางมด เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางมด",
+        "en": "Bang Mot",
+        "slug": "bang-mot"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sisuk-01103503002"
+    }
+  },
+  {
+    "id": "01103503003",
+    "name": {
+      "th": "วัดโพธิทอง",
+      "en": "Wat Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Mot, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 4 แขวง บางมด เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางมด",
+        "en": "Bang Mot",
+        "slug": "bang-mot"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thong-01103503003"
+    }
+  },
+  {
+    "id": "01103504001",
+    "name": {
+      "th": "วัดบางขุนเทียนนอก",
+      "en": "Wat Bang Khun Thian Nok (Yommalok)"
+    },
+    "address": {
+      "en_full": "Moo 7, Chom Thong, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 7 แขวง จอมทอง เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khun-thian-nok-yommalok-01103504001"
+    }
+  },
+  {
+    "id": "01103504002",
+    "name": {
+      "th": "วัดบางขุนเทียนกลาง",
+      "en": "Wat Bang Khun Thian Klang"
+    },
+    "address": {
+      "en_full": "Moo 7, Chom Thong, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 7 แขวง จอมทอง เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khun-thian-klang-01103504002"
+    }
+  },
+  {
+    "id": "01103504003",
+    "name": {
+      "th": "วัดบางขุนเทียนใน",
+      "en": "Wat Bang Khun Thian Nai"
+    },
+    "address": {
+      "en_full": "Moo 1, Chom Thong, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 1 แขวง จอมทอง เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khun-thian-nai-01103504003"
+    }
+  },
+  {
+    "id": "01103504004",
+    "name": {
+      "th": "วัดโพธิ์แก้ว",
+      "en": "Wat Pho Kaeo"
+    },
+    "address": {
+      "en_full": "27, Moo 3, Soi phraramthi 2  sy 1, Bang Mot, Chom Thong, Bangkok, 10150",
+      "th_full": "27 หมู่ 3 ซอยพระรามที่ 2  ซอย 1 แขวง บางมด เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางมด",
+        "en": "Bang Mot",
+        "slug": "bang-mot"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-kaeo-01103504004"
+    }
+  },
+  {
+    "id": "01103504005",
+    "name": {
+      "th": "วัดนาคนิมิตรราษฎร์บำรุง",
+      "en": "Wat Nak Nimit"
+    },
+    "address": {
+      "en_full": "Moo 5, Chom Thong, Chom Thong, Bangkok, 10150",
+      "th_full": "หมู่ 5 แขวง จอมทอง เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nak-nimit-01103504005"
+    }
+  },
+  {
+    "id": "65110350001",
+    "name": {
+      "th": "วัดป่าธรรมไพศาล",
+      "en": "Wat Pa Tham Phaisan"
+    },
+    "address": {
+      "en_full": "Soi ekchay 30, Bang Khun Thian, Chom Thong, Bangkok, 10150",
+      "th_full": "ซอยเอกชัย 30 แขวง บางขุนเทียน เขต จอมทอง กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "district": {
+        "th": "เขต จอมทอง",
+        "en": "Chom Thong",
+        "slug": "chom-thong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-tham-phaisan-65110350001"
+    }
+  }
+]

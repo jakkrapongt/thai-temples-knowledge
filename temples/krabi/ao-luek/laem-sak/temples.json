@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05810502001",
+    "name": {
+      "th": "วัดสถิตโพธาราม",
+      "en": "Wat Sathit Photharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Laem Sak, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 4 แหลมสัก อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "แหลมสัก",
+        "en": "Laem Sak",
+        "slug": "laem-sak"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sathit-photharam-05810502001"
+    }
+  },
+  {
+    "id": "05810502002",
+    "name": {
+      "th": "วัดมหาธาตุแหลมสัก",
+      "en": "Wat Maha That Laem Sak"
+    },
+    "address": {
+      "en_full": "Moo 3, Laem Sak, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 3 แหลมสัก อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "แหลมสัก",
+        "en": "Laem Sak",
+        "slug": "laem-sak"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-that-laem-sak-05810502002"
+    }
+  },
+  {
+    "id": "05810502003",
+    "name": {
+      "th": "วัดป่าศิลาสวัสดิ์",
+      "en": "Wat Pa Silasawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Laem Sak, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 1 แหลมสัก อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "แหลมสัก",
+        "en": "Laem Sak",
+        "slug": "laem-sak"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-silasawat-05810502003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150609001",
+    "name": {
+      "th": "วัดนางชำ",
+      "en": "Wat Nang Cham"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Khanak, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 2 คลองขนาก วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "คลองขนาก",
+        "en": "Khlong Khanak",
+        "slug": "khlong-khanak"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-cham-02150609001"
+    }
+  },
+  {
+    "id": "02150609002",
+    "name": {
+      "th": "วัดโพธิ์เอน",
+      "en": "Wat Pho En Sittharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Khanak, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 6 คลองขนาก วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "คลองขนาก",
+        "en": "Khlong Khanak",
+        "slug": "khlong-khanak"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-en-sittharam-02150609002"
+    }
+  },
+  {
+    "id": "02150609003",
+    "name": {
+      "th": "วัดโพธิ์ศรี",
+      "en": "Wat Pho Si"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Khanak, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 6 คลองขนาก วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "คลองขนาก",
+        "en": "Khlong Khanak",
+        "slug": "khlong-khanak"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-02150609003"
+    }
+  }
+]

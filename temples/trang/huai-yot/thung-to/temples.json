@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920620001",
+    "name": {
+      "th": "วัดทุ่งต่อ",
+      "en": "Wat Thung To"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung To, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 5 ทุ่งต่อ ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "ทุ่งต่อ",
+        "en": "Thung To",
+        "slug": "thung-to"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-to-05920620001"
+    }
+  }
+]

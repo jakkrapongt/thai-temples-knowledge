@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02260202001",
+    "name": {
+      "th": "วัดจินดาราม",
+      "en": "Wat Chindaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Ko Pho, Pak Phli, Nakhon Nayok, 26130",
+      "th_full": "หมู่ 4 เกาะโพธิ์ ปากพลี นครนายก 26130",
+      "subdistrict": {
+        "th": "เกาะโพธิ์",
+        "en": "Ko Pho",
+        "slug": "ko-pho"
+      },
+      "district": {
+        "th": "ปากพลี",
+        "en": "Pak Phli",
+        "slug": "pak-phli"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chindaram-02260202001"
+    }
+  },
+  {
+    "id": "02260202002",
+    "name": {
+      "th": "วัดสะแกซึง",
+      "en": "Wat Sakae Sueng"
+    },
+    "address": {
+      "en_full": "1, Moo 3, Ko Pho, Pak Phli, Nakhon Nayok, 26130",
+      "th_full": "1 หมู่ 3 สะแกซึง เกาะโพธิ์ ปากพลี นครนายก 26130",
+      "subdistrict": {
+        "th": "เกาะโพธิ์",
+        "en": "Ko Pho",
+        "slug": "ko-pho"
+      },
+      "district": {
+        "th": "ปากพลี",
+        "en": "Pak Phli",
+        "slug": "pak-phli"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sakae-sueng-02260202002"
+    }
+  },
+  {
+    "id": "02260202003",
+    "name": {
+      "th": "วัดเกาะโพธิ์",
+      "en": "Wat Ko Pho"
+    },
+    "address": {
+      "en_full": "Moo 2, Ko Pho, Pak Phli, Nakhon Nayok, 26130",
+      "th_full": "หมู่ 2 เกาะโพธิ์ ปากพลี นครนายก 26130",
+      "subdistrict": {
+        "th": "เกาะโพธิ์",
+        "en": "Ko Pho",
+        "slug": "ko-pho"
+      },
+      "district": {
+        "th": "ปากพลี",
+        "en": "Pak Phli",
+        "slug": "pak-phli"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-pho-02260202003"
+    }
+  },
+  {
+    "id": "02260202004",
+    "name": {
+      "th": "วัดห้วยโรง",
+      "en": "Wat Huai Rong"
+    },
+    "address": {
+      "en_full": "Ko Pho, Pak Phli, Nakhon Nayok, 26130",
+      "th_full": "เกาะโพธิ์ ปากพลี นครนายก 26130",
+      "subdistrict": {
+        "th": "เกาะโพธิ์",
+        "en": "Ko Pho",
+        "slug": "ko-pho"
+      },
+      "district": {
+        "th": "ปากพลี",
+        "en": "Pak Phli",
+        "slug": "pak-phli"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-rong-02260202004"
+    }
+  }
+]

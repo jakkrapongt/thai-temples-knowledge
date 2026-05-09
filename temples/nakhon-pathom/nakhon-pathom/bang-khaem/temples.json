@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730102001",
+    "name": {
+      "th": "วัดบางแขม",
+      "en": "Wat Bang Khaem"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Khaem, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 6 บางแขม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "บางแขม",
+        "en": "Bang Khaem",
+        "slug": "bang-khaem"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khaem-02730102001"
+    }
+  },
+  {
+    "id": "02730102002",
+    "name": {
+      "th": "วัดลาดปลาเค้า",
+      "en": "Wat Lad Pla Kao (Nakhon Prathom)"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Khaem, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 9 บางแขม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "บางแขม",
+        "en": "Bang Khaem",
+        "slug": "bang-khaem"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lad-pla-kao-nakhon-prathom-02730102002"
+    }
+  },
+  {
+    "id": "02730102003",
+    "name": {
+      "th": "วัดดอนเสาเกียดมิลินทบุณยาราม",
+      "en": "Wat Don Sao Kiat"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Khaem, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 5 บางแขม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "บางแขม",
+        "en": "Bang Khaem",
+        "slug": "bang-khaem"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sao-kiat-02730102003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841210001",
+    "name": {
+      "th": "วัดไสดงวิสุทธิรังสิต",
+      "en": "Wat Aisdngwisuththirangsit"
+    },
+    "address": {
+      "en_full": "Moo 8, Thung Tao Mai, Ban Na San, Surat Thani, 84120",
+      "th_full": "หมู่ 8 ทุ่งเตาใหม่ บ้านนาสาร สุราษฎร์ธานี 84120",
+      "subdistrict": {
+        "th": "ทุ่งเตาใหม่",
+        "en": "Thung Tao Mai",
+        "slug": "thung-tao-mai"
+      },
+      "district": {
+        "th": "บ้านนาสาร",
+        "en": "Ban Na San",
+        "slug": "ban-na-san"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aisdngwisuththirangsit-05841210001"
+    }
+  }
+]

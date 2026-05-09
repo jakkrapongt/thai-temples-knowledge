@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03630803001",
+    "name": {
+      "th": "วัดเอนกสิงขร",
+      "en": "Wat Anek Sangkhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Klong, Umphang, Tak, 63170",
+      "th_full": "หมู่ 1 แม่กลอง อุ้มผาง ตาก 63170",
+      "subdistrict": {
+        "th": "แม่กลอง",
+        "en": "Mae Klong",
+        "slug": "mae-klong"
+      },
+      "district": {
+        "th": "อุ้มผาง",
+        "en": "Umphang",
+        "slug": "umphang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anek-sangkhon-03630803001"
+    }
+  },
+  {
+    "id": "03630806001",
+    "name": {
+      "th": "วัดไพรสณฑ์สุนทร",
+      "en": "Wat Aiphrsnthsunthr"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Klong, Umphang, Tak, 63170",
+      "th_full": "หมู่ 2 แม่กลอง อุ้มผาง ตาก 63170",
+      "subdistrict": {
+        "th": "แม่กลอง",
+        "en": "Mae Klong",
+        "slug": "mae-klong"
+      },
+      "district": {
+        "th": "อุ้มผาง",
+        "en": "Umphang",
+        "slug": "umphang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aiphrsnthsunthr-03630806001"
+    }
+  },
+  {
+    "id": "03630806002",
+    "name": {
+      "th": "วัดมหาวันวิเวก",
+      "en": "Wat Mahawan Wiwek"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Klong, Umphang, Tak, 63170",
+      "th_full": "หมู่ 1 แม่กลอง อุ้มผาง ตาก 63170",
+      "subdistrict": {
+        "th": "แม่กลอง",
+        "en": "Mae Klong",
+        "slug": "mae-klong"
+      },
+      "district": {
+        "th": "อุ้มผาง",
+        "en": "Umphang",
+        "slug": "umphang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mahawan-wiwek-03630806002"
+    }
+  }
+]

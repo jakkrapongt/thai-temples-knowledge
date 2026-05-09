@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05910201001",
+    "name": {
+      "th": "วัดพัฒนาราม",
+      "en": "Wat Phaththa Ram"
+    },
+    "address": {
+      "en_full": "Moo 1, Khuan Don, Khuan Don, Satun, 91160",
+      "th_full": "หมู่ 1 ควนโดน ควนโดน สตูล 91160",
+      "subdistrict": {
+        "th": "ควนโดน",
+        "en": "Khuan Don",
+        "slug": "khuan-don"
+      },
+      "district": {
+        "th": "ควนโดน",
+        "en": "Khuan Don",
+        "slug": "khuan-don"
+      },
+      "province": {
+        "th": "สตูล",
+        "en": "Satun",
+        "slug": "satun",
+        "code": "91"
+      },
+      "postal_code": "91160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phaththa-ram-05910201001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210605001",
+    "name": {
+      "th": "วัดราษฎร์อัสดาราม",
+      "en": "Wat Rat Atsadaram (Saphan Si)"
+    },
+    "address": {
+      "en_full": "Moo 3, Map Yang Phon, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 3 มาบยางพร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "มาบยางพร",
+        "en": "Map Yang Phon",
+        "slug": "map-yang-phon"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-atsadaram-saphan-si-02210605001"
+    }
+  },
+  {
+    "id": "02210605002",
+    "name": {
+      "th": "วัดมาบเตย",
+      "en": "Wat Map Toei"
+    },
+    "address": {
+      "en_full": "Moo 1, Map Yang Phon, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 มาบยางพร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "มาบยางพร",
+        "en": "Map Yang Phon",
+        "slug": "map-yang-phon"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-toei-02210605002"
+    }
+  },
+  {
+    "id": "02210605003",
+    "name": {
+      "th": "วัดมาบยางพร",
+      "en": "Wat Map Yang Phon"
+    },
+    "address": {
+      "en_full": "Moo 6, Map Yang Phon, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 6 มาบยางพร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "มาบยางพร",
+        "en": "Map Yang Phon",
+        "slug": "map-yang-phon"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-yang-phon-02210605003"
+    }
+  }
+]

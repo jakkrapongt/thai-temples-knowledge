@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02120504001",
+    "name": {
+      "th": "วัดปลายคลองขุนศรี",
+      "en": "Wat Plai Khlong Khun Si"
+    },
+    "address": {
+      "en_full": "Moo 3, Sai Yai, Sai Noi, Nonthaburi, 11150",
+      "th_full": "หมู่ 3 ไทรใหญ่ ไทรน้อย นนทบุรี 11150",
+      "subdistrict": {
+        "th": "ไทรใหญ่",
+        "en": "Sai Yai",
+        "slug": "sai-yai"
+      },
+      "district": {
+        "th": "ไทรน้อย",
+        "en": "Sai Noi",
+        "slug": "sai-noi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plai-khlong-khun-si-02120504001"
+    }
+  },
+  {
+    "id": "02120504002",
+    "name": {
+      "th": "วัดสโมสร",
+      "en": "Wat Samoson Kot"
+    },
+    "address": {
+      "en_full": "Moo 9, Sai Yai, Sai Noi, Nonthaburi, 11150",
+      "th_full": "หมู่ 9 ไทรใหญ่ ไทรน้อย นนทบุรี 11150",
+      "subdistrict": {
+        "th": "ไทรใหญ่",
+        "en": "Sai Yai",
+        "slug": "sai-yai"
+      },
+      "district": {
+        "th": "ไทรน้อย",
+        "en": "Sai Noi",
+        "slug": "sai-noi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samoson-kot-02120504002"
+    }
+  },
+  {
+    "id": "63112050001",
+    "name": {
+      "th": "วัดปิฎกธรรมาราม",
+      "en": "Wat Pitok Thammaram"
+    },
+    "address": {
+      "en_full": "17/6, Moo 10, Sai Yai, Sai Noi, Nonthaburi, 11150",
+      "th_full": "17/6 หมู่ 10 คลองหนึ่ง ไทรใหญ่ ไทรน้อย นนทบุรี 11150",
+      "subdistrict": {
+        "th": "ไทรใหญ่",
+        "en": "Sai Yai",
+        "slug": "sai-yai"
+      },
+      "district": {
+        "th": "ไทรน้อย",
+        "en": "Sai Noi",
+        "slug": "sai-noi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pitok-thammaram-63112050001"
+    }
+  }
+]

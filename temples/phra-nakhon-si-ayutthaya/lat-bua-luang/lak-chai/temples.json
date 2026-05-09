@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141002001",
+    "name": {
+      "th": "วัดลาดประทุมคงคาราม",
+      "en": "Wat Lad Prathum Khongkharam"
+    },
+    "address": {
+      "en_full": "Moo 8, Lak Chai, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 8 หลักชัย ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "หลักชัย",
+        "en": "Lak Chai",
+        "slug": "lak-chai"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lad-prathum-khongkharam-02141002001"
+    }
+  },
+  {
+    "id": "02141002002",
+    "name": {
+      "th": "วัดปทุมวัน",
+      "en": "Pathumwan Temple"
+    },
+    "address": {
+      "en_full": "Moo 5, Lak Chai, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 5 หลักชัย ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "หลักชัย",
+        "en": "Lak Chai",
+        "slug": "lak-chai"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/pathumwan-temple-02141002002"
+    }
+  },
+  {
+    "id": "02141002003",
+    "name": {
+      "th": "วัดหลักชัย",
+      "en": "Wat Lak Chai"
+    },
+    "address": {
+      "en_full": "Moo 2, Lak Chai, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 2 หลักชัย ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "หลักชัย",
+        "en": "Lak Chai",
+        "slug": "lak-chai"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-chai-02141002003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900303001",
+    "name": {
+      "th": "วัดเกษมรัตน์",
+      "en": "Wat Kasemrat"
+    },
+    "address": {
+      "en_full": "Moo 6, Saphan Mai Kaen, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 6 สะพานไม้แก่น จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "สะพานไม้แก่น",
+        "en": "Saphan Mai Kaen",
+        "slug": "saphan-mai-kaen"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasemrat-05900303001"
+    }
+  },
+  {
+    "id": "05900303002",
+    "name": {
+      "th": "วัดสะพานไม้แก่น",
+      "en": "Wat Saphan Mai Kaen"
+    },
+    "address": {
+      "en_full": "Moo 1, Saphan Mai Kaen, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 1 สะพานไม้แก่น จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "สะพานไม้แก่น",
+        "en": "Saphan Mai Kaen",
+        "slug": "saphan-mai-kaen"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saphan-mai-kaen-05900303002"
+    }
+  }
+]

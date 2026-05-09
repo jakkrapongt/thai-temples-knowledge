@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02600111001",
+    "name": {
+      "th": "วัดบ้านแก่ง",
+      "en": "Wat Ban Kaeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Kaeng, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 4 บ้านแก่ง เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kaeng-02600111001"
+    }
+  },
+  {
+    "id": "02600111002",
+    "name": {
+      "th": "วัดยาง",
+      "en": "Wat Chim Phli Yang Thon"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Kaeng, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 3 บ้านแก่ง เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chim-phli-yang-thon-02600111002"
+    }
+  },
+  {
+    "id": "02600111003",
+    "name": {
+      "th": "วัดเกาะแก้ว",
+      "en": "Wat Ko Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Kaeng, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 2 บ้านแก่ง เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-kaeo-02600111003"
+    }
+  },
+  {
+    "id": "02600111004",
+    "name": {
+      "th": "วัดวังหยวกใต้",
+      "en": "Wat Wang Yuak Tai"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Kaeng, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 6 บ้านแก่ง เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-yuak-tai-02600111004"
+    }
+  }
+]

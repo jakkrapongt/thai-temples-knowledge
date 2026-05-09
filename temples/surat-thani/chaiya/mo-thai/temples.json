@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05840608001",
+    "name": {
+      "th": "วัดสุทธาวาส",
+      "en": "Wat Sutthawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Mo Thai, Chaiya, Surat Thani, 84110",
+      "th_full": "หมู่ 2 โมถ่าย ไชยา สุราษฎร์ธานี 84110",
+      "subdistrict": {
+        "th": "โมถ่าย",
+        "en": "Mo Thai",
+        "slug": "mo-thai"
+      },
+      "district": {
+        "th": "ไชยา",
+        "en": "Chaiya",
+        "slug": "chaiya"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthawat-05840608001"
+    }
+  }
+]

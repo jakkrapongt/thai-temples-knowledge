@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920705001",
+    "name": {
+      "th": "วัดราษฎร์รังสรรค์",
+      "en": "Wat Rat Sangsan"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Maprang Nuea, Wang Wiset, Trang, 92220",
+      "th_full": "หมู่ 1 วังมะปรางเหนือ วังวิเศษ ตรัง 92220",
+      "subdistrict": {
+        "th": "วังมะปรางเหนือ",
+        "en": "Wang Maprang Nuea",
+        "slug": "wang-maprang-nuea"
+      },
+      "district": {
+        "th": "วังวิเศษ",
+        "en": "Wang Wiset",
+        "slug": "wang-wiset"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-sangsan-05920705001"
+    }
+  }
+]

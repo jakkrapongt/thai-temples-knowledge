@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760803001",
+    "name": {
+      "th": "วัดหนองมะกอก",
+      "en": "Wat Nong Makok"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Chan, Kaeng Krachan, Phetchaburi, 76170",
+      "th_full": "หมู่ 2 วังจันทร์ แก่งกระจาน เพชรบุรี 76170",
+      "subdistrict": {
+        "th": "วังจันทร์",
+        "en": "Wang Chan",
+        "slug": "wang-chan"
+      },
+      "district": {
+        "th": "แก่งกระจาน",
+        "en": "Kaeng Krachan",
+        "slug": "kaeng-krachan"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-makok-02760803001"
+    }
+  },
+  {
+    "id": "02760803002",
+    "name": {
+      "th": "วัดวังจันต์",
+      "en": "Wat Wang Chan"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Chan, Kaeng Krachan, Phetchaburi, 76170",
+      "th_full": "หมู่ 1 วังจันทร์ แก่งกระจาน เพชรบุรี 76170",
+      "subdistrict": {
+        "th": "วังจันทร์",
+        "en": "Wang Chan",
+        "slug": "wang-chan"
+      },
+      "district": {
+        "th": "แก่งกระจาน",
+        "en": "Kaeng Krachan",
+        "slug": "kaeng-krachan"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-chan-02760803002"
+    }
+  }
+]

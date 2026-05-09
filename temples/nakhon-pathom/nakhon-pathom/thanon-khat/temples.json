@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730109001",
+    "name": {
+      "th": "วัดเกาะวังไทร",
+      "en": "Wat Ko Wang Sai"
+    },
+    "address": {
+      "en_full": "Moo 3, Thanon Khat, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 3 ถนนขาด เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ถนนขาด",
+        "en": "Thanon Khat",
+        "slug": "thanon-khat"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-wang-sai-02730109001"
+    }
+  }
+]

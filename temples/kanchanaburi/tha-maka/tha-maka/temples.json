@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710506001",
+    "name": {
+      "th": "วัดท่ามะกา",
+      "en": "Wat Tha Maka"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Maka, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 3 ท่ามะกา ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-maka-02710506001"
+    }
+  },
+  {
+    "id": "02710506002",
+    "name": {
+      "th": "วัดหนองลานราษฎร์บำรุง",
+      "en": "Wat Nong Lan Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Maka, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 7 ท่ามะกา ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-lan-rat-bamrung-02710506002"
+    }
+  }
+]

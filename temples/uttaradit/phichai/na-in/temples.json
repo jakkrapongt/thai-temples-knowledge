@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03530709004",
+    "name": {
+      "th": "วัดนาอิน",
+      "en": "Wat Na In"
+    },
+    "address": {
+      "en_full": "Moo 3, Na In, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 3 นาอิน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นาอิน",
+        "en": "Na In",
+        "slug": "na-in"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-in-03530709004"
+    }
+  },
+  {
+    "id": "03530710001",
+    "name": {
+      "th": "วัดฟากบึง",
+      "en": "Wat Fak Bueng"
+    },
+    "address": {
+      "en_full": "Moo 4, Na In, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 4 นาอิน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นาอิน",
+        "en": "Na In",
+        "slug": "na-in"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-fak-bueng-03530710001"
+    }
+  },
+  {
+    "id": "03530710003",
+    "name": {
+      "th": "วัดคีรีรัตนวนาราม",
+      "en": "Wat Khiri Rattanawanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Na In, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 7 นาอิน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นาอิน",
+        "en": "Na In",
+        "slug": "na-in"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-rattanawanaram-03530710003"
+    }
+  }
+]

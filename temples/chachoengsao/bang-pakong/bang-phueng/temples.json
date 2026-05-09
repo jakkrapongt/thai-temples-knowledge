@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240405001",
+    "name": {
+      "th": "วัดบางผึ้ง",
+      "en": "Wat Bang Phueng"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Phueng, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 1 บางผึ้ง บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "บางผึ้ง",
+        "en": "Bang Phueng",
+        "slug": "bang-phueng"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phueng-02240405001"
+    }
+  }
+]

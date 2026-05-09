@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100803001",
+    "name": {
+      "th": "วัดสิตาราม",
+      "en": "Wat Sitaram"
+    },
+    "address": {
+      "en_full": "Khlong Maha Nak, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง คลองมหานาค เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง คลองมหานาค",
+        "en": "Khlong Maha Nak",
+        "slug": "khlong-maha-nak"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sitaram-01100803001"
+    }
+  }
+]

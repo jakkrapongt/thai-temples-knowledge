@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05840402001",
+    "name": {
+      "th": "วัดสมุทราราม",
+      "en": "Wat Samutthraram"
+    },
+    "address": {
+      "en_full": "Moo 3, Lipa Noi, Ko Samui, Surat Thani, 84140",
+      "th_full": "หมู่ 3 ลิปะน้อย เกาะสมุย สุราษฎร์ธานี 84140",
+      "subdistrict": {
+        "th": "ลิปะน้อย",
+        "en": "Lipa Noi",
+        "slug": "lipa-noi"
+      },
+      "district": {
+        "th": "เกาะสมุย",
+        "en": "Ko Samui",
+        "slug": "ko-samui"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samutthraram-05840402001"
+    }
+  },
+  {
+    "id": "05840402002",
+    "name": {
+      "th": "วัดนาราเจริญสุข",
+      "en": "Wat Nara Charoen Suk"
+    },
+    "address": {
+      "en_full": "Moo 2, Lipa Noi, Ko Samui, Surat Thani, 84140",
+      "th_full": "หมู่ 2 ลิปะน้อย เกาะสมุย สุราษฎร์ธานี 84140",
+      "subdistrict": {
+        "th": "ลิปะน้อย",
+        "en": "Lipa Noi",
+        "slug": "lipa-noi"
+      },
+      "district": {
+        "th": "เกาะสมุย",
+        "en": "Ko Samui",
+        "slug": "ko-samui"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nara-charoen-suk-05840402002"
+    }
+  },
+  {
+    "id": "62184040001",
+    "name": {
+      "th": "วัดดอนธูป",
+      "en": "Wat Don Thup"
+    },
+    "address": {
+      "en_full": "Moo 1, Lipa Noi, Ko Samui, Surat Thani, 84140",
+      "th_full": "หมู่ 1 ดอนธูป ลิปะน้อย เกาะสมุย สุราษฎร์ธานี 84140",
+      "subdistrict": {
+        "th": "ลิปะน้อย",
+        "en": "Lipa Noi",
+        "slug": "lipa-noi"
+      },
+      "district": {
+        "th": "เกาะสมุย",
+        "en": "Ko Samui",
+        "slug": "ko-samui"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-thup-62184040001"
+    }
+  }
+]

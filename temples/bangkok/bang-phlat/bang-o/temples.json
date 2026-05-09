@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01102502001",
+    "name": {
+      "th": "วัดฉัตรแก้วจงกลณี",
+      "en": "Wat Chat Kaeo"
+    },
+    "address": {
+      "en_full": "Bang O, Bang Phlat, Bangkok, 10700",
+      "th_full": "แขวง บางอ้อ เขต บางพลัด กรุงเทพมหานคร 10700",
+      "subdistrict": {
+        "th": "แขวง บางอ้อ",
+        "en": "Bang O",
+        "slug": "bang-o"
+      },
+      "district": {
+        "th": "เขต บางพลัด",
+        "en": "Bang Phlat",
+        "slug": "bang-phlat"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10700"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chat-kaeo-01102502001"
+    }
+  },
+  {
+    "id": "01102502002",
+    "name": {
+      "th": "วัดวิมุตยาราม",
+      "en": "Wat Wimut Yaram"
+    },
+    "address": {
+      "en_full": "Bang O, Bang Phlat, Bangkok, 10700",
+      "th_full": "แขวง บางอ้อ เขต บางพลัด กรุงเทพมหานคร 10700",
+      "subdistrict": {
+        "th": "แขวง บางอ้อ",
+        "en": "Bang O",
+        "slug": "bang-o"
+      },
+      "district": {
+        "th": "เขต บางพลัด",
+        "en": "Bang Phlat",
+        "slug": "bang-phlat"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10700"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wimut-yaram-01102502002"
+    }
+  },
+  {
+    "id": "01102502003",
+    "name": {
+      "th": "วัดสามัคคีสุทธาวาส",
+      "en": "Wat Samakkhi Sutthawat"
+    },
+    "address": {
+      "en_full": "481, Soi chraysnithwngs 85, Bang O, Bang Phlat, Bangkok, 10700",
+      "th_full": "481 ซอยจรัญสนิทวงศ์ 85 แขวง บางอ้อ เขต บางพลัด กรุงเทพมหานคร 10700",
+      "subdistrict": {
+        "th": "แขวง บางอ้อ",
+        "en": "Bang O",
+        "slug": "bang-o"
+      },
+      "district": {
+        "th": "เขต บางพลัด",
+        "en": "Bang Phlat",
+        "slug": "bang-phlat"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10700"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-sutthawat-01102502003"
+    }
+  }
+]

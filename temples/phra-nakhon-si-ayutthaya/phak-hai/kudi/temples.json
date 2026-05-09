@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140809001",
+    "name": {
+      "th": "วัดฤาไชย",
+      "en": "Wat Rue Chai"
+    },
+    "address": {
+      "en_full": "Moo 5, Kudi, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 5 กุฎี ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "กุฎี",
+        "en": "Kudi",
+        "slug": "kudi"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rue-chai-02140809001"
+    }
+  },
+  {
+    "id": "02140809002",
+    "name": {
+      "th": "วัดโคกทอง",
+      "en": "Wat Khok Thong"
+    },
+    "address": {
+      "en_full": "Moo 12, Kudi, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 12 กุฎี ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "กุฎี",
+        "en": "Kudi",
+        "slug": "kudi"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-thong-02140809002"
+    }
+  }
+]

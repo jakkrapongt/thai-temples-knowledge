@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04402005001",
+    "name": {
+      "th": "วัดซำภูทอง",
+      "en": "Wat Sam Phu Thong Nuea"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Muang, Phu Pha Man, Khon Kaen, 40350",
+      "th_full": "หมู่ 1 ห้วยม่วง ภูผาม่าน ขอนแก่น 40350",
+      "subdistrict": {
+        "th": "ห้วยม่วง",
+        "en": "Huai Muang",
+        "slug": "huai-muang"
+      },
+      "district": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man",
+        "slug": "phu-pha-man"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-phu-thong-nuea-04402005001"
+    }
+  },
+  {
+    "id": "04402005002",
+    "name": {
+      "th": "วัดเขาสามยอด",
+      "en": "Wat Pa Khao Sam Yot"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Muang, Phu Pha Man, Khon Kaen, 40350",
+      "th_full": "หมู่ 3 ห้วยม่วง ภูผาม่าน ขอนแก่น 40350",
+      "subdistrict": {
+        "th": "ห้วยม่วง",
+        "en": "Huai Muang",
+        "slug": "huai-muang"
+      },
+      "district": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man",
+        "slug": "phu-pha-man"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khao-sam-yot-04402005002"
+    }
+  },
+  {
+    "id": "04402005003",
+    "name": {
+      "th": "วัดห้วยซ้อ",
+      "en": "Wat Huai So"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Muang, Phu Pha Man, Khon Kaen, 40350",
+      "th_full": "หมู่ 5 ห้วยม่วง ภูผาม่าน ขอนแก่น 40350",
+      "subdistrict": {
+        "th": "ห้วยม่วง",
+        "en": "Huai Muang",
+        "slug": "huai-muang"
+      },
+      "district": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man",
+        "slug": "phu-pha-man"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-so-04402005003"
+    }
+  }
+]

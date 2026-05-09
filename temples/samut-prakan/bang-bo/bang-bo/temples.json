@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02110201001",
+    "name": {
+      "th": "วัดบางบ่อ",
+      "en": "Wat Bang Bo"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Bo, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 3 บางบ่อ บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-bo-02110201001"
+    }
+  },
+  {
+    "id": "02110201002",
+    "name": {
+      "th": "วัดสุคันธาวาส",
+      "en": "Wat Sukhan Thawat"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Bo, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 8 บางบ่อ บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhan-thawat-02110201002"
+    }
+  },
+  {
+    "id": "02110201003",
+    "name": {
+      "th": "วัดคอลาด",
+      "en": "Wat Kho Lat"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Bo, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 11 บางบ่อ บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kho-lat-02110201003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "68180110001",
+    "name": {
+      "th": "วัดประดู่หอม",
+      "en": "Wat Pradu Hom"
+    },
+    "address": {
+      "en_full": "Moo 4, Krung Yan, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 4 ป่าไม้ กรุงหยัน ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "กรุงหยัน",
+        "en": "Krung Yan",
+        "slug": "krung-yan"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradu-hom-68180110001"
+    }
+  }
+]

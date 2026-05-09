@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760614001",
+    "name": {
+      "th": "วัดหนองแก",
+      "en": "Wat Nong Kae"
+    },
+    "address": {
+      "en_full": "Moo 6, Rai Sathon, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 6 ไร่สะท้อน บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ไร่สะท้อน",
+        "en": "Rai Sathon",
+        "slug": "rai-sathon"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kae-02760614001"
+    }
+  },
+  {
+    "id": "02760614002",
+    "name": {
+      "th": "วัดบ่อบุญ",
+      "en": "Wat Bo Bun"
+    },
+    "address": {
+      "en_full": "Moo 1, Rai Sathon, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 1 ไร่สะท้อน บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ไร่สะท้อน",
+        "en": "Rai Sathon",
+        "slug": "rai-sathon"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-bun-02760614002"
+    }
+  }
+]

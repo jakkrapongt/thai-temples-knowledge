@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05900404001",
+    "name": {
+      "th": "วัดลำพดจินดาราม",
+      "en": "Wat Lam Phot Chintaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Sai, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 3 คลองทราย นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "คลองทราย",
+        "en": "Khlong Sai",
+        "slug": "khlong-sai"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-phot-chintaram-05900404001"
+    }
+  },
+  {
+    "id": "05900404002",
+    "name": {
+      "th": "วัดลำชิง",
+      "en": "Wat Lam Ching"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Sai, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 2 คลองทราย นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "คลองทราย",
+        "en": "Khlong Sai",
+        "slug": "khlong-sai"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-ching-05900404002"
+    }
+  },
+  {
+    "id": "05900404003",
+    "name": {
+      "th": "วัดโต้นนทาราม",
+      "en": "Wat To Nontharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Sai, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 7 คลองทราย นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "คลองทราย",
+        "en": "Khlong Sai",
+        "slug": "khlong-sai"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-to-nontharam-05900404003"
+    }
+  },
+  {
+    "id": "05900404004",
+    "name": {
+      "th": "วัดราชมานิตสถิตมหาธาตุเจดีย์ศรีทักษิณ",
+      "en": "Wat Ratcha Manit"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Sai, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 2 คลองทราย นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "คลองทราย",
+        "en": "Khlong Sai",
+        "slug": "khlong-sai"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ratcha-manit-05900404004"
+    }
+  }
+]

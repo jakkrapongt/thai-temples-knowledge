@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05960804001",
+    "name": {
+      "th": "วัดนิคมแว้ง",
+      "en": "Wat Nikhom Waeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Lochut, Waeng, Narathiwat, 96160",
+      "th_full": "หมู่ 6 นิคมแว้ง โละจูด แว้ง นราธิวาส 96160",
+      "subdistrict": {
+        "th": "โละจูด",
+        "en": "Lochut",
+        "slug": "lochut"
+      },
+      "district": {
+        "th": "แว้ง",
+        "en": "Waeng",
+        "slug": "waeng"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-waeng-05960804001"
+    }
+  }
+]

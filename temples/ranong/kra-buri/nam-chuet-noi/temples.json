@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850402001",
+    "name": {
+      "th": "วัดตรอกปรือ",
+      "en": "Wat Tok Prue"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Chuet Noi, Kra Buri, Ranong, 85110",
+      "th_full": "หมู่ 4 น้ำจืดน้อย กระบุรี ระนอง 85110",
+      "subdistrict": {
+        "th": "น้ำจืดน้อย",
+        "en": "Nam Chuet Noi",
+        "slug": "nam-chuet-noi"
+      },
+      "district": {
+        "th": "กระบุรี",
+        "en": "Kra Buri",
+        "slug": "kra-buri"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tok-prue-05850402001"
+    }
+  }
+]

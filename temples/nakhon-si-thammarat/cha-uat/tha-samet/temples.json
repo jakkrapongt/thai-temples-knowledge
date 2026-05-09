@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800702001",
+    "name": {
+      "th": "วัดดิษฐวราราม",
+      "en": "Wat Ditthawararam"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Samet, Cha-uat, Nakhon Si Thammarat, 80180",
+      "th_full": "หมู่ 6 ท่าเสม็ด ชะอวด นครศรีธรรมราช 80180",
+      "subdistrict": {
+        "th": "ท่าเสม็ด",
+        "en": "Tha Samet",
+        "slug": "tha-samet"
+      },
+      "district": {
+        "th": "ชะอวด",
+        "en": "Cha-uat",
+        "slug": "cha-uat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ditthawararam-05800702001"
+    }
+  },
+  {
+    "id": "05800702005",
+    "name": {
+      "th": "วัดน้ำดำ",
+      "en": "Ban Bo Nam Dam"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Samet, Cha-uat, Nakhon Si Thammarat, 80180",
+      "th_full": "หมู่ 5 ท่าเสม็ด ชะอวด นครศรีธรรมราช 80180",
+      "subdistrict": {
+        "th": "ท่าเสม็ด",
+        "en": "Tha Samet",
+        "slug": "tha-samet"
+      },
+      "district": {
+        "th": "ชะอวด",
+        "en": "Cha-uat",
+        "slug": "cha-uat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/ban-bo-nam-dam-05800702005"
+    }
+  }
+]

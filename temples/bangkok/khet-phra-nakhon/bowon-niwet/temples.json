@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01100107001",
+    "name": {
+      "th": "วัดบวรนิเวศวิหาร",
+      "en": "Wat Bowonniwet Vihara"
+    },
+    "address": {
+      "en_full": "Bowon Niwet, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "แขวง บวรนิเวศ เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง บวรนิเวศ",
+        "en": "Bowon Niwet",
+        "slug": "bowon-niwet"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bowonniwet-vihara-01100107001"
+    }
+  },
+  {
+    "id": "01100107002",
+    "name": {
+      "th": "วัดราชนัดดาราม",
+      "en": "Wat Ratchanatdaram Worawiharn"
+    },
+    "address": {
+      "en_full": "Bowon Niwet, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "แขวง บวรนิเวศ เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง บวรนิเวศ",
+        "en": "Bowon Niwet",
+        "slug": "bowon-niwet"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ratchanatdaram-worawiharn-01100107002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820505001",
+    "name": {
+      "th": "วัดควรนิยม",
+      "en": "Wat Khuan Niyom"
+    },
+    "address": {
+      "en_full": "Moo 5, Tam Tua, Takua Pa, Phangnga, 82110",
+      "th_full": "หมู่ 5 ตำตัว ตะกั่วป่า พังงา 82110",
+      "subdistrict": {
+        "th": "ตำตัว",
+        "en": "Tam Tua",
+        "slug": "tam-tua"
+      },
+      "district": {
+        "th": "ตะกั่วป่า",
+        "en": "Takua Pa",
+        "slug": "takua-pa"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-niyom-05820505001"
+    }
+  }
+]

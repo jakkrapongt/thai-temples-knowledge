@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140415001",
+    "name": {
+      "th": "วัดกกแก้วบูรพา",
+      "en": "Wat Kokkaewburapha"
+    },
+    "address": {
+      "en_full": "Moo 2, Kok Kaeo Burapha, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 2 หนองกก กกแก้วบูรพา บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "กกแก้วบูรพา",
+        "en": "Kok Kaeo Burapha",
+        "slug": "kok-kaeo-burapha"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kokkaewburapha-02140415001"
+    }
+  },
+  {
+    "id": "02140415002",
+    "name": {
+      "th": "วัดสง่างาม",
+      "en": "WAT SA NGA  NGAM"
+    },
+    "address": {
+      "en_full": "Moo 3, Kok Kaeo Burapha, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 3 กกแก้วบูรพา บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "กกแก้วบูรพา",
+        "en": "Kok Kaeo Burapha",
+        "slug": "kok-kaeo-burapha"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-nga-ngam-02140415002"
+    }
+  }
+]

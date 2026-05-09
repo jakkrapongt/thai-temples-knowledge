@@ -1,0 +1,631 @@
+[
+  {
+    "id": "03620111004",
+    "name": {
+      "th": "วัดเทพนคร",
+      "en": "Wat Thep Nakhon"
+    },
+    "address": {
+      "en_full": "Moo 15, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 15 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nakhon-03620111004"
+    }
+  },
+  {
+    "id": "03620113001",
+    "name": {
+      "th": "วัดคณฑีศรีวชิราราม",
+      "en": "Wat Khon Thi Wachiraram"
+    },
+    "address": {
+      "en_full": "Moo 9, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 9 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khon-thi-wachiraram-03620113001"
+    }
+  },
+  {
+    "id": "03620113002",
+    "name": {
+      "th": "วัดโขมงหัก",
+      "en": "Wat Khamong Hak"
+    },
+    "address": {
+      "en_full": "Moo 13, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 13 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khamong-hak-03620113002"
+    }
+  },
+  {
+    "id": "03620113003",
+    "name": {
+      "th": "วัดบ่อเงิน",
+      "en": "Wat Bo Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 12, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 12 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-ngoen-03620113003"
+    }
+  },
+  {
+    "id": "03620113004",
+    "name": {
+      "th": "วัดวังโบสถ์",
+      "en": "Wat Wang Bot"
+    },
+    "address": {
+      "en_full": "Moo 1, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 1 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-bot-03620113004"
+    }
+  },
+  {
+    "id": "03620113005",
+    "name": {
+      "th": "วัดท่าตะคร้อเขาทอง",
+      "en": "Wat Tha Takhro Khao Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 5 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-takhro-khao-thong-03620113005"
+    }
+  },
+  {
+    "id": "03620113006",
+    "name": {
+      "th": "วัดมิตรศรัทธาธรรม",
+      "en": "Wat Mit Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 16, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 16 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mit-sattha-tham-03620113006"
+    }
+  },
+  {
+    "id": "03620113007",
+    "name": {
+      "th": "วัดสระสิงห์โต",
+      "en": "Wat Sa Sing To"
+    },
+    "address": {
+      "en_full": "Moo 8, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 8 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-sing-to-03620113007"
+    }
+  },
+  {
+    "id": "03620113008",
+    "name": {
+      "th": "วัดหนองเต่า",
+      "en": "Wat Hnngeta"
+    },
+    "address": {
+      "en_full": "Moo 11, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 11 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hnngeta-03620113008"
+    }
+  },
+  {
+    "id": "03620113009",
+    "name": {
+      "th": "วัดไทรย้อย",
+      "en": "Wat Sai Yoi"
+    },
+    "address": {
+      "en_full": "Moo 17, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 17 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-yoi-03620113009"
+    }
+  },
+  {
+    "id": "03620113010",
+    "name": {
+      "th": "วัดมะกอกหวาน",
+      "en": "Wat Makok Wan"
+    },
+    "address": {
+      "en_full": "Moo 7, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 7 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makok-wan-03620113010"
+    }
+  },
+  {
+    "id": "03620113011",
+    "name": {
+      "th": "วัดบ่อตาโพธิ์",
+      "en": "Wat Bo Ta Pho"
+    },
+    "address": {
+      "en_full": "Moo 10, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 10 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-ta-pho-03620113011"
+    }
+  },
+  {
+    "id": "03620113012",
+    "name": {
+      "th": "วัดตลุกงาม",
+      "en": "Wat Taluk Ngam"
+    },
+    "address": {
+      "en_full": "Moo 6, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 6 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-taluk-ngam-03620113012"
+    }
+  },
+  {
+    "id": "03620113014",
+    "name": {
+      "th": "วัดวังทองหลาง",
+      "en": "Wat Wang Thonglang"
+    },
+    "address": {
+      "en_full": "Moo 14, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 14 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-thonglang-03620113014"
+    }
+  },
+  {
+    "id": "03620113015",
+    "name": {
+      "th": "วัดบ้านไร่",
+      "en": "Wat Ban Rai Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 3, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 3 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rai-phatthana-03620113015"
+    }
+  },
+  {
+    "id": "03620113016",
+    "name": {
+      "th": "วัดร่วมใจสามัคคีธรรม",
+      "en": "Wat Ruam Chai Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 20, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 20 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ruam-chai-samakkhi-tham-03620113016"
+    }
+  },
+  {
+    "id": "03620113017",
+    "name": {
+      "th": "วัดกลางทุ่ง",
+      "en": "Wat Klang Thung"
+    },
+    "address": {
+      "en_full": "Moo 8, Thep Nakhon, Mueang Kamphaeng Phet, Kamphaeng Phet, 62000",
+      "th_full": "หมู่ 8 เทพนคร เมืองกำแพงเพชร กำแพงเพชร 62000",
+      "subdistrict": {
+        "th": "เทพนคร",
+        "en": "Thep Nakhon",
+        "slug": "thep-nakhon"
+      },
+      "district": {
+        "th": "เมืองกำแพงเพชร",
+        "en": "Mueang Kamphaeng Phet",
+        "slug": "mueang-kamphaeng-phet"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-thung-03620113017"
+    }
+  }
+]

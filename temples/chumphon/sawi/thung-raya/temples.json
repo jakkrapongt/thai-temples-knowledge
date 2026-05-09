@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05860703001",
+    "name": {
+      "th": "วัดชุมแสง",
+      "en": "Wat Chum Saeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Raya, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 3 ทุ่งระยะ สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "ทุ่งระยะ",
+        "en": "Thung Raya",
+        "slug": "thung-raya"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chum-saeng-05860703001"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01100307001",
+    "name": {
+      "th": "วัดลำพะอง",
+      "en": "Wat Lam Pha-ong"
+    },
+    "address": {
+      "en_full": "Moo 7, Lam Phak Chi, Nong Chok, Bangkok, 10530",
+      "th_full": "หมู่ 7 แขวง ลำผักชี เขต หนองจอก กรุงเทพมหานคร 10530",
+      "subdistrict": {
+        "th": "แขวง ลำผักชี",
+        "en": "Lam Phak Chi",
+        "slug": "lam-phak-chi"
+      },
+      "district": {
+        "th": "เขต หนองจอก",
+        "en": "Nong Chok",
+        "slug": "nong-chok"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10530"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-pha-ong-01100307001"
+    }
+  },
+  {
+    "id": "01100307002",
+    "name": {
+      "th": "วัดอู่ตะเภา",
+      "en": "Wat U Taphao"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Phak Chi, Nong Chok, Bangkok, 10530",
+      "th_full": "หมู่ 4 แขวง ลำผักชี เขต หนองจอก กรุงเทพมหานคร 10530",
+      "subdistrict": {
+        "th": "แขวง ลำผักชี",
+        "en": "Lam Phak Chi",
+        "slug": "lam-phak-chi"
+      },
+      "district": {
+        "th": "เขต หนองจอก",
+        "en": "Nong Chok",
+        "slug": "nong-chok"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10530"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-u-taphao-01100307002"
+    }
+  },
+  {
+    "id": "01100307003",
+    "name": {
+      "th": "วัดเจียระดับ",
+      "en": "Chia Radap"
+    },
+    "address": {
+      "en_full": "Moo 9, Lam Phak Chi, Nong Chok, Bangkok, 10530",
+      "th_full": "หมู่ 9 แขวง ลำผักชี เขต หนองจอก กรุงเทพมหานคร 10530",
+      "subdistrict": {
+        "th": "แขวง ลำผักชี",
+        "en": "Lam Phak Chi",
+        "slug": "lam-phak-chi"
+      },
+      "district": {
+        "th": "เขต หนองจอก",
+        "en": "Nong Chok",
+        "slug": "nong-chok"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10530"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/chia-radap-01100307003"
+    }
+  },
+  {
+    "id": "01100307004",
+    "name": {
+      "th": "วัดลำผักชี",
+      "en": "Wat Lam Phak Chi"
+    },
+    "address": {
+      "en_full": "Moo 6, Lam Phak Chi, Nong Chok, Bangkok, 10530",
+      "th_full": "หมู่ 6 แขวง ลำผักชี เขต หนองจอก กรุงเทพมหานคร 10530",
+      "subdistrict": {
+        "th": "แขวง ลำผักชี",
+        "en": "Lam Phak Chi",
+        "slug": "lam-phak-chi"
+      },
+      "district": {
+        "th": "เขต หนองจอก",
+        "en": "Nong Chok",
+        "slug": "nong-chok"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10530"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-phak-chi-01100307004"
+    }
+  }
+]

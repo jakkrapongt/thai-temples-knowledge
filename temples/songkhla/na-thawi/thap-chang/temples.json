@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05900408001",
+    "name": {
+      "th": "วัดบ้านลุ่ม",
+      "en": "Wat Ban Lum"
+    },
+    "address": {
+      "en_full": "Moo 8, Thap Chang, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 8 ทับช้าง นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ทับช้าง",
+        "en": "Thap Chang",
+        "slug": "thap-chang"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lum-05900408001"
+    }
+  },
+  {
+    "id": "05900408002",
+    "name": {
+      "th": "วัดวังไทร",
+      "en": "Wat Wang Sai"
+    },
+    "address": {
+      "en_full": "Moo 6, Thap Chang, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 6 ทับช้าง นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ทับช้าง",
+        "en": "Thap Chang",
+        "slug": "thap-chang"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-sai-05900408002"
+    }
+  },
+  {
+    "id": "05900408003",
+    "name": {
+      "th": "วัดทับช้าง",
+      "en": "Wat Thap Chang"
+    },
+    "address": {
+      "en_full": "Moo 1, Thap Chang, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 1 ทับช้าง นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ทับช้าง",
+        "en": "Thap Chang",
+        "slug": "thap-chang"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-chang-05900408003"
+    }
+  },
+  {
+    "id": "67190040001",
+    "name": {
+      "th": "วัดป่าจงเจริญ",
+      "en": "Wat Pa Chong Charoen"
+    },
+    "address": {
+      "en_full": "Moo 10, Thap Chang, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 10 เกาะจง ทับช้าง นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ทับช้าง",
+        "en": "Thap Chang",
+        "slug": "thap-chang"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chong-charoen-67190040001"
+    }
+  }
+]

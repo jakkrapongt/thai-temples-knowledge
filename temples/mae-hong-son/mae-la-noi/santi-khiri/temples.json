@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03580507001",
+    "name": {
+      "th": "วัดแม่ปาง",
+      "en": "Wat Mae Pang"
+    },
+    "address": {
+      "en_full": "Moo 1, Santi Khiri, Mae La Noi, Mae Hong Son, 58120",
+      "th_full": "หมู่ 1 สันติคีรี แม่ลาน้อย แม่ฮ่องสอน 58120",
+      "subdistrict": {
+        "th": "สันติคีรี",
+        "en": "Santi Khiri",
+        "slug": "santi-khiri"
+      },
+      "district": {
+        "th": "แม่ลาน้อย",
+        "en": "Mae La Noi",
+        "slug": "mae-la-noi"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-pang-03580507001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02250106001",
+    "name": {
+      "th": "วัดสง่างาม",
+      "en": "Wat Sanga Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Boribun, Mueang Prachin Buri, Prachin Buri, 25000",
+      "th_full": "หมู่ 2 บางบริบูรณ์ เมืองปราจีนบุรี ปราจีนบุรี 25000",
+      "subdistrict": {
+        "th": "บางบริบูรณ์",
+        "en": "Bang Boribun",
+        "slug": "bang-boribun"
+      },
+      "district": {
+        "th": "เมืองปราจีนบุรี",
+        "en": "Mueang Prachin Buri",
+        "slug": "mueang-prachin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanga-ngam-02250106001"
+    }
+  }
+]

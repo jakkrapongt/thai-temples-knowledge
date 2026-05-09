@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03560402001",
+    "name": {
+      "th": "วัดศรีเมืองมาง",
+      "en": "Wat Si Mueang Mang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Mang, Chiang Muan, Phayao, 56160",
+      "th_full": "หมู่ 1 บ้านมาง เชียงม่วน พะเยา 56160",
+      "subdistrict": {
+        "th": "บ้านมาง",
+        "en": "Ban Mang",
+        "slug": "ban-mang"
+      },
+      "district": {
+        "th": "เชียงม่วน",
+        "en": "Chiang Muan",
+        "slug": "chiang-muan"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mueang-mang-03560402001"
+    }
+  },
+  {
+    "id": "03560402002",
+    "name": {
+      "th": "วัดทุ่งมอก",
+      "en": "Wat Thung Mok"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Mang, Chiang Muan, Phayao, 56160",
+      "th_full": "หมู่ 5 บ้านมาง เชียงม่วน พะเยา 56160",
+      "subdistrict": {
+        "th": "บ้านมาง",
+        "en": "Ban Mang",
+        "slug": "ban-mang"
+      },
+      "district": {
+        "th": "เชียงม่วน",
+        "en": "Chiang Muan",
+        "slug": "chiang-muan"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-mok-03560402002"
+    }
+  },
+  {
+    "id": "03560402003",
+    "name": {
+      "th": "วัดป่าแขม",
+      "en": "Wat Pa Khaem"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Mang, Chiang Muan, Phayao, 56160",
+      "th_full": "หมู่ 4 บ้านมาง เชียงม่วน พะเยา 56160",
+      "subdistrict": {
+        "th": "บ้านมาง",
+        "en": "Ban Mang",
+        "slug": "ban-mang"
+      },
+      "district": {
+        "th": "เชียงม่วน",
+        "en": "Chiang Muan",
+        "slug": "chiang-muan"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khaem-03560402003"
+    }
+  },
+  {
+    "id": "03560402004",
+    "name": {
+      "th": "วัดบ่อเบี้ย",
+      "en": "Wat Bo Bia"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Mang, Chiang Muan, Phayao, 56160",
+      "th_full": "หมู่ 6 บ้านมาง เชียงม่วน พะเยา 56160",
+      "subdistrict": {
+        "th": "บ้านมาง",
+        "en": "Ban Mang",
+        "slug": "ban-mang"
+      },
+      "district": {
+        "th": "เชียงม่วน",
+        "en": "Chiang Muan",
+        "slug": "chiang-muan"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-bia-03560402004"
+    }
+  }
+]

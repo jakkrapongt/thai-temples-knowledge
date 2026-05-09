@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140111001",
+    "name": {
+      "th": "วัดโคกจินดาราม",
+      "en": "Wa Khok Chindaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Takhian, Phra Nakhon Si Ayutthaya, Phra Nakhon Si Ayutthaya, 13000",
+      "th_full": "หมู่ 7 คลองตะเคียน พระนครศรีอยุธยา พระนครศรีอยุธยา 13000",
+      "subdistrict": {
+        "th": "คลองตะเคียน",
+        "en": "Khlong Takhian",
+        "slug": "khlong-takhian"
+      },
+      "district": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wa-khok-chindaram-02140111001"
+    }
+  }
+]

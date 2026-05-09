@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04411812001",
+    "name": {
+      "th": "วัดผากลางนา",
+      "en": "Wat Pha Klang Na"
+    },
+    "address": {
+      "en_full": "Moo 3, Samakkhi, Nam Som, Udon Thani, 41210",
+      "th_full": "หมู่ 3 สามัคคี น้ำโสม อุดรธานี 41210",
+      "subdistrict": {
+        "th": "สามัคคี",
+        "en": "Samakkhi",
+        "slug": "samakkhi"
+      },
+      "district": {
+        "th": "น้ำโสม",
+        "en": "Nam Som",
+        "slug": "nam-som"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-klang-na-04411812001"
+    }
+  },
+  {
+    "id": "04411812006",
+    "name": {
+      "th": "วัดโชคชัยสามัคคีธรรม",
+      "en": "Wat Chok Chai Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Samakkhi, Nam Som, Udon Thani, 41210",
+      "th_full": "หมู่ 2 สามัคคี น้ำโสม อุดรธานี 41210",
+      "subdistrict": {
+        "th": "สามัคคี",
+        "en": "Samakkhi",
+        "slug": "samakkhi"
+      },
+      "district": {
+        "th": "น้ำโสม",
+        "en": "Nam Som",
+        "slug": "nam-som"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chok-chai-samakkhi-tham-04411812006"
+    }
+  },
+  {
+    "id": "65141180005",
+    "name": {
+      "th": "วัดโพธิ์สว่างรังษี",
+      "en": "Wat Pho Sawang Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 4, Samakkhi, Nam Som, Udon Thani, 41210",
+      "th_full": "หมู่ 4 ผากลางนา สามัคคี น้ำโสม อุดรธานี 41210",
+      "subdistrict": {
+        "th": "สามัคคี",
+        "en": "Samakkhi",
+        "slug": "samakkhi"
+      },
+      "district": {
+        "th": "น้ำโสม",
+        "en": "Nam Som",
+        "slug": "nam-som"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-sawang-rangsi-65141180005"
+    }
+  },
+  {
+    "id": "67141180001",
+    "name": {
+      "th": "วัดศิริเจริญสุข",
+      "en": "Wat Siri Charoen Suk"
+    },
+    "address": {
+      "en_full": "Moo 1, Samakkhi, Nam Som, Udon Thani, 41210",
+      "th_full": "หมู่ 1 สามัคคี สามัคคี น้ำโสม อุดรธานี 41210",
+      "subdistrict": {
+        "th": "สามัคคี",
+        "en": "Samakkhi",
+        "slug": "samakkhi"
+      },
+      "district": {
+        "th": "น้ำโสม",
+        "en": "Nam Som",
+        "slug": "nam-som"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-charoen-suk-67141180001"
+    }
+  }
+]

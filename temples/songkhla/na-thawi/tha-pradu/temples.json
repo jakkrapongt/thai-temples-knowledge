@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900406001",
+    "name": {
+      "th": "วัดเขตตาราม",
+      "en": "Wat Khettaram (Thung Kha)"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Pradu, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 8 ท่าประดู่ นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ท่าประดู่",
+        "en": "Tha Pradu",
+        "slug": "tha-pradu"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khettaram-thung-kha-05900406001"
+    }
+  },
+  {
+    "id": "05900406002",
+    "name": {
+      "th": "วัดท่าประดู่",
+      "en": "Wat Tha Pradu"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Pradu, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 1 ท่าประดู่ นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ท่าประดู่",
+        "en": "Tha Pradu",
+        "slug": "tha-pradu"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-pradu-05900406002"
+    }
+  }
+]

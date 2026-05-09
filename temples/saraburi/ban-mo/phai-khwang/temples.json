@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190607001",
+    "name": {
+      "th": "วัดมะขามเรียง",
+      "en": "Wat Makham Riang"
+    },
+    "address": {
+      "en_full": "Moo 2, Phai Khwang, Ban Mo, Saraburi, 18130",
+      "th_full": "หมู่ 2 ไผ่ขวาง บ้านหมอ สระบุรี 18130",
+      "subdistrict": {
+        "th": "ไผ่ขวาง",
+        "en": "Phai Khwang",
+        "slug": "phai-khwang"
+      },
+      "district": {
+        "th": "บ้านหมอ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makham-riang-02190607001"
+    }
+  },
+  {
+    "id": "02190607002",
+    "name": {
+      "th": "วัดหนองพันเรือ",
+      "en": "Wat Nong Phan Ruea"
+    },
+    "address": {
+      "en_full": "Moo 1, Phai Khwang, Ban Mo, Saraburi, 18130",
+      "th_full": "หมู่ 1 ไผ่ขวาง บ้านหมอ สระบุรี 18130",
+      "subdistrict": {
+        "th": "ไผ่ขวาง",
+        "en": "Phai Khwang",
+        "slug": "phai-khwang"
+      },
+      "district": {
+        "th": "บ้านหมอ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phan-ruea-02190607002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02110204001",
+    "name": {
+      "th": "วัดโคธาราม",
+      "en": "Wat Khotharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Phriang, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 3 บางเพรียง บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางเพรียง",
+        "en": "Bang Phriang",
+        "slug": "bang-phriang"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khotharam-02110204001"
+    }
+  },
+  {
+    "id": "02110204002",
+    "name": {
+      "th": "วัดบางเพรียง",
+      "en": "Wat Bang Phriang"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phriang, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 4 บางเพรียง บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางเพรียง",
+        "en": "Bang Phriang",
+        "slug": "bang-phriang"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phriang-02110204002"
+    }
+  },
+  {
+    "id": "02110204003",
+    "name": {
+      "th": "วัดลาดหวาย",
+      "en": "Wat Lat Wai"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Phriang, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 6 บางเพรียง บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางเพรียง",
+        "en": "Bang Phriang",
+        "slug": "bang-phriang"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-wai-02110204003"
+    }
+  }
+]

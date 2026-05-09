@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920120001",
+    "name": {
+      "th": "วัดศรีสุวรรณาราม",
+      "en": "Wat Si Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Tham Tai, Mueang Trang, Trang, 92190",
+      "th_full": "หมู่ 1 นาท่ามใต้ เมืองตรัง ตรัง 92190",
+      "subdistrict": {
+        "th": "นาท่ามใต้",
+        "en": "Na Tham Tai",
+        "slug": "na-tham-tai"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suwannaram-05920120001"
+    }
+  },
+  {
+    "id": "05920120002",
+    "name": {
+      "th": "วัดนานอน",
+      "en": "Wat Na Non"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Tham Tai, Mueang Trang, Trang, 92190",
+      "th_full": "หมู่ 4 นาท่ามใต้ เมืองตรัง ตรัง 92190",
+      "subdistrict": {
+        "th": "นาท่ามใต้",
+        "en": "Na Tham Tai",
+        "slug": "na-tham-tai"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-non-05920120002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860701001",
+    "name": {
+      "th": "วัดโพธิเกษตร",
+      "en": "Wat Pho Kaset"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Pho, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 5 นาโพธิ์ สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "นาโพธิ์",
+        "en": "Na Pho",
+        "slug": "na-pho"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-kaset-05860701001"
+    }
+  },
+  {
+    "id": "05860701002",
+    "name": {
+      "th": "วัดถ้ำขวัญเมือง",
+      "en": "Wat Tham Kuan Mueang"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Pho, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 4 นาโพธิ์ สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "นาโพธิ์",
+        "en": "Na Pho",
+        "slug": "na-pho"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-kuan-mueang-05860701002"
+    }
+  },
+  {
+    "id": "05860701003",
+    "name": {
+      "th": "วัดธัญญาราม",
+      "en": "Wat Thanyaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Pho, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 3 นาโพธิ์ สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "นาโพธิ์",
+        "en": "Na Pho",
+        "slug": "na-pho"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thanyaram-05860701003"
+    }
+  }
+]

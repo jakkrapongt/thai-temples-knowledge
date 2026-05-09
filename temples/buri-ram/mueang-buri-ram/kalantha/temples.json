@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04310126001",
+    "name": {
+      "th": "วัดสวัสดี",
+      "en": "Wat Sawat Di"
+    },
+    "address": {
+      "en_full": "Moo 12, Kalantha, Mueang Buri Ram, Buri Ram, 31000",
+      "th_full": "หมู่ 12 กลันทา เมืองบุรีรัมย์ บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "กลันทา",
+        "en": "Kalantha",
+        "slug": "kalantha"
+      },
+      "district": {
+        "th": "เมืองบุรีรัมย์",
+        "en": "Mueang Buri Ram",
+        "slug": "mueang-buri-ram"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawat-di-04310126001"
+    }
+  },
+  {
+    "id": "04310126002",
+    "name": {
+      "th": "วัดหนองบอน",
+      "en": "Wat Ban Muang Nong Bon"
+    },
+    "address": {
+      "en_full": "Moo 10, Kalantha, Mueang Buri Ram, Buri Ram, 31000",
+      "th_full": "หมู่ 10 กลันทา เมืองบุรีรัมย์ บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "กลันทา",
+        "en": "Kalantha",
+        "slug": "kalantha"
+      },
+      "district": {
+        "th": "เมืองบุรีรัมย์",
+        "en": "Mueang Buri Ram",
+        "slug": "mueang-buri-ram"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-muang-nong-bon-04310126002"
+    }
+  }
+]

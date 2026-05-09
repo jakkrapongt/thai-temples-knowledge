@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240107001",
+    "name": {
+      "th": "วัดจุกเฌอ",
+      "en": "Wat Chuk Choe"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Chuk Krachoe, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 4 คลองจุกกระเฌอ เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองจุกกระเฌอ",
+        "en": "Khlong Chuk Krachoe",
+        "slug": "khlong-chuk-krachoe"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chuk-choe-02240107001"
+    }
+  }
+]

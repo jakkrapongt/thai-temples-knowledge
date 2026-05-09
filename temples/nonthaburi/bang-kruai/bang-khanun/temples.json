@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02120204001",
+    "name": {
+      "th": "วัดแก้วฟ้า",
+      "en": "Wat Kaeo Fah"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Khanun, Bang Kruai, Nonthaburi, 11130",
+      "th_full": "หมู่ 5 บางขนุน บางกรวย นนทบุรี 11130",
+      "subdistrict": {
+        "th": "บางขนุน",
+        "en": "Bang Khanun",
+        "slug": "bang-khanun"
+      },
+      "district": {
+        "th": "บางกรวย",
+        "en": "Bang Kruai",
+        "slug": "bang-kruai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-fah-02120204001"
+    }
+  },
+  {
+    "id": "02120204002",
+    "name": {
+      "th": "วัดบางขนุน",
+      "en": "Wat Bang Khanun"
+    },
+    "address": {
+      "en_full": "Bang Khanun, Bang Kruai, Nonthaburi, 11130",
+      "th_full": "บางขนุน บางกรวย นนทบุรี 11130",
+      "subdistrict": {
+        "th": "บางขนุน",
+        "en": "Bang Khanun",
+        "slug": "bang-khanun"
+      },
+      "district": {
+        "th": "บางกรวย",
+        "en": "Bang Kruai",
+        "slug": "bang-kruai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khanun-02120204002"
+    }
+  },
+  {
+    "id": "02120204003",
+    "name": {
+      "th": "วัดยางป่า",
+      "en": "WAT YANG PA "
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Khanun, Bang Kruai, Nonthaburi, 11130",
+      "th_full": "หมู่ 4 บางขนุน บางกรวย นนทบุรี 11130",
+      "subdistrict": {
+        "th": "บางขนุน",
+        "en": "Bang Khanun",
+        "slug": "bang-khanun"
+      },
+      "district": {
+        "th": "บางกรวย",
+        "en": "Bang Kruai",
+        "slug": "bang-kruai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-pa-02120204003"
+    }
+  }
+]

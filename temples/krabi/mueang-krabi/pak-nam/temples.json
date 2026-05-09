@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810101001",
+    "name": {
+      "th": "วัดแก้วโกรวาราม",
+      "en": "Wat Keawgowaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Nam, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 1 ปากน้ำ เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-keawgowaram-05810101001"
+    }
+  },
+  {
+    "id": "05810101002",
+    "name": {
+      "th": "วัดปานุราชประชาสรรค์",
+      "en": "Wat Panurat Pracha San"
+    },
+    "address": {
+      "en_full": "Pak Nam, Mueang Krabi, Krabi, 81000",
+      "th_full": "ปากน้ำ เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-panurat-pracha-san-05810101002"
+    }
+  }
+]

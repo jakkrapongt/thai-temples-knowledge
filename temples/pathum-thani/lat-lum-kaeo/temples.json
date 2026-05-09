@@ -1,0 +1,705 @@
+[
+  {
+    "id": "02130501001",
+    "name": {
+      "th": "วัดบัวแก้วเกษร",
+      "en": "Wat Bua Khaew Kasorn "
+    },
+    "address": {
+      "en_full": "Moo 3, Rahaeng, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 3 ระแหง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "ระแหง",
+        "en": "Rahaeng",
+        "slug": "rahaeng"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-khaew-kasorn-02130501001"
+    }
+  },
+  {
+    "id": "02130501002",
+    "name": {
+      "th": "วัดบัวสุวรรณประดิษฐ์",
+      "en": "Wat Bua Suwan Pradit"
+    },
+    "address": {
+      "en_full": "Moo 9, Rahaeng, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 9 ระแหง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "ระแหง",
+        "en": "Rahaeng",
+        "slug": "rahaeng"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-suwan-pradit-02130501002"
+    }
+  },
+  {
+    "id": "02130501003",
+    "name": {
+      "th": "วัดสหธรรมทรรศน์",
+      "en": "wat saha tham ma tad"
+    },
+    "address": {
+      "en_full": "Moo 4, Rahaeng, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 4 ระแหง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "ระแหง",
+        "en": "Rahaeng",
+        "slug": "rahaeng"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saha-tham-ma-tad-02130501003"
+    }
+  },
+  {
+    "id": "02130502001",
+    "name": {
+      "th": "วัดบัวขวัญ",
+      "en": "Wat Bua Khwan"
+    },
+    "address": {
+      "en_full": "Moo 3, Lat Lum Kaeo, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 3 ลาดหลุมแก้ว ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-khwan-02130502001"
+    }
+  },
+  {
+    "id": "02130502002",
+    "name": {
+      "th": "วัดลาดหลุมแก้ว",
+      "en": "Wat Ladhlumkaew"
+    },
+    "address": {
+      "en_full": "Moo 1, Lat Lum Kaeo, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 1 ลาดหลุมแก้ว ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ladhlumkaew-02130502002"
+    }
+  },
+  {
+    "id": "02130502003",
+    "name": {
+      "th": "วัดสุทธาวาส",
+      "en": "wat suttawas  "
+    },
+    "address": {
+      "en_full": "Moo 4, Lat Lum Kaeo, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 4 ลาดหลุมแก้ว ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suttawas-02130502003"
+    }
+  },
+  {
+    "id": "02130503001",
+    "name": {
+      "th": "วัดจันทาราม",
+      "en": "Wat Chan Thraram (Pathum Than)"
+    },
+    "address": {
+      "en_full": "Moo 1, Khu Bang Luang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 1 คูบางหลวง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูบางหลวง",
+        "en": "Khu Bang Luang",
+        "slug": "khu-bang-luang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-thraram-pathum-than-02130503001"
+    }
+  },
+  {
+    "id": "02130503002",
+    "name": {
+      "th": "วัดสุวรรณจินดาราม",
+      "en": "Wat Suwan Chindaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Khu Bang Luang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 6 คูบางหลวง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูบางหลวง",
+        "en": "Khu Bang Luang",
+        "slug": "khu-bang-luang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-chindaram-02130503002"
+    }
+  },
+  {
+    "id": "02130503003",
+    "name": {
+      "th": "วัดคูบางหลวงอนุกิจวิธูร",
+      "en": "Wat Khu Bang Luang"
+    },
+    "address": {
+      "en_full": "Moo 5, Khu Bang Luang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 5 คูบางหลวง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูบางหลวง",
+        "en": "Khu Bang Luang",
+        "slug": "khu-bang-luang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-bang-luang-02130503003"
+    }
+  },
+  {
+    "id": "02130504001",
+    "name": {
+      "th": "วัดบ่อทอง",
+      "en": "Wat Bor Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Khu Khwang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 2 คูขวาง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูขวาง",
+        "en": "Khu Khwang",
+        "slug": "khu-khwang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bor-thong-02130504001"
+    }
+  },
+  {
+    "id": "02130505001",
+    "name": {
+      "th": "วัดทองสะอาด",
+      "en": "Wat Thong Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Phra Udom, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 2 คลองพระอุดม ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คลองพระอุดม",
+        "en": "Khlong Phra Udom",
+        "slug": "khlong-phra-udom"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-sa-at-02130505001"
+    }
+  },
+  {
+    "id": "02130505002",
+    "name": {
+      "th": "วัดป่าปทุมรัฐ",
+      "en": "Wat Pathumrat "
+    },
+    "address": {
+      "en_full": "21/13, Moo 7, Khlong Phra Udom, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "21/13 หมู่ 7 คลองพระอุดม ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คลองพระอุดม",
+        "en": "Khlong Phra Udom",
+        "slug": "khlong-phra-udom"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathumrat-02130505002"
+    }
+  },
+  {
+    "id": "02130506001",
+    "name": {
+      "th": "วัดบ่อเงิน",
+      "en": "Wat Bo Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Ngoen, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 1 บ่อเงิน ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "บ่อเงิน",
+        "en": "Bo Ngoen",
+        "slug": "bo-ngoen"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-ngoen-02130506001"
+    }
+  },
+  {
+    "id": "02130506002",
+    "name": {
+      "th": "วัดลำมหาเมฆ",
+      "en": "Wat Lam Maha Mek"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Ngoen, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 5 บ่อเงิน ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "บ่อเงิน",
+        "en": "Bo Ngoen",
+        "slug": "bo-ngoen"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-maha-mek-02130506002"
+    }
+  },
+  {
+    "id": "02130506003",
+    "name": {
+      "th": "วัดเจดีย์หอย",
+      "en": "wat Chedi Hoi"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Ngoen, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 4 บ่อเงิน ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "บ่อเงิน",
+        "en": "Bo Ngoen",
+        "slug": "bo-ngoen"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chedi-hoi-02130506003"
+    }
+  },
+  {
+    "id": "02130506004",
+    "name": {
+      "th": "วัดสุวรรโณภาส",
+      "en": "Wat Suwanno Phas"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Ngoen, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 5 บ่อเงิน ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "บ่อเงิน",
+        "en": "Bo Ngoen",
+        "slug": "bo-ngoen"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwanno-phas-02130506004"
+    }
+  },
+  {
+    "id": "02130507001",
+    "name": {
+      "th": "วัดหน้าไม้",
+      "en": "Wat Namai"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Mai, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 5 หน้าไม้ ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "หน้าไม้",
+        "en": "Na Mai",
+        "slug": "na-mai"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-namai-02130507001"
+    }
+  },
+  {
+    "id": "02130507002",
+    "name": {
+      "th": "วัดเนกขัมมาราม",
+      "en": "Wat Nekkham Maram"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Mai, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 2 หน้าไม้ ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "หน้าไม้",
+        "en": "Na Mai",
+        "slug": "na-mai"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nekkham-maram-02130507002"
+    }
+  },
+  {
+    "id": "02130507003",
+    "name": {
+      "th": "วัดป่าไขแสงธรรมาราม",
+      "en": "Wat Pa Khai Saeng Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Mai, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 7 หน้าไม้ ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "หน้าไม้",
+        "en": "Na Mai",
+        "slug": "na-mai"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khai-saeng-thammaram-02130507003"
+    }
+  }
+]

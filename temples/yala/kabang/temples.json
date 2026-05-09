@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05950702001",
+    "name": {
+      "th": "วัดบาละ",
+      "en": "Wat Ba La"
+    },
+    "address": {
+      "en_full": "Moo 1, Bala, Kabang, Yala, 95120",
+      "th_full": "หมู่ 1 บาละ กาบัง ยะลา 95120",
+      "subdistrict": {
+        "th": "บาละ",
+        "en": "Bala",
+        "slug": "bala"
+      },
+      "district": {
+        "th": "กาบัง",
+        "en": "Kabang",
+        "slug": "kabang"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ba-la-05950702001"
+    }
+  },
+  {
+    "id": "05950702002",
+    "name": {
+      "th": "วัดคชศิลาวนาราม",
+      "en": "Wat Khot Sila Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Bala, Kabang, Yala, 95120",
+      "th_full": "หมู่ 4 บาละ กาบัง ยะลา 95120",
+      "subdistrict": {
+        "th": "บาละ",
+        "en": "Bala",
+        "slug": "bala"
+      },
+      "district": {
+        "th": "กาบัง",
+        "en": "Kabang",
+        "slug": "kabang"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khot-sila-wanaram-05950702002"
+    }
+  }
+]

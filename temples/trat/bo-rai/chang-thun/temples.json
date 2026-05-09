@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230402001",
+    "name": {
+      "th": "วัดช้างทูน",
+      "en": "Wat Chang Thun"
+    },
+    "address": {
+      "en_full": "Moo 2, Chang Thun, Bo Rai, Trat, 23140",
+      "th_full": "หมู่ 2 ช้างทูน บ่อไร่ ตราด 23140",
+      "subdistrict": {
+        "th": "ช้างทูน",
+        "en": "Chang Thun",
+        "slug": "chang-thun"
+      },
+      "district": {
+        "th": "บ่อไร่",
+        "en": "Bo Rai",
+        "slug": "bo-rai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-thun-02230402001"
+    }
+  },
+  {
+    "id": "02230402002",
+    "name": {
+      "th": "วัดหนองแฟบ",
+      "en": "Wat Nong Faep"
+    },
+    "address": {
+      "en_full": "Moo 3, Chang Thun, Bo Rai, Trat, 23140",
+      "th_full": "หมู่ 3 ช้างทูน บ่อไร่ ตราด 23140",
+      "subdistrict": {
+        "th": "ช้างทูน",
+        "en": "Chang Thun",
+        "slug": "chang-thun"
+      },
+      "district": {
+        "th": "บ่อไร่",
+        "en": "Bo Rai",
+        "slug": "bo-rai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-faep-02230402002"
+    }
+  },
+  {
+    "id": "02230402003",
+    "name": {
+      "th": "วัดป่าคลองใจ",
+      "en": "Wat Pa Khlong Chai"
+    },
+    "address": {
+      "en_full": "Moo 6, Chang Thun, Bo Rai, Trat, 23140",
+      "th_full": "หมู่ 6 ช้างทูน บ่อไร่ ตราด 23140",
+      "subdistrict": {
+        "th": "ช้างทูน",
+        "en": "Chang Thun",
+        "slug": "chang-thun"
+      },
+      "district": {
+        "th": "บ่อไร่",
+        "en": "Bo Rai",
+        "slug": "bo-rai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khlong-chai-02230402003"
+    }
+  }
+]

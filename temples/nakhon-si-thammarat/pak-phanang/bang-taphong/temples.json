@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801213001",
+    "name": {
+      "th": "วัดคงคาวดี",
+      "en": "Wat Khongkha Wadi"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Taphong, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 3 บางตะพง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "บางตะพง",
+        "en": "Bang Taphong",
+        "slug": "bang-taphong"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-wadi-05801213001"
+    }
+  },
+  {
+    "id": "05801213002",
+    "name": {
+      "th": "วัดหรงบน",
+      "en": "Wat Rong Bon"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Taphong, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 3 บางตะพง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "บางตะพง",
+        "en": "Bang Taphong",
+        "slug": "bang-taphong"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-bon-05801213002"
+    }
+  },
+  {
+    "id": "05801213003",
+    "name": {
+      "th": "วัดหงส์แก้ว",
+      "en": "Wat Hong Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Taphong, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 1 บางตะพง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "บางตะพง",
+        "en": "Bang Taphong",
+        "slug": "bang-taphong"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hong-kaeo-05801213003"
+    }
+  }
+]

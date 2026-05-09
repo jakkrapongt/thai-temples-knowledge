@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540804001",
+    "name": {
+      "th": "วัดวังหลวง",
+      "en": "Wat Wang Luang"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Luang, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 3 วังหลวง หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "วังหลวง",
+        "en": "Wang Luang",
+        "slug": "wang-luang"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-luang-03540804001"
+    }
+  },
+  {
+    "id": "03540804002",
+    "name": {
+      "th": "วัดทุ่งแค้ว",
+      "en": "Wat Thung Khaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Luang, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 2 วังหลวง หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "วังหลวง",
+        "en": "Wang Luang",
+        "slug": "wang-luang"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-khaeo-03540804002"
+    }
+  }
+]

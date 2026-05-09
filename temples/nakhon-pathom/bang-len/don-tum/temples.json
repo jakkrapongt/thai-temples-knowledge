@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730509001",
+    "name": {
+      "th": "วัดลานคา",
+      "en": "Wat Lan Kha"
+    },
+    "address": {
+      "en_full": "Moo 10, Don Tum, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 10 ดอนตูม บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lan-kha-02730509001"
+    }
+  },
+  {
+    "id": "02730509002",
+    "name": {
+      "th": "วัดดอนยอ",
+      "en": "Wat Don Yo"
+    },
+    "address": {
+      "en_full": "Moo 6, Don Tum, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 6 ดอนตูม บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yo-02730509002"
+    }
+  },
+  {
+    "id": "02730509003",
+    "name": {
+      "th": "วัดลาดสะแก",
+      "en": "Wat Lat Sakae"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Tum, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 4 ดอนตูม บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-sakae-02730509003"
+    }
+  }
+]

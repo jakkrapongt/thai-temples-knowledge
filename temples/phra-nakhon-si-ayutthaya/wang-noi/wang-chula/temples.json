@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141108001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Chula, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 1 วังจุฬา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "วังจุฬา",
+        "en": "Wang Chula",
+        "slug": "wang-chula"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-02141108001"
+    }
+  },
+  {
+    "id": "02141108002",
+    "name": {
+      "th": "วัดลำพระยาราษฎร์เจริญธรรม",
+      "en": "Wat Lam Phraya"
+    },
+    "address": {
+      "en_full": "Moo 4, Wang Chula, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 4 วังจุฬา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "วังจุฬา",
+        "en": "Wang Chula",
+        "slug": "wang-chula"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-phraya-02141108002"
+    }
+  },
+  {
+    "id": "02141108003",
+    "name": {
+      "th": "วัดไพฑูริย์ถนิมาราม",
+      "en": "Wat Phaithunri Thanimaram "
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Chula, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 5 วังจุฬา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "วังจุฬา",
+        "en": "Wang Chula",
+        "slug": "wang-chula"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phaithunri-thanimaram-02141108003"
+    }
+  }
+]

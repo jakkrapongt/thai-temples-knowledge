@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730514001",
+    "name": {
+      "th": "วัดลำพญา",
+      "en": "Wat Lam Phraya"
+    },
+    "address": {
+      "en_full": "Moo 5, Lam Phaya, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 5 ลำพญา บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "ลำพญา",
+        "en": "Lam Phaya",
+        "slug": "lam-phaya"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-phraya-02730514001"
+    }
+  },
+  {
+    "id": "02730514002",
+    "name": {
+      "th": "วัดเวฬุวนาราม",
+      "en": "Wat Werunaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Lam Phaya, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 11 ลำพญา บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "ลำพญา",
+        "en": "Lam Phaya",
+        "slug": "lam-phaya"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-werunaram-02730514002"
+    }
+  }
+]

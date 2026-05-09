@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730202001",
+    "name": {
+      "th": "วัดห้วยม่วง",
+      "en": "Wat Haui Muang"
+    },
+    "address": {
+      "en_full": "Moo 1, Kratip, Kamphaeng Saen, Nakhon Pathom, 73180",
+      "th_full": "หมู่ 1 กระตีบ กำแพงแสน นครปฐม 73180",
+      "subdistrict": {
+        "th": "กระตีบ",
+        "en": "Kratip",
+        "slug": "kratip"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-haui-muang-02730202001"
+    }
+  },
+  {
+    "id": "02730202002",
+    "name": {
+      "th": "วัดทะเลบก",
+      "en": "Wat Thale Bok"
+    },
+    "address": {
+      "en_full": "Moo 2, Kratip, Kamphaeng Saen, Nakhon Pathom, 73180",
+      "th_full": "หมู่ 2 กระตีบ กำแพงแสน นครปฐม 73180",
+      "subdistrict": {
+        "th": "กระตีบ",
+        "en": "Kratip",
+        "slug": "kratip"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thale-bok-02730202002"
+    }
+  },
+  {
+    "id": "02730202003",
+    "name": {
+      "th": "วัดโพธิ์งาม",
+      "en": "Wat Pho Ngam"
+    },
+    "address": {
+      "en_full": "1, Moo 8, Kratip, Kamphaeng Saen, Nakhon Pathom, 73180",
+      "th_full": "1 หมู่ 8 กระตีบ กำแพงแสน นครปฐม 73180",
+      "subdistrict": {
+        "th": "กระตีบ",
+        "en": "Kratip",
+        "slug": "kratip"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-ngam-02730202003"
+    }
+  }
+]

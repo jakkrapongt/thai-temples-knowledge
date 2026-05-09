@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710508001",
+    "name": {
+      "th": "วัดเขาใหญ่",
+      "en": "Wat Khao Yai"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Tabong, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 3 โคกตะบอง ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "โคกตะบอง",
+        "en": "Khok Tabong",
+        "slug": "khok-tabong"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-yai-02710508001"
+    }
+  },
+  {
+    "id": "02710508002",
+    "name": {
+      "th": "วัดเขาตะพั้น",
+      "en": "Wat Khao Taphan"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Tabong, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 6 โคกตะบอง ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "โคกตะบอง",
+        "en": "Khok Tabong",
+        "slug": "khok-tabong"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-taphan-02710508002"
+    }
+  }
+]

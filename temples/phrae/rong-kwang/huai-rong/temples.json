@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540213002",
+    "name": {
+      "th": "วัดห้วยโรงใน",
+      "en": "Wat Huai Rong Nai"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Rong, Rong Kwang, Phrae, 54140",
+      "th_full": "หมู่ 4 ห้วยโรง ร้องกวาง แพร่ 54140",
+      "subdistrict": {
+        "th": "ห้วยโรง",
+        "en": "Huai Rong",
+        "slug": "huai-rong"
+      },
+      "district": {
+        "th": "ร้องกวาง",
+        "en": "Rong Kwang",
+        "slug": "rong-kwang"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-rong-nai-03540213002"
+    }
+  },
+  {
+    "id": "03540213003",
+    "name": {
+      "th": "วัดห้วยกี้วนาราม",
+      "en": "Wat Huai Ki Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Rong, Rong Kwang, Phrae, 54140",
+      "th_full": "หมู่ 1 ห้วยโรง ร้องกวาง แพร่ 54140",
+      "subdistrict": {
+        "th": "ห้วยโรง",
+        "en": "Huai Rong",
+        "slug": "huai-rong"
+      },
+      "district": {
+        "th": "ร้องกวาง",
+        "en": "Rong Kwang",
+        "slug": "rong-kwang"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-ki-wanaram-03540213003"
+    }
+  }
+]

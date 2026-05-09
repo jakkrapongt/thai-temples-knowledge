@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130110001",
+    "name": {
+      "th": "วัดดาวเรือง",
+      "en": "Wat Dao Rueang"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Phut, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 6 บางพูด เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บางพูด",
+        "en": "Bang Phut",
+        "slug": "bang-phut"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dao-rueang-02130110001"
+    }
+  },
+  {
+    "id": "02130110002",
+    "name": {
+      "th": "วัดเวฬุวัน",
+      "en": "Wat Weluwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Phut, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 1 บางพูด เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บางพูด",
+        "en": "Bang Phut",
+        "slug": "bang-phut"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-weluwan-02130110002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04420506001",
+    "name": {
+      "th": "วัดราษฎร์สามัคคี",
+      "en": "Wat Rat Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 2, Ei Pum, Dan Sai, Loei, 42120",
+      "th_full": "หมู่ 2 อิปุ่ม ด่านซ้าย เลย 42120",
+      "subdistrict": {
+        "th": "อิปุ่ม",
+        "en": "Ei Pum",
+        "slug": "ei-pum"
+      },
+      "district": {
+        "th": "ด่านซ้าย",
+        "en": "Dan Sai",
+        "slug": "dan-sai"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-samakkhi-04420506001"
+    }
+  }
+]

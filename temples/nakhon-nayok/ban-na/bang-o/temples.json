@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02260306001",
+    "name": {
+      "th": "วัดบางอ้อใน",
+      "en": "Wat Bang O Nai"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang O, Ban Na, Nakhon Nayok, 26110",
+      "th_full": "หมู่ 5 บางอ้อ บ้านนา นครนายก 26110",
+      "subdistrict": {
+        "th": "บางอ้อ",
+        "en": "Bang O",
+        "slug": "bang-o"
+      },
+      "district": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-o-nai-02260306001"
+    }
+  },
+  {
+    "id": "02260306002",
+    "name": {
+      "th": "วัดเลขธรรมกิตติ์",
+      "en": "Wat Lek Tham Kit"
+    },
+    "address": {
+      "en_full": "Moo 14, Bang O, Ban Na, Nakhon Nayok, 26110",
+      "th_full": "หมู่ 14 บางอ้อ บ้านนา นครนายก 26110",
+      "subdistrict": {
+        "th": "บางอ้อ",
+        "en": "Bang O",
+        "slug": "bang-o"
+      },
+      "district": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lek-tham-kit-02260306002"
+    }
+  },
+  {
+    "id": "02260306003",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang O, Ban Na, Nakhon Nayok, 26110",
+      "th_full": "หมู่ 8 บางอ้อ บ้านนา นครนายก 26110",
+      "subdistrict": {
+        "th": "บางอ้อ",
+        "en": "Bang O",
+        "slug": "bang-o"
+      },
+      "district": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-02260306003"
+    }
+  }
+]

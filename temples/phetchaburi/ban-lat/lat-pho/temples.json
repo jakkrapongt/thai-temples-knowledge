@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760610001",
+    "name": {
+      "th": "วัดวังบัว",
+      "en": "Wat Wang Bua"
+    },
+    "address": {
+      "en_full": "Moo 1, Lat Pho, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 1 ลาดโพธิ์ บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ลาดโพธิ์",
+        "en": "Lat Pho",
+        "slug": "lat-pho"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-bua-02760610001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02170501001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 6, Thon Samo, Tha Chang, Sing Buri, 16140",
+      "th_full": "หมู่ 6 ถอนสมอ ท่าช้าง สิงห์บุรี 16140",
+      "subdistrict": {
+        "th": "ถอนสมอ",
+        "en": "Thon Samo",
+        "slug": "thon-samo"
+      },
+      "district": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-02170501001"
+    }
+  },
+  {
+    "id": "02170501002",
+    "name": {
+      "th": "วัดเสมาทอง",
+      "en": "Wat Sema Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Thon Samo, Tha Chang, Sing Buri, 16140",
+      "th_full": "หมู่ 6 ถอนสมอ ท่าช้าง สิงห์บุรี 16140",
+      "subdistrict": {
+        "th": "ถอนสมอ",
+        "en": "Thon Samo",
+        "slug": "thon-samo"
+      },
+      "district": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sema-thong-02170501002"
+    }
+  }
+]

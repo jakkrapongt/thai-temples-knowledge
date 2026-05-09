@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04270511001",
+    "name": {
+      "th": "วัดบ่อนางชิง",
+      "en": "Wat Bo Nang Ching"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Chot, Watthana Nakhon, Sa Kaeo, 27160",
+      "th_full": "หมู่ 4 ห้วยโจด วัฒนานคร สระแก้ว 27160",
+      "subdistrict": {
+        "th": "ห้วยโจด",
+        "en": "Huai Chot",
+        "slug": "huai-chot"
+      },
+      "district": {
+        "th": "วัฒนานคร",
+        "en": "Watthana Nakhon",
+        "slug": "watthana-nakhon"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-nang-ching-04270511001"
+    }
+  },
+  {
+    "id": "04270511002",
+    "name": {
+      "th": "วัดห้วยโจด",
+      "en": "Wat Huai Chot"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Chot, Watthana Nakhon, Sa Kaeo, 27160",
+      "th_full": "หมู่ 1 ห้วยโจด วัฒนานคร สระแก้ว 27160",
+      "subdistrict": {
+        "th": "ห้วยโจด",
+        "en": "Huai Chot",
+        "slug": "huai-chot"
+      },
+      "district": {
+        "th": "วัฒนานคร",
+        "en": "Watthana Nakhon",
+        "slug": "watthana-nakhon"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-chot-04270511002"
+    }
+  },
+  {
+    "id": "04270511003",
+    "name": {
+      "th": "วัดคลองยาง",
+      "en": "Wat Khlong Yang"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Chot, Watthana Nakhon, Sa Kaeo, 27160",
+      "th_full": "หมู่ 3 ห้วยโจด วัฒนานคร สระแก้ว 27160",
+      "subdistrict": {
+        "th": "ห้วยโจด",
+        "en": "Huai Chot",
+        "slug": "huai-chot"
+      },
+      "district": {
+        "th": "วัฒนานคร",
+        "en": "Watthana Nakhon",
+        "slug": "watthana-nakhon"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-yang-04270511003"
+    }
+  }
+]

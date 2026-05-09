@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04300120001",
+    "name": {
+      "th": "วัดหนองบง",
+      "en": "Wat Ban Nong Bong"
+    },
+    "address": {
+      "en_full": "Moo 5, Suranari, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 5 สุรนารี เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "สุรนารี",
+        "en": "Suranari",
+        "slug": "suranari"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-bong-04300120001"
+    }
+  },
+  {
+    "id": "04300120002",
+    "name": {
+      "th": "วัดโกรกเดือนห้า",
+      "en": "Wat Krok Duean Ha"
+    },
+    "address": {
+      "en_full": "Moo 7, Suranari, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 7 สุรนารี เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "สุรนารี",
+        "en": "Suranari",
+        "slug": "suranari"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krok-duean-ha-04300120002"
+    }
+  },
+  {
+    "id": "04300120003",
+    "name": {
+      "th": "วัดศรีสุรโยธิน",
+      "en": "Wat Si Suriyothin"
+    },
+    "address": {
+      "en_full": "Moo 2, Suranari, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 2 สุรนารี เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "สุรนารี",
+        "en": "Suranari",
+        "slug": "suranari"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suriyothin-04300120003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05950204001",
+    "name": {
+      "th": "วัดพุทธมงคล",
+      "en": "Wat Phuttha Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Aiyoe Weng, Betong, Yala, 95110",
+      "th_full": "หมู่ 1 อัยเยอร์เวง เบตง ยะลา 95110",
+      "subdistrict": {
+        "th": "อัยเยอร์เวง",
+        "en": "Aiyoe Weng",
+        "slug": "aiyoe-weng"
+      },
+      "district": {
+        "th": "เบตง",
+        "en": "Betong",
+        "slug": "betong"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-mongkhon-05950204001"
+    }
+  },
+  {
+    "id": "05950204002",
+    "name": {
+      "th": "วัดวังใหม่",
+      "en": "Wat Wang Mai"
+    },
+    "address": {
+      "en_full": "Moo 5, Aiyoe Weng, Betong, Yala, 95110",
+      "th_full": "หมู่ 5 อัยเยอร์เวง เบตง ยะลา 95110",
+      "subdistrict": {
+        "th": "อัยเยอร์เวง",
+        "en": "Aiyoe Weng",
+        "slug": "aiyoe-weng"
+      },
+      "district": {
+        "th": "เบตง",
+        "en": "Betong",
+        "slug": "betong"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-mai-05950204002"
+    }
+  }
+]

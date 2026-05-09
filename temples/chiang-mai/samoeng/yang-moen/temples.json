@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03500805001",
+    "name": {
+      "th": "วัดยั้งเมิน",
+      "en": "Wat Yang Moen"
+    },
+    "address": {
+      "en_full": "Moo 3, Yang Moen, Samoeng, Chiang Mai, 50250",
+      "th_full": "หมู่ 3 ยั้งเมิน สะเมิง เชียงใหม่ 50250",
+      "subdistrict": {
+        "th": "ยั้งเมิน",
+        "en": "Yang Moen",
+        "slug": "yang-moen"
+      },
+      "district": {
+        "th": "สะเมิง",
+        "en": "Samoeng",
+        "slug": "samoeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-moen-03500805001"
+    }
+  },
+  {
+    "id": "03500805002",
+    "name": {
+      "th": "วัดอังคาย",
+      "en": "Wat Aung Khai"
+    },
+    "address": {
+      "en_full": "Moo 4, Yang Moen, Samoeng, Chiang Mai, 50250",
+      "th_full": "หมู่ 4 ยั้งเมิน สะเมิง เชียงใหม่ 50250",
+      "subdistrict": {
+        "th": "ยั้งเมิน",
+        "en": "Yang Moen",
+        "slug": "yang-moen"
+      },
+      "district": {
+        "th": "สะเมิง",
+        "en": "Samoeng",
+        "slug": "samoeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aung-khai-03500805002"
+    }
+  },
+  {
+    "id": "03500805003",
+    "name": {
+      "th": "วัดศรีดอนมูล",
+      "en": "Wat Si Don Mun"
+    },
+    "address": {
+      "en_full": "Moo 3, Yang Moen, Samoeng, Chiang Mai, 50250",
+      "th_full": "หมู่ 3 ยั้งเมิน สะเมิง เชียงใหม่ 50250",
+      "subdistrict": {
+        "th": "ยั้งเมิน",
+        "en": "Yang Moen",
+        "slug": "yang-moen"
+      },
+      "district": {
+        "th": "สะเมิง",
+        "en": "Samoeng",
+        "slug": "samoeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-don-mun-03500805003"
+    }
+  }
+]

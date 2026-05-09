@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190312001",
+    "name": {
+      "th": "วัดหนองอ่างทอง",
+      "en": "Wat Nong Ang Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Khaem, Nong Khae, Saraburi, 18140",
+      "th_full": "หมู่ 7 หนองแขม หนองแค สระบุรี 18140",
+      "subdistrict": {
+        "th": "หนองแขม",
+        "en": "Nong Khaem",
+        "slug": "nong-khaem"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ang-thong-02190312001"
+    }
+  },
+  {
+    "id": "02190312002",
+    "name": {
+      "th": "วัดราษฎร์เจริญ",
+      "en": "Wat Rat Charoen"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Khaem, Nong Khae, Saraburi, 18140",
+      "th_full": "หมู่ 1 หนองแขม หนองแค สระบุรี 18140",
+      "subdistrict": {
+        "th": "หนองแขม",
+        "en": "Nong Khaem",
+        "slug": "nong-khaem"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-charoen-02190312002"
+    }
+  }
+]

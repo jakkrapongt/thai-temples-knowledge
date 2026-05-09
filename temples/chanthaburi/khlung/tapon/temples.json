@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02220204001",
+    "name": {
+      "th": "วัดตะปอนใหญ่",
+      "en": "Wat Tapon Yai"
+    },
+    "address": {
+      "en_full": "Moo 2, Tapon, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 2 ตะปอน ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตะปอน",
+        "en": "Tapon",
+        "slug": "tapon"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tapon-yai-02220204001"
+    }
+  },
+  {
+    "id": "02220204002",
+    "name": {
+      "th": "วัดตะปอนน้อย",
+      "en": "Wat Tapon Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Tapon, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 3 ตะปอน ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตะปอน",
+        "en": "Tapon",
+        "slug": "tapon"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tapon-noi-02220204002"
+    }
+  },
+  {
+    "id": "02220204003",
+    "name": {
+      "th": "วัดสุวรรณรังษี",
+      "en": "Wat Suwan Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 4, Tapon, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 4 ตะปอน ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตะปอน",
+        "en": "Tapon",
+        "slug": "tapon"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-rangsi-02220204003"
+    }
+  },
+  {
+    "id": "02220204005",
+    "name": {
+      "th": "วัดเจดีย์ทราย",
+      "en": "Wat Chedi Sai"
+    },
+    "address": {
+      "en_full": "Moo 4, Tapon, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 4 ตะปอน ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตะปอน",
+        "en": "Tapon",
+        "slug": "tapon"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chedi-sai-02220204005"
+    }
+  }
+]

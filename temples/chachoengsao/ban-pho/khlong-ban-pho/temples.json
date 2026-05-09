@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240504001",
+    "name": {
+      "th": "วัดบ้านโพธิ์",
+      "en": "Wat Khlong Ban Pho"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Ban Pho, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 1 คลองบ้านโพธิ์ บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "คลองบ้านโพธิ์",
+        "en": "Khlong Ban Pho",
+        "slug": "khlong-ban-pho"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-ban-pho-02240504001"
+    }
+  },
+  {
+    "id": "02240504002",
+    "name": {
+      "th": "วัดลาดน้ำเค็ม",
+      "en": "Wat Lat Nam Khem"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Ban Pho, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 3 คลองบ้านโพธิ์ บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "คลองบ้านโพธิ์",
+        "en": "Khlong Ban Pho",
+        "slug": "khlong-ban-pho"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-nam-khem-02240504002"
+    }
+  }
+]

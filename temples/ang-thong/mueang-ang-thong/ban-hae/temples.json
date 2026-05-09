@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150105001",
+    "name": {
+      "th": "วัดไชยสงคราม",
+      "en": "Wat Chai Songkhram"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Hae, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 6 บ้านแห เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "บ้านแห",
+        "en": "Ban Hae",
+        "slug": "ban-hae"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-songkhram-02150105001"
+    }
+  },
+  {
+    "id": "02150105002",
+    "name": {
+      "th": "วัดปลดสัตว์",
+      "en": "Wat Plot Sat"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Hae, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 4 บ้านแห เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "บ้านแห",
+        "en": "Ban Hae",
+        "slug": "ban-hae"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plot-sat-02150105002"
+    }
+  },
+  {
+    "id": "02150105003",
+    "name": {
+      "th": "วัดโพธิ์วงษ์(โพธิวงศ์)",
+      "en": "Wat Pho Wong"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Hae, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 1 บ้านแห เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "บ้านแห",
+        "en": "Ban Hae",
+        "slug": "ban-hae"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-wong-02150105003"
+    }
+  }
+]

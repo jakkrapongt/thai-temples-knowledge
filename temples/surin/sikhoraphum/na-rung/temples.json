@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04320913001",
+    "name": {
+      "th": "วัดบ้านอาราง",
+      "en": "Wat Ban Arang"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Rung, Sikhoraphum, Surin, 32110",
+      "th_full": "หมู่ 7 นารุ่ง ศีขรภูมิ สุรินทร์ 32110",
+      "subdistrict": {
+        "th": "นารุ่ง",
+        "en": "Na Rung",
+        "slug": "na-rung"
+      },
+      "district": {
+        "th": "ศีขรภูมิ",
+        "en": "Sikhoraphum",
+        "slug": "sikhoraphum"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-arang-04320913001"
+    }
+  },
+  {
+    "id": "04320913002",
+    "name": {
+      "th": "วัดทุ่งสว่างนารุ่ง(บ้านนารุ่ง)",
+      "en": "Wat Thung Sawang Narung"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Rung, Sikhoraphum, Surin, 32110",
+      "th_full": "หมู่ 9 นารุ่ง ศีขรภูมิ สุรินทร์ 32110",
+      "subdistrict": {
+        "th": "นารุ่ง",
+        "en": "Na Rung",
+        "slug": "na-rung"
+      },
+      "district": {
+        "th": "ศีขรภูมิ",
+        "en": "Sikhoraphum",
+        "slug": "sikhoraphum"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-narung-04320913002"
+    }
+  }
+]

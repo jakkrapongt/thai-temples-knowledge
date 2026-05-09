@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100204001",
+    "name": {
+      "th": "วัดสมณานัมบริหาร",
+      "en": "Wat Sommananam Borihan"
+    },
+    "address": {
+      "en_full": "Si Yaek Maha Nak, Dusit, Bangkok, 10300",
+      "th_full": "แขวง สี่แยกมหานาค เขต ดุสิต กรุงเทพมหานคร 10300",
+      "subdistrict": {
+        "th": "แขวง สี่แยกมหานาค",
+        "en": "Si Yaek Maha Nak",
+        "slug": "si-yaek-maha-nak"
+      },
+      "district": {
+        "th": "เขต ดุสิต",
+        "en": "Dusit",
+        "slug": "dusit"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10300"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sommananam-borihan-01100204001"
+    }
+  }
+]

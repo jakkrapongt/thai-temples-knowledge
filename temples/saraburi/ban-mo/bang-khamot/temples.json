@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02190602001",
+    "name": {
+      "th": "วัดธรรมเสนา",
+      "en": "Wat Tham Sena"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khamot, Ban Mo, Saraburi, 18130",
+      "th_full": "หมู่ 2 บางโขมด บ้านหมอ สระบุรี 18130",
+      "subdistrict": {
+        "th": "บางโขมด",
+        "en": "Bang Khamot",
+        "slug": "bang-khamot"
+      },
+      "district": {
+        "th": "บ้านหมอ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-sena-02190602001"
+    }
+  },
+  {
+    "id": "02190602002",
+    "name": {
+      "th": "วัดสารภี",
+      "en": "Wat Saraphi"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Khamot, Ban Mo, Saraburi, 18130",
+      "th_full": "หมู่ 10 บางโขมด บ้านหมอ สระบุรี 18130",
+      "subdistrict": {
+        "th": "บางโขมด",
+        "en": "Bang Khamot",
+        "slug": "bang-khamot"
+      },
+      "district": {
+        "th": "บ้านหมอ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saraphi-02190602002"
+    }
+  },
+  {
+    "id": "02190602003",
+    "name": {
+      "th": "วัดสุนทรเทพมุนี(สะพานช้าง)",
+      "en": "Wat Sunthon Thep Muni"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Khamot, Ban Mo, Saraburi, 18130",
+      "th_full": "หมู่ 1 บางโขมด บ้านหมอ สระบุรี 18130",
+      "subdistrict": {
+        "th": "บางโขมด",
+        "en": "Bang Khamot",
+        "slug": "bang-khamot"
+      },
+      "district": {
+        "th": "บ้านหมอ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunthon-thep-muni-02190602003"
+    }
+  }
+]

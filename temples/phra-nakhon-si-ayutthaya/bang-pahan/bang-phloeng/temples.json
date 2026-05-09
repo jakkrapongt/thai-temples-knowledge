@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140706001",
+    "name": {
+      "th": "วัดบางเพลิง",
+      "en": "Wat Bang Phloeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Phloeng, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 3 บางเพลิง บางเพลิง บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "บางเพลิง",
+        "en": "Bang Phloeng",
+        "slug": "bang-phloeng"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phloeng-02140706001"
+    }
+  },
+  {
+    "id": "02140706002",
+    "name": {
+      "th": "วัดแก้วตา",
+      "en": "Wat Kaeo Ta"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Phloeng, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 1 บางเพลิง บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "บางเพลิง",
+        "en": "Bang Phloeng",
+        "slug": "bang-phloeng"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-ta-02140706002"
+    }
+  }
+]

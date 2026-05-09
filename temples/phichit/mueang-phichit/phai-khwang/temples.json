@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02660102001",
+    "name": {
+      "th": "วัดดาน",
+      "en": "Wat Dan Noi Phikun Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Phai Khwang, Mueang Phichit, Phichit, 66000",
+      "th_full": "หมู่ 3 ไผ่ขวาง เมืองพิจิตร พิจิตร 66000",
+      "subdistrict": {
+        "th": "ไผ่ขวาง",
+        "en": "Phai Khwang",
+        "slug": "phai-khwang"
+      },
+      "district": {
+        "th": "เมืองพิจิตร",
+        "en": "Mueang Phichit",
+        "slug": "mueang-phichit"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dan-noi-phikun-thong-02660102001"
+    }
+  },
+  {
+    "id": "02660104001",
+    "name": {
+      "th": "วัดท่าฬ่อ",
+      "en": "Wat Tha Lo"
+    },
+    "address": {
+      "en_full": "Moo 2, Phai Khwang, Mueang Phichit, Phichit, 66000",
+      "th_full": "หมู่ 2 ไผ่ขวาง เมืองพิจิตร พิจิตร 66000",
+      "subdistrict": {
+        "th": "ไผ่ขวาง",
+        "en": "Phai Khwang",
+        "slug": "phai-khwang"
+      },
+      "district": {
+        "th": "เมืองพิจิตร",
+        "en": "Mueang Phichit",
+        "slug": "mueang-phichit"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-lo-02660104001"
+    }
+  }
+]

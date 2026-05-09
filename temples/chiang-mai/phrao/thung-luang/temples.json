@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03501102001",
+    "name": {
+      "th": "วัดป่าจี้",
+      "en": "Wat Pa Chi"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Luang, Phrao, Chiang Mai, 50190",
+      "th_full": "หมู่ 2 ทุ่งหลวง พร้าว เชียงใหม่ 50190",
+      "subdistrict": {
+        "th": "ทุ่งหลวง",
+        "en": "Thung Luang",
+        "slug": "thung-luang"
+      },
+      "district": {
+        "th": "พร้าว",
+        "en": "Phrao",
+        "slug": "phrao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chi-03501102001"
+    }
+  },
+  {
+    "id": "03501102002",
+    "name": {
+      "th": "วัดทุ่งหลวง",
+      "en": "Wat Thung Luang"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Luang, Phrao, Chiang Mai, 50190",
+      "th_full": "หมู่ 3 ทุ่งหลวง พร้าว เชียงใหม่ 50190",
+      "subdistrict": {
+        "th": "ทุ่งหลวง",
+        "en": "Thung Luang",
+        "slug": "thung-luang"
+      },
+      "district": {
+        "th": "พร้าว",
+        "en": "Phrao",
+        "slug": "phrao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-luang-03501102002"
+    }
+  },
+  {
+    "id": "03501102003",
+    "name": {
+      "th": "วัดบ้านหม้อ",
+      "en": "Wat Ban Mo"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Luang, Phrao, Chiang Mai, 50190",
+      "th_full": "หมู่ 5 ทุ่งหลวง พร้าว เชียงใหม่ 50190",
+      "subdistrict": {
+        "th": "ทุ่งหลวง",
+        "en": "Thung Luang",
+        "slug": "thung-luang"
+      },
+      "district": {
+        "th": "พร้าว",
+        "en": "Phrao",
+        "slug": "phrao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mo-03501102003"
+    }
+  },
+  {
+    "id": "65150110001",
+    "name": {
+      "th": "วัดแม่งัด",
+      "en": "Wat Mae Ngut"
+    },
+    "address": {
+      "en_full": "Moo 4, Thung Luang, Phrao, Chiang Mai, 50190",
+      "th_full": "หมู่ 4 แม่งัด ทุ่งหลวง พร้าว เชียงใหม่ 50190",
+      "subdistrict": {
+        "th": "ทุ่งหลวง",
+        "en": "Thung Luang",
+        "slug": "thung-luang"
+      },
+      "district": {
+        "th": "พร้าว",
+        "en": "Phrao",
+        "slug": "phrao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-ngut-65150110001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730116001",
+    "name": {
+      "th": "วัดหนองเสือ",
+      "en": "Wat Nong Suea"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Din Daeng, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 5 หนองดินแดง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "หนองดินแดง",
+        "en": "Nong Din Daeng",
+        "slug": "nong-din-daeng"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-suea-02730116001"
+    }
+  },
+  {
+    "id": "02730116002",
+    "name": {
+      "th": "วัดหนองดินแดง",
+      "en": "Wat Nong Din Daeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Din Daeng, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 2 หนองดินแดง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "หนองดินแดง",
+        "en": "Nong Din Daeng",
+        "slug": "nong-din-daeng"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-din-daeng-02730116002"
+    }
+  }
+]

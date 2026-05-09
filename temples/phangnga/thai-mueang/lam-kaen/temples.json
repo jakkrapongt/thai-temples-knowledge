@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820806001",
+    "name": {
+      "th": "วัดหลักแก่น",
+      "en": "Wat Lak Kaen"
+    },
+    "address": {
+      "en_full": "Moo 1, Lam Kaen, Thai Mueang, Phangnga, 82120",
+      "th_full": "หมู่ 1 ลำแก่น ท้ายเหมือง พังงา 82120",
+      "subdistrict": {
+        "th": "ลำแก่น",
+        "en": "Lam Kaen",
+        "slug": "lam-kaen"
+      },
+      "district": {
+        "th": "ท้ายเหมือง",
+        "en": "Thai Mueang",
+        "slug": "thai-mueang"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-kaen-05820806001"
+    }
+  }
+]

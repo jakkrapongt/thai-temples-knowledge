@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900201001",
+    "name": {
+      "th": "วัดจะทิ้งพระ",
+      "en": " Wat Chathing Phra (Wat Sathing Phra)"
+    },
+    "address": {
+      "en_full": "Moo 4, Chathing Phra, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 4 จะทิ้งพระ สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "จะทิ้งพระ",
+        "en": "Chathing Phra",
+        "slug": "chathing-phra"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chathing-phra-wat-sathing-phra-05900201001"
+    }
+  },
+  {
+    "id": "05900201003",
+    "name": {
+      "th": "วัดป่าลัฏฐิวัน",
+      "en": "Wat Pa Latthiwan"
+    },
+    "address": {
+      "en_full": "Moo 7, Chathing Phra, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 7 จะทิ้งพระ สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "จะทิ้งพระ",
+        "en": "Chathing Phra",
+        "slug": "chathing-phra"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-latthiwan-05900201003"
+    }
+  }
+]

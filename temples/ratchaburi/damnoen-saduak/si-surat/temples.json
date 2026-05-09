@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700403001",
+    "name": {
+      "th": "วัดอุบลวรรณาราม",
+      "en": "Wat Ubonwan Naram"
+    },
+    "address": {
+      "en_full": "12, Moo 3, Si Surat, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "12 หมู่ 3 ศรีสุราษฎร์ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ศรีสุราษฎร์",
+        "en": "Si Surat",
+        "slug": "si-surat"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ubonwan-naram-02700403001"
+    }
+  },
+  {
+    "id": "02700403002",
+    "name": {
+      "th": "วัดหลักหกรัตนาราม",
+      "en": "Wat Lak Ha Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Si Surat, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 4 ศรีสุราษฎร์ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ศรีสุราษฎร์",
+        "en": "Si Surat",
+        "slug": "si-surat"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-ha-rattanaram-02700403002"
+    }
+  },
+  {
+    "id": "64370040001",
+    "name": {
+      "th": "วัดจีนปอเอง",
+      "en": "Wat Chin Po-eng"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Surat, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 1 ศรีสุราษฎร์ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ศรีสุราษฎร์",
+        "en": "Si Surat",
+        "slug": "si-surat"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "จีนนิกาย",
+      "denomination_en": "chinese_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chin-po-eng-64370040001"
+    }
+  }
+]

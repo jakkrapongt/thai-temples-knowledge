@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140501001",
+    "name": {
+      "th": "วัดบางบาล",
+      "en": "Wat Bang Ban"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Ban, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 5 บางบาล บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-ban-02140501001"
+    }
+  },
+  {
+    "id": "02140501002",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot Chaloem Phon Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Ban, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 1 กระเดื่อง บางบาล บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-chaloem-phon-chai-02140501002"
+    }
+  }
+]

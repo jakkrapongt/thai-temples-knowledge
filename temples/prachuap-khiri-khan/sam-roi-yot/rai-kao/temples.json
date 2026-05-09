@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05770803001",
+    "name": {
+      "th": "วัดสามร้อยยอด",
+      "en": "Wat Sam Roi Yot"
+    },
+    "address": {
+      "en_full": "Moo 8, Rai Kao, Sam Roi Yot, Prachuap Khiri Khan, 77180",
+      "th_full": "หมู่ 8 ไร่เก่า สามร้อยยอด ประจวบคีรีขันธ์ 77180",
+      "subdistrict": {
+        "th": "ไร่เก่า",
+        "en": "Rai Kao",
+        "slug": "rai-kao"
+      },
+      "district": {
+        "th": "สามร้อยยอด",
+        "en": "Sam Roi Yot",
+        "slug": "sam-roi-yot"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-roi-yot-05770803001"
+    }
+  },
+  {
+    "id": "05770803002",
+    "name": {
+      "th": "วัดนิโครธาราม",
+      "en": "Wat Nikhro Tharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Rai Kao, Sam Roi Yot, Prachuap Khiri Khan, 77180",
+      "th_full": "หมู่ 4 ไร่เก่า สามร้อยยอด ประจวบคีรีขันธ์ 77180",
+      "subdistrict": {
+        "th": "ไร่เก่า",
+        "en": "Rai Kao",
+        "slug": "rai-kao"
+      },
+      "district": {
+        "th": "สามร้อยยอด",
+        "en": "Sam Roi Yot",
+        "slug": "sam-roi-yot"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhro-tharam-05770803002"
+    }
+  }
+]

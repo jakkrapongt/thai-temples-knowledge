@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01104003001",
+    "name": {
+      "th": "วัดศาลาแดง",
+      "en": "Wat Sala Daeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Phai, Khet Bang Khae, Bangkok, 10160",
+      "th_full": "หมู่ 6 แขวง บางไผ่ เขต บางแค กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เขต บางแค",
+        "en": "Khet Bang Khae",
+        "slug": "khet-bang-khae"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-daeng-01104003001"
+    }
+  },
+  {
+    "id": "01104003002",
+    "name": {
+      "th": "วัดบุณยประดิษฐ์",
+      "en": "Wat Bun Ya Pradit"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Phai, Khet Bang Khae, Bangkok, 10160",
+      "th_full": "หมู่ 2 แขวง บางไผ่ เขต บางแค กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เขต บางแค",
+        "en": "Khet Bang Khae",
+        "slug": "khet-bang-khae"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-ya-pradit-01104003002"
+    }
+  },
+  {
+    "id": "01104003003",
+    "name": {
+      "th": "วัดพรหมสุวรรณสามัคคี",
+      "en": "Wat Phrom Suwan Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phai, Khet Bang Khae, Bangkok, 10160",
+      "th_full": "หมู่ 4 แขวง บางไผ่ เขต บางแค กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เขต บางแค",
+        "en": "Khet Bang Khae",
+        "slug": "khet-bang-khae"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-suwan-samakkhi-01104003003"
+    }
+  }
+]

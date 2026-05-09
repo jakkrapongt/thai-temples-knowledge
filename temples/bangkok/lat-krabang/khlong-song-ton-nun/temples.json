@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01101102001",
+    "name": {
+      "th": "วัดปากบึง",
+      "en": "Wat Pak Bueng"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Song Ton Nun, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 4 แขวง คลองสองต้นนุ่น เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง คลองสองต้นนุ่น",
+        "en": "Khlong Song Ton Nun",
+        "slug": "khlong-song-ton-nun"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-bueng-01101102001"
+    }
+  }
+]

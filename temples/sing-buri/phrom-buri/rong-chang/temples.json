@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02170407001",
+    "name": {
+      "th": "วัดเทพมงคล",
+      "en": "Wat Thep Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 4, Rong Chang, Phrom Buri, Sing Buri, 16120",
+      "th_full": "หมู่ 4 โรงช้าง พรหมบุรี สิงห์บุรี 16120",
+      "subdistrict": {
+        "th": "โรงช้าง",
+        "en": "Rong Chang",
+        "slug": "rong-chang"
+      },
+      "district": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-mongkhon-02170407001"
+    }
+  },
+  {
+    "id": "02170407002",
+    "name": {
+      "th": "วัดป่าหวาย",
+      "en": "Wat Pa Wai"
+    },
+    "address": {
+      "en_full": "Moo 1, Rong Chang, Phrom Buri, Sing Buri, 16120",
+      "th_full": "หมู่ 1 โรงช้าง พรหมบุรี สิงห์บุรี 16120",
+      "subdistrict": {
+        "th": "โรงช้าง",
+        "en": "Rong Chang",
+        "slug": "rong-chang"
+      },
+      "district": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wai-02170407002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05910504001",
+    "name": {
+      "th": "วัดปากบารา",
+      "en": "Wat Pak Bara"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Nam, La-ngu, Satun, 91110",
+      "th_full": "หมู่ 2 ปากน้ำ ละงู สตูล 91110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "ละงู",
+        "en": "La-ngu",
+        "slug": "la-ngu"
+      },
+      "province": {
+        "th": "สตูล",
+        "en": "Satun",
+        "slug": "satun",
+        "code": "91"
+      },
+      "postal_code": "91110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-bara-05910504001"
+    }
+  }
+]

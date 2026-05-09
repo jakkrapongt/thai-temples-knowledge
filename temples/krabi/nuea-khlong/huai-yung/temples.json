@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05810808001",
+    "name": {
+      "th": "วัดห้วยคราม",
+      "en": "Wat Huai Khram"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Yung, Nuea Khlong, Krabi, 81130",
+      "th_full": "หมู่ 6 ห้วยยูง เหนือคลอง กระบี่ 81130",
+      "subdistrict": {
+        "th": "ห้วยยูง",
+        "en": "Huai Yung",
+        "slug": "huai-yung"
+      },
+      "district": {
+        "th": "เหนือคลอง",
+        "en": "Nuea Khlong",
+        "slug": "nuea-khlong"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-khram-05810808001"
+    }
+  },
+  {
+    "id": "05810808002",
+    "name": {
+      "th": "วัดโคกเคี่ยม",
+      "en": "Wat Khok Khiam"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Yung, Nuea Khlong, Krabi, 81130",
+      "th_full": "หมู่ 2 ห้วยยูง เหนือคลอง กระบี่ 81130",
+      "subdistrict": {
+        "th": "ห้วยยูง",
+        "en": "Huai Yung",
+        "slug": "huai-yung"
+      },
+      "district": {
+        "th": "เหนือคลอง",
+        "en": "Nuea Khlong",
+        "slug": "nuea-khlong"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-khiam-05810808002"
+    }
+  },
+  {
+    "id": "65181080001",
+    "name": {
+      "th": "วัดพุทธโพธิญาณ",
+      "en": "Wat Phuttha Phothiyan"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Yung, Nuea Khlong, Krabi, 81130",
+      "th_full": "หมู่ 1 ห้วยยูงตก ห้วยยูง เหนือคลอง กระบี่ 81130",
+      "subdistrict": {
+        "th": "ห้วยยูง",
+        "en": "Huai Yung",
+        "slug": "huai-yung"
+      },
+      "district": {
+        "th": "เหนือคลอง",
+        "en": "Nuea Khlong",
+        "slug": "nuea-khlong"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-phothiyan-65181080001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210202001",
+    "name": {
+      "th": "วัดพลา",
+      "en": "Wat Phala"
+    },
+    "address": {
+      "en_full": "Moo 5, Phla, Ban Chang, Rayong, 21130",
+      "th_full": "หมู่ 5 พลา บ้านฉาง ระยอง 21130",
+      "subdistrict": {
+        "th": "พลา",
+        "en": "Phla",
+        "slug": "phla"
+      },
+      "district": {
+        "th": "บ้านฉาง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phala-02210202001"
+    }
+  },
+  {
+    "id": "02210202002",
+    "name": {
+      "th": "วัดคีรีภาวนาราม",
+      "en": "Wat Khiri Phaowanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Phla, Ban Chang, Rayong, 21130",
+      "th_full": "หมู่ 1 พลา บ้านฉาง ระยอง 21130",
+      "subdistrict": {
+        "th": "พลา",
+        "en": "Phla",
+        "slug": "phla"
+      },
+      "district": {
+        "th": "บ้านฉาง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-phaowanaram-02210202002"
+    }
+  },
+  {
+    "id": "02210202003",
+    "name": {
+      "th": "วัดคลองทราย",
+      "en": "Wat Khlong Sai"
+    },
+    "address": {
+      "en_full": "202/2, Moo 7, Phla, Ban Chang, Rayong, 21130",
+      "th_full": "202/2 หมู่ 7 คลองทรายใหม่ พลา บ้านฉาง ระยอง 21130",
+      "subdistrict": {
+        "th": "พลา",
+        "en": "Phla",
+        "slug": "phla"
+      },
+      "district": {
+        "th": "บ้านฉาง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-sai-02210202003"
+    }
+  }
+]

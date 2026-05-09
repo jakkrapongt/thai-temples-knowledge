@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730406001",
+    "name": {
+      "th": "วัดสระสี่เหลี่ยม",
+      "en": "Wat Sa Si Liam"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Ruak, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 2 ดอนรวก ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ดอนรวก",
+        "en": "Don Ruak",
+        "slug": "don-ruak"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-si-liam-02730406001"
+    }
+  },
+  {
+    "id": "02730406002",
+    "name": {
+      "th": "วัดสุขวราราม",
+      "en": "Wat Sukkha Wararam"
+    },
+    "address": {
+      "en_full": "Don Ruak, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "ดอนรวก ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ดอนรวก",
+        "en": "Don Ruak",
+        "slug": "don-ruak"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukkha-wararam-02730406002"
+    }
+  }
+]

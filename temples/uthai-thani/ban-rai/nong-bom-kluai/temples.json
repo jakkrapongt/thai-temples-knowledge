@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02610613001",
+    "name": {
+      "th": "วัดหนองบ่มกล้วย",
+      "en": "Wat Nong Bom Kluai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Bom Kluai, Ban Rai, Uthai Thani, 61180",
+      "th_full": "หมู่ 1 หนองบ่มกล้วย บ้านไร่ อุทัยธานี 61180",
+      "subdistrict": {
+        "th": "หนองบ่มกล้วย",
+        "en": "Nong Bom Kluai",
+        "slug": "nong-bom-kluai"
+      },
+      "district": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bom-kluai-02610613001"
+    }
+  },
+  {
+    "id": "02610613002",
+    "name": {
+      "th": "วัดหนองหิน",
+      "en": "Wat Nong Hin Song Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Bom Kluai, Ban Rai, Uthai Thani, 61180",
+      "th_full": "หมู่ 6 หนองบ่มกล้วย บ้านไร่ อุทัยธานี 61180",
+      "subdistrict": {
+        "th": "หนองบ่มกล้วย",
+        "en": "Nong Bom Kluai",
+        "slug": "nong-bom-kluai"
+      },
+      "district": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hin-song-tham-02610613002"
+    }
+  }
+]

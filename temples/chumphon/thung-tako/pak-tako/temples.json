@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860801001",
+    "name": {
+      "th": "วัดชลธีพฤกษาราม",
+      "en": "Wat Chonthi Phuesaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Tako, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 1 ปากตะโก ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ปากตะโก",
+        "en": "Pak Tako",
+        "slug": "pak-tako"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chonthi-phuesaram-05860801001"
+    }
+  },
+  {
+    "id": "05860801002",
+    "name": {
+      "th": "วัดทองตุ่มน้อย",
+      "en": "Wat Thong Tom Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Tako, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 3 ปากตะโก ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ปากตะโก",
+        "en": "Pak Tako",
+        "slug": "pak-tako"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-tom-noi-05860801002"
+    }
+  }
+]

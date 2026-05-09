@@ -1,0 +1,446 @@
+[
+  {
+    "id": "04401004001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 6 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04401004001"
+    }
+  },
+  {
+    "id": "04402402001",
+    "name": {
+      "th": "วัดสว่างสำราญ",
+      "en": "Wat Sawang Samran"
+    },
+    "address": {
+      "en_full": "Moo 1, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 1 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-samran-04402402001"
+    }
+  },
+  {
+    "id": "04402402002",
+    "name": {
+      "th": "วัดศรีไพรวรรณ",
+      "en": "Wat Si Phraiwan"
+    },
+    "address": {
+      "en_full": "Moo 2, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 2 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phraiwan-04402402002"
+    }
+  },
+  {
+    "id": "04402402003",
+    "name": {
+      "th": "วัดฉัททันต์",
+      "en": "Wat Chatthan"
+    },
+    "address": {
+      "en_full": "Moo 8, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 8 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chatthan-04402402003"
+    }
+  },
+  {
+    "id": "04402402004",
+    "name": {
+      "th": "วัดศรีจันทร์",
+      "en": "Wat Si Chan"
+    },
+    "address": {
+      "en_full": "112, Moo 16, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "112 หมู่ 16 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chan-04402402004"
+    }
+  },
+  {
+    "id": "04402402005",
+    "name": {
+      "th": "วัดศรีบุญนาค",
+      "en": "Wat Si Bun Nak"
+    },
+    "address": {
+      "en_full": "Moo 4, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 4 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-nak-04402402005"
+    }
+  },
+  {
+    "id": "04402402006",
+    "name": {
+      "th": "วัดอุ่มลอง",
+      "en": "Wat Um Long"
+    },
+    "address": {
+      "en_full": "Moo 7, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 7 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-um-long-04402402006"
+    }
+  },
+  {
+    "id": "04402402007",
+    "name": {
+      "th": "วัดสะอาดชัยศรี",
+      "en": "Wat Sa-at Chai Si"
+    },
+    "address": {
+      "en_full": "Moo 10, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 10 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-at-chai-si-04402402007"
+    }
+  },
+  {
+    "id": "04402402008",
+    "name": {
+      "th": "วัดเวฬุวัน",
+      "en": "Wat Weluwan"
+    },
+    "address": {
+      "en_full": "Moo 9, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 9 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-weluwan-04402402008"
+    }
+  },
+  {
+    "id": "04402402009",
+    "name": {
+      "th": "วัดศรีชุมพล",
+      "en": "Wat Si Chumphon"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 3 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chumphon-04402402009"
+    }
+  },
+  {
+    "id": "04402402019",
+    "name": {
+      "th": "วัดศรเสนาราม",
+      "en": "Wat Son Senaram"
+    },
+    "address": {
+      "en_full": "Moo 12, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 12 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-son-senaram-04402402019"
+    }
+  },
+  {
+    "id": "04402402020",
+    "name": {
+      "th": "วัดป่าโคกสำราญ",
+      "en": "Wat Pa Khok Samran"
+    },
+    "address": {
+      "en_full": "Moo 11, Khok Samran, Ban Haet, Khon Kaen, 40110",
+      "th_full": "หมู่ 11 โคกสำราญ บ้านแฮด ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โคกสำราญ",
+        "en": "Khok Samran",
+        "slug": "khok-samran"
+      },
+      "district": {
+        "th": "บ้านแฮด",
+        "en": "Ban Haet",
+        "slug": "ban-haet"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khok-samran-04402402020"
+    }
+  }
+]

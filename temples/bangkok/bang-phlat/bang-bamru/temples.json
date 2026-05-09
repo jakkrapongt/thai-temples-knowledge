@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01102503001",
+    "name": {
+      "th": "วัดรวกบางบำหรุ",
+      "en": "Wat Ruak Bang Bamru"
+    },
+    "address": {
+      "en_full": "Bang Bamru, Bang Phlat, Bangkok, 10700",
+      "th_full": "แขวง บางบำหรุ เขต บางพลัด กรุงเทพมหานคร 10700",
+      "subdistrict": {
+        "th": "แขวง บางบำหรุ",
+        "en": "Bang Bamru",
+        "slug": "bang-bamru"
+      },
+      "district": {
+        "th": "เขต บางพลัด",
+        "en": "Bang Phlat",
+        "slug": "bang-phlat"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10700"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ruak-bang-bamru-01102503001"
+    }
+  }
+]

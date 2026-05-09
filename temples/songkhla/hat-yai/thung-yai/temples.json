@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901111001",
+    "name": {
+      "th": "วัดพรุเตาะ",
+      "en": "Wat Phru To"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Yai, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 5 ทุ่งใหญ่ หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phru-to-05901111001"
+    }
+  },
+  {
+    "id": "05901111002",
+    "name": {
+      "th": "วัดทุ่งงาย",
+      "en": "Wat Thung Ngai"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Yai, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 6 ทุ่งใหญ่ หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-ngai-05901111002"
+    }
+  }
+]

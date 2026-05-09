@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02191004001",
+    "name": {
+      "th": "วัดปากบาง",
+      "en": "Wat Pak Bang"
+    },
+    "address": {
+      "en_full": "Moo 3, Ngio Ngam, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 3 งิ้วงาม เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "งิ้วงาม",
+        "en": "Ngio Ngam",
+        "slug": "ngio-ngam"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-bang-02191004001"
+    }
+  },
+  {
+    "id": "02191004002",
+    "name": {
+      "th": "วัดโคกกระท้อน",
+      "en": "Wat Khok Krathon"
+    },
+    "address": {
+      "en_full": "Moo 5, Ngio Ngam, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 5 งิ้วงาม เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "งิ้วงาม",
+        "en": "Ngio Ngam",
+        "slug": "ngio-ngam"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-krathon-02191004002"
+    }
+  }
+]

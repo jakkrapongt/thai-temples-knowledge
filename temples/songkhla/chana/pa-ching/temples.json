@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900302001",
+    "name": {
+      "th": "วัดทุ่งพระ",
+      "en": "Wat Thung Phra"
+    },
+    "address": {
+      "en_full": "Moo 2, Pa Ching, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 2 ป่าชิง จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "ป่าชิง",
+        "en": "Pa Ching",
+        "slug": "pa-ching"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-phra-05900302001"
+    }
+  },
+  {
+    "id": "05900302002",
+    "name": {
+      "th": "วัดบ้านไร่",
+      "en": "Wat Ban Rai"
+    },
+    "address": {
+      "en_full": "Moo 5, Pa Ching, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 5 ป่าชิง จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "ป่าชิง",
+        "en": "Pa Ching",
+        "slug": "pa-ching"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rai-05900302002"
+    }
+  },
+  {
+    "id": "05900302003",
+    "name": {
+      "th": "วัดเชิงคีรี",
+      "en": "Wat Choeng Khiri"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Ching, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 1 ป่าชิง จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "ป่าชิง",
+        "en": "Pa Ching",
+        "slug": "pa-ching"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-khiri-05900302003"
+    }
+  }
+]

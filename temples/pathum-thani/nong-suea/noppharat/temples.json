@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130407001",
+    "name": {
+      "th": "วัดนพรัตนาราม",
+      "en": "Wat Pharat Tanaram Klong 12"
+    },
+    "address": {
+      "en_full": "Moo 6, Noppharat, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 6 นพรัตน์ หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "นพรัตน์",
+        "en": "Noppharat",
+        "slug": "noppharat"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pharat-tanaram-klong-12-02130407001"
+    }
+  },
+  {
+    "id": "02130407002",
+    "name": {
+      "th": "วัดจตุพิธวราวาส",
+      "en": "Wat Chatuphit Warawat"
+    },
+    "address": {
+      "en_full": "Moo 8, Noppharat, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 8 นพรัตน์ หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "นพรัตน์",
+        "en": "Noppharat",
+        "slug": "noppharat"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chatuphit-warawat-02130407002"
+    }
+  }
+]

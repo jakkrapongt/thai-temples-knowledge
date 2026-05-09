@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710504001",
+    "name": {
+      "th": "วัดคร้อพนัน",
+      "en": "Wat Kro Phanan"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Mai, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 7 ท่าไม้ ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ท่าไม้",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kro-phanan-02710504001"
+    }
+  },
+  {
+    "id": "02710504002",
+    "name": {
+      "th": "วัดกระต่ายเต้น",
+      "en": "Wat Kratai Ten"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Mai, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 2 ท่าไม้ ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ท่าไม้",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kratai-ten-02710504002"
+    }
+  }
+]

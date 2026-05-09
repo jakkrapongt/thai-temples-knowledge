@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920804001",
+    "name": {
+      "th": "วัดไทรทอง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Khok Saba, Na Yong, Trang, 92170",
+      "th_full": "หมู่ 1 โคกสะบ้า นาโยง ตรัง 92170",
+      "subdistrict": {
+        "th": "โคกสะบ้า",
+        "en": "Khok Saba",
+        "slug": "khok-saba"
+      },
+      "district": {
+        "th": "นาโยง",
+        "en": "Na Yong",
+        "slug": "na-yong"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-05920804001"
+    }
+  },
+  {
+    "id": "05920804002",
+    "name": {
+      "th": "วัดนางหลาด",
+      "en": "Wat Nang Lat"
+    },
+    "address": {
+      "en_full": "Moo 5, Khok Saba, Na Yong, Trang, 92170",
+      "th_full": "หมู่ 5 โคกสะบ้า นาโยง ตรัง 92170",
+      "subdistrict": {
+        "th": "โคกสะบ้า",
+        "en": "Khok Saba",
+        "slug": "khok-saba"
+      },
+      "district": {
+        "th": "นาโยง",
+        "en": "Na Yong",
+        "slug": "na-yong"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-lat-05920804002"
+    }
+  }
+]

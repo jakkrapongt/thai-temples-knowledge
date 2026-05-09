@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02610114001",
+    "name": {
+      "th": "วัดบุญลือ",
+      "en": "Wat Bun Lue"
+    },
+    "address": {
+      "en_full": "Moo 1, Noen Chaeng, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 1 เนินแจง เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "เนินแจง",
+        "en": "Noen Chaeng",
+        "slug": "noen-chaeng"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-lue-02610114001"
+    }
+  },
+  {
+    "id": "02610114002",
+    "name": {
+      "th": "วัดตานาด",
+      "en": "Wat Ta Nak"
+    },
+    "address": {
+      "en_full": "Moo 4, Noen Chaeng, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 4 เนินแจง เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "เนินแจง",
+        "en": "Noen Chaeng",
+        "slug": "noen-chaeng"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-nak-02610114002"
+    }
+  },
+  {
+    "id": "02610114003",
+    "name": {
+      "th": "วัดเขาพะแวง",
+      "en": "Wat Khao Phawaeng"
+    },
+    "address": {
+      "en_full": "Moo 7, Noen Chaeng, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 7 เนินแจง เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "เนินแจง",
+        "en": "Noen Chaeng",
+        "slug": "noen-chaeng"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-phawaeng-02610114003"
+    }
+  }
+]

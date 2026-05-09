@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01100404001",
+    "name": {
+      "th": "วัดสวนพลู",
+      "en": "Wat Suan Phlu"
+    },
+    "address": {
+      "en_full": "Bang Rak, Bang Rak, Bangkok, 10500",
+      "th_full": "แขวง บางรัก เขต บางรัก กรุงเทพมหานคร 10500",
+      "subdistrict": {
+        "th": "แขวง บางรัก",
+        "en": "Bang Rak",
+        "slug": "bang-rak"
+      },
+      "district": {
+        "th": "เขต บางรัก",
+        "en": "Bang Rak",
+        "slug": "bang-rak"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10500"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-phlu-01100404001"
+    }
+  },
+  {
+    "id": "01100404004",
+    "name": {
+      "th": "วัดม่วงแค",
+      "en": "Wat Muang Khae"
+    },
+    "address": {
+      "en_full": "Bang Rak, Bang Rak, Bangkok, 10500",
+      "th_full": "แขวง บางรัก เขต บางรัก กรุงเทพมหานคร 10500",
+      "subdistrict": {
+        "th": "แขวง บางรัก",
+        "en": "Bang Rak",
+        "slug": "bang-rak"
+      },
+      "district": {
+        "th": "เขต บางรัก",
+        "en": "Bang Rak",
+        "slug": "bang-rak"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10500"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-khae-01100404004"
+    }
+  }
+]

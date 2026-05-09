@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730512001",
+    "name": {
+      "th": "วัดบางภาษี",
+      "en": "Wat Bang Phasi"
+    },
+    "address": {
+      "en_full": "Moo 11, Khlong Nok Krathung, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 11 คลองนกกระทุง บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "คลองนกกระทุง",
+        "en": "Khlong Nok Krathung",
+        "slug": "khlong-nok-krathung"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phasi-02730512001"
+    }
+  },
+  {
+    "id": "68173050001",
+    "name": {
+      "th": "วัดพุทธบูชา",
+      "en": "Putthabucha Meditation Center"
+    },
+    "address": {
+      "en_full": "Moo 9, Khlong Nok Krathung, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 9 คลองบางภาษี คลองนกกระทุง บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "คลองนกกระทุง",
+        "en": "Khlong Nok Krathung",
+        "slug": "khlong-nok-krathung"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/putthabucha-meditation-center-68173050001"
+    }
+  }
+]

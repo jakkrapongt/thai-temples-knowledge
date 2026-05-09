@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03551003001",
+    "name": {
+      "th": "วัดป่าซาง",
+      "en": "Wat Pa Sang"
+    },
+    "address": {
+      "en_full": "Moo 2, Mueang Li, Na Muen, Nan, 55180",
+      "th_full": "หมู่ 2 เมืองลี่ นาหมื่น น่าน 55180",
+      "subdistrict": {
+        "th": "เมืองลี่",
+        "en": "Mueang Li",
+        "slug": "mueang-li"
+      },
+      "district": {
+        "th": "นาหมื่น",
+        "en": "Na Muen",
+        "slug": "na-muen"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sang-03551003001"
+    }
+  },
+  {
+    "id": "03551003002",
+    "name": {
+      "th": "วัดนาคา",
+      "en": "Wat Nawi"
+    },
+    "address": {
+      "en_full": "Moo 4, Mueang Li, Na Muen, Nan, 55180",
+      "th_full": "หมู่ 4 เมืองลี่ นาหมื่น น่าน 55180",
+      "subdistrict": {
+        "th": "เมืองลี่",
+        "en": "Mueang Li",
+        "slug": "mueang-li"
+      },
+      "district": {
+        "th": "นาหมื่น",
+        "en": "Na Muen",
+        "slug": "na-muen"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nawi-03551003002"
+    }
+  },
+  {
+    "id": "03551003003",
+    "name": {
+      "th": "วัดน้ำอูน",
+      "en": "Wat Nam Un"
+    },
+    "address": {
+      "en_full": "Moo 1, Mueang Li, Na Muen, Nan, 55180",
+      "th_full": "หมู่ 1 เมืองลี่ นาหมื่น น่าน 55180",
+      "subdistrict": {
+        "th": "เมืองลี่",
+        "en": "Mueang Li",
+        "slug": "mueang-li"
+      },
+      "district": {
+        "th": "นาหมื่น",
+        "en": "Na Muen",
+        "slug": "na-muen"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-un-03551003003"
+    }
+  }
+]

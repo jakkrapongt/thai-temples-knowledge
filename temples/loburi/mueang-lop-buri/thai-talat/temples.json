@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02160119001",
+    "name": {
+      "th": "วัดหลวงท้ายตลาด",
+      "en": "Wat Luang Thai Talat"
+    },
+    "address": {
+      "en_full": "Moo 2, Thai Talat, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 2 ท้ายตลาด เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "ท้ายตลาด",
+        "en": "Thai Talat",
+        "slug": "thai-talat"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-thai-talat-02160119001"
+    }
+  },
+  {
+    "id": "02160119002",
+    "name": {
+      "th": "วัดตะเคียน",
+      "en": "Wat Takhian"
+    },
+    "address": {
+      "en_full": "Moo 5, Thai Talat, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 5 ท้ายตลาด เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "ท้ายตลาด",
+        "en": "Thai Talat",
+        "slug": "thai-talat"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takhian-02160119002"
+    }
+  },
+  {
+    "id": "02160119003",
+    "name": {
+      "th": "วัดท่าข้าม",
+      "en": "Wat Tha Kham"
+    },
+    "address": {
+      "en_full": "Moo 6, Thai Talat, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 6 ท้ายตลาด เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "ท้ายตลาด",
+        "en": "Thai Talat",
+        "slug": "thai-talat"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kham-02160119003"
+    }
+  }
+]

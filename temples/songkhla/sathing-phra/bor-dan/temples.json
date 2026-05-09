@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900211001",
+    "name": {
+      "th": "วัดใหม่",
+      "en": "Wat Mai"
+    },
+    "address": {
+      "en_full": "Moo 6, Bor Dan, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 6 บ่อดาน สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "บ่อดาน",
+        "en": "Bor Dan",
+        "slug": "bor-dan"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-05900211001"
+    }
+  },
+  {
+    "id": "05900211002",
+    "name": {
+      "th": "วัดผาสุกกาวาส",
+      "en": "Wat Pha Suk Kawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Bor Dan, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 1 บ่อดาน สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "บ่อดาน",
+        "en": "Bor Dan",
+        "slug": "bor-dan"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-suk-kawat-05900211002"
+    }
+  },
+  {
+    "id": "05900211003",
+    "name": {
+      "th": "วัดสุวรรณาราม",
+      "en": "Wat Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Bor Dan, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 2 บ่อดาน สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "บ่อดาน",
+        "en": "Bor Dan",
+        "slug": "bor-dan"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwannaram-05900211003"
+    }
+  }
+]

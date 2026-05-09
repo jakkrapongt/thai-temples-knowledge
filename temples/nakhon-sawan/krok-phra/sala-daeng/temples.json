@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02600206001",
+    "name": {
+      "th": "วัดศาลาแดง",
+      "en": "Wat Sala Daeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Sala Daeng, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 2 ศาลาแดง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ศาลาแดง",
+        "en": "Sala Daeng",
+        "slug": "sala-daeng"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-daeng-02600206001"
+    }
+  },
+  {
+    "id": "02600206002",
+    "name": {
+      "th": "วัดกระจังงาม",
+      "en": "Wat Kradang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Sala Daeng, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 4 ศาลาแดง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ศาลาแดง",
+        "en": "Sala Daeng",
+        "slug": "sala-daeng"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kradang-ngam-02600206002"
+    }
+  }
+]

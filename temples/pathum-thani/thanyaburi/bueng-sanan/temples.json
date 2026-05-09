@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130305001",
+    "name": {
+      "th": "วัดสระบัว",
+      "en": "Wat Sa Bua"
+    },
+    "address": {
+      "en_full": "Moo 1, Bueng Sanan, Thanyaburi, Pathum Thani, 12110",
+      "th_full": "หมู่ 1 บึงสนั่น ธัญบุรี ปทุมธานี 12110",
+      "subdistrict": {
+        "th": "บึงสนั่น",
+        "en": "Bueng Sanan",
+        "slug": "bueng-sanan"
+      },
+      "district": {
+        "th": "ธัญบุรี",
+        "en": "Thanyaburi",
+        "slug": "thanyaburi"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-bua-02130305001"
+    }
+  },
+  {
+    "id": "02130305002",
+    "name": {
+      "th": "วัดขุมแก้ว",
+      "en": "Wat Pum Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Bueng Sanan, Thanyaburi, Pathum Thani, 12110",
+      "th_full": "หมู่ 4 บึงสนั่น ธัญบุรี ปทุมธานี 12110",
+      "subdistrict": {
+        "th": "บึงสนั่น",
+        "en": "Bueng Sanan",
+        "slug": "bueng-sanan"
+      },
+      "district": {
+        "th": "ธัญบุรี",
+        "en": "Thanyaburi",
+        "slug": "thanyaburi"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pum-kaeo-02130305002"
+    }
+  }
+]

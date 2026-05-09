@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140708001",
+    "name": {
+      "th": "วัดโตนด",
+      "en": "Wat Tanot (Pa Yang)"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Nang Ra, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 5 โตนด บางนางร้า บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "บางนางร้า",
+        "en": "Bang Nang Ra",
+        "slug": "bang-nang-ra"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanot-pa-yang-02140708001"
+    }
+  }
+]

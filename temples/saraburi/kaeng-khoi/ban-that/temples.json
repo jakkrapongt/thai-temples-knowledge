@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02190207001",
+    "name": {
+      "th": "วัดบ้านธาตุใต้",
+      "en": "Wat Ban That Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban That, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "หมู่ 1 บ้านธาตุ แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "บ้านธาตุ",
+        "en": "Ban That",
+        "slug": "ban-that"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-that-tai-02190207001"
+    }
+  },
+  {
+    "id": "02190207002",
+    "name": {
+      "th": "วัดบ้านธาตุเหนือ",
+      "en": "Wat Ban That Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban That, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "หมู่ 4 บ้านธาตุ แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "บ้านธาตุ",
+        "en": "Ban That",
+        "slug": "ban-that"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-that-nuea-02190207002"
+    }
+  },
+  {
+    "id": "02190207003",
+    "name": {
+      "th": "วัดท่ากระเบา",
+      "en": "Wat Tha Krabao"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban That, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "หมู่ 2 บ้านธาตุ แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "บ้านธาตุ",
+        "en": "Ban That",
+        "slug": "ban-that"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-krabao-02190207003"
+    }
+  }
+]

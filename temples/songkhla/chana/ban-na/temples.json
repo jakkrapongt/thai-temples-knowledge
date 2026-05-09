@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900301001",
+    "name": {
+      "th": "วัดโรจนาราม",
+      "en": "Wat Rotchanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Na, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 5 บ้านนา จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rotchanaram-05900301001"
+    }
+  },
+  {
+    "id": "05900301002",
+    "name": {
+      "th": "วัดกาญจนาวาส",
+      "en": "Wat Kanchanawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Na, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 2 บ้านนา จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kanchanawat-05900301002"
+    }
+  }
+]

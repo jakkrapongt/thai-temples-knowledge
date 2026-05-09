@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03640510001",
+    "name": {
+      "th": "วัดบ้านแก่ง",
+      "en": "Wat Ban Kaeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Kaeng, Si Satchanalai, Sukhothai, 64130",
+      "th_full": "หมู่ 1 บ้านแก่ง ศรีสัชนาลัย สุโขทัย 64130",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "ศรีสัชนาลัย",
+        "en": "Si Satchanalai",
+        "slug": "si-satchanalai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kaeng-03640510001"
+    }
+  },
+  {
+    "id": "03640510002",
+    "name": {
+      "th": "วัดปากคะยาง",
+      "en": "Wat Pak Khayang"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Kaeng, Si Satchanalai, Sukhothai, 64130",
+      "th_full": "หมู่ 4 บ้านแก่ง ศรีสัชนาลัย สุโขทัย 64130",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "ศรีสัชนาลัย",
+        "en": "Si Satchanalai",
+        "slug": "si-satchanalai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khayang-03640510002"
+    }
+  },
+  {
+    "id": "03640510003",
+    "name": {
+      "th": "วัดศรีสวรรค์",
+      "en": "Wat Si Sawan"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Kaeng, Si Satchanalai, Sukhothai, 64130",
+      "th_full": "หมู่ 1 บ้านแก่ง ศรีสัชนาลัย สุโขทัย 64130",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "ศรีสัชนาลัย",
+        "en": "Si Satchanalai",
+        "slug": "si-satchanalai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawan-03640510003"
+    }
+  },
+  {
+    "id": "03640510004",
+    "name": {
+      "th": "วัดป่าบ้านลำโชค",
+      "en": "Wat Pa Ban Lam Chok"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Kaeng, Si Satchanalai, Sukhothai, 64130",
+      "th_full": "หมู่ 7 บ้านแก่ง ศรีสัชนาลัย สุโขทัย 64130",
+      "subdistrict": {
+        "th": "บ้านแก่ง",
+        "en": "Ban Kaeng",
+        "slug": "ban-kaeng"
+      },
+      "district": {
+        "th": "ศรีสัชนาลัย",
+        "en": "Si Satchanalai",
+        "slug": "si-satchanalai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ban-lam-chok-03640510004"
+    }
+  }
+]

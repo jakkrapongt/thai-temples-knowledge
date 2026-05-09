@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930112001",
+    "name": {
+      "th": "วัดนาโอ่",
+      "en": "Wat Na O"
+    },
+    "address": {
+      "en_full": "Moo 1, Rom Mueang, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 1 ร่มเมือง เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "ร่มเมือง",
+        "en": "Rom Mueang",
+        "slug": "rom-mueang"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-o-05930112001"
+    }
+  },
+  {
+    "id": "05930112002",
+    "name": {
+      "th": "วัดกลาง",
+      "en": "Wat Klang"
+    },
+    "address": {
+      "en_full": "Moo 6, Rom Mueang, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 6 ร่มเมือง เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "ร่มเมือง",
+        "en": "Rom Mueang",
+        "slug": "rom-mueang"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-05930112002"
+    }
+  }
+]

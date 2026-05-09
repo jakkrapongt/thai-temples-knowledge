@@ -1,0 +1,742 @@
+[
+  {
+    "id": "04411906001",
+    "name": {
+      "th": "วัดโพธิ์ศรีสัตตนาค",
+      "en": "Wat Pho Si Sattanak"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 1 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-sattanak-04411906001"
+    }
+  },
+  {
+    "id": "04411906002",
+    "name": {
+      "th": "วัดสิงห์นิมิตบำเพ็ญ",
+      "en": "Wat Sing Nimit Bamphen"
+    },
+    "address": {
+      "en_full": "Moo 16, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 16 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-nimit-bamphen-04411906002"
+    }
+  },
+  {
+    "id": "04411906003",
+    "name": {
+      "th": "วัดพระธาตุ",
+      "en": "Wat Phrathat Santiwan"
+    },
+    "address": {
+      "en_full": "Moo 10, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 10 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathat-santiwan-04411906003"
+    }
+  },
+  {
+    "id": "04411906004",
+    "name": {
+      "th": "วัดทองสายพัฒนาราม",
+      "en": "Wat Thong Sai"
+    },
+    "address": {
+      "en_full": "Moo 13, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 13 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-sai-04411906004"
+    }
+  },
+  {
+    "id": "04411906005",
+    "name": {
+      "th": "วัดป่าสามัคคี",
+      "en": "Wat Pa Samakkhi Tham Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 6 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samakkhi-tham-wanaram-04411906005"
+    }
+  },
+  {
+    "id": "04411906006",
+    "name": {
+      "th": "วัดโพธิ์ศรีสว่าง (ข)",
+      "en": "Wat Pho Si Sawang (Kho)"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 7 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-sawang-kho-04411906006"
+    }
+  },
+  {
+    "id": "04411906007",
+    "name": {
+      "th": "วัดสระแก้ววราราม",
+      "en": "Wat Sa Kaeo Wararam"
+    },
+    "address": {
+      "en_full": "Moo 12, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 12 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-wararam-04411906007"
+    }
+  },
+  {
+    "id": "04411906009",
+    "name": {
+      "th": "วัดโพนทา",
+      "en": "Wat Phon Tha"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 4 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-tha-04411906009"
+    }
+  },
+  {
+    "id": "04411906010",
+    "name": {
+      "th": "วัดอัมพร",
+      "en": "Wat Amphon"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 6 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphon-04411906010"
+    }
+  },
+  {
+    "id": "04411906011",
+    "name": {
+      "th": "วัดจันทร์เรไลย์",
+      "en": "Wat Chan Relai"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 7 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-relai-04411906011"
+    }
+  },
+  {
+    "id": "04411906012",
+    "name": {
+      "th": "วัดมีชัย",
+      "en": "Wat Mi Chai"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 2 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mi-chai-04411906012"
+    }
+  },
+  {
+    "id": "04411906014",
+    "name": {
+      "th": "วัดทุ่งสว่าง",
+      "en": "Wat Thung Sawang"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 3 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-04411906014"
+    }
+  },
+  {
+    "id": "04411906015",
+    "name": {
+      "th": "วัดดอนแคน",
+      "en": "Wat Don Khaen"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 8 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khaen-04411906015"
+    }
+  },
+  {
+    "id": "04411906016",
+    "name": {
+      "th": "วัดสระด้วง",
+      "en": "Wat Sa Duang"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 4 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-duang-04411906016"
+    }
+  },
+  {
+    "id": "04411906018",
+    "name": {
+      "th": "วัดนาบัว",
+      "en": "Wat Na Bua"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 9 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-bua-04411906018"
+    }
+  },
+  {
+    "id": "04411906023",
+    "name": {
+      "th": "วัดปทุมเขตวนาราม",
+      "en": "Wat Pathum Khet Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 1 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-khet-wanaram-04411906023"
+    }
+  },
+  {
+    "id": "04411906024",
+    "name": {
+      "th": "วัดป่าสามัคคี",
+      "en": "Wat Pa Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 9 นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samakkhi-04411906024"
+    }
+  },
+  {
+    "id": "63141190001",
+    "name": {
+      "th": "วัดดงคำบอน",
+      "en": "Wat Dong Kham Bon"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 8 ดงคำบอน นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-kham-bon-63141190001"
+    }
+  },
+  {
+    "id": "65241190001",
+    "name": {
+      "th": "วัดป่านาม่วงศรีอำไพ",
+      "en": "Wat Pa Na Muang Si Amphai"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 8 นาม่วง นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-na-muang-si-amphai-65241190001"
+    }
+  },
+  {
+    "id": "67241190001",
+    "name": {
+      "th": "วัดดงสะพัง",
+      "en": "Wat Dong Saphang"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Bua, Phen, Udon Thani, 41150",
+      "th_full": "หมู่ 4 ท่าหลักดิน นาบัว เพ็ญ อุดรธานี 41150",
+      "subdistrict": {
+        "th": "นาบัว",
+        "en": "Na Bua",
+        "slug": "na-bua"
+      },
+      "district": {
+        "th": "เพ็ญ",
+        "en": "Phen",
+        "slug": "phen"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-saphang-67241190001"
+    }
+  }
+]

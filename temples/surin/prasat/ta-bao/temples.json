@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04320506001",
+    "name": {
+      "th": "วัดอมรินทราราม",
+      "en": "Wat Amarinthraram"
+    },
+    "address": {
+      "en_full": "Moo 3, Ta Bao, Prasat, Surin, 32140",
+      "th_full": "หมู่ 3 ตาเบา ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "ตาเบา",
+        "en": "Ta Bao",
+        "slug": "ta-bao"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amarinthraram-04320506001"
+    }
+  },
+  {
+    "id": "04320506002",
+    "name": {
+      "th": "วัดตาเบา",
+      "en": "Wat Ta Bao"
+    },
+    "address": {
+      "en_full": "Moo 2, Ta Bao, Prasat, Surin, 32140",
+      "th_full": "หมู่ 2 ตาเบา ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "ตาเบา",
+        "en": "Ta Bao",
+        "slug": "ta-bao"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-bao-04320506002"
+    }
+  },
+  {
+    "id": "67132050001",
+    "name": {
+      "th": "วัดทุ่งศิวิไลย์",
+      "en": "Wat Thung Siwilai"
+    },
+    "address": {
+      "en_full": "Moo 14, Ta Bao, Prasat, Surin, 32140",
+      "th_full": "หมู่ 14 ลำพุก ตาเบา ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "ตาเบา",
+        "en": "Ta Bao",
+        "slug": "ta-bao"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-siwilai-67132050001"
+    }
+  }
+]

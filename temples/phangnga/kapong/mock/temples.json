@@ -1,0 +1,39 @@
+[
+  {
+    "id": "62182030001",
+    "name": {
+      "th": "วัดป่าโพธิธรรมาราม",
+      "en": "Wat Pa Pho Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Mock, Kapong, Phangnga, 82170",
+      "th_full": "หมู่ 4 ในหนด เหมาะ กะปง พังงา 82170",
+      "subdistrict": {
+        "th": "เหมาะ",
+        "en": "Mock",
+        "slug": "mock"
+      },
+      "district": {
+        "th": "กะปง",
+        "en": "Kapong",
+        "slug": "kapong"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pho-thammaram-62182030001"
+    }
+  }
+]

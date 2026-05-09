@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02660412001",
+    "name": {
+      "th": "วัดทับหมัน",
+      "en": "Wat Thap Man"
+    },
+    "address": {
+      "en_full": "Moo 1, Thap Man, Taphan Hin, Phichit, 66110",
+      "th_full": "หมู่ 1 ทับหมัน ตะพานหิน พิจิตร 66110",
+      "subdistrict": {
+        "th": "ทับหมัน",
+        "en": "Thap Man",
+        "slug": "thap-man"
+      },
+      "district": {
+        "th": "ตะพานหิน",
+        "en": "Taphan Hin",
+        "slug": "taphan-hin"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-man-02660412001"
+    }
+  },
+  {
+    "id": "02660412002",
+    "name": {
+      "th": "วัดทับปรูพัฒนาราม",
+      "en": "Wat Thap Pru Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Thap Man, Taphan Hin, Phichit, 66110",
+      "th_full": "หมู่ 2 ทับหมัน ตะพานหิน พิจิตร 66110",
+      "subdistrict": {
+        "th": "ทับหมัน",
+        "en": "Thap Man",
+        "slug": "thap-man"
+      },
+      "district": {
+        "th": "ตะพานหิน",
+        "en": "Taphan Hin",
+        "slug": "taphan-hin"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-pru-phatthanaram-02660412002"
+    }
+  },
+  {
+    "id": "02660412003",
+    "name": {
+      "th": "วัดบึงประดู่",
+      "en": "Wat Bueng Pradu"
+    },
+    "address": {
+      "en_full": "Moo 5, Thap Man, Taphan Hin, Phichit, 66110",
+      "th_full": "หมู่ 5 ทับหมัน ตะพานหิน พิจิตร 66110",
+      "subdistrict": {
+        "th": "ทับหมัน",
+        "en": "Thap Man",
+        "slug": "thap-man"
+      },
+      "district": {
+        "th": "ตะพานหิน",
+        "en": "Taphan Hin",
+        "slug": "taphan-hin"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-pradu-02660412003"
+    }
+  }
+]

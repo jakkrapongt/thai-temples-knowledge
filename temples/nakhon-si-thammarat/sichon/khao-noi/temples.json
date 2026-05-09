@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05801408001",
+    "name": {
+      "th": "วัดเขาน้อย",
+      "en": "Wat Khao Noi"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Noi, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 1 เขาน้อย สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "เขาน้อย",
+        "en": "Khao Noi",
+        "slug": "khao-noi"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-05801408001"
+    }
+  },
+  {
+    "id": "05801408002",
+    "name": {
+      "th": "วัดชมเพชรวนาราม",
+      "en": "Wat Chom Phet Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Khao Noi, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 5 เขาน้อย สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "เขาน้อย",
+        "en": "Khao Noi",
+        "slug": "khao-noi"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-phet-wanaram-05801408002"
+    }
+  }
+]

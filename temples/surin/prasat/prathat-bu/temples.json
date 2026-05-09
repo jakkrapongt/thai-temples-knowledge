@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04320518001",
+    "name": {
+      "th": "วัดบ้านจบก",
+      "en": "Wat Ban Chopok"
+    },
+    "address": {
+      "en_full": "17, Moo 1, Prathat Bu, Prasat, Surin, 32140",
+      "th_full": "17 หมู่ 1 จบก ประทัดบุ ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "ประทัดบุ",
+        "en": "Prathat Bu",
+        "slug": "prathat-bu"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chopok-04320518001"
+    }
+  },
+  {
+    "id": "04320518002",
+    "name": {
+      "th": "วัดสุวรรณาราม",
+      "en": "Wat Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Prathat Bu, Prasat, Surin, 32140",
+      "th_full": "หมู่ 6 ประทัดบุ ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "ประทัดบุ",
+        "en": "Prathat Bu",
+        "slug": "prathat-bu"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwannaram-04320518002"
+    }
+  }
+]

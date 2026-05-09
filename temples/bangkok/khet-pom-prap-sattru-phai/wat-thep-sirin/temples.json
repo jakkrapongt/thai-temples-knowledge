@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01100802001",
+    "name": {
+      "th": "วัดดิสานุการาม",
+      "en": "Wat Disa Nukaram"
+    },
+    "address": {
+      "en_full": "Wat Thep Sirin, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง วัดเทพศิรินทร์ เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง วัดเทพศิรินทร์",
+        "en": "Wat Thep Sirin",
+        "slug": "wat-thep-sirin"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-disa-nukaram-01100802001"
+    }
+  },
+  {
+    "id": "01100802002",
+    "name": {
+      "th": "วัดเทวีวรญาติ",
+      "en": "Wat Thewi Worayat"
+    },
+    "address": {
+      "en_full": "Wat Thep Sirin, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง วัดเทพศิรินทร์ เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง วัดเทพศิรินทร์",
+        "en": "Wat Thep Sirin",
+        "slug": "wat-thep-sirin"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thewi-worayat-01100802002"
+    }
+  },
+  {
+    "id": "01100802003",
+    "name": {
+      "th": "วัดเทพศิรินทราวาส",
+      "en": "Wat Thep Sirin Thrawat Ratchaworawihan"
+    },
+    "address": {
+      "en_full": "Wat Thep Sirin, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง วัดเทพศิรินทร์ เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง วัดเทพศิรินทร์",
+        "en": "Wat Thep Sirin",
+        "slug": "wat-thep-sirin"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-sirin-thrawat-ratchaworawihan-01100802003"
+    }
+  }
+]

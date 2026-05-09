@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801606001",
+    "name": {
+      "th": "วัดบ่อโพง",
+      "en": "Wat Bo Phrong"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Ram, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 5 บ้านราม หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "บ้านราม",
+        "en": "Ban Ram",
+        "slug": "ban-ram"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-phrong-05801606001"
+    }
+  },
+  {
+    "id": "05801606002",
+    "name": {
+      "th": "วัดบ้านราม",
+      "en": "Wat Ban Ram"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Ram, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 1 บ้านราม หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "บ้านราม",
+        "en": "Ban Ram",
+        "slug": "ban-ram"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ram-05801606002"
+    }
+  },
+  {
+    "id": "62180160001",
+    "name": {
+      "th": "วัดหรัง",
+      "en": "Wat Rang"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Ram, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 6 ถนนเหนือ บ้านราม หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "บ้านราม",
+        "en": "Ban Ram",
+        "slug": "ban-ram"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rang-62180160001"
+    }
+  }
+]

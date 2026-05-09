@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150502001",
+    "name": {
+      "th": "วัดบ้านพราน",
+      "en": "Wat Ban Phran"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Phran, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 1 ศรีพราน แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ศรีพราน",
+        "en": "Si Phran",
+        "slug": "si-phran"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phran-02150502001"
+    }
+  },
+  {
+    "id": "02150502002",
+    "name": {
+      "th": "วัดบ้านแก",
+      "en": "Wat Ban Kae"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Phran, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 6 ศรีพราน แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ศรีพราน",
+        "en": "Si Phran",
+        "slug": "si-phran"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kae-02150502002"
+    }
+  }
+]

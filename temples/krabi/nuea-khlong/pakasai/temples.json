@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810807001",
+    "name": {
+      "th": "วัดปกาสัย",
+      "en": "Wat Paka Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Pakasai, Nuea Khlong, Krabi, 81130",
+      "th_full": "หมู่ 1 ปกาสัย เหนือคลอง กระบี่ 81130",
+      "subdistrict": {
+        "th": "ปกาสัย",
+        "en": "Pakasai",
+        "slug": "pakasai"
+      },
+      "district": {
+        "th": "เหนือคลอง",
+        "en": "Nuea Khlong",
+        "slug": "nuea-khlong"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-paka-sai-05810807001"
+    }
+  },
+  {
+    "id": "05810807002",
+    "name": {
+      "th": "วัดธรรมาวุธสรณาราม",
+      "en": "Wat Thammawut Saranaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Pakasai, Nuea Khlong, Krabi, 81130",
+      "th_full": "หมู่ 6 ปกาสัย เหนือคลอง กระบี่ 81130",
+      "subdistrict": {
+        "th": "ปกาสัย",
+        "en": "Pakasai",
+        "slug": "pakasai"
+      },
+      "district": {
+        "th": "เหนือคลอง",
+        "en": "Nuea Khlong",
+        "slug": "nuea-khlong"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammawut-saranaram-05810807002"
+    }
+  }
+]

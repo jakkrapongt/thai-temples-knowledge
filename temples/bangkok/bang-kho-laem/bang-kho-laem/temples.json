@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01103101001",
+    "name": {
+      "th": "วัดลาดบัวขาว",
+      "en": "Wat Lat Bua Khao"
+    },
+    "address": {
+      "en_full": "Bang Kho Laem, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางคอแหลม เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-bua-khao-01103101001"
+    }
+  },
+  {
+    "id": "01103101002",
+    "name": {
+      "th": "วัดอินทร์บรรจงทรงวาดราษฎร์บำรุง",
+      "en": "Funeral Place (Inbanjong Temple)"
+    },
+    "address": {
+      "en_full": "Bang Kho Laem, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางคอแหลม เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/funeral-place-inbanjong-temple-01103101002"
+    }
+  }
+]

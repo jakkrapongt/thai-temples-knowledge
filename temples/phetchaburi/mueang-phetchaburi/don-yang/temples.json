@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760122001",
+    "name": {
+      "th": "วัดถิ่นปุรา",
+      "en": "Wat Thin Pura"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Yang, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 2 ดอนยาง เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "ดอนยาง",
+        "en": "Don Yang",
+        "slug": "don-yang"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thin-pura-02760122001"
+    }
+  },
+  {
+    "id": "02760122002",
+    "name": {
+      "th": "วัดหนองไม้เหลือง",
+      "en": "Wat Nong Mai Lueang"
+    },
+    "address": {
+      "en_full": "Moo 11, Don Yang, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 11 ดอนยาง เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "ดอนยาง",
+        "en": "Don Yang",
+        "slug": "don-yang"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-mai-lueang-02760122002"
+    }
+  }
+]

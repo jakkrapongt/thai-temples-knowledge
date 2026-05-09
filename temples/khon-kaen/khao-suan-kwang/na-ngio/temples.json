@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04401903001",
+    "name": {
+      "th": "วัดโพธิ์ศรีสำราญ",
+      "en": "Wat Pho Si Samran"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Ngio, Khao Suan Kwang, Khon Kaen, 40280",
+      "th_full": "หมู่ 1 นางิ้ว เขาสวนกวาง ขอนแก่น 40280",
+      "subdistrict": {
+        "th": "นางิ้ว",
+        "en": "Na Ngio",
+        "slug": "na-ngio"
+      },
+      "district": {
+        "th": "เขาสวนกวาง",
+        "en": "Khao Suan Kwang",
+        "slug": "khao-suan-kwang"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-samran-04401903001"
+    }
+  },
+  {
+    "id": "04401903002",
+    "name": {
+      "th": "วัดศิริวรรณ",
+      "en": "Wat Siriwan"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Ngio, Khao Suan Kwang, Khon Kaen, 40280",
+      "th_full": "หมู่ 3 นางิ้ว เขาสวนกวาง ขอนแก่น 40280",
+      "subdistrict": {
+        "th": "นางิ้ว",
+        "en": "Na Ngio",
+        "slug": "na-ngio"
+      },
+      "district": {
+        "th": "เขาสวนกวาง",
+        "en": "Khao Suan Kwang",
+        "slug": "khao-suan-kwang"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siriwan-04401903002"
+    }
+  },
+  {
+    "id": "04401903003",
+    "name": {
+      "th": "วัดนาง้อง",
+      "en": "Wat Na Ngong"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Ngio, Khao Suan Kwang, Khon Kaen, 40280",
+      "th_full": "หมู่ 2 นางิ้ว เขาสวนกวาง ขอนแก่น 40280",
+      "subdistrict": {
+        "th": "นางิ้ว",
+        "en": "Na Ngio",
+        "slug": "na-ngio"
+      },
+      "district": {
+        "th": "เขาสวนกวาง",
+        "en": "Khao Suan Kwang",
+        "slug": "khao-suan-kwang"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-ngong-04401903003"
+    }
+  }
+]

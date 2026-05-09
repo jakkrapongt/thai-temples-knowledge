@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900208001",
+    "name": {
+      "th": "วัดห้วยลาด",
+      "en": "Wat Huai Lat"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Hin, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 2 ท่าหิน สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "ท่าหิน",
+        "en": "Tha Hin",
+        "slug": "tha-hin"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-lat-05900208001"
+    }
+  },
+  {
+    "id": "05900208002",
+    "name": {
+      "th": "วัดท่าหิน",
+      "en": "Wat Tha Hin"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Hin, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 6 ท่าหิน สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "ท่าหิน",
+        "en": "Tha Hin",
+        "slug": "tha-hin"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-hin-05900208002"
+    }
+  },
+  {
+    "id": "05900208003",
+    "name": {
+      "th": "วัดโพธิ์กลาง",
+      "en": "Wat Pho Klang"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Hin, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 8 ท่าหิน สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "ท่าหิน",
+        "en": "Tha Hin",
+        "slug": "tha-hin"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-klang-05900208003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940710001",
+    "name": {
+      "th": "วัดโบกขรณี",
+      "en": "Wat Bok Khorani"
+    },
+    "address": {
+      "en_full": "1, Moo 5, Paen, Sai Buri, Pattani, 94110",
+      "th_full": "1 หมู่ 5 เตราะบอน แป้น สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "แป้น",
+        "en": "Paen",
+        "slug": "paen"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bok-khorani-05940710001"
+    }
+  },
+  {
+    "id": "05940710002",
+    "name": {
+      "th": "วัดจุฬามณี",
+      "en": "Wat Chula Mani"
+    },
+    "address": {
+      "en_full": "Moo 6, Paen, Sai Buri, Pattani, 94110",
+      "th_full": "หมู่ 6 แป้น แป้น สายบุรี ปัตตานี 94110",
+      "subdistrict": {
+        "th": "แป้น",
+        "en": "Paen",
+        "slug": "paen"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chula-mani-05940710002"
+    }
+  }
+]

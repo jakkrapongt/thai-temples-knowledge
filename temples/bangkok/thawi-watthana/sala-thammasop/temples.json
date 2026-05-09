@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01104802001",
+    "name": {
+      "th": "วัดปุรณาวาส",
+      "en": "Wat Puranawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Sala Thammasop, Thawi Watthana, Bangkok, 10170",
+      "th_full": "หมู่ 3 แขวง ศาลาธรรมสพน์ เขต ทวีวัฒนา กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง ศาลาธรรมสพน์",
+        "en": "Sala Thammasop",
+        "slug": "sala-thammasop"
+      },
+      "district": {
+        "th": "เขต ทวีวัฒนา",
+        "en": "Thawi Watthana",
+        "slug": "thawi-watthana"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-puranawat-01104802001"
+    }
+  },
+  {
+    "id": "01104802002",
+    "name": {
+      "th": "วัดโกมุทพุทธรังสี",
+      "en": "Wat Komut Phuttha Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 12, Sala Thammasop, Thawi Watthana, Bangkok, 10170",
+      "th_full": "หมู่ 12 แขวง ศาลาธรรมสพน์ เขต ทวีวัฒนา กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง ศาลาธรรมสพน์",
+        "en": "Sala Thammasop",
+        "slug": "sala-thammasop"
+      },
+      "district": {
+        "th": "เขต ทวีวัฒนา",
+        "en": "Thawi Watthana",
+        "slug": "thawi-watthana"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-komut-phuttha-rangsi-01104802002"
+    }
+  }
+]

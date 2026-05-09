@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05960107001",
+    "name": {
+      "th": "วัดโคกเคียน",
+      "en": "Wat Khok Khiang"
+    },
+    "address": {
+      "en_full": "Moo 4, Khok Khian, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 4 โคกเคียน เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "โคกเคียน",
+        "en": "Khok Khian",
+        "slug": "khok-khian"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-khiang-05960107001"
+    }
+  },
+  {
+    "id": "05960107002",
+    "name": {
+      "th": "วัดพนาสณฑ์",
+      "en": "Wat Phanason"
+    },
+    "address": {
+      "en_full": "Moo 7, Khok Khian, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 7 โคกเคียน เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "โคกเคียน",
+        "en": "Khok Khian",
+        "slug": "khok-khian"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phanason-05960107002"
+    }
+  },
+  {
+    "id": "05960107003",
+    "name": {
+      "th": "วัดบ้านทุ่งกง",
+      "en": "Wat Ban Thung Kong"
+    },
+    "address": {
+      "en_full": "Moo 8, Khok Khian, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 8 โคกเคียน เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "โคกเคียน",
+        "en": "Khok Khian",
+        "slug": "khok-khian"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thung-kong-05960107003"
+    }
+  }
+]

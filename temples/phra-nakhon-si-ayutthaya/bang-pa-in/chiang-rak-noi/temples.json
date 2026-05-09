@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140602001",
+    "name": {
+      "th": "วัดธรรมนาวา",
+      "en": "Wat Tham Nawa"
+    },
+    "address": {
+      "en_full": "Moo 12, Chiang Rak Noi, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13180",
+      "th_full": "หมู่ 12 เชียงรากน้อย บางปะอิน พระนครศรีอยุธยา 13180",
+      "subdistrict": {
+        "th": "เชียงรากน้อย",
+        "en": "Chiang Rak Noi",
+        "slug": "chiang-rak-noi"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-nawa-02140602001"
+    }
+  },
+  {
+    "id": "02140602002",
+    "name": {
+      "th": "วัดเปรมประชากร",
+      "en": "Wat Prem Prachakon"
+    },
+    "address": {
+      "en_full": "Moo 4, Chiang Rak Noi, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13180",
+      "th_full": "หมู่ 4 เชียงรากน้อย บางปะอิน พระนครศรีอยุธยา 13180",
+      "subdistrict": {
+        "th": "เชียงรากน้อย",
+        "en": "Chiang Rak Noi",
+        "slug": "chiang-rak-noi"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prem-prachakon-02140602002"
+    }
+  },
+  {
+    "id": "68114060001",
+    "name": {
+      "th": "วัดพุทธเมตตา",
+      "en": "Wat Phut Mettā"
+    },
+    "address": {
+      "en_full": "Moo 10, Chiang Rak Noi, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13180",
+      "th_full": "หมู่ 10 คลองเปรม เชียงรากน้อย บางปะอิน พระนครศรีอยุธยา 13180",
+      "subdistrict": {
+        "th": "เชียงรากน้อย",
+        "en": "Chiang Rak Noi",
+        "slug": "chiang-rak-noi"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phut-mett-68114060001"
+    }
+  }
+]

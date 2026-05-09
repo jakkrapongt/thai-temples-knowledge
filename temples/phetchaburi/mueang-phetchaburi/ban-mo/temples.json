@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760111001",
+    "name": {
+      "th": "วัดประดิษฐวนาราม",
+      "en": "Wat Pradit Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Mo, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 2 บ้านหม้อ เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "บ้านหม้อ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradit-wanaram-02760111001"
+    }
+  },
+  {
+    "id": "02760111002",
+    "name": {
+      "th": "วัดเสาธงเรียง",
+      "en": "Wat Sao Thong Riang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Mo, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 1 บ้านหม้อ เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "บ้านหม้อ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sao-thong-riang-02760111002"
+    }
+  }
+]

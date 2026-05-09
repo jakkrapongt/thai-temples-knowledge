@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05770706001",
+    "name": {
+      "th": "วัดพรหมยานรังสรรค์",
+      "en": "Wat Phrom Yan Rangsan"
+    },
+    "address": {
+      "en_full": "Moo 9, Huai Sat Yai, Hua Hin, Prachuap Khiri Khan, 77110",
+      "th_full": "หมู่ 9 ห้วยสัตว์ใหญ่ หัวหิน ประจวบคีรีขันธ์ 77110",
+      "subdistrict": {
+        "th": "ห้วยสัตว์ใหญ่",
+        "en": "Huai Sat Yai",
+        "slug": "huai-sat-yai"
+      },
+      "district": {
+        "th": "หัวหิน",
+        "en": "Hua Hin",
+        "slug": "hua-hin"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-yan-rangsan-05770706001"
+    }
+  },
+  {
+    "id": "05770706002",
+    "name": {
+      "th": "วัดอานันท์",
+      "en": "Wat Anan"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Sat Yai, Hua Hin, Prachuap Khiri Khan, 77110",
+      "th_full": "หมู่ 2 ห้วยสัตว์ใหญ่ หัวหิน ประจวบคีรีขันธ์ 77110",
+      "subdistrict": {
+        "th": "ห้วยสัตว์ใหญ่",
+        "en": "Huai Sat Yai",
+        "slug": "huai-sat-yai"
+      },
+      "district": {
+        "th": "หัวหิน",
+        "en": "Hua Hin",
+        "slug": "hua-hin"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anan-05770706002"
+    }
+  }
+]

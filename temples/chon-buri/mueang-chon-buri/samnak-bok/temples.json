@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200118001",
+    "name": {
+      "th": "วัดหนองศรีสงวน",
+      "en": "Wat Nong Si Sa-nguan"
+    },
+    "address": {
+      "en_full": "Moo 4, Samnak Bok, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 4 สำนักบก เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "สำนักบก",
+        "en": "Samnak Bok",
+        "slug": "samnak-bok"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-si-sa-nguan-02200118001"
+    }
+  },
+  {
+    "id": "02200118002",
+    "name": {
+      "th": "วัดสำนักบก",
+      "en": "Wat Samnak Bok"
+    },
+    "address": {
+      "en_full": "Moo 2, Samnak Bok, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 2 สำนักบก เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "สำนักบก",
+        "en": "Samnak Bok",
+        "slug": "samnak-bok"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samnak-bok-02200118002"
+    }
+  },
+  {
+    "id": "02200118003",
+    "name": {
+      "th": "วัดหนองแฟบ",
+      "en": "Wat Nong Faep"
+    },
+    "address": {
+      "en_full": "Moo 6, Samnak Bok, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 6 สำนักบก เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "สำนักบก",
+        "en": "Samnak Bok",
+        "slug": "samnak-bok"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-faep-02200118003"
+    }
+  }
+]

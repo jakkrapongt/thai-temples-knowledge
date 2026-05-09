@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190404001",
+    "name": {
+      "th": "วัดบางกง",
+      "en": "Wat Bang Kong"
+    },
+    "address": {
+      "en_full": "Moo 9, Wihan Daeng, Wihan Daeng, Saraburi, 18150",
+      "th_full": "หมู่ 9 วิหารแดง วิหารแดง สระบุรี 18150",
+      "subdistrict": {
+        "th": "วิหารแดง",
+        "en": "Wihan Daeng",
+        "slug": "wihan-daeng"
+      },
+      "district": {
+        "th": "วิหารแดง",
+        "en": "Wihan Daeng",
+        "slug": "wihan-daeng"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kong-02190404001"
+    }
+  },
+  {
+    "id": "02190404002",
+    "name": {
+      "th": "วัดเกาะเซิงหวาย",
+      "en": "Wat Ko Choeng Wai"
+    },
+    "address": {
+      "en_full": "Moo 6, Wihan Daeng, Wihan Daeng, Saraburi, 18150",
+      "th_full": "หมู่ 6 วิหารแดง วิหารแดง สระบุรี 18150",
+      "subdistrict": {
+        "th": "วิหารแดง",
+        "en": "Wihan Daeng",
+        "slug": "wihan-daeng"
+      },
+      "district": {
+        "th": "วิหารแดง",
+        "en": "Wihan Daeng",
+        "slug": "wihan-daeng"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-choeng-wai-02190404002"
+    }
+  }
+]

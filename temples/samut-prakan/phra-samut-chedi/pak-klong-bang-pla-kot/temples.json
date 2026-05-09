@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110504001",
+    "name": {
+      "th": "วัดแค",
+      "en": "Wat Khae"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Klong Bang Pla Kot, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 2 ปากคลองบางปลากด พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "ปากคลองบางปลากด",
+        "en": "Pak Klong Bang Pla Kot",
+        "slug": "pak-klong-bang-pla-kot"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khae-02110504001"
+    }
+  },
+  {
+    "id": "02110504002",
+    "name": {
+      "th": "วัดพระสมุทรเจดีย์",
+      "en": "Wat Phra Samut Chedi"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Klong Bang Pla Kot, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 3 ปากคลองบางปลากด พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "ปากคลองบางปลากด",
+        "en": "Pak Klong Bang Pla Kot",
+        "slug": "pak-klong-bang-pla-kot"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-samut-chedi-02110504002"
+    }
+  }
+]

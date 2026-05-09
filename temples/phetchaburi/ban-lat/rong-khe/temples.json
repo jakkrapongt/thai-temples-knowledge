@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760613001",
+    "name": {
+      "th": "วัดดอนกอก",
+      "en": "Wat Don Kok"
+    },
+    "address": {
+      "en_full": "Moo 3, Rong Khe, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 3 โรงเข้ บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "โรงเข้",
+        "en": "Rong Khe",
+        "slug": "rong-khe"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-kok-02760613001"
+    }
+  },
+  {
+    "id": "02760613002",
+    "name": {
+      "th": "วัดหนองกาทอง",
+      "en": "Wat Nong Ka Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Rong Khe, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 1 โรงเข้ บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "โรงเข้",
+        "en": "Rong Khe",
+        "slug": "rong-khe"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ka-thong-02760613002"
+    }
+  }
+]

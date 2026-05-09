@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760805001",
+    "name": {
+      "th": "วัดห้วยกวางจริง",
+      "en": "Wat Huai Kwang Chring"
+    },
+    "address": {
+      "en_full": "4, Moo 6, Phu Sawan, Kaeng Krachan, Phetchaburi, 76170",
+      "th_full": "4 หมู่ 6 ห้วยกวางจริง พุสวรรค์ แก่งกระจาน เพชรบุรี 76170",
+      "subdistrict": {
+        "th": "พุสวรรค์",
+        "en": "Phu Sawan",
+        "slug": "phu-sawan"
+      },
+      "district": {
+        "th": "แก่งกระจาน",
+        "en": "Kaeng Krachan",
+        "slug": "kaeng-krachan"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-kwang-chring-02760805001"
+    }
+  },
+  {
+    "id": "02760805002",
+    "name": {
+      "th": "วัดพุสวรรค์",
+      "en": "Wat Phu Sawan"
+    },
+    "address": {
+      "en_full": "Moo 2, Phu Sawan, Kaeng Krachan, Phetchaburi, 76170",
+      "th_full": "หมู่ 2 พุสวรรค์ แก่งกระจาน เพชรบุรี 76170",
+      "subdistrict": {
+        "th": "พุสวรรค์",
+        "en": "Phu Sawan",
+        "slug": "phu-sawan"
+      },
+      "district": {
+        "th": "แก่งกระจาน",
+        "en": "Kaeng Krachan",
+        "slug": "kaeng-krachan"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-sawan-02760805002"
+    }
+  }
+]

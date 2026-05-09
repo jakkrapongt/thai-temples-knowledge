@@ -1,0 +1,2629 @@
+[
+  {
+    "id": "04450101006",
+    "name": {
+      "th": "วัดอรุณวิเวกธรรมมาราม",
+      "en": "Wat Arun Wiwek Thammaram"
+    },
+    "address": {
+      "en_full": "22, Moo 7, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "22 หมู่ 7 โคกล่าม ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-arun-wiwek-thammaram-04450101006"
+    }
+  },
+  {
+    "id": "04451701001",
+    "name": {
+      "th": "วัดเลิงคา (ดอนวารีวนาราม)",
+      "en": "Wat Loeng Kha (Don Wari Wanaram)"
+    },
+    "address": {
+      "en_full": "Moo 8, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 8 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-loeng-kha-don-wari-wanaram-04451701001"
+    }
+  },
+  {
+    "id": "04451701002",
+    "name": {
+      "th": "วัดบ้านขมิ้น (โพธิ์ชัย)",
+      "en": "Wat Pa Sing Ban Khamin Kao"
+    },
+    "address": {
+      "en_full": "Moo 15, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 15 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sing-ban-khamin-kao-04451701002"
+    }
+  },
+  {
+    "id": "04451701003",
+    "name": {
+      "th": "วัดดอนแคน (ศิริมงคลาเทพวนาราม)",
+      "en": "Wat Don Khaen (Sirimongkhala Thep Wanaram)"
+    },
+    "address": {
+      "en_full": "Moo 16, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 16 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khaen-sirimongkhala-thep-wanaram-04451701003"
+    }
+  },
+  {
+    "id": "04451701004",
+    "name": {
+      "th": "วัดบ้านบึงโดน",
+      "en": "Wat Ban Bueng Don"
+    },
+    "address": {
+      "en_full": "Moo 15, Saen Chat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 15 แสนชาติ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "แสนชาติ",
+        "en": "Saen Chat",
+        "slug": "saen-chat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-bueng-don-04451701004"
+    }
+  },
+  {
+    "id": "04451701005",
+    "name": {
+      "th": "วัดแซงแหลม (สว่างศรีลำชี)",
+      "en": "Wat Pa Saeng Laem Non Sawan"
+    },
+    "address": {
+      "en_full": "Moo 7, Saen Chat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 แสนชาติ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "แสนชาติ",
+        "en": "Saen Chat",
+        "slug": "saen-chat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-saeng-laem-non-sawan-04451701005"
+    }
+  },
+  {
+    "id": "04451701006",
+    "name": {
+      "th": "วัดดงยาง (อรัญศิริ)",
+      "en": "Wat Dong Yang (Aran Siri)"
+    },
+    "address": {
+      "en_full": "Moo 14, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 14 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-yang-aran-siri-04451701006"
+    }
+  },
+  {
+    "id": "04451701007",
+    "name": {
+      "th": "วัดบ้านคุยค้อ (ศรีชัยมงคล)",
+      "en": "Wat Ban Khui Kho (Si Chai Mongkhon)"
+    },
+    "address": {
+      "en_full": "Moo 6, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 6 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khui-kho-si-chai-mongkhon-04451701007"
+    }
+  },
+  {
+    "id": "04451701008",
+    "name": {
+      "th": "วัดบ้านดอนหวาย (โพธิ์ศรีสว่าง)",
+      "en": "Wat Ban Don Wai (Pho Si Sawang)"
+    },
+    "address": {
+      "en_full": "Moo 1, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-don-wai-pho-si-sawang-04451701008"
+    }
+  },
+  {
+    "id": "04451701009",
+    "name": {
+      "th": "วัดบ้านพยอม (สว่างศรีวิลัย)",
+      "en": "Wat Ban Khayom"
+    },
+    "address": {
+      "en_full": "Moo 4, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 4 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khayom-04451701009"
+    }
+  },
+  {
+    "id": "04451701010",
+    "name": {
+      "th": "วัดบ้านดินดำ (ท่าชีศรีสมังคลาราม)",
+      "en": "Wat Ban Don Kham"
+    },
+    "address": {
+      "en_full": "Moo 9, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 9 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-don-kham-04451701010"
+    }
+  },
+  {
+    "id": "04451701011",
+    "name": {
+      "th": "วัดบ้านเขวาชี (ท่าวารีปทุมวนาราม)",
+      "en": "Wat Ban Khwao Chi (Tha Wari Pathum Wanaram)"
+    },
+    "address": {
+      "en_full": "Moo 1, Saen Chat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 แสนชาติ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "แสนชาติ",
+        "en": "Saen Chat",
+        "slug": "saen-chat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khwao-chi-tha-wari-pathum-wanaram-04451701011"
+    }
+  },
+  {
+    "id": "04451701012",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 5, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 5 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04451701012"
+    }
+  },
+  {
+    "id": "04451701013",
+    "name": {
+      "th": "วัดบ้านขมิ้น",
+      "en": "Wat Khamin"
+    },
+    "address": {
+      "en_full": "Moo 7, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khamin-04451701013"
+    }
+  },
+  {
+    "id": "04451701014",
+    "name": {
+      "th": "วัดอรุณธรรมรังษี",
+      "en": "Wat Arun Tham Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 13, Din Dam, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 13 ดินดำ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดินดำ",
+        "en": "Din Dam",
+        "slug": "din-dam"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-arun-tham-rangsi-04451701014"
+    }
+  },
+  {
+    "id": "04451702001",
+    "name": {
+      "th": "วัดบ้านปาฝา(โพธาราม)",
+      "en": "Wat Ban Pa Fa (Photharam)"
+    },
+    "address": {
+      "en_full": "Moo 8, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 8 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pa-fa-photharam-04451702001"
+    }
+  },
+  {
+    "id": "04451702002",
+    "name": {
+      "th": "วัดอัมพวนาราม",
+      "en": "Wat Ampha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ampha-wanaram-04451702002"
+    }
+  },
+  {
+    "id": "04451702003",
+    "name": {
+      "th": "วัดเจริญสุขถาวร",
+      "en": "Wat Charoen Suk Thaworn"
+    },
+    "address": {
+      "en_full": "Moo 9, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 9 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-suk-thaworn-04451702003"
+    }
+  },
+  {
+    "id": "04451702004",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang Khongkha Ram"
+    },
+    "address": {
+      "en_full": "Moo 4, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 4 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-khongkha-ram-04451702004"
+    }
+  },
+  {
+    "id": "04451702005",
+    "name": {
+      "th": "วัดดอนเกษม",
+      "en": "Wat Don Kasem"
+    },
+    "address": {
+      "en_full": "Moo 6, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 6 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-kasem-04451702005"
+    }
+  },
+  {
+    "id": "04451702006",
+    "name": {
+      "th": "วัดป่าบ้านดู่น้ำ (โนนสมอ)",
+      "en": "Wat Pa Ban Du"
+    },
+    "address": {
+      "en_full": "Moo 9, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 9 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ban-du-04451702006"
+    }
+  },
+  {
+    "id": "04451702007",
+    "name": {
+      "th": "วัดเก่าบุบผาราม",
+      "en": "Wat Kao Buppharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kao-buppharam-04451702007"
+    }
+  },
+  {
+    "id": "04451702008",
+    "name": {
+      "th": "วัดบ้านหนองแซง",
+      "en": "Wat Ban Nong Daeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Pa Fa, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 6 ปาฝา จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ปาฝา",
+        "en": "Pa Fa",
+        "slug": "pa-fa"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-daeng-04451702008"
+    }
+  },
+  {
+    "id": "04451703001",
+    "name": {
+      "th": "วัดราษฎร์วารี",
+      "en": "Wat Rat Wari"
+    },
+    "address": {
+      "en_full": "Moo 4, Muang Lat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 4 ม่วงลาด จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ม่วงลาด",
+        "en": "Muang Lat",
+        "slug": "muang-lat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-wari-04451703001"
+    }
+  },
+  {
+    "id": "04451703002",
+    "name": {
+      "th": "วัดสว่างวนาวาส",
+      "en": "Wat Sawang Wanawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Lat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 ม่วงลาด จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ม่วงลาด",
+        "en": "Muang Lat",
+        "slug": "muang-lat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-wanawat-04451703002"
+    }
+  },
+  {
+    "id": "04451703003",
+    "name": {
+      "th": "วัดโพธิ์ศรีม่วงลาด(อัมพวนาวาส)",
+      "en": "Wat Pho Si Muang Lat (Amphawanawat)"
+    },
+    "address": {
+      "en_full": "Moo 5, Muang Lat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 5 ม่วงลาด จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ม่วงลาด",
+        "en": "Muang Lat",
+        "slug": "muang-lat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-muang-lat-amphawanawat-04451703003"
+    }
+  },
+  {
+    "id": "04451703004",
+    "name": {
+      "th": "วัดสุธรรมราษฎร์บำรุง",
+      "en": "Wat Sutham Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 6, Muang Lat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 6 ม่วงลาด จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ม่วงลาด",
+        "en": "Muang Lat",
+        "slug": "muang-lat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutham-rat-bamrung-04451703004"
+    }
+  },
+  {
+    "id": "04451703005",
+    "name": {
+      "th": "วัดบ้านแจ้งข่า",
+      "en": "Wat Ban Chaeng Kha"
+    },
+    "address": {
+      "en_full": "Moo 3, Muang Lat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 3 ม่วงลาด จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ม่วงลาด",
+        "en": "Muang Lat",
+        "slug": "muang-lat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chaeng-kha-04451703005"
+    }
+  },
+  {
+    "id": "04451704001",
+    "name": {
+      "th": "วัดบ้านแคน (โพธิ์ธาราม)",
+      "en": "Wat Photharam Ban Khaen"
+    },
+    "address": {
+      "en_full": "Moo 9, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 9 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-photharam-ban-khaen-04451704001"
+    }
+  },
+  {
+    "id": "04451704002",
+    "name": {
+      "th": "วัดเหล่างิ้ว (ตาลทุ่งศรีสะอาด)",
+      "en": "Wat Kao Ngio"
+    },
+    "address": {
+      "en_full": "Moo 1, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kao-ngio-04451704002"
+    }
+  },
+  {
+    "id": "04451704003",
+    "name": {
+      "th": "วัดบ้านนา",
+      "en": "Wat Ban Na Kham"
+    },
+    "address": {
+      "en_full": "Moo 8, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 8 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-kham-04451704003"
+    }
+  },
+  {
+    "id": "04451704004",
+    "name": {
+      "th": "วัดบ้านหัวงัว",
+      "en": "Wat Ban Hua Ngua"
+    },
+    "address": {
+      "en_full": "Moo 11, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 11 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-hua-ngua-04451704004"
+    }
+  },
+  {
+    "id": "04451704005",
+    "name": {
+      "th": "วัดจังหาร(บ้านจังหาร)",
+      "en": "Wat Ban Chang Han"
+    },
+    "address": {
+      "en_full": "Moo 3, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 3 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chang-han-04451704005"
+    }
+  },
+  {
+    "id": "04451704006",
+    "name": {
+      "th": "วัดโนนขาม (ทุ่งเจริญธรรม)",
+      "en": "Wat Pho Sawang Non Kham"
+    },
+    "address": {
+      "en_full": "Moo 10, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 10 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-sawang-non-kham-04451704006"
+    }
+  },
+  {
+    "id": "04451704007",
+    "name": {
+      "th": "วัดงิ้วงาม",
+      "en": "Wat Ban Ngio Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 2 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ngio-ngam-04451704007"
+    }
+  },
+  {
+    "id": "04451704008",
+    "name": {
+      "th": "วัดป่าสมุนไพรร้อยเอ็ด",
+      "en": "Wat Pa Samunphrai Roi Et"
+    },
+    "address": {
+      "en_full": "Moo 5, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 5 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samunphrai-roi-et-04451704008"
+    }
+  },
+  {
+    "id": "04451704009",
+    "name": {
+      "th": "วัดทุ่งนิมิตสถิตธรรม",
+      "en": "Wat Thung Nimit Sathit Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 2 เหล่างิ้ว จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-nimit-sathit-tham-04451704009"
+    }
+  },
+  {
+    "id": "04451704010",
+    "name": {
+      "th": "วัดสีมาราษฎร์วนาราม",
+      "en": "Wat Si Marat Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 13, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 13 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-marat-wanaram-04451704010"
+    }
+  },
+  {
+    "id": "04451704011",
+    "name": {
+      "th": "วัดป่าจ่าเหลา",
+      "en": "Wat Pa Cha Lao"
+    },
+    "address": {
+      "en_full": "Moo 7, Changhan, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 จังหาร จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-cha-lao-04451704011"
+    }
+  },
+  {
+    "id": "04451705001",
+    "name": {
+      "th": "วัดนิคมคณาวาส",
+      "en": "Wat Nikhom Khana Wat"
+    },
+    "address": {
+      "en_full": "Moo 1, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-khana-wat-04451705001"
+    }
+  },
+  {
+    "id": "04451705002",
+    "name": {
+      "th": "วัดสำราญนิวาส",
+      "en": "Wat Samran Niwat"
+    },
+    "address": {
+      "en_full": "Moo 11, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 11 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samran-niwat-04451705002"
+    }
+  },
+  {
+    "id": "04451705003",
+    "name": {
+      "th": "วัดวารีสวาท",
+      "en": "Wat Wari Sawat"
+    },
+    "address": {
+      "en_full": "Moo 14, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 14 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wari-sawat-04451705003"
+    }
+  },
+  {
+    "id": "04451705004",
+    "name": {
+      "th": "วัดสอาดอารมณ์",
+      "en": "Wat Sa-at Arom"
+    },
+    "address": {
+      "en_full": "Moo 5, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 5 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-at-arom-04451705004"
+    }
+  },
+  {
+    "id": "04451705005",
+    "name": {
+      "th": "วัดสุขสวัสดิ์",
+      "en": "Wat Suk Sawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 3 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suk-sawat-04451705005"
+    }
+  },
+  {
+    "id": "04451705006",
+    "name": {
+      "th": "วัดนิมิตธัญญาผล",
+      "en": "Wat Nimit Thanyaphon"
+    },
+    "address": {
+      "en_full": "Moo 10, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 10 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nimit-thanyaphon-04451705006"
+    }
+  },
+  {
+    "id": "04451705007",
+    "name": {
+      "th": "วัดประสาทอารมณ์",
+      "en": "Wat Prasat Arom"
+    },
+    "address": {
+      "en_full": "Moo 6, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 6 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-arom-04451705007"
+    }
+  },
+  {
+    "id": "04451705008",
+    "name": {
+      "th": "วัดราษฎร์บำรุง",
+      "en": "Wat Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 4, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 4 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-bamrung-04451705008"
+    }
+  },
+  {
+    "id": "04451705009",
+    "name": {
+      "th": "วัดอุดมคณาสิทธิ์",
+      "en": "Wat Udom Khanasin"
+    },
+    "address": {
+      "en_full": "Moo 2, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 2 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-udom-khanasin-04451705009"
+    }
+  },
+  {
+    "id": "04451705010",
+    "name": {
+      "th": "วัดสอาดธรรมทาน",
+      "en": "Wat Sa-at Thammathan"
+    },
+    "address": {
+      "en_full": "Moo 8, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 8 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-at-thammathan-04451705010"
+    }
+  },
+  {
+    "id": "04451705011",
+    "name": {
+      "th": "วัดผดุงศรัทธรา",
+      "en": "Wat Phadung Sattha"
+    },
+    "address": {
+      "en_full": "Moo 12, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 12 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phadung-sattha-04451705011"
+    }
+  },
+  {
+    "id": "04451705012",
+    "name": {
+      "th": "วัดอาศรมสันติวัน",
+      "en": "Wat A-som Santiwan"
+    },
+    "address": {
+      "en_full": "Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-a-som-santiwan-04451705012"
+    }
+  },
+  {
+    "id": "04451705013",
+    "name": {
+      "th": "วัดเทวาประสาท",
+      "en": "Wat Thewa Prasatt"
+    },
+    "address": {
+      "en_full": "Moo 7, Dong Sing, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 ดงสิงห์ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ดงสิงห์",
+        "en": "Dong Sing",
+        "slug": "dong-sing"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thewa-prasatt-04451705013"
+    }
+  },
+  {
+    "id": "04451706001",
+    "name": {
+      "th": "วัดชัยศรีมงคลวนาราม",
+      "en": "Wat Chaisi Mongkhon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Yang Yai, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 4 ยางใหญ่ ยางใหญ่ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ยางใหญ่",
+        "en": "Yang Yai",
+        "slug": "yang-yai"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaisi-mongkhon-wanaram-04451706001"
+    }
+  },
+  {
+    "id": "04451706002",
+    "name": {
+      "th": "วัดหัวนายาง (โพธิ์รังสิตธาราม)",
+      "en": "Wat Hua Nayang (Pho Rangsit Tharam)"
+    },
+    "address": {
+      "en_full": "Moo 5, Yang Yai, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 5 ยางใหญ่ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ยางใหญ่",
+        "en": "Yang Yai",
+        "slug": "yang-yai"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-nayang-pho-rangsit-tharam-04451706002"
+    }
+  },
+  {
+    "id": "04451706003",
+    "name": {
+      "th": "วัดศรีอาราม",
+      "en": "Wat Si Aram Ban Tha Ngam"
+    },
+    "address": {
+      "en_full": "29, Moo 10, Yang Yai, Changhan, Roi Et, 45000",
+      "th_full": "29 หมู่ 10 ท่างาม ยางใหญ่ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ยางใหญ่",
+        "en": "Yang Yai",
+        "slug": "yang-yai"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-aram-ban-tha-ngam-04451706003"
+    }
+  },
+  {
+    "id": "04451706004",
+    "name": {
+      "th": "วัดโนนสูง (บ้านโนนสูง)",
+      "en": "Wat Non Sung (Ban Non Sung)"
+    },
+    "address": {
+      "en_full": "Moo 3, Yang Yai, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 3 ยางใหญ่ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ยางใหญ่",
+        "en": "Yang Yai",
+        "slug": "yang-yai"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sung-ban-non-sung-04451706004"
+    }
+  },
+  {
+    "id": "04451706005",
+    "name": {
+      "th": "วัดโนนสว่าง (โพนสว่าง)",
+      "en": "Wat Non Sawang (Phon Sawang)"
+    },
+    "address": {
+      "en_full": "Moo 2, Yang Yai, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 2 ยางใหญ่ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ยางใหญ่",
+        "en": "Yang Yai",
+        "slug": "yang-yai"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawang-phon-sawang-04451706005"
+    }
+  },
+  {
+    "id": "04451706006",
+    "name": {
+      "th": "วัดบ้านน้ำเค็ม",
+      "en": "Wat Ban Nam Khem"
+    },
+    "address": {
+      "en_full": "Moo 7, Yang Yai, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 ยางใหญ่ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ยางใหญ่",
+        "en": "Yang Yai",
+        "slug": "yang-yai"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nam-khem-04451706006"
+    }
+  },
+  {
+    "id": "04451706007",
+    "name": {
+      "th": "วัดป่าตถตาราม",
+      "en": "Wat Pa Tatharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 ดงเครือวัลย์ ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-tatharam-04451706007"
+    }
+  },
+  {
+    "id": "04451706012",
+    "name": {
+      "th": "วัดสระหลวงวนาราม",
+      "en": "Wat Sa Lung Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Yang Yai, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 ยางใหญ่ จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ยางใหญ่",
+        "en": "Yang Yai",
+        "slug": "yang-yai"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-lung-wanaram-04451706012"
+    }
+  },
+  {
+    "id": "04451707001",
+    "name": {
+      "th": "วัดเทวาพิทักษ์",
+      "en": "Wat Thewa Phitak"
+    },
+    "address": {
+      "en_full": "Moo 13, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 13 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thewa-phitak-04451707001"
+    }
+  },
+  {
+    "id": "04451707002",
+    "name": {
+      "th": "วัดศรีสว่าง",
+      "en": "Wat Si Sawang Wararam"
+    },
+    "address": {
+      "en_full": "Moo 8, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 8 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawang-wararam-04451707002"
+    }
+  },
+  {
+    "id": "04451707003",
+    "name": {
+      "th": "วัดประสาทสิทธิผล",
+      "en": "Wat Prasat Sitthiphon"
+    },
+    "address": {
+      "en_full": "Moo 6, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 6 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-sitthiphon-04451707003"
+    }
+  },
+  {
+    "id": "04451707004",
+    "name": {
+      "th": "วัดโนนสวาท",
+      "en": "Wat Non Sawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 4 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawat-04451707004"
+    }
+  },
+  {
+    "id": "04451707005",
+    "name": {
+      "th": "วัดบ้านหาด",
+      "en": "Wat Ban Hat"
+    },
+    "address": {
+      "en_full": "Moo 5, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 5 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-hat-04451707005"
+    }
+  },
+  {
+    "id": "04451707006",
+    "name": {
+      "th": "วัดดงเครือวัลย์",
+      "en": "Wat Khluea Wan"
+    },
+    "address": {
+      "en_full": "Moo 7, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 7 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khluea-wan-04451707006"
+    }
+  },
+  {
+    "id": "04451707007",
+    "name": {
+      "th": "วัดป่าคางฮุง",
+      "en": "Wat Pa Khang Hung"
+    },
+    "address": {
+      "en_full": "Moo 1, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 1 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khang-hung-04451707007"
+    }
+  },
+  {
+    "id": "04451707008",
+    "name": {
+      "th": "วัดป่าศรีเลิงชัย",
+      "en": "Wat Pa Si Loengchai"
+    },
+    "address": {
+      "en_full": "Moo 6, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 6 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-loengchai-04451707008"
+    }
+  },
+  {
+    "id": "04451707012",
+    "name": {
+      "th": "วัดบ้านอนามัย",
+      "en": "Wat Ban Anamai"
+    },
+    "address": {
+      "en_full": "Moo 2, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 2 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-anamai-04451707012"
+    }
+  },
+  {
+    "id": "04451707016",
+    "name": {
+      "th": "วัดป่าดอนสวรรค์",
+      "en": "Wat Pa Suan Sawan"
+    },
+    "address": {
+      "en_full": "Moo 11, Phak Waen, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 11 ผักแว่น จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ผักแว่น",
+        "en": "Phak Waen",
+        "slug": "phak-waen"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-suan-sawan-04451707016"
+    }
+  },
+  {
+    "id": "66245170001",
+    "name": {
+      "th": "วัดวิสุทธิญาณวนาราม",
+      "en": "Wat Wisutthiyan Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Muang Lat, Changhan, Roi Et, 45000",
+      "th_full": "หมู่ 4 ท่าลาด ม่วงลาด จังหาร ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "ม่วงลาด",
+        "en": "Muang Lat",
+        "slug": "muang-lat"
+      },
+      "district": {
+        "th": "จังหาร",
+        "en": "Changhan",
+        "slug": "changhan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wisutthiyan-wanaram-66245170001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04311603001",
+    "name": {
+      "th": "วัดมะขาม",
+      "en": "Wat Ban Makham Charoe"
+    },
+    "address": {
+      "en_full": "Moo 5, Ta Sao, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 5 ตาเสา ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "ตาเสา",
+        "en": "Ta Sao",
+        "slug": "ta-sao"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-makham-charoe-04311603001"
+    }
+  },
+  {
+    "id": "04311603002",
+    "name": {
+      "th": "วัดป่าสนวล",
+      "en": "Wat Pa Sanuan"
+    },
+    "address": {
+      "en_full": "Moo 7, Ta Sao, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 7 ตาเสา ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "ตาเสา",
+        "en": "Ta Sao",
+        "slug": "ta-sao"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sanuan-04311603002"
+    }
+  },
+  {
+    "id": "04311603003",
+    "name": {
+      "th": "วัดเมืองโพธิ์",
+      "en": "Wat Mueang Pho"
+    },
+    "address": {
+      "en_full": "Moo 8, Ta Sao, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 8 ตาเสา ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "ตาเสา",
+        "en": "Ta Sao",
+        "slug": "ta-sao"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-pho-04311603003"
+    }
+  }
+]

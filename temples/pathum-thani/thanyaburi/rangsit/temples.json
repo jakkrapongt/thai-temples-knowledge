@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130303001",
+    "name": {
+      "th": "วัดนาบุญ",
+      "en": "Wat Nang Bun"
+    },
+    "address": {
+      "en_full": "Moo 3, Rangsit, Thanyaburi, Pathum Thani, 12110",
+      "th_full": "หมู่ 3 รังสิต ธัญบุรี ปทุมธานี 12110",
+      "subdistrict": {
+        "th": "รังสิต",
+        "en": "Rangsit",
+        "slug": "rangsit"
+      },
+      "district": {
+        "th": "ธัญบุรี",
+        "en": "Thanyaburi",
+        "slug": "thanyaburi"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-bun-02130303001"
+    }
+  },
+  {
+    "id": "02130303002",
+    "name": {
+      "th": "วัดศิริจรรยาธรรมปัญญาราม",
+      "en": "Wat Siri Chanya Tham Panyaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Rangsit, Thanyaburi, Pathum Thani, 12110",
+      "th_full": "หมู่ 3 รังสิต ธัญบุรี ปทุมธานี 12110",
+      "subdistrict": {
+        "th": "รังสิต",
+        "en": "Rangsit",
+        "slug": "rangsit"
+      },
+      "district": {
+        "th": "ธัญบุรี",
+        "en": "Thanyaburi",
+        "slug": "thanyaburi"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-chanya-tham-panyaram-02130303002"
+    }
+  }
+]

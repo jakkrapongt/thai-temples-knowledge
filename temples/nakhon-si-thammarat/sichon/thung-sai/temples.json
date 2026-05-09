@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801401003",
+    "name": {
+      "th": "วัดสุชน",
+      "en": "Wat  Suchon"
+    },
+    "address": {
+      "en_full": "Moo 8, Thung Sai, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 8 ทุ่งใส สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "ทุ่งใส",
+        "en": "Thung Sai",
+        "slug": "thung-sai"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suchon-05801401003"
+    }
+  },
+  {
+    "id": "63180140001",
+    "name": {
+      "th": "วัดเขาฑูคาน",
+      "en": "Wat Khao Thukhan"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Sai, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 6 เขาฑูคาน ทุ่งใส สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "ทุ่งใส",
+        "en": "Thung Sai",
+        "slug": "thung-sai"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-thukhan-63180140001"
+    }
+  },
+  {
+    "id": "63180140003",
+    "name": {
+      "th": "วัดควนนิยม",
+      "en": "Wat Khuan Niyom"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Sai, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 2 คลองตีนเป็ด ทุ่งใส สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "ทุ่งใส",
+        "en": "Thung Sai",
+        "slug": "thung-sai"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-niyom-63180140003"
+    }
+  }
+]

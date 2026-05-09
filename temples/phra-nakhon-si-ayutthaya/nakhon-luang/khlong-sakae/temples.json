@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140310001",
+    "name": {
+      "th": "วัดทองทรงธรรม",
+      "en": "Wat Thong Song Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Sakae, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 2 คลองสะแก นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "คลองสะแก",
+        "en": "Khlong Sakae",
+        "slug": "khlong-sakae"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-song-tham-02140310001"
+    }
+  },
+  {
+    "id": "02140310002",
+    "name": {
+      "th": "วัดเสด็จ",
+      "en": "Wat Sadet"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Sakae, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 5 คลองสะแก คลองสะแก นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "คลองสะแก",
+        "en": "Khlong Sakae",
+        "slug": "khlong-sakae"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sadet-02140310002"
+    }
+  }
+]

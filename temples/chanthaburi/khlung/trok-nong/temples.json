@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02220210001",
+    "name": {
+      "th": "วัดกลางเก่า",
+      "en": "Wat Klang Kao"
+    },
+    "address": {
+      "en_full": "Moo 3, Trok Nong, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 3 ตรอกนอง ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตรอกนอง",
+        "en": "Trok Nong",
+        "slug": "trok-nong"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-kao-02220210001"
+    }
+  },
+  {
+    "id": "02220210002",
+    "name": {
+      "th": "วัดตรอกนองบน (อรัญนิเวศน์)",
+      "en": "Wat Trok Nong Bon"
+    },
+    "address": {
+      "en_full": "Moo 2, Trok Nong, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 2 ตรอกนอง ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตรอกนอง",
+        "en": "Trok Nong",
+        "slug": "trok-nong"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trok-nong-bon-02220210002"
+    }
+  },
+  {
+    "id": "02220210003",
+    "name": {
+      "th": "วัดตรอกนองล่าง (เนินพยาราม)",
+      "en": "Wat Trok Nong Lang"
+    },
+    "address": {
+      "en_full": "Moo 5, Trok Nong, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 5 ตรอกนอง ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตรอกนอง",
+        "en": "Trok Nong",
+        "slug": "trok-nong"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trok-nong-lang-02220210003"
+    }
+  }
+]

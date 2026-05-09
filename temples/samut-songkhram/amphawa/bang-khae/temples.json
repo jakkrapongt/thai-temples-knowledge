@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02750309001",
+    "name": {
+      "th": "วัดบางแคกลาง",
+      "en": "Wat Bang Khae Klang"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Khae, Amphawa, Samut Songkhram, 75110",
+      "th_full": "หมู่ 1 บางแค อัมพวา สมุทรสงคราม 75110",
+      "subdistrict": {
+        "th": "บางแค",
+        "en": "Bang Khae",
+        "slug": "bang-khae"
+      },
+      "district": {
+        "th": "อัมพวา",
+        "en": "Amphawa",
+        "slug": "amphawa"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khae-klang-02750309001"
+    }
+  },
+  {
+    "id": "02750309002",
+    "name": {
+      "th": "วัดปรกสุธรรมาราม",
+      "en": "Wat Prok Suthammaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Khae, Amphawa, Samut Songkhram, 75110",
+      "th_full": "หมู่ 6 บางแค อัมพวา สมุทรสงคราม 75110",
+      "subdistrict": {
+        "th": "บางแค",
+        "en": "Bang Khae",
+        "slug": "bang-khae"
+      },
+      "district": {
+        "th": "อัมพวา",
+        "en": "Amphawa",
+        "slug": "amphawa"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prok-suthammaram-02750309002"
+    }
+  },
+  {
+    "id": "02750309003",
+    "name": {
+      "th": "วัดสาธุชนาราม",
+      "en": "Wat Sathu Chanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Khae, Amphawa, Samut Songkhram, 75110",
+      "th_full": "หมู่ 7 บางแค อัมพวา สมุทรสงคราม 75110",
+      "subdistrict": {
+        "th": "บางแค",
+        "en": "Bang Khae",
+        "slug": "bang-khae"
+      },
+      "district": {
+        "th": "อัมพวา",
+        "en": "Amphawa",
+        "slug": "amphawa"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sathu-chanaram-02750309003"
+    }
+  }
+]

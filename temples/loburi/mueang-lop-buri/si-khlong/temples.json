@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02160124001",
+    "name": {
+      "th": "วัดคุ้งนาบุญ",
+      "en": "Wat Khung Na Bun"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Khlong, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 1 สี่คลอง เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "สี่คลอง",
+        "en": "Si Khlong",
+        "slug": "si-khlong"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khung-na-bun-02160124001"
+    }
+  }
+]

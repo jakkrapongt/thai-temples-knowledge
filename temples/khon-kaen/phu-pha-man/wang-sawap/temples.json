@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04402004001",
+    "name": {
+      "th": "วัดภูเขาวง",
+      "en": "Wat Phu Khao Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Sawap, Phu Pha Man, Khon Kaen, 40350",
+      "th_full": "หมู่ 5 วังสวาบ ภูผาม่าน ขอนแก่น 40350",
+      "subdistrict": {
+        "th": "วังสวาบ",
+        "en": "Wang Sawap",
+        "slug": "wang-sawap"
+      },
+      "district": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man",
+        "slug": "phu-pha-man"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-khao-thong-04402004001"
+    }
+  },
+  {
+    "id": "04402004002",
+    "name": {
+      "th": "วัดดงสะคร่าน",
+      "en": "Wat Dong Sakhran"
+    },
+    "address": {
+      "en_full": "Moo 10, Wang Sawap, Phu Pha Man, Khon Kaen, 40350",
+      "th_full": "หมู่ 10 วังสวาบ ภูผาม่าน ขอนแก่น 40350",
+      "subdistrict": {
+        "th": "วังสวาบ",
+        "en": "Wang Sawap",
+        "slug": "wang-sawap"
+      },
+      "district": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man",
+        "slug": "phu-pha-man"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-sakhran-04402004002"
+    }
+  },
+  {
+    "id": "65140200001",
+    "name": {
+      "th": "วัดโนนเตาเหล็กสามัคคีธรรม",
+      "en": "Wat Non Tao Lek Samakkhitham"
+    },
+    "address": {
+      "en_full": "Moo 10, Wang Sawap, Phu Pha Man, Khon Kaen, 40350",
+      "th_full": "หมู่ 10 โนนเตาเหล็ก วังสวาบ ภูผาม่าน ขอนแก่น 40350",
+      "subdistrict": {
+        "th": "วังสวาบ",
+        "en": "Wang Sawap",
+        "slug": "wang-sawap"
+      },
+      "district": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man",
+        "slug": "phu-pha-man"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-tao-lek-samakkhitham-65140200001"
+    }
+  },
+  {
+    "id": "68240200001",
+    "name": {
+      "th": "วัดวังทองสามัคคีธรรม",
+      "en": "Wat Wang Thong Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Sawap, Phu Pha Man, Khon Kaen, 40350",
+      "th_full": "หมู่ 6 วังใหม่ วังสวาบ ภูผาม่าน ขอนแก่น 40350",
+      "subdistrict": {
+        "th": "วังสวาบ",
+        "en": "Wang Sawap",
+        "slug": "wang-sawap"
+      },
+      "district": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man",
+        "slug": "phu-pha-man"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-thong-samakkhi-tham-68240200001"
+    }
+  }
+]

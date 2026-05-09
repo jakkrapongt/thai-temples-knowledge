@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150106001",
+    "name": {
+      "th": "วัดตาลเจ็ดช่อ",
+      "en": "Wat Tan Chet Cho"
+    },
+    "address": {
+      "en_full": "Moo 1, Talat Kruat, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 1 ตลาดกรวด เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "ตลาดกรวด",
+        "en": "Talat Kruat",
+        "slug": "talat-kruat"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tan-chet-cho-02150106001"
+    }
+  },
+  {
+    "id": "02150106002",
+    "name": {
+      "th": "วัดสุวรรณเสวริยาราม",
+      "en": "Wat Suwan Sawanayaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Talat Kruat, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 3 ตลาดกรวด เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "ตลาดกรวด",
+        "en": "Talat Kruat",
+        "slug": "talat-kruat"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-sawanayaram-02150106002"
+    }
+  },
+  {
+    "id": "02150106003",
+    "name": {
+      "th": "วัดแจ้ง",
+      "en": "Wat Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 5, Talat Kruat, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 5 ตลาดกรวด เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "ตลาดกรวด",
+        "en": "Talat Kruat",
+        "slug": "talat-kruat"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-02150106003"
+    }
+  }
+]

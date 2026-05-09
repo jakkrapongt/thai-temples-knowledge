@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02170402001",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan(Luang Por Jarun)"
+    },
+    "address": {
+      "en_full": "Moo 4, Phrom Buri, Phrom Buri, Sing Buri, 16160",
+      "th_full": "หมู่ 4 พรหมบุรี พรหมบุรี สิงห์บุรี 16160",
+      "subdistrict": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "district": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawanluang-por-jarun-02170402001"
+    }
+  },
+  {
+    "id": "02170402002",
+    "name": {
+      "th": "วัดพรหมบุรี",
+      "en": "Wat Phrom Buri"
+    },
+    "address": {
+      "en_full": "Moo 3, Phrom Buri, Phrom Buri, Sing Buri, 16160",
+      "th_full": "หมู่ 3 พรหมบุรี พรหมบุรี สิงห์บุรี 16160",
+      "subdistrict": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "district": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-buri-02170402002"
+    }
+  }
+]

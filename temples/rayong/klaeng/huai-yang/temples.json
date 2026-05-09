@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02210317001",
+    "name": {
+      "th": "วัดคงคาวราราม",
+      "en": "Wat Khongkha Wararam"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Yang, Klaeng, Rayong, 21110",
+      "th_full": "หมู่ 1 คลองคา ห้วยยาง แกลง ระยอง 21110",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-wararam-02210317001"
+    }
+  },
+  {
+    "id": "02210317002",
+    "name": {
+      "th": "วัดห้วยยาง",
+      "en": "Wat Huai Yang"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Yang, Klaeng, Rayong, 21110",
+      "th_full": "หมู่ 3 ห้วยยาง แกลง ระยอง 21110",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-yang-02210317002"
+    }
+  }
+]

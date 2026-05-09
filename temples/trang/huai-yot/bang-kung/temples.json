@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920606001",
+    "name": {
+      "th": "วัดสวน",
+      "en": "Wat Suan"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Kung, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 3 บางกุ้ง ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-05920606001"
+    }
+  },
+  {
+    "id": "05920606002",
+    "name": {
+      "th": "วัดนาวง",
+      "en": "Wat Na Wong"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Kung, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 2 บางกุ้ง ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-wong-05920606002"
+    }
+  },
+  {
+    "id": "05920606004",
+    "name": {
+      "th": "วัดควนพญา",
+      "en": "Wat Khuan Phaya"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Kung, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 6 บางกุ้ง ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-phaya-05920606004"
+    }
+  }
+]

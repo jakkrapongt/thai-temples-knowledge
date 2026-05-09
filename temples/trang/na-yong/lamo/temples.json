@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920803001",
+    "name": {
+      "th": "วัดมงคลสถาน (ละมอ)",
+      "en": "Wat Mongkhon Sathan"
+    },
+    "address": {
+      "en_full": "Moo 10, Lamo, Na Yong, Trang, 92170",
+      "th_full": "หมู่ 10 ละมอ นาโยง ตรัง 92170",
+      "subdistrict": {
+        "th": "ละมอ",
+        "en": "Lamo",
+        "slug": "lamo"
+      },
+      "district": {
+        "th": "นาโยง",
+        "en": "Na Yong",
+        "slug": "na-yong"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-sathan-05920803001"
+    }
+  },
+  {
+    "id": "67192080001",
+    "name": {
+      "th": "วัดหนองยวน",
+      "en": "Wat Nong Yuan"
+    },
+    "address": {
+      "en_full": "Moo 7, Lamo, Na Yong, Trang, 92170",
+      "th_full": "หมู่ 7 หาญเพ ละมอ นาโยง ตรัง 92170",
+      "subdistrict": {
+        "th": "ละมอ",
+        "en": "Lamo",
+        "slug": "lamo"
+      },
+      "district": {
+        "th": "นาโยง",
+        "en": "Na Yong",
+        "slug": "na-yong"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yuan-67192080001"
+    }
+  }
+]

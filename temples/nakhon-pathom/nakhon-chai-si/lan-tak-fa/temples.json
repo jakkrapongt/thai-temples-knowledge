@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730322001",
+    "name": {
+      "th": "วัดลานตากฟ้า",
+      "en": "Wat Lan Tak Fa"
+    },
+    "address": {
+      "en_full": "Moo 4, Lan Tak Fa, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 4 ลานตากฟ้า นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "ลานตากฟ้า",
+        "en": "Lan Tak Fa",
+        "slug": "lan-tak-fa"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lan-tak-fa-02730322001"
+    }
+  },
+  {
+    "id": "02730322002",
+    "name": {
+      "th": "วัดพุทธธรรมรังษี",
+      "en": "Wat Phutthatham Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 1, Lan Tak Fa, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 1 ลานตากฟ้า นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "ลานตากฟ้า",
+        "en": "Lan Tak Fa",
+        "slug": "lan-tak-fa"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutthatham-rangsi-02730322002"
+    }
+  }
+]

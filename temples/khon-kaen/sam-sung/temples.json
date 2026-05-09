@@ -1,0 +1,816 @@
+[
+  {
+    "id": "04400903001",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 2, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 2 กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04400903001"
+    }
+  },
+  {
+    "id": "04400903002",
+    "name": {
+      "th": "วัดยางใย",
+      "en": "Wat Yang Yai"
+    },
+    "address": {
+      "en_full": "Moo 3, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 3 กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-yai-04400903002"
+    }
+  },
+  {
+    "id": "04400904001",
+    "name": {
+      "th": "วัดบูรพา",
+      "en": "Wat Si Burapharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Non, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 6 บ้านโนน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "บ้านโนน",
+        "en": "Ban Non",
+        "slug": "ban-non"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-burapharam-04400904001"
+    }
+  },
+  {
+    "id": "04400904002",
+    "name": {
+      "th": "วัดโนนสูง",
+      "en": "Wat Non Sung"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Non, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 9 บ้านโนน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "บ้านโนน",
+        "en": "Ban Non",
+        "slug": "ban-non"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sung-04400904002"
+    }
+  },
+  {
+    "id": "04400913001",
+    "name": {
+      "th": "วัดพุทธชาฎา",
+      "en": "Wat Phuttha Chada"
+    },
+    "address": {
+      "en_full": "Moo 1, Khu Kham, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 1 คู คูคำ ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คูคำ",
+        "en": "Khu Kham",
+        "slug": "khu-kham"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-chada-04400913001"
+    }
+  },
+  {
+    "id": "04402102001",
+    "name": {
+      "th": "วัดราษฎร์นิยม",
+      "en": "Wat Rat Niyom"
+    },
+    "address": {
+      "en_full": "Moo 3, Kham Maet, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 3 คำแมด ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คำแมด",
+        "en": "Kham Maet",
+        "slug": "kham-maet"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-niyom-04402102001"
+    }
+  },
+  {
+    "id": "04402102002",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 4, Kham Maet, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 4 คำแมด ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คำแมด",
+        "en": "Kham Maet",
+        "slug": "kham-maet"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04402102002"
+    }
+  },
+  {
+    "id": "04402102003",
+    "name": {
+      "th": "วัดบัวระพา",
+      "en": "Wat Bua Rapa"
+    },
+    "address": {
+      "en_full": "Moo 5, Kham Maet, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 5 คำแมด ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คำแมด",
+        "en": "Kham Maet",
+        "slug": "kham-maet"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-rapa-04402102003"
+    }
+  },
+  {
+    "id": "04402103002",
+    "name": {
+      "th": "วัดบูรพาพิทยาราม",
+      "en": "Wat Burapha Phitthayaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Non, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 6 บ้านโนน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "บ้านโนน",
+        "en": "Ban Non",
+        "slug": "ban-non"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burapha-phitthayaram-04402103002"
+    }
+  },
+  {
+    "id": "04402103003",
+    "name": {
+      "th": "วัดโนนสูง",
+      "en": "Wat Non Sung"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Non, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 9 บ้านโนน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "บ้านโนน",
+        "en": "Ban Non",
+        "slug": "ban-non"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sung-04402103003"
+    }
+  },
+  {
+    "id": "04402104001",
+    "name": {
+      "th": "วัดกุมพะศรีวิลัย",
+      "en": "Wat Kumpha Si Wilai"
+    },
+    "address": {
+      "en_full": "Moo 5, Khu Kham, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 5 คูคำ ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คูคำ",
+        "en": "Khu Kham",
+        "slug": "khu-kham"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kumpha-si-wilai-04402104001"
+    }
+  },
+  {
+    "id": "04402104002",
+    "name": {
+      "th": "วัดวิสุทธาราม",
+      "en": "Wat Wisuttharam"
+    },
+    "address": {
+      "en_full": "Moo 8, Khu Kham, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 8 คูคำ ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คูคำ",
+        "en": "Khu Kham",
+        "slug": "khu-kham"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wisuttharam-04402104002"
+    }
+  },
+  {
+    "id": "04402105001",
+    "name": {
+      "th": "วัดหายโศก",
+      "en": "Wat Hai Sok"
+    },
+    "address": {
+      "en_full": "Moo 9, Huai Toei, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 9 ห้วยเตย ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยเตย",
+        "en": "Huai Toei",
+        "slug": "huai-toei"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hai-sok-04402105001"
+    }
+  },
+  {
+    "id": "04402105002",
+    "name": {
+      "th": "วัดยางคำ",
+      "en": "Wat Yang Kham"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Toei, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 4 ห้วยเตย ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยเตย",
+        "en": "Huai Toei",
+        "slug": "huai-toei"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-kham-04402105002"
+    }
+  },
+  {
+    "id": "04402105003",
+    "name": {
+      "th": "วัดสว่างอรุณ",
+      "en": "Wat Sawang Arun"
+    },
+    "address": {
+      "en_full": "97, Moo 1, Ban Non, Sam Sung, Khon Kaen, 40170",
+      "th_full": "97 หมู่ 1 โนน บ้านโนน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "บ้านโนน",
+        "en": "Ban Non",
+        "slug": "ban-non"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arun-04402105003"
+    }
+  },
+  {
+    "id": "04402105004",
+    "name": {
+      "th": "วัดป่าศิริธรรมาวาส",
+      "en": "Wat Pa Siri Thammawat"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Toei, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 6 ห้วยเตย ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยเตย",
+        "en": "Huai Toei",
+        "slug": "huai-toei"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-siri-thammawat-04402105004"
+    }
+  },
+  {
+    "id": "04402105005",
+    "name": {
+      "th": "วัดท่าแขก",
+      "en": "Wat Tha Khaek"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Toei, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 5 ห้วยเตย ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยเตย",
+        "en": "Huai Toei",
+        "slug": "huai-toei"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-khaek-04402105005"
+    }
+  },
+  {
+    "id": "04402105006",
+    "name": {
+      "th": "วัดศรีสำราญ",
+      "en": "Wat Si Samran"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Toei, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 1 ห้วยเตย ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยเตย",
+        "en": "Huai Toei",
+        "slug": "huai-toei"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-samran-04402105006"
+    }
+  },
+  {
+    "id": "04402108001",
+    "name": {
+      "th": "วัดบัวระพา",
+      "en": "Wat Bua Rapha"
+    },
+    "address": {
+      "en_full": "Moo 5, Kham Maet, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 5 คำแมด ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คำแมด",
+        "en": "Kham Maet",
+        "slug": "kham-maet"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-rapha-04402108001"
+    }
+  },
+  {
+    "id": "04402113001",
+    "name": {
+      "th": "วัดบัวบาล",
+      "en": "Wat Bua Ban"
+    },
+    "address": {
+      "en_full": "Moo 4, Khu Kham, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 4 คูคำ ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "คูคำ",
+        "en": "Khu Kham",
+        "slug": "khu-kham"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-ban-04402113001"
+    }
+  },
+  {
+    "id": "04402204005",
+    "name": {
+      "th": "วัดมารวิชัย",
+      "en": "Wat Mara Wichai"
+    },
+    "address": {
+      "en_full": "Moo 1, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 1 กระนวน กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mara-wichai-04402204005"
+    }
+  },
+  {
+    "id": "63240210001",
+    "name": {
+      "th": "วัดป่าซำสูงวนาราม",
+      "en": "Wat Pa Sam Sung Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Kranuan, Sam Sung, Khon Kaen, 40170",
+      "th_full": "หมู่ 3 โคกสูง กระนวน ซำสูง ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "district": {
+        "th": "ซำสูง",
+        "en": "Sam Sung",
+        "slug": "sam-sung"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sam-sung-wanaram-63240210001"
+    }
+  }
+]

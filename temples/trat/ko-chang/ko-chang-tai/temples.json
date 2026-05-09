@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230702001",
+    "name": {
+      "th": "วัดวัชคามคชทวีป",
+      "en": "Wat Watchakham Khachathawip"
+    },
+    "address": {
+      "en_full": "Moo 4, Ko Chang Tai, Ko Chang, Trat, 23170",
+      "th_full": "หมู่ 4 เกาะช้างใต้ เกาะช้าง ตราด 23170",
+      "subdistrict": {
+        "th": "เกาะช้างใต้",
+        "en": "Ko Chang Tai",
+        "slug": "ko-chang-tai"
+      },
+      "district": {
+        "th": "เกาะช้าง",
+        "en": "Ko Chang",
+        "slug": "ko-chang"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-watchakham-khachathawip-02230702001"
+    }
+  },
+  {
+    "id": "02230702002",
+    "name": {
+      "th": "วัดสลักเพชร",
+      "en": "Wat Salak Phet"
+    },
+    "address": {
+      "en_full": "Moo 2, Ko Chang Tai, Ko Chang, Trat, 23170",
+      "th_full": "หมู่ 2 เกาะช้างใต้ เกาะช้าง ตราด 23170",
+      "subdistrict": {
+        "th": "เกาะช้างใต้",
+        "en": "Ko Chang Tai",
+        "slug": "ko-chang-tai"
+      },
+      "district": {
+        "th": "เกาะช้าง",
+        "en": "Ko Chang",
+        "slug": "ko-chang"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-salak-phet-02230702002"
+    }
+  },
+  {
+    "id": "02230702003",
+    "name": {
+      "th": "วัดบางเบ้า",
+      "en": "Wat Bang Bao"
+    },
+    "address": {
+      "en_full": "Moo 1, Ko Chang Tai, Ko Chang, Trat, 23170",
+      "th_full": "หมู่ 1 เกาะช้างใต้ เกาะช้าง ตราด 23170",
+      "subdistrict": {
+        "th": "เกาะช้างใต้",
+        "en": "Ko Chang Tai",
+        "slug": "ko-chang-tai"
+      },
+      "district": {
+        "th": "เกาะช้าง",
+        "en": "Ko Chang",
+        "slug": "ko-chang"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-bao-02230702003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730110001",
+    "name": {
+      "th": "วัดโพธิ์เศรษฐีวนาราม",
+      "en": "Wat Phosetthiwanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Bo Phlap, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 6 บ่อพลับ เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "บ่อพลับ",
+        "en": "Bo Phlap",
+        "slug": "bo-phlap"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phosetthiwanaram-02730110001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860802001",
+    "name": {
+      "th": "วัดธรรมถาวร",
+      "en": "Wat Tham Tha Won"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Takhrai, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 3 ทุ่งตะไคร ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ทุ่งตะไคร",
+        "en": "Thung Takhrai",
+        "slug": "thung-takhrai"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-tha-won-05860802001"
+    }
+  },
+  {
+    "id": "05860802002",
+    "name": {
+      "th": "วัดถ้ำเขาปีป",
+      "en": "Wat Tham Khoa Pip"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Takhrai, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 5 ทุ่งตะไคร ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ทุ่งตะไคร",
+        "en": "Thung Takhrai",
+        "slug": "thung-takhrai"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-khoa-pip-05860802002"
+    }
+  },
+  {
+    "id": "05860802003",
+    "name": {
+      "th": "วัดทุ่งโพธิ์ทอง",
+      "en": "Wat Thung Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Takhrai, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 6 ทุ่งตะไคร ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ทุ่งตะไคร",
+        "en": "Thung Takhrai",
+        "slug": "thung-takhrai"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-pho-thong-05860802003"
+    }
+  }
+]

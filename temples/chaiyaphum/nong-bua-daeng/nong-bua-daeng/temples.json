@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04360501001",
+    "name": {
+      "th": "วัดศรีสกุณาราม",
+      "en": "Wat Si Khunaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 5 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-khunaram-04360501001"
+    }
+  },
+  {
+    "id": "04360501002",
+    "name": {
+      "th": "วัดโพนทอง",
+      "en": "Wat Phon Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 4 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-thong-04360501002"
+    }
+  },
+  {
+    "id": "04360501003",
+    "name": {
+      "th": "วัดเขต",
+      "en": "Wat Khet"
+    },
+    "address": {
+      "en_full": "Moo 15, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 15 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khet-04360501003"
+    }
+  },
+  {
+    "id": "04360501004",
+    "name": {
+      "th": "วัดดาวเรือง",
+      "en": "Wat Dao Rueang"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 8 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dao-rueang-04360501004"
+    }
+  },
+  {
+    "id": "04360501005",
+    "name": {
+      "th": "วัดราษฎร์ดำเนิน",
+      "en": "Wat Rat Damnoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 2 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-damnoen-04360501005"
+    }
+  },
+  {
+    "id": "04360501006",
+    "name": {
+      "th": "วัดใหม่สามัคคีธรรม",
+      "en": "Wat Mai Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 8 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-samakkhi-tham-04360501006"
+    }
+  },
+  {
+    "id": "04360501007",
+    "name": {
+      "th": "วัดโสกรัง",
+      "en": "Wat Sok Rang"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 7 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sok-rang-04360501007"
+    }
+  },
+  {
+    "id": "04360501008",
+    "name": {
+      "th": "วัดหนองไฮเหนือ",
+      "en": "Wat Nong Hai Nuea"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 3 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hai-nuea-04360501008"
+    }
+  },
+  {
+    "id": "04360501009",
+    "name": {
+      "th": "วัดโนนเก่าใหญ่",
+      "en": "Wat Non Kao Yai"
+    },
+    "address": {
+      "en_full": "Moo 14, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 14 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-kao-yai-04360501009"
+    }
+  },
+  {
+    "id": "04360501010",
+    "name": {
+      "th": "วัดบ้านโนนสะอาด",
+      "en": "Wat Ban Khok Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 6 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-sa-at-04360501010"
+    }
+  },
+  {
+    "id": "04360501011",
+    "name": {
+      "th": "วัดศิริมงคล",
+      "en": "Wat Sila Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 13, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 13 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-mongkhon-04360501011"
+    }
+  },
+  {
+    "id": "04360501012",
+    "name": {
+      "th": "วัดหนองแห้ว",
+      "en": "Wat Nong Haeo"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 10 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-haeo-04360501012"
+    }
+  },
+  {
+    "id": "04360501013",
+    "name": {
+      "th": "วัดใหม่ชัยมงคล",
+      "en": "Wat Mai Chai Mangkhon"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 12 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-chai-mangkhon-04360501013"
+    }
+  },
+  {
+    "id": "04360501014",
+    "name": {
+      "th": "วัดศรีสุมังคลาราม",
+      "en": "Wat Si Sumangkhalaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 9 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sumangkhalaram-04360501014"
+    }
+  },
+  {
+    "id": "04360501016",
+    "name": {
+      "th": "วัดป่าศิลางาม",
+      "en": "Wat Pa Sila Ngam"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 11 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sila-ngam-04360501016"
+    }
+  },
+  {
+    "id": "04360502002",
+    "name": {
+      "th": "วัดหนองบัวแดง",
+      "en": "Wat Nong Bua Daeng Wararam"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 11 หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-daeng-wararam-04360502002"
+    }
+  },
+  {
+    "id": "63236050001",
+    "name": {
+      "th": "วัดป่าราษฎร์ดำเนิน",
+      "en": "Wat Pa Rat Damnoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Bua Daeng, Nong Bua Daeng, Chaiyaphum, 36210",
+      "th_full": "หมู่ 2 ราษฎร์ดำเนิน หนองบัวแดง หนองบัวแดง ชัยภูมิ 36210",
+      "subdistrict": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "district": {
+        "th": "หนองบัวแดง",
+        "en": "Nong Bua Daeng",
+        "slug": "nong-bua-daeng"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-rat-damnoen-63236050001"
+    }
+  }
+]

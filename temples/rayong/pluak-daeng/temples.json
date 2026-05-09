@@ -1,0 +1,927 @@
+[
+  {
+    "id": "02210601001",
+    "name": {
+      "th": "วัดไพรสณฑ์",
+      "en": "Wat Phrai Son"
+    },
+    "address": {
+      "en_full": "Moo 1, Pluak Daeng, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 ปลวกแดง ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrai-son-02210601001"
+    }
+  },
+  {
+    "id": "02210601002",
+    "name": {
+      "th": "วัดมาบลูกจันทร์",
+      "en": "Wat Map Luk Chan"
+    },
+    "address": {
+      "en_full": "Moo 2, Pluak Daeng, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 2 ปลวกแดง ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-luk-chan-02210601002"
+    }
+  },
+  {
+    "id": "02210601003",
+    "name": {
+      "th": "วัดป่ายางวังแขยง",
+      "en": "Wat Pa Yang Wang Kha Yaeng"
+    },
+    "address": {
+      "en_full": "Moo 5, Pluak Daeng, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 5 ปลวกแดง ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-yang-wang-kha-yaeng-02210601003"
+    }
+  },
+  {
+    "id": "02210602001",
+    "name": {
+      "th": "วัดจอมพลเจ้าพระยา",
+      "en": "Wat Chomphon Chao Phraya"
+    },
+    "address": {
+      "en_full": "Moo 3, Ta Sit, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 3 ตาสิทธิ์ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ตาสิทธิ์",
+        "en": "Ta Sit",
+        "slug": "ta-sit"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chomphon-chao-phraya-02210602001"
+    }
+  },
+  {
+    "id": "02210602002",
+    "name": {
+      "th": "วัดคลองกรำ",
+      "en": "Wat Khlong Kram"
+    },
+    "address": {
+      "en_full": "Moo 1, Ta Sit, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 ตาสิทธิ์ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ตาสิทธิ์",
+        "en": "Ta Sit",
+        "slug": "ta-sit"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-kram-02210602002"
+    }
+  },
+  {
+    "id": "02210602003",
+    "name": {
+      "th": "วัดเขาน้อย",
+      "en": "Wat Khao Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Ta Sit, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 2 ตาสิทธิ์ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ตาสิทธิ์",
+        "en": "Ta Sit",
+        "slug": "ta-sit"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-02210602003"
+    }
+  },
+  {
+    "id": "02210602004",
+    "name": {
+      "th": "วัดหนองบอนวิปัสสนา",
+      "en": "Wat Nong Bon Wipatsana"
+    },
+    "address": {
+      "en_full": "Moo 2, Ta Sit, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 2 ตาสิทธิ์ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ตาสิทธิ์",
+        "en": "Ta Sit",
+        "slug": "ta-sit"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bon-wipatsana-02210602004"
+    }
+  },
+  {
+    "id": "02210602005",
+    "name": {
+      "th": "วัดเจ็ดโกรกเจริญธรรม",
+      "en": "Wat Chet Krok Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Ta Sit, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 ตาสิทธิ์ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ตาสิทธิ์",
+        "en": "Ta Sit",
+        "slug": "ta-sit"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chet-krok-charoen-tham-02210602005"
+    }
+  },
+  {
+    "id": "02210603001",
+    "name": {
+      "th": "วัดปากแพรก",
+      "en": "Wat Pak Phraek"
+    },
+    "address": {
+      "en_full": "Moo 1, Lahan, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 ละหาร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ละหาร",
+        "en": "Lahan",
+        "slug": "lahan"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-phraek-02210603001"
+    }
+  },
+  {
+    "id": "02210603002",
+    "name": {
+      "th": "วัดคลองน้ำดำ",
+      "en": "Wat Khlong Nam Dam"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Rai, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 5 หนองไร่ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "หนองไร่",
+        "en": "Nong Rai",
+        "slug": "nong-rai"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-nam-dam-02210603002"
+    }
+  },
+  {
+    "id": "02210603003",
+    "name": {
+      "th": "วัดหมอมุ่ย",
+      "en": "Wat Mo Mui"
+    },
+    "address": {
+      "en_full": "Moo 4, Lahan, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 4 ละหาร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ละหาร",
+        "en": "Lahan",
+        "slug": "lahan"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-mui-02210603003"
+    }
+  },
+  {
+    "id": "02210604001",
+    "name": {
+      "th": "วัดแม่น้ำคู้",
+      "en": "Wat Mae Nam Khu"
+    },
+    "address": {
+      "en_full": "Moo 1, Maenam Khu, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 แม่น้ำคู้ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "แม่น้ำคู้",
+        "en": "Maenam Khu",
+        "slug": "maenam-khu"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-nam-khu-02210604001"
+    }
+  },
+  {
+    "id": "02210604002",
+    "name": {
+      "th": "วัดสิทธิสามัคคี",
+      "en": "Wat Sitthi Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 5, Maenam Khu, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 5 แม่น้ำคู้ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "แม่น้ำคู้",
+        "en": "Maenam Khu",
+        "slug": "maenam-khu"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sitthi-samakkhi-02210604002"
+    }
+  },
+  {
+    "id": "02210604003",
+    "name": {
+      "th": "วัดหนองมะปริง",
+      "en": "Wat Nong Mapring"
+    },
+    "address": {
+      "en_full": "Moo 2, Maenam Khu, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 2 แม่น้ำคู้ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "แม่น้ำคู้",
+        "en": "Maenam Khu",
+        "slug": "maenam-khu"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-mapring-02210604003"
+    }
+  },
+  {
+    "id": "02210604004",
+    "name": {
+      "th": "วัดชากมันเทศ",
+      "en": "Wat Chak Man Thet"
+    },
+    "address": {
+      "en_full": "Moo 4, Maenam Khu, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 4 แม่น้ำคู้ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "แม่น้ำคู้",
+        "en": "Maenam Khu",
+        "slug": "maenam-khu"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chak-man-thet-02210604004"
+    }
+  },
+  {
+    "id": "02210604005",
+    "name": {
+      "th": "วัดวังประดู่",
+      "en": "Wat Wang Pradu"
+    },
+    "address": {
+      "en_full": "Moo 7, Maenam Khu, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 7 แม่น้ำคู้ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "แม่น้ำคู้",
+        "en": "Maenam Khu",
+        "slug": "maenam-khu"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-pradu-02210604005"
+    }
+  },
+  {
+    "id": "02210604006",
+    "name": {
+      "th": "วัดดอกกราย",
+      "en": "Wat Dok Krai"
+    },
+    "address": {
+      "en_full": "Moo 6, Maenam Khu, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 6 แม่น้ำคู้ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "แม่น้ำคู้",
+        "en": "Maenam Khu",
+        "slug": "maenam-khu"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dok-krai-02210604006"
+    }
+  },
+  {
+    "id": "02210605001",
+    "name": {
+      "th": "วัดราษฎร์อัสดาราม",
+      "en": "Wat Rat Atsadaram (Saphan Si)"
+    },
+    "address": {
+      "en_full": "Moo 3, Map Yang Phon, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 3 มาบยางพร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "มาบยางพร",
+        "en": "Map Yang Phon",
+        "slug": "map-yang-phon"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-atsadaram-saphan-si-02210605001"
+    }
+  },
+  {
+    "id": "02210605002",
+    "name": {
+      "th": "วัดมาบเตย",
+      "en": "Wat Map Toei"
+    },
+    "address": {
+      "en_full": "Moo 1, Map Yang Phon, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 มาบยางพร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "มาบยางพร",
+        "en": "Map Yang Phon",
+        "slug": "map-yang-phon"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-toei-02210605002"
+    }
+  },
+  {
+    "id": "02210605003",
+    "name": {
+      "th": "วัดมาบยางพร",
+      "en": "Wat Map Yang Phon"
+    },
+    "address": {
+      "en_full": "Moo 6, Map Yang Phon, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 6 มาบยางพร ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "มาบยางพร",
+        "en": "Map Yang Phon",
+        "slug": "map-yang-phon"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-yang-phon-02210605003"
+    }
+  },
+  {
+    "id": "02210606001",
+    "name": {
+      "th": "วัดคลองน้ำแดง",
+      "en": "Wat Khlong Nam Daeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Rai, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 1 หนองไร่ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "หนองไร่",
+        "en": "Nong Rai",
+        "slug": "nong-rai"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-nam-daeng-02210606001"
+    }
+  },
+  {
+    "id": "02210606002",
+    "name": {
+      "th": "วัดบึงตาต้า",
+      "en": "Wat Bueng Ta Ta"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Rai, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 2 หนองไร่ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "หนองไร่",
+        "en": "Nong Rai",
+        "slug": "nong-rai"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-ta-ta-02210606002"
+    }
+  },
+  {
+    "id": "02210606003",
+    "name": {
+      "th": "วัดหนองไร่",
+      "en": "Wat Nong Rai"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Rai, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 3 หนองไร่ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "หนองไร่",
+        "en": "Nong Rai",
+        "slug": "nong-rai"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-rai-02210606003"
+    }
+  },
+  {
+    "id": "02210606004",
+    "name": {
+      "th": "วัดเขาคลองซอง",
+      "en": "Wat Khao Khlong Song"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Rai, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 6 หนองไร่ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "หนองไร่",
+        "en": "Nong Rai",
+        "slug": "nong-rai"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-khlong-song-02210606004"
+    }
+  },
+  {
+    "id": "63121060001",
+    "name": {
+      "th": "วัดภูระฆัง",
+      "en": "Wat Phu Rakhang"
+    },
+    "address": {
+      "en_full": "Moo 2, Ta Sit, Pluak Daeng, Rayong, 21140",
+      "th_full": "หมู่ 2 ใหม่เขาระฆัง ตาสิทธิ์ ปลวกแดง ระยอง 21140",
+      "subdistrict": {
+        "th": "ตาสิทธิ์",
+        "en": "Ta Sit",
+        "slug": "ta-sit"
+      },
+      "district": {
+        "th": "ปลวกแดง",
+        "en": "Pluak Daeng",
+        "slug": "pluak-daeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-rakhang-63121060001"
+    }
+  }
+]

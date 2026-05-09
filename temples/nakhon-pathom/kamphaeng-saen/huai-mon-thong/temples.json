@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730210001",
+    "name": {
+      "th": "วัดกำแพงแสน",
+      "en": "Wat Pa Analayo"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Mon Thong, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 6 ห้วยหมอนทอง กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "ห้วยหมอนทอง",
+        "en": "Huai Mon Thong",
+        "slug": "huai-mon-thong"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-analayo-02730210001"
+    }
+  },
+  {
+    "id": "02730210002",
+    "name": {
+      "th": "วัดหนองโพธิ์",
+      "en": "Wat Nong Pho"
+    },
+    "address": {
+      "en_full": "Moo 8, Huai Mon Thong, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 8 ห้วยหมอนทอง กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "ห้วยหมอนทอง",
+        "en": "Huai Mon Thong",
+        "slug": "huai-mon-thong"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pho-02730210002"
+    }
+  }
+]

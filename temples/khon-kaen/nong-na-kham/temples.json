@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "04401603001",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 2 บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04401603001"
+    }
+  },
+  {
+    "id": "04401609001",
+    "name": {
+      "th": "วัดโนนงาม",
+      "en": "Wat Si Non Ngam"
+    },
+    "address": {
+      "en_full": "Moo 5, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 5 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-non-ngam-04401609001"
+    }
+  },
+  {
+    "id": "04401611001",
+    "name": {
+      "th": "วัดจอมมณี",
+      "en": "Wat Chom Mani"
+    },
+    "address": {
+      "en_full": "Moo 2, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 2 ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-mani-04401611001"
+    }
+  },
+  {
+    "id": "04401611002",
+    "name": {
+      "th": "วัดจันทมงคล",
+      "en": "Wat Chantha Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 5, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 5 ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chantha-mongkhon-04401611002"
+    }
+  },
+  {
+    "id": "04401611003",
+    "name": {
+      "th": "วัดประทุมวัน",
+      "en": "Wat Prathum Wan"
+    },
+    "address": {
+      "en_full": "Moo 7, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 7 ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prathum-wan-04401611003"
+    }
+  },
+  {
+    "id": "04401611004",
+    "name": {
+      "th": "วัดสว่างวนาวาส",
+      "en": "Wat Sawang Wanawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 3 ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-wanawat-04401611004"
+    }
+  },
+  {
+    "id": "04401611005",
+    "name": {
+      "th": "วัดบรมวาส",
+      "en": "Wat Boromwat"
+    },
+    "address": {
+      "en_full": "Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-boromwat-04401611005"
+    }
+  },
+  {
+    "id": "04401708001",
+    "name": {
+      "th": "วัดฉิมพลี",
+      "en": "Wat Chimphli"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 8 โนนงิ้ว บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chimphli-04401708001"
+    }
+  },
+  {
+    "id": "04401708002",
+    "name": {
+      "th": "วัดโพธิ์ศรี",
+      "en": "Wat Pho Si"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 5 บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-04401708002"
+    }
+  },
+  {
+    "id": "04402203003",
+    "name": {
+      "th": "วัดป่าขันติธรรมวนาราม",
+      "en": "Wat Pa Santi Tham Wararam"
+    },
+    "address": {
+      "en_full": "Moo 13, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 13 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-santi-tham-wararam-04402203003"
+    }
+  },
+  {
+    "id": "04402205001",
+    "name": {
+      "th": "วัดสว่างโนนรัง",
+      "en": "Wat Sawang Non Rang"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 4 บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-non-rang-04402205001"
+    }
+  },
+  {
+    "id": "04402209003",
+    "name": {
+      "th": "วัดโพธิ์ศรีวราราม",
+      "en": "Wat Pho Si Wararam"
+    },
+    "address": {
+      "en_full": "Moo 2, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 2 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-wararam-04402209003"
+    }
+  },
+  {
+    "id": "04402301001",
+    "name": {
+      "th": "วัดโพนแพง",
+      "en": "Wat Phon Phaeng"
+    },
+    "address": {
+      "en_full": "Moo 8, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 8 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-phaeng-04402301001"
+    }
+  },
+  {
+    "id": "04402301003",
+    "name": {
+      "th": "วัดศรีชมภู",
+      "en": "Wat Si Chomphu"
+    },
+    "address": {
+      "en_full": "Moo 9, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 9 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chomphu-04402301003"
+    }
+  },
+  {
+    "id": "04402301004",
+    "name": {
+      "th": "วัดโนนรัง",
+      "en": "Wat Sawang Non Rangsit"
+    },
+    "address": {
+      "en_full": "Moo 10, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 10 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-non-rangsit-04402301004"
+    }
+  },
+  {
+    "id": "04402301005",
+    "name": {
+      "th": "วัดทุ่งสว่าง",
+      "en": "Wat Thung Sawang"
+    },
+    "address": {
+      "en_full": "Moo 6, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 6 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-04402301005"
+    }
+  },
+  {
+    "id": "04402301006",
+    "name": {
+      "th": "วัดศรีโพธิ์ชัย",
+      "en": "Wat Si Pho Chai"
+    },
+    "address": {
+      "en_full": "113, Moo 3, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "113 หมู่ 3 นาคูณ บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-pho-chai-04402301006"
+    }
+  },
+  {
+    "id": "04402301007",
+    "name": {
+      "th": "วัดโพธยาวาส",
+      "en": "Wat Phothayawat"
+    },
+    "address": {
+      "en_full": "Moo 7, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 7 กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phothayawat-04402301007"
+    }
+  },
+  {
+    "id": "04402302001",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 2 บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04402302001"
+    }
+  },
+  {
+    "id": "04402302002",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 7 บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04402302002"
+    }
+  },
+  {
+    "id": "04402303001",
+    "name": {
+      "th": "วัดโนนรัง",
+      "en": "Wat Non Rang"
+    },
+    "address": {
+      "en_full": "Moo 10, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 10 ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-rang-04402303001"
+    }
+  },
+  {
+    "id": "04402303004",
+    "name": {
+      "th": "วัดป่าชุมชนขนวน",
+      "en": "Wat Pa Chumchon Khanuan"
+    },
+    "address": {
+      "en_full": "Moo 9, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 9 ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chumchon-khanuan-04402303004"
+    }
+  },
+  {
+    "id": "63140230001",
+    "name": {
+      "th": "วัดธาตุทองพัฒนาราม",
+      "en": "Wat That Thong Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 8 คึมชาติ ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-that-thong-phatthanaram-63140230001"
+    }
+  },
+  {
+    "id": "63140230002",
+    "name": {
+      "th": "วัดศรีสว่างชุมพล",
+      "en": "Wat Si Sawang Chumphon"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 5 หนองหว้า บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawang-chumphon-63140230002"
+    }
+  },
+  {
+    "id": "63140230003",
+    "name": {
+      "th": "วัดฝายหินพัฒนาราม",
+      "en": "Wat Fai Hin Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Khanuan, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 6 ฝายหิน ขนวน หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "ขนวน",
+        "en": "Khanuan",
+        "slug": "khanuan"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-fai-hin-phatthanaram-63140230003"
+    }
+  },
+  {
+    "id": "64240230001",
+    "name": {
+      "th": "วัดป่าหนองหิน",
+      "en": "Wat Pa Nong Hin"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Khok, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 7 หนองหอย บ้านโคก หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-hin-64240230001"
+    }
+  },
+  {
+    "id": "67140230001",
+    "name": {
+      "th": "วัดไชยศรีโสดาราม",
+      "en": "Wat Si Sodaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Kut That, Nong Na Kham, Khon Kaen, 40150",
+      "th_full": "หมู่ 3 หัวภู กุดธาตุ หนองนาคำ ขอนแก่น 40150",
+      "subdistrict": {
+        "th": "กุดธาตุ",
+        "en": "Kut That",
+        "slug": "kut-that"
+      },
+      "district": {
+        "th": "หนองนาคำ",
+        "en": "Nong Na Kham",
+        "slug": "nong-na-kham"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sodaram-67140230001"
+    }
+  }
+]

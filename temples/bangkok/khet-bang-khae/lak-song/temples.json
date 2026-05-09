@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01104004001",
+    "name": {
+      "th": "วัดม่วง",
+      "en": "Wat Muang"
+    },
+    "address": {
+      "en_full": "Moo 2, Lak Song, Khet Bang Khae, Bangkok, 10160",
+      "th_full": "หมู่ 2 แขวง หลักสอง เขต บางแค กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง หลักสอง",
+        "en": "Lak Song",
+        "slug": "lak-song"
+      },
+      "district": {
+        "th": "เขต บางแค",
+        "en": "Khet Bang Khae",
+        "slug": "khet-bang-khae"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-01104004001"
+    }
+  },
+  {
+    "id": "01104004002",
+    "name": {
+      "th": "วัดราษฎร์บำรุง",
+      "en": "Wat Rat Bamrung"
+    },
+    "address": {
+      "en_full": "205, Soi ephchreksm 69, Lak Song, Khet Bang Khae, Bangkok, 10160",
+      "th_full": "205 ซอยเพชรเกษม 69 แขวง หลักสอง เขต บางแค กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง หลักสอง",
+        "en": "Lak Song",
+        "slug": "lak-song"
+      },
+      "district": {
+        "th": "เขต บางแค",
+        "en": "Khet Bang Khae",
+        "slug": "khet-bang-khae"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-bamrung-01104004002"
+    }
+  }
+]

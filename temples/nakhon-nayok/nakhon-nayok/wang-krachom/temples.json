@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02260104001",
+    "name": {
+      "th": "วัดดอนเจริญธรรม",
+      "en": "Wat Don Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Krachom, Nakhon Nayok, Nakhon Nayok, 26000",
+      "th_full": "หมู่ 1 วังกระโจม เมืองนครนายก นครนายก 26000",
+      "subdistrict": {
+        "th": "วังกระโจม",
+        "en": "Wang Krachom",
+        "slug": "wang-krachom"
+      },
+      "district": {
+        "th": "เมืองนครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-charoen-tham-02260104001"
+    }
+  },
+  {
+    "id": "02260104002",
+    "name": {
+      "th": "วัดสำเร็จพัฒนาราม",
+      "en": "WAT SAMRET PHATTHANA RAM"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Krachom, Nakhon Nayok, Nakhon Nayok, 26000",
+      "th_full": "หมู่ 5 วังกระโจม เมืองนครนายก นครนายก 26000",
+      "subdistrict": {
+        "th": "วังกระโจม",
+        "en": "Wang Krachom",
+        "slug": "wang-krachom"
+      },
+      "district": {
+        "th": "เมืองนครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samret-phatthana-ram-02260104002"
+    }
+  }
+]

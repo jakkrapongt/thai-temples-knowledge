@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05830102001",
+    "name": {
+      "th": "วัดขจรรังสรรค์",
+      "en": "Wat Khachon Rangsan"
+    },
+    "address": {
+      "en_full": "Talat Nuea, Mueang Phuket, Phuket, 83000",
+      "th_full": "ตลาดเหนือ เมืองภูเก็ต ภูเก็ต 83000",
+      "subdistrict": {
+        "th": "ตลาดเหนือ",
+        "en": "Talat Nuea",
+        "slug": "talat-nuea"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khachon-rangsan-05830102001"
+    }
+  }
+]

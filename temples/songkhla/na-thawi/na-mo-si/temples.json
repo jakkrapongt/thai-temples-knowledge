@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05900403001",
+    "name": {
+      "th": "วัดนาหมอศรี",
+      "en": "Wat Na Mo Si"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Mo Si, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 1 นาหมอศรี นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "นาหมอศรี",
+        "en": "Na Mo Si",
+        "slug": "na-mo-si"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-mo-si-05900403001"
+    }
+  }
+]

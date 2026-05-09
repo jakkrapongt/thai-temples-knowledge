@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140802001",
+    "name": {
+      "th": "วัดบ้านอ้อ",
+      "en": "Wat Ban O"
+    },
+    "address": {
+      "en_full": "Moo 8, Ammarit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 8 อมฤต ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "อมฤต",
+        "en": "Ammarit",
+        "slug": "ammarit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-o-02140802001"
+    }
+  },
+  {
+    "id": "02140802002",
+    "name": {
+      "th": "วัดอมฤตสิทธาราม",
+      "en": "Wat Ammarit Sitharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Ammarit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 3 อมฤต ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "อมฤต",
+        "en": "Ammarit",
+        "slug": "ammarit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ammarit-sitharam-02140802002"
+    }
+  },
+  {
+    "id": "02140802003",
+    "name": {
+      "th": "วัดตึกคชหิรัญศรัทธาราม",
+      "en": "Wat Tuek Khot Hiranyasarattharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Ammarit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 7 อมฤต ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "อมฤต",
+        "en": "Ammarit",
+        "slug": "ammarit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tuek-khot-hiranyasarattharam-02140802003"
+    }
+  }
+]

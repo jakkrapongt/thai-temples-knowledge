@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02710501001",
+    "name": {
+      "th": "วัดปากบาง",
+      "en": "Wat Pak Bang"
+    },
+    "address": {
+      "en_full": "Moo 1, Phong Tuek, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 1 พงตึก ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "พงตึก",
+        "en": "Phong Tuek",
+        "slug": "phong-tuek"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-bang-02710501001"
+    }
+  },
+  {
+    "id": "02710501002",
+    "name": {
+      "th": "วัดดงสัก",
+      "en": "Wat Bong Ti Noi Dong Sak"
+    },
+    "address": {
+      "en_full": "Moo 4, Phong Tuek, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 4 พงตึก ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "พงตึก",
+        "en": "Phong Tuek",
+        "slug": "phong-tuek"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bong-ti-noi-dong-sak-02710501002"
+    }
+  },
+  {
+    "id": "02710501003",
+    "name": {
+      "th": "วัดหนองโตนด",
+      "en": "Wat Nong Tanot"
+    },
+    "address": {
+      "en_full": "Moo 6, Phong Tuek, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 6 พงตึก ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "พงตึก",
+        "en": "Phong Tuek",
+        "slug": "phong-tuek"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-tanot-02710501003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02110303001",
+    "name": {
+      "th": "วัดราษฎร์บูรณะ",
+      "en": "Wat Rat Burana"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Pla, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 2 บางปลา บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางปลา",
+        "en": "Bang Pla",
+        "slug": "bang-pla"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-burana-02110303001"
+    }
+  },
+  {
+    "id": "02110303002",
+    "name": {
+      "th": "วัดราษฎร์นิยมธรรม",
+      "en": "Wat Rat Niyom Tham"
+    },
+    "address": {
+      "en_full": "Moo 12, Bang Pla, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 12 บางปลา บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางปลา",
+        "en": "Bang Pla",
+        "slug": "bang-pla"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-niyom-tham-02110303002"
+    }
+  },
+  {
+    "id": "02110303003",
+    "name": {
+      "th": "วัดป่าพิชัยวัฒนมงคล",
+      "en": "Wat Pa Phichai Watthanamongkhon"
+    },
+    "address": {
+      "en_full": "Moo 13, Bang Pla, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 13 บางปลา บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางปลา",
+        "en": "Bang Pla",
+        "slug": "bang-pla"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phichai-watthanamongkhon-02110303003"
+    }
+  }
+]

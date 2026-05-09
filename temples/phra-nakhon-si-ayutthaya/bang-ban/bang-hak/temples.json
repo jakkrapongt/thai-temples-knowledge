@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140514001",
+    "name": {
+      "th": "วัดอัมพวา",
+      "en": "Wat Amphawa"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Hak, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 1 บางหัก บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "บางหัก",
+        "en": "Bang Hak",
+        "slug": "bang-hak"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawa-02140514001"
+    }
+  }
+]

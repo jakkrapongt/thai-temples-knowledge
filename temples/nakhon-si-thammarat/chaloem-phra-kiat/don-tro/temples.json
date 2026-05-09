@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05802302001",
+    "name": {
+      "th": "วัดดอนตรอ",
+      "en": "Wat Don Tro"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Tro, Chaloem Phra Kiat, Nakhon Si Thammarat, 80290",
+      "th_full": "หมู่ 3 ดอนตรอ เฉลิมพระเกียรติ นครศรีธรรมราช 80290",
+      "subdistrict": {
+        "th": "ดอนตรอ",
+        "en": "Don Tro",
+        "slug": "don-tro"
+      },
+      "district": {
+        "th": "เฉลิมพระเกียรติ",
+        "en": "Chaloem Phra Kiat",
+        "slug": "chaloem-phra-kiat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tro-05802302001"
+    }
+  },
+  {
+    "id": "05802302002",
+    "name": {
+      "th": "วัดจันทร์",
+      "en": "Wat Chanmaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Tro, Chaloem Phra Kiat, Nakhon Si Thammarat, 80290",
+      "th_full": "หมู่ 2 ดอนตรอ เฉลิมพระเกียรติ นครศรีธรรมราช 80290",
+      "subdistrict": {
+        "th": "ดอนตรอ",
+        "en": "Don Tro",
+        "slug": "don-tro"
+      },
+      "district": {
+        "th": "เฉลิมพระเกียรติ",
+        "en": "Chaloem Phra Kiat",
+        "slug": "chaloem-phra-kiat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanmaram-05802302002"
+    }
+  },
+  {
+    "id": "05802302003",
+    "name": {
+      "th": "วัดใต้หล้าพนาราม",
+      "en": "Wat Tai La Phanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Tro, Chaloem Phra Kiat, Nakhon Si Thammarat, 80290",
+      "th_full": "หมู่ 2 ดอนตรอ เฉลิมพระเกียรติ นครศรีธรรมราช 80290",
+      "subdistrict": {
+        "th": "ดอนตรอ",
+        "en": "Don Tro",
+        "slug": "don-tro"
+      },
+      "district": {
+        "th": "เฉลิมพระเกียรติ",
+        "en": "Chaloem Phra Kiat",
+        "slug": "chaloem-phra-kiat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tai-la-phanaram-05802302003"
+    }
+  }
+]

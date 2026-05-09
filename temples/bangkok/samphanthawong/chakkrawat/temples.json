@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01101301001",
+    "name": {
+      "th": "วัดบพิตรพิมุข",
+      "en": "Wat Bophit Phimuk Worawihan"
+    },
+    "address": {
+      "en_full": "Chakkrawat, Samphanthawong, Bangkok, 10100",
+      "th_full": "แขวง จักรวรรดิ เขต สัมพันธวงศ์ กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง จักรวรรดิ",
+        "en": "Chakkrawat",
+        "slug": "chakkrawat"
+      },
+      "district": {
+        "th": "เขต สัมพันธวงศ์",
+        "en": "Samphanthawong",
+        "slug": "samphanthawong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bophit-phimuk-worawihan-01101301001"
+    }
+  },
+  {
+    "id": "01101301002",
+    "name": {
+      "th": "วัดจักรวรรดิราชาวาส",
+      "en": "Wat Chakkawat Rachawat"
+    },
+    "address": {
+      "en_full": "Chakkrawat, Samphanthawong, Bangkok, 10100",
+      "th_full": "แขวง จักรวรรดิ เขต สัมพันธวงศ์ กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง จักรวรรดิ",
+        "en": "Chakkrawat",
+        "slug": "chakkrawat"
+      },
+      "district": {
+        "th": "เขต สัมพันธวงศ์",
+        "en": "Samphanthawong",
+        "slug": "samphanthawong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chakkawat-rachawat-01101301002"
+    }
+  },
+  {
+    "id": "01101301003",
+    "name": {
+      "th": "วัดโลกานุเคราะห์",
+      "en": "Wat Loka Nukhro"
+    },
+    "address": {
+      "en_full": "Chakkrawat, Samphanthawong, Bangkok, 10100",
+      "th_full": "แขวง จักรวรรดิ เขต สัมพันธวงศ์ กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง จักรวรรดิ",
+        "en": "Chakkrawat",
+        "slug": "chakkrawat"
+      },
+      "district": {
+        "th": "เขต สัมพันธวงศ์",
+        "en": "Samphanthawong",
+        "slug": "samphanthawong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-loka-nukhro-01101301003"
+    }
+  },
+  {
+    "id": "01101301004",
+    "name": {
+      "th": "วัดชัยภูมิการาม",
+      "en": "Wat Chaiphumkaram(Yaowarat)"
+    },
+    "address": {
+      "en_full": "Chakkrawat, Samphanthawong, Bangkok, 10100",
+      "th_full": "แขวง จักรวรรดิ เขต สัมพันธวงศ์ กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง จักรวรรดิ",
+        "en": "Chakkrawat",
+        "slug": "chakkrawat"
+      },
+      "district": {
+        "th": "เขต สัมพันธวงศ์",
+        "en": "Samphanthawong",
+        "slug": "samphanthawong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaiphumkaramyaowarat-01101301004"
+    }
+  }
+]

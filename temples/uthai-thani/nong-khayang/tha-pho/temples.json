@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02610506001",
+    "name": {
+      "th": "วัดท่าโพ",
+      "en": "Wat Tha Pho"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Pho, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "หมู่ 4 ท่าโพ หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "ท่าโพ",
+        "en": "Tha Pho",
+        "slug": "tha-pho"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-pho-02610506001"
+    }
+  },
+  {
+    "id": "02610506002",
+    "name": {
+      "th": "วัดพันสี",
+      "en": "Wat Phan Si"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Pho, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "หมู่ 1 ท่าโพ หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "ท่าโพ",
+        "en": "Tha Pho",
+        "slug": "tha-pho"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phan-si-02610506002"
+    }
+  }
+]

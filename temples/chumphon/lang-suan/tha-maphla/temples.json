@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860403001",
+    "name": {
+      "th": "วัดราชบุรณะ",
+      "en": "Wat Rachburna"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Maphla, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 2 ท่ามะพลา หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "ท่ามะพลา",
+        "en": "Tha Maphla",
+        "slug": "tha-maphla"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rachburna-05860403001"
+    }
+  },
+  {
+    "id": "05860403002",
+    "name": {
+      "th": "วัดถ้ำเขาเงิน",
+      "en": "Wat Tuam Khao Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Maphla, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 8 ท่ามะพลา หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "ท่ามะพลา",
+        "en": "Tha Maphla",
+        "slug": "tha-maphla"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tuam-khao-ngoen-05860403002"
+    }
+  }
+]

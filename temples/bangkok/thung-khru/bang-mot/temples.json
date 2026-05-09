@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01104901002",
+    "name": {
+      "th": "วัดพุทธบูชา",
+      "en": "Wat Phutthabucha"
+    },
+    "address": {
+      "en_full": "172, Phuththbucha Road, Bang Mot, Thung Khru, Bangkok, 10140",
+      "th_full": "172 ถนนพุทธบูชา แขวง บางมด เขต ทุ่งครุ กรุงเทพมหานคร 10140",
+      "subdistrict": {
+        "th": "แขวง บางมด",
+        "en": "Bang Mot",
+        "slug": "bang-mot"
+      },
+      "district": {
+        "th": "เขต ทุ่งครุ",
+        "en": "Thung Khru",
+        "slug": "thung-khru"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutthabucha-01104901002"
+    }
+  },
+  {
+    "id": "01104901003",
+    "name": {
+      "th": "วัดบางมดโสธราราม",
+      "en": "Wat Bang Mot Sothararam (Klang Na)"
+    },
+    "address": {
+      "en_full": "Bang Mot, Thung Khru, Bangkok, 10140",
+      "th_full": "แขวง บางมด เขต ทุ่งครุ กรุงเทพมหานคร 10140",
+      "subdistrict": {
+        "th": "แขวง บางมด",
+        "en": "Bang Mot",
+        "slug": "bang-mot"
+      },
+      "district": {
+        "th": "เขต ทุ่งครุ",
+        "en": "Thung Khru",
+        "slug": "thung-khru"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-mot-sothararam-klang-na-01104901003"
+    }
+  },
+  {
+    "id": "01104901004",
+    "name": {
+      "th": "วัดหลวงพ่อโอภาสี(บางมด)",
+      "en": "Wat Luang Pho Ophasi"
+    },
+    "address": {
+      "en_full": "Bang Mot, Thung Khru, Bangkok, 10140",
+      "th_full": "แขวง บางมด เขต ทุ่งครุ กรุงเทพมหานคร 10140",
+      "subdistrict": {
+        "th": "แขวง บางมด",
+        "en": "Bang Mot",
+        "slug": "bang-mot"
+      },
+      "district": {
+        "th": "เขต ทุ่งครุ",
+        "en": "Thung Khru",
+        "slug": "thung-khru"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-pho-ophasi-01104901004"
+    }
+  }
+]

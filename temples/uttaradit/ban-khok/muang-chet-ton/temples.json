@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03530601001",
+    "name": {
+      "th": "วัดจอมแจ้ง",
+      "en": "Wat Chom Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Muang Chet Ton, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 2 ม่วงเจ็ดต้น บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "ม่วงเจ็ดต้น",
+        "en": "Muang Chet Ton",
+        "slug": "muang-chet-ton"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-chaeng-03530601001"
+    }
+  },
+  {
+    "id": "64253060001",
+    "name": {
+      "th": "วัดสิริมาตุยาราม",
+      "en": "Wat Siri Matuyaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Chet Ton, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 1 ห้วยน้อยกา ม่วงเจ็ดต้น บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "ม่วงเจ็ดต้น",
+        "en": "Muang Chet Ton",
+        "slug": "muang-chet-ton"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-matuyaram-64253060001"
+    }
+  }
+]

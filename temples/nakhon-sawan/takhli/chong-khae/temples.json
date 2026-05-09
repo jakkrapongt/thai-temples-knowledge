@@ -1,0 +1,446 @@
+[
+  {
+    "id": "02600702001",
+    "name": {
+      "th": "วัดดงน้อย",
+      "en": "Wat Dong Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 3 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-noi-02600702001"
+    }
+  },
+  {
+    "id": "02600702002",
+    "name": {
+      "th": "วัดช่องแค",
+      "en": "Wat Chong Khae"
+    },
+    "address": {
+      "en_full": "Moo 1, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 1 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chong-khae-02600702002"
+    }
+  },
+  {
+    "id": "02600702003",
+    "name": {
+      "th": "วัดเขาฝา",
+      "en": "Wat Khao Fa"
+    },
+    "address": {
+      "en_full": "Moo 4, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 4 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-fa-02600702003"
+    }
+  },
+  {
+    "id": "02600702004",
+    "name": {
+      "th": "วัดเขาวงษ์",
+      "en": "Wat Khao Wong"
+    },
+    "address": {
+      "en_full": "Moo 8, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 8 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-wong-02600702004"
+    }
+  },
+  {
+    "id": "02600702005",
+    "name": {
+      "th": "วัดโคกสว่าง",
+      "en": "Wat Khok Sawang"
+    },
+    "address": {
+      "en_full": "Moo 6, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 6 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sawang-02600702005"
+    }
+  },
+  {
+    "id": "02600702006",
+    "name": {
+      "th": "วัดอัมพวันคีรี",
+      "en": "Wat Amphawan Khiri"
+    },
+    "address": {
+      "en_full": "Moo 7, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 7 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-khiri-02600702006"
+    }
+  },
+  {
+    "id": "02600702007",
+    "name": {
+      "th": "วัดบ่อนิมิต",
+      "en": "Wat Bo Nimit"
+    },
+    "address": {
+      "en_full": "Moo 10, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 10 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-nimit-02600702007"
+    }
+  },
+  {
+    "id": "02600702008",
+    "name": {
+      "th": "วัดเขาสูง",
+      "en": "Wat Khao Sung"
+    },
+    "address": {
+      "en_full": "Moo 5, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 5 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-sung-02600702008"
+    }
+  },
+  {
+    "id": "02600702009",
+    "name": {
+      "th": "วัดหนองดุก",
+      "en": "Wat Nong Duk"
+    },
+    "address": {
+      "en_full": "Moo 7, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 7 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-duk-02600702009"
+    }
+  },
+  {
+    "id": "02600702010",
+    "name": {
+      "th": "วัดเขาทอง",
+      "en": "Wat Khao Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 2 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-thong-02600702010"
+    }
+  },
+  {
+    "id": "02600702011",
+    "name": {
+      "th": "วัดเทพมรกต",
+      "en": "Wat Thep Morakot"
+    },
+    "address": {
+      "en_full": "Moo 2, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 2 ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-morakot-02600702011"
+    }
+  },
+  {
+    "id": "64160070001",
+    "name": {
+      "th": "วัดถ้ำเขาดินแดง",
+      "en": "Wat Tham Khao Din Daeng"
+    },
+    "address": {
+      "en_full": "Moo 11, Chong Khae, Takhli, Nakhon Sawan, 60210",
+      "th_full": "หมู่ 11 พวงเพ็ชร ช่องแค ตาคลี นครสวรรค์ 60210",
+      "subdistrict": {
+        "th": "ช่องแค",
+        "en": "Chong Khae",
+        "slug": "chong-khae"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-khao-din-daeng-64160070001"
+    }
+  }
+]

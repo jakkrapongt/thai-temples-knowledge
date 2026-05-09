@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03530604001",
+    "name": {
+      "th": "วัดนาขุม",
+      "en": "Wat Na Khum"
+    },
+    "address": {
+      "en_full": "Na Khum, Ban Khok, Uttaradit, 53180",
+      "th_full": "นาขุม บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "นาขุม",
+        "en": "Na Khum",
+        "slug": "na-khum"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khum-03530604001"
+    }
+  },
+  {
+    "id": "03530604002",
+    "name": {
+      "th": "วัดห้วยเหล่า",
+      "en": "Wat Sawang Ban Huai Lao"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Khum, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 2 นาขุม บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "นาขุม",
+        "en": "Na Khum",
+        "slug": "na-khum"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-ban-huai-lao-03530604002"
+    }
+  },
+  {
+    "id": "63153060001",
+    "name": {
+      "th": "วัดโพนหญ้านาง",
+      "en": "Wat Phon Ya Nang"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Khum, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 7 โพนหญ้านางปางควาย นาขุม บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "นาขุม",
+        "en": "Na Khum",
+        "slug": "na-khum"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-ya-nang-63153060001"
+    }
+  }
+]

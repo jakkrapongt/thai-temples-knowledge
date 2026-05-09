@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01102201001",
+    "name": {
+      "th": "วัดโคนอน",
+      "en": "Wat Kho Non"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Wa, Khet Phasi Charoen, Bangkok, 10160",
+      "th_full": "หมู่ 3 แขวง บางหว้า เขต ภาษีเจริญ กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางหว้า",
+        "en": "Bang Wa",
+        "slug": "bang-wa"
+      },
+      "district": {
+        "th": "เขต ภาษีเจริญ",
+        "en": "Khet Phasi Charoen",
+        "slug": "khet-phasi-charoen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kho-non-01102201001"
+    }
+  },
+  {
+    "id": "01102201002",
+    "name": {
+      "th": "วัดนิมมานรดี",
+      "en": "Wat Nimman Noradi"
+    },
+    "address": {
+      "en_full": "Moo 15, Bang Wa, Khet Phasi Charoen, Bangkok, 10160",
+      "th_full": "หมู่ 15 แขวง บางหว้า เขต ภาษีเจริญ กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางหว้า",
+        "en": "Bang Wa",
+        "slug": "bang-wa"
+      },
+      "district": {
+        "th": "เขต ภาษีเจริญ",
+        "en": "Khet Phasi Charoen",
+        "slug": "khet-phasi-charoen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nimman-noradi-01102201002"
+    }
+  },
+  {
+    "id": "01102201003",
+    "name": {
+      "th": "วัดรางบัว",
+      "en": "Wat Rang Bua"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Wa, Khet Phasi Charoen, Bangkok, 10160",
+      "th_full": "หมู่ 6 แขวง บางหว้า เขต ภาษีเจริญ กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางหว้า",
+        "en": "Bang Wa",
+        "slug": "bang-wa"
+      },
+      "district": {
+        "th": "เขต ภาษีเจริญ",
+        "en": "Khet Phasi Charoen",
+        "slug": "khet-phasi-charoen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rang-bua-01102201003"
+    }
+  },
+  {
+    "id": "01102201004",
+    "name": {
+      "th": "วัดอ่างแก้ว",
+      "en": "Wat Ang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Wa, Khet Phasi Charoen, Bangkok, 10160",
+      "th_full": "หมู่ 2 แขวง บางหว้า เขต ภาษีเจริญ กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางหว้า",
+        "en": "Bang Wa",
+        "slug": "bang-wa"
+      },
+      "district": {
+        "th": "เขต ภาษีเจริญ",
+        "en": "Khet Phasi Charoen",
+        "slug": "khet-phasi-charoen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ang-kaeo-01102201004"
+    }
+  }
+]

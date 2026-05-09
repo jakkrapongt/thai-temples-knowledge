@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730201001",
+    "name": {
+      "th": "วัดหนองปลาไหล",
+      "en": "Wat Nong Pla Lai"
+    },
+    "address": {
+      "en_full": "Moo 11, Thung Kraphanghom, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 11 ทุ่งกระพังโหม กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "ทุ่งกระพังโหม",
+        "en": "Thung Kraphanghom",
+        "slug": "thung-kraphanghom"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pla-lai-02730201001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04400912003",
+    "name": {
+      "th": "วัดอิสาณ",
+      "en": "Wat Isan"
+    },
+    "address": {
+      "en_full": "Moo 2, Hua Na Kham, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 2 หัวนาคำ กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "หัวนาคำ",
+        "en": "Hua Na Kham",
+        "slug": "hua-na-kham"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-isan-04400912003"
+    }
+  }
+]

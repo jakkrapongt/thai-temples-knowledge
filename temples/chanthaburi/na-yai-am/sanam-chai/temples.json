@@ -1,0 +1,187 @@
+[
+  {
+    "id": "02220904001",
+    "name": {
+      "th": "วัดท่าแคลง",
+      "en": "Wat Tha Khlaeng"
+    },
+    "address": {
+      "en_full": "Moo 7, Sanam Chai, Na Yai Am, Chanthaburi, 22170",
+      "th_full": "หมู่ 7 สนามไชย นายายอาม จันทบุรี 22170",
+      "subdistrict": {
+        "th": "สนามไชย",
+        "en": "Sanam Chai",
+        "slug": "sanam-chai"
+      },
+      "district": {
+        "th": "นายายอาม",
+        "en": "Na Yai Am",
+        "slug": "na-yai-am"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-khlaeng-02220904001"
+    }
+  },
+  {
+    "id": "02220904002",
+    "name": {
+      "th": "วัดสนามไชย",
+      "en": "Wat Sanam Chai"
+    },
+    "address": {
+      "en_full": "Moo 5, Sanam Chai, Na Yai Am, Chanthaburi, 22170",
+      "th_full": "หมู่ 5 สนามไชย นายายอาม จันทบุรี 22170",
+      "subdistrict": {
+        "th": "สนามไชย",
+        "en": "Sanam Chai",
+        "slug": "sanam-chai"
+      },
+      "district": {
+        "th": "นายายอาม",
+        "en": "Na Yai Am",
+        "slug": "na-yai-am"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-chai-02220904002"
+    }
+  },
+  {
+    "id": "02220904003",
+    "name": {
+      "th": "วัดคลองบอน",
+      "en": "Wat Khlong Bon"
+    },
+    "address": {
+      "en_full": "Moo 3, Sanam Chai, Na Yai Am, Chanthaburi, 22170",
+      "th_full": "หมู่ 3 สนามไชย นายายอาม จันทบุรี 22170",
+      "subdistrict": {
+        "th": "สนามไชย",
+        "en": "Sanam Chai",
+        "slug": "sanam-chai"
+      },
+      "district": {
+        "th": "นายายอาม",
+        "en": "Na Yai Am",
+        "slug": "na-yai-am"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-bon-02220904003"
+    }
+  },
+  {
+    "id": "02220904004",
+    "name": {
+      "th": "วัดห้วงน้ำเค็มวนาราม",
+      "en": "Wat Huang Nam Khem Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Sanam Chai, Na Yai Am, Chanthaburi, 22170",
+      "th_full": "หมู่ 8 สนามไชย นายายอาม จันทบุรี 22170",
+      "subdistrict": {
+        "th": "สนามไชย",
+        "en": "Sanam Chai",
+        "slug": "sanam-chai"
+      },
+      "district": {
+        "th": "นายายอาม",
+        "en": "Na Yai Am",
+        "slug": "na-yai-am"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huang-nam-khem-wanaram-02220904004"
+    }
+  },
+  {
+    "id": "67122090001",
+    "name": {
+      "th": "วัดถาวรวนาราม",
+      "en": "WatThavornvanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Sanam Chai, Na Yai Am, Chanthaburi, 22170",
+      "th_full": "หมู่ 2 ตรอกประดู่ สนามไชย นายายอาม จันทบุรี 22170",
+      "subdistrict": {
+        "th": "สนามไชย",
+        "en": "Sanam Chai",
+        "slug": "sanam-chai"
+      },
+      "district": {
+        "th": "นายายอาม",
+        "en": "Na Yai Am",
+        "slug": "na-yai-am"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/watthavornvanaram-67122090001"
+    }
+  }
+]

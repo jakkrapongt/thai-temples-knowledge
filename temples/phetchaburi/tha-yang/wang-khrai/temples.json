@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760507001",
+    "name": {
+      "th": "วัดบางประจันต์",
+      "en": "Wat Bang Prachan"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Khrai, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 3 วังไคร้ ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "วังไคร้",
+        "en": "Wang Khrai",
+        "slug": "wang-khrai"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-prachan-02760507001"
+    }
+  },
+  {
+    "id": "02760507002",
+    "name": {
+      "th": "วัดแม่ประจันต์",
+      "en": "Wat Mae Prachan"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Khrai, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 1 วังไคร้ ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "วังไคร้",
+        "en": "Wang Khrai",
+        "slug": "wang-khrai"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-prachan-02760507002"
+    }
+  },
+  {
+    "id": "02760507003",
+    "name": {
+      "th": "วัดหนองหว้า",
+      "en": "Wat Nong Hwa"
+    },
+    "address": {
+      "en_full": "Moo 7, Wang Khrai, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 7 วังไคร้ ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "วังไคร้",
+        "en": "Wang Khrai",
+        "slug": "wang-khrai"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hwa-02760507003"
+    }
+  }
+]

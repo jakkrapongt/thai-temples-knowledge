@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141102001",
+    "name": {
+      "th": "วัดสุคันธาราม",
+      "en": "Wat Sukhantharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Bo Ta Lo, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 6 บ่อตาโล่ วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "บ่อตาโล่",
+        "en": "Bo Ta Lo",
+        "slug": "bo-ta-lo"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhantharam-02141102001"
+    }
+  },
+  {
+    "id": "02141102002",
+    "name": {
+      "th": "วัดห้วยจรเข้",
+      "en": "Wat Huai Chorakhe"
+    },
+    "address": {
+      "en_full": "Moo 9, Bo Ta Lo, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 9 บ่อตาโล่ วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "บ่อตาโล่",
+        "en": "Bo Ta Lo",
+        "slug": "bo-ta-lo"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-chorakhe-02141102002"
+    }
+  }
+]

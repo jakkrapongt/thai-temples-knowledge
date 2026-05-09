@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841404001",
+    "name": {
+      "th": "วัดอรัญคามวารี",
+      "en": "Wat Aran Kham Wari"
+    },
+    "address": {
+      "en_full": "Moo 3, Aranyakham Wari, Khian Sa, Surat Thani, 84260",
+      "th_full": "หมู่ 3 อรัญคามวารี เคียนซา สุราษฎร์ธานี 84260",
+      "subdistrict": {
+        "th": "อรัญคามวารี",
+        "en": "Aranyakham Wari",
+        "slug": "aranyakham-wari"
+      },
+      "district": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aran-kham-wari-05841404001"
+    }
+  }
+]

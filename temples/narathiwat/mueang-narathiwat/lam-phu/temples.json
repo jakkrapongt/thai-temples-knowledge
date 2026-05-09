@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05960102001",
+    "name": {
+      "th": "วัดลำภู",
+      "en": "Wat Lam Phu"
+    },
+    "address": {
+      "en_full": "Moo 2, Lam Phu, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 2 ลำภู เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "ลำภู",
+        "en": "Lam Phu",
+        "slug": "lam-phu"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-phu-05960102001"
+    }
+  },
+  {
+    "id": "05960102002",
+    "name": {
+      "th": "วัดเขากง",
+      "en": "Wat Khao Kong"
+    },
+    "address": {
+      "en_full": "Moo 3, Lam Phu, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 3 ลำภู เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "ลำภู",
+        "en": "Lam Phu",
+        "slug": "lam-phu"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kong-05960102002"
+    }
+  },
+  {
+    "id": "05960102003",
+    "name": {
+      "th": "วัดโคกโก",
+      "en": "Wat Khok Ko"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Phu, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 4 ลำภู เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "ลำภู",
+        "en": "Lam Phu",
+        "slug": "lam-phu"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-ko-05960102003"
+    }
+  }
+]

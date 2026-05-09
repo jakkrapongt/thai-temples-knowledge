@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03560508001",
+    "name": {
+      "th": "วัดไชยมงคล",
+      "en": "Wat Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Lom, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 7 หนองหล่ม ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "หนองหล่ม",
+        "en": "Nong Lom",
+        "slug": "nong-lom"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-03560508001"
+    }
+  },
+  {
+    "id": "03560508002",
+    "name": {
+      "th": "วัดศรีล้อม",
+      "en": "Wat Si Lom"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Lom, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 8 หนองหล่ม ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "หนองหล่ม",
+        "en": "Nong Lom",
+        "slug": "nong-lom"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-lom-03560508002"
+    }
+  },
+  {
+    "id": "03560508003",
+    "name": {
+      "th": "วัดแม่พริกเทพนิมิตร",
+      "en": "Wat Mae Phrik Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Lom, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 5 หนองหล่ม ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "หนองหล่ม",
+        "en": "Nong Lom",
+        "slug": "nong-lom"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-phrik-thep-nimit-03560508003"
+    }
+  }
+]

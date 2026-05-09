@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800115001",
+    "name": {
+      "th": "วัดพระมงกุฎ",
+      "en": "Wat Phra Mongkut"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Khian, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80000",
+      "th_full": "หมู่ 6 นาเคียน เมืองนครศรีธรรมราช นครศรีธรรมราช 80000",
+      "subdistrict": {
+        "th": "นาเคียน",
+        "en": "Na Khian",
+        "slug": "na-khian"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-mongkut-05800115001"
+    }
+  },
+  {
+    "id": "05800115003",
+    "name": {
+      "th": "วัดบัว",
+      "en": "Wat Bua"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Khian, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80000",
+      "th_full": "หมู่ 9 นาเคียน เมืองนครศรีธรรมราช นครศรีธรรมราช 80000",
+      "subdistrict": {
+        "th": "นาเคียน",
+        "en": "Na Khian",
+        "slug": "na-khian"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-05800115003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05901105001",
+    "name": {
+      "th": "วัดคลองแห",
+      "en": "Wat Khlong Hae"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Hae, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 4 คลองแห หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "คลองแห",
+        "en": "Khlong Hae",
+        "slug": "khlong-hae"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-hae-05901105001"
+    }
+  },
+  {
+    "id": "05901105002",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Hae, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 3 คลองแห หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "คลองแห",
+        "en": "Khlong Hae",
+        "slug": "khlong-hae"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-05901105002"
+    }
+  },
+  {
+    "id": "05901105003",
+    "name": {
+      "th": "วัดแก้วสว่างวนาราม",
+      "en": "Wat Kaeo Sawang Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Hae, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 1 คลองแห หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "คลองแห",
+        "en": "Khlong Hae",
+        "slug": "khlong-hae"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-sawang-wanaram-05901105003"
+    }
+  }
+]

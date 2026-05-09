@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200617001",
+    "name": {
+      "th": "วัดอัมพวนาราม",
+      "en": "Wat Ampha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Wang Hin, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 8 นาวังหิน พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "นาวังหิน",
+        "en": "Na Wang Hin",
+        "slug": "na-wang-hin"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ampha-wanaram-02200617001"
+    }
+  },
+  {
+    "id": "02200617002",
+    "name": {
+      "th": "วัดใหม่นาวังหิน",
+      "en": "Wat Mai Na Wang Hin"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Wang Hin, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 7 นาวังหิน พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "นาวังหิน",
+        "en": "Na Wang Hin",
+        "slug": "na-wang-hin"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-na-wang-hin-02200617002"
+    }
+  },
+  {
+    "id": "02200617003",
+    "name": {
+      "th": "วัดตระพังทอง",
+      "en": "Wat Traphang Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Wang Hin, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 5 นาวังหิน พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "นาวังหิน",
+        "en": "Na Wang Hin",
+        "slug": "na-wang-hin"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-traphang-thong-02200617003"
+    }
+  }
+]

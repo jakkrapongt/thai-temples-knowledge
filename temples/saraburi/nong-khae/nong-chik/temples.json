@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190313001",
+    "name": {
+      "th": "วัดบ้านไผ่",
+      "en": "Wat Ban Phai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Chik, Nong Khae, Saraburi, 18230",
+      "th_full": "หมู่ 1 ไผ่ หนองจิก หนองแค สระบุรี 18230",
+      "subdistrict": {
+        "th": "หนองจิก",
+        "en": "Nong Chik",
+        "slug": "nong-chik"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phai-02190313001"
+    }
+  },
+  {
+    "id": "02190313002",
+    "name": {
+      "th": "วัดหนองจิก",
+      "en": "Wat Nong Chik"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Chik, Nong Khae, Saraburi, 18230",
+      "th_full": "หมู่ 7 หนองจิก หนองแค สระบุรี 18230",
+      "subdistrict": {
+        "th": "หนองจิก",
+        "en": "Nong Chik",
+        "slug": "nong-chik"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-chik-02190313002"
+    }
+  }
+]

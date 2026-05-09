@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640701001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Mueang Sawankhalok, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "เมืองสวรรคโลก สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "เมืองสวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-03640701001"
+    }
+  },
+  {
+    "id": "03640701002",
+    "name": {
+      "th": "วัดสวัสติการาม",
+      "en": "Wat Sawatkaram (Wat Ton Hat)"
+    },
+    "address": {
+      "en_full": "Moo 5, Mueang Sawankhalok, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "หมู่ 5 เมืองสวรรคโลก สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "เมืองสวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawatkaram-wat-ton-hat-03640701002"
+    }
+  },
+  {
+    "id": "03640701003",
+    "name": {
+      "th": "วัดสวรรคาราม",
+      "en": "Wat Sawan Kharam"
+    },
+    "address": {
+      "en_full": "Mueang Sawankhalok, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "เมืองสวรรคโลก สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "เมืองสวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawan-kharam-03640701003"
+    }
+  }
+]

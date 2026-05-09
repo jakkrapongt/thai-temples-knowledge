@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03640308001",
+    "name": {
+      "th": "วัดภาวนาราม",
+      "en": "Wat Khu Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Krading, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 4 หนองกระดิ่ง คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "หนองกระดิ่ง",
+        "en": "Nong Krading",
+        "slug": "nong-krading"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-wanaram-03640308001"
+    }
+  }
+]

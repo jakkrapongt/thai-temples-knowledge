@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04420204001",
+    "name": {
+      "th": "วัดคงคาวนาราม",
+      "en": "Wat Khongkha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Sawan, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 1 ท่าสวรรค์ นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสวรรค์",
+        "en": "Tha Sawan",
+        "slug": "tha-sawan"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-wanaram-04420204001"
+    }
+  },
+  {
+    "id": "04420204003",
+    "name": {
+      "th": "วัดสุพรมนิมิต",
+      "en": "Wat Suphrom Nimit"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Sawan, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 3 ท่าสวรรค์ นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสวรรค์",
+        "en": "Tha Sawan",
+        "slug": "tha-sawan"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suphrom-nimit-04420204003"
+    }
+  },
+  {
+    "id": "04420204007",
+    "name": {
+      "th": "วัดป่าเทพมงคล",
+      "en": "Wat Thep Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Sawan, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 3 เทพมงคล ท่าสวรรค์ นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสวรรค์",
+        "en": "Tha Sawan",
+        "slug": "tha-sawan"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-mongkhon-04420204007"
+    }
+  },
+  {
+    "id": "04420204008",
+    "name": {
+      "th": "วัดป่าเทพรังสี",
+      "en": "Wat Pa Thep Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sawan, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 4 ท่าสวรรค์ นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสวรรค์",
+        "en": "Tha Sawan",
+        "slug": "tha-sawan"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-rangsi-04420204008"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05770101001",
+    "name": {
+      "th": "วัดเกาะหลัก",
+      "en": "Wat Ko Luk"
+    },
+    "address": {
+      "en_full": "Prachuap Khiri Khan, Prachuap Khiri Khan, Prachuap Khiri Khan, 77000",
+      "th_full": "ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ ประจวบคีรีขันธ์ 77000",
+      "subdistrict": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan"
+      },
+      "district": {
+        "th": "เมืองประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-luk-05770101001"
+    }
+  },
+  {
+    "id": "05770101002",
+    "name": {
+      "th": "วัดธรรมิการาม",
+      "en": "Wat Thammikaram"
+    },
+    "address": {
+      "en_full": "Prachuap Khiri Khan, Prachuap Khiri Khan, Prachuap Khiri Khan, 77000",
+      "th_full": "ประจวบคีรีขันธ์ เมืองประจวบคีรีขันธ์ ประจวบคีรีขันธ์ 77000",
+      "subdistrict": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan"
+      },
+      "district": {
+        "th": "เมืองประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammikaram-05770101002"
+    }
+  }
+]

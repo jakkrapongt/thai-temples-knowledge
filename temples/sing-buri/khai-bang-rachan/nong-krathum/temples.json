@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02170306001",
+    "name": {
+      "th": "วัดหนองกระทุ่ม",
+      "en": "Wat Nong Krathum"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Krathum, Khai Bang Rachan, Sing Buri, 16150",
+      "th_full": "หมู่ 3 หนองกระทุ่ม ค่ายบางระจัน สิงห์บุรี 16150",
+      "subdistrict": {
+        "th": "หนองกระทุ่ม",
+        "en": "Nong Krathum",
+        "slug": "nong-krathum"
+      },
+      "district": {
+        "th": "ค่ายบางระจัน",
+        "en": "Khai Bang Rachan",
+        "slug": "khai-bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-krathum-02170306001"
+    }
+  }
+]

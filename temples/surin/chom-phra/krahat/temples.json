@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04320403001",
+    "name": {
+      "th": "วัดขมิ้น",
+      "en": "Wat Ban Khamin"
+    },
+    "address": {
+      "en_full": "Moo 7, Krahat, Chom Phra, Surin, 32180",
+      "th_full": "หมู่ 7 กระหาด จอมพระ สุรินทร์ 32180",
+      "subdistrict": {
+        "th": "กระหาด",
+        "en": "Krahat",
+        "slug": "krahat"
+      },
+      "district": {
+        "th": "จอมพระ",
+        "en": "Chom Phra",
+        "slug": "chom-phra"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khamin-04320403001"
+    }
+  },
+  {
+    "id": "04320403002",
+    "name": {
+      "th": "วัดประทุมทอง",
+      "en": "Wat Si Prathum Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Krahat, Chom Phra, Surin, 32180",
+      "th_full": "หมู่ 2 กระหาด จอมพระ สุรินทร์ 32180",
+      "subdistrict": {
+        "th": "กระหาด",
+        "en": "Krahat",
+        "slug": "krahat"
+      },
+      "district": {
+        "th": "จอมพระ",
+        "en": "Chom Phra",
+        "slug": "chom-phra"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-prathum-thong-04320403002"
+    }
+  },
+  {
+    "id": "04320403003",
+    "name": {
+      "th": "วัดศรีพรหมอุดมธรรม",
+      "en": "Wat Si Phrom Udom Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Krahat, Chom Phra, Surin, 32180",
+      "th_full": "หมู่ 6 กระหาด จอมพระ สุรินทร์ 32180",
+      "subdistrict": {
+        "th": "กระหาด",
+        "en": "Krahat",
+        "slug": "krahat"
+      },
+      "district": {
+        "th": "จอมพระ",
+        "en": "Chom Phra",
+        "slug": "chom-phra"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phrom-udom-tham-04320403003"
+    }
+  }
+]

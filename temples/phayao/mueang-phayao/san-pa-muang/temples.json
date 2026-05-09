@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03560118001",
+    "name": {
+      "th": "วัดสันปูเลย",
+      "en": "Wat San Pu Loei"
+    },
+    "address": {
+      "en_full": "Moo 3, San Pa Muang, Mueang Phayao, Phayao, 56000",
+      "th_full": "หมู่ 3 สันป่าม่วง เมืองพะเยา พะเยา 56000",
+      "subdistrict": {
+        "th": "สันป่าม่วง",
+        "en": "San Pa Muang",
+        "slug": "san-pa-muang"
+      },
+      "district": {
+        "th": "เมืองพะเยา",
+        "en": "Mueang Phayao",
+        "slug": "mueang-phayao"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-pu-loei-03560118001"
+    }
+  },
+  {
+    "id": "03560118002",
+    "name": {
+      "th": "วัดสันป่าม่วง",
+      "en": "Wat San Pa Muang"
+    },
+    "address": {
+      "en_full": "Moo 8, San Pa Muang, Mueang Phayao, Phayao, 56000",
+      "th_full": "หมู่ 8 สันป่าม่วง เมืองพะเยา พะเยา 56000",
+      "subdistrict": {
+        "th": "สันป่าม่วง",
+        "en": "San Pa Muang",
+        "slug": "san-pa-muang"
+      },
+      "district": {
+        "th": "เมืองพะเยา",
+        "en": "Mueang Phayao",
+        "slug": "mueang-phayao"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-pa-muang-03560118002"
+    }
+  },
+  {
+    "id": "03560118003",
+    "name": {
+      "th": "วัดผาช้างมูบ",
+      "en": "Wat Pha Chang Mup"
+    },
+    "address": {
+      "en_full": "Moo 1, San Pa Muang, Mueang Phayao, Phayao, 56000",
+      "th_full": "หมู่ 1 สันป่าม่วง เมืองพะเยา พะเยา 56000",
+      "subdistrict": {
+        "th": "สันป่าม่วง",
+        "en": "San Pa Muang",
+        "slug": "san-pa-muang"
+      },
+      "district": {
+        "th": "เมืองพะเยา",
+        "en": "Mueang Phayao",
+        "slug": "mueang-phayao"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-chang-mup-03560118003"
+    }
+  },
+  {
+    "id": "03560118004",
+    "name": {
+      "th": "วัดอนาลโยทิพยาราม",
+      "en": "Analayo Temp"
+    },
+    "address": {
+      "en_full": "Moo 6, San Pa Muang, Mueang Phayao, Phayao, 56000",
+      "th_full": "หมู่ 6 สันป่าม่วง เมืองพะเยา พะเยา 56000",
+      "subdistrict": {
+        "th": "สันป่าม่วง",
+        "en": "San Pa Muang",
+        "slug": "san-pa-muang"
+      },
+      "district": {
+        "th": "เมืองพะเยา",
+        "en": "Mueang Phayao",
+        "slug": "mueang-phayao"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/analayo-temp-03560118004"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950504001",
+    "name": {
+      "th": "วัดปูแหล",
+      "en": "Wat Pu Lae"
+    },
+    "address": {
+      "en_full": "Moo 12, Baro, Yaha, Yala, 95120",
+      "th_full": "หมู่ 12 บาโร๊ะ ยะหา ยะลา 95120",
+      "subdistrict": {
+        "th": "บาโร๊ะ",
+        "en": "Baro",
+        "slug": "baro"
+      },
+      "district": {
+        "th": "ยะหา",
+        "en": "Yaha",
+        "slug": "yaha"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pu-lae-05950504001"
+    }
+  }
+]

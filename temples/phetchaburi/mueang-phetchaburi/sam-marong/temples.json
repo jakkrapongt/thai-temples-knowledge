@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760115001",
+    "name": {
+      "th": "วัดลาดโพธิ์",
+      "en": "Wat Lat Pho"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Marong, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 6 สำมะโรง เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "สำมะโรง",
+        "en": "Sam Marong",
+        "slug": "sam-marong"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-pho-02760115001"
+    }
+  },
+  {
+    "id": "02760115002",
+    "name": {
+      "th": "วัดสำมะโรง",
+      "en": "Wat Sammarong"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Marong, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 3 สำมะโรง เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "สำมะโรง",
+        "en": "Sam Marong",
+        "slug": "sam-marong"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sammarong-02760115002"
+    }
+  }
+]

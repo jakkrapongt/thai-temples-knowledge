@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900103001",
+    "name": {
+      "th": "วัดสามกอง",
+      "en": "Wat Sam Kong"
+    },
+    "address": {
+      "en_full": "Moo 2, Ko Taeo, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 2 เกาะแต้ว เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "เกาะแต้ว",
+        "en": "Ko Taeo",
+        "slug": "ko-taeo"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-kong-05900103001"
+    }
+  },
+  {
+    "id": "05900103002",
+    "name": {
+      "th": "วัดควนเจดีย์",
+      "en": "Wat Khuan Chedi"
+    },
+    "address": {
+      "en_full": "Moo 7, Ko Taeo, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 7 เกาะแต้ว เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "เกาะแต้ว",
+        "en": "Ko Taeo",
+        "slug": "ko-taeo"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-chedi-05900103002"
+    }
+  }
+]

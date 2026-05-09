@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310425001",
+    "name": {
+      "th": "วัดหัวถนน",
+      "en": "Wat Pa Hua Thanon"
+    },
+    "address": {
+      "en_full": "Moo 1, Hua Thanon, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 1 หัวถนน นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "หัวถนน",
+        "en": "Hua Thanon",
+        "slug": "hua-thanon"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-hua-thanon-04310425001"
+    }
+  },
+  {
+    "id": "04310425002",
+    "name": {
+      "th": "วัดนาใหม่",
+      "en": "Wat Ban Na Mai"
+    },
+    "address": {
+      "en_full": "Moo 10, Hua Thanon, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 10 หัวถนน นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "หัวถนน",
+        "en": "Hua Thanon",
+        "slug": "hua-thanon"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-mai-04310425002"
+    }
+  },
+  {
+    "id": "04310425003",
+    "name": {
+      "th": "วัดแสงทองศรัทธาธรรม",
+      "en": "Wat Saeng Thong Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Hua Thanon, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 9 หัวถนน นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "หัวถนน",
+        "en": "Hua Thanon",
+        "slug": "hua-thanon"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-thong-sattha-tham-04310425003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02210303001",
+    "name": {
+      "th": "วัดเขากะโดน",
+      "en": "Wat Khao Kradon"
+    },
+    "address": {
+      "en_full": "Moo 6, Chak Don, Klaeng, Rayong, 21110",
+      "th_full": "หมู่ 6 ชากโดน แกลง ระยอง 21110",
+      "subdistrict": {
+        "th": "ชากโดน",
+        "en": "Chak Don",
+        "slug": "chak-don"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kradon-02210303001"
+    }
+  },
+  {
+    "id": "02210303002",
+    "name": {
+      "th": "วัดบุนนาค",
+      "en": "Wat Bun Nak"
+    },
+    "address": {
+      "en_full": "Moo 3, Chak Don, Klaeng, Rayong, 21110",
+      "th_full": "หมู่ 3 หนองยายยม ชากโดน แกลง ระยอง 21110",
+      "subdistrict": {
+        "th": "ชากโดน",
+        "en": "Chak Don",
+        "slug": "chak-don"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-nak-02210303002"
+    }
+  }
+]

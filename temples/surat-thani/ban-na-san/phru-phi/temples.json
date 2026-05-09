@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841202001",
+    "name": {
+      "th": "วัดสุคนธาวาส",
+      "en": "Wat Sukhonthawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Phru Phi, Ban Na San, Surat Thani, 84270",
+      "th_full": "หมู่ 4 พรุพี บ้านนาสาร สุราษฎร์ธานี 84270",
+      "subdistrict": {
+        "th": "พรุพี",
+        "en": "Phru Phi",
+        "slug": "phru-phi"
+      },
+      "district": {
+        "th": "บ้านนาสาร",
+        "en": "Ban Na San",
+        "slug": "ban-na-san"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhonthawat-05841202001"
+    }
+  }
+]

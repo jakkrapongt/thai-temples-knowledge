@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920602001",
+    "name": {
+      "th": "วัดศรีรัตนาราม",
+      "en": "Wat Si Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Chang Laen, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 1 หนองช้างแล่น ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "หนองช้างแล่น",
+        "en": "Nong Chang Laen",
+        "slug": "nong-chang-laen"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-rattanaram-05920602001"
+    }
+  },
+  {
+    "id": "05920602002",
+    "name": {
+      "th": "วัดเกาะฐาน",
+      "en": "Wat Ko Than"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Chang Laen, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 3 หนองช้างแล่น ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "หนองช้างแล่น",
+        "en": "Nong Chang Laen",
+        "slug": "nong-chang-laen"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-than-05920602002"
+    }
+  }
+]

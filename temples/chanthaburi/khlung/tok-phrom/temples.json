@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02220211001",
+    "name": {
+      "th": "วัดอรัญญโพธิธาราม(สะตอน้อย)",
+      "en": "Wat Aranya Phothitharam (Sato Noi)"
+    },
+    "address": {
+      "en_full": "Moo 3, Tok Phrom, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 3 ตกพรม ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตกพรม",
+        "en": "Tok Phrom",
+        "slug": "tok-phrom"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranya-phothitharam-sato-noi-02220211001"
+    }
+  },
+  {
+    "id": "02220212002",
+    "name": {
+      "th": "วัดตกพรม",
+      "en": "Wat Tok Phrom"
+    },
+    "address": {
+      "en_full": "Moo 2, Tok Phrom, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 2 ตกพรม ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "ตกพรม",
+        "en": "Tok Phrom",
+        "slug": "tok-phrom"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tok-phrom-02220212002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02720709001",
+    "name": {
+      "th": "วัดลาดบัวหอม(ลาดบัว)",
+      "en": "Wat Lat Bua Hom"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Chang, Song Phi Nong, Suphan Buri, 72110",
+      "th_full": "หมู่ 3 บ้านช้าง สองพี่น้อง สุพรรณบุรี 72110",
+      "subdistrict": {
+        "th": "บ้านช้าง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "district": {
+        "th": "สองพี่น้อง",
+        "en": "Song Phi Nong",
+        "slug": "song-phi-nong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-bua-hom-02720709001"
+    }
+  },
+  {
+    "id": "02720709002",
+    "name": {
+      "th": "วัดใหม่ชัยมงคล",
+      "en": "Wat Mai Chai Mongkhon (Yan Sue)"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Chang, Song Phi Nong, Suphan Buri, 72110",
+      "th_full": "หมู่ 4 บ้านช้าง สองพี่น้อง สุพรรณบุรี 72110",
+      "subdistrict": {
+        "th": "บ้านช้าง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "district": {
+        "th": "สองพี่น้อง",
+        "en": "Song Phi Nong",
+        "slug": "song-phi-nong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-chai-mongkhon-yan-sue-02720709002"
+    }
+  },
+  {
+    "id": "02720709003",
+    "name": {
+      "th": "วัดลาดประทุมทอง",
+      "en": "Wat Lat Prathum Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Chang, Song Phi Nong, Suphan Buri, 72110",
+      "th_full": "หมู่ 5 บ้านช้าง สองพี่น้อง สุพรรณบุรี 72110",
+      "subdistrict": {
+        "th": "บ้านช้าง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "district": {
+        "th": "สองพี่น้อง",
+        "en": "Song Phi Nong",
+        "slug": "song-phi-nong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-prathum-thong-02720709003"
+    }
+  }
+]

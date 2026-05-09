@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03560504001",
+    "name": {
+      "th": "วัดต้นต้อง",
+      "en": "Wat Ton Tong"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Pin, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 4 บ้านปิน ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "บ้านปิน",
+        "en": "Ban Pin",
+        "slug": "ban-pin"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-tong-03560504001"
+    }
+  },
+  {
+    "id": "03560504002",
+    "name": {
+      "th": "วัดงิ้วหงก",
+      "en": "Wat Ngio Ngok"
+    },
+    "address": {
+      "en_full": "Moo 10, Ban Pin, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 10 บ้านปิน ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "บ้านปิน",
+        "en": "Ban Pin",
+        "slug": "ban-pin"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ngio-ngok-03560504002"
+    }
+  },
+  {
+    "id": "03560504005",
+    "name": {
+      "th": "วัดพระธาตุจอมคีรีเวียงหม้าย",
+      "en": "Wat Phrathat Chom Khiri Wiang Mai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Pin, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 1 บ้านปิน ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "บ้านปิน",
+        "en": "Ban Pin",
+        "slug": "ban-pin"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathat-chom-khiri-wiang-mai-03560504005"
+    }
+  }
+]

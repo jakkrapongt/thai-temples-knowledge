@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04330310001",
+    "name": {
+      "th": "วัดหนองไฮ",
+      "en": "Wat Nong Kham Hai"
+    },
+    "address": {
+      "en_full": "Moo 3, E Pat, Kanthararom, Si Sa Ket, 33130",
+      "th_full": "หมู่ 3 อีปาด กันทรารมย์ ศรีสะเกษ 33130",
+      "subdistrict": {
+        "th": "อีปาด",
+        "en": "E Pat",
+        "slug": "e-pat"
+      },
+      "district": {
+        "th": "กันทรารมย์",
+        "en": "Kanthararom",
+        "slug": "kanthararom"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kham-hai-04330310001"
+    }
+  },
+  {
+    "id": "04330310002",
+    "name": {
+      "th": "วัดบ้านอีปาด",
+      "en": "Wat Ban I Pat"
+    },
+    "address": {
+      "en_full": "Moo 1, E Pat, Kanthararom, Si Sa Ket, 33130",
+      "th_full": "หมู่ 1 อีปาด กันทรารมย์ ศรีสะเกษ 33130",
+      "subdistrict": {
+        "th": "อีปาด",
+        "en": "E Pat",
+        "slug": "e-pat"
+      },
+      "district": {
+        "th": "กันทรารมย์",
+        "en": "Kanthararom",
+        "slug": "kanthararom"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-i-pat-04330310002"
+    }
+  },
+  {
+    "id": "04330310003",
+    "name": {
+      "th": "วัดทุ่งมั่ง",
+      "en": "Wat Ban Thung Mang"
+    },
+    "address": {
+      "en_full": "Moo 4, E Pat, Kanthararom, Si Sa Ket, 33130",
+      "th_full": "หมู่ 4 อีปาด กันทรารมย์ ศรีสะเกษ 33130",
+      "subdistrict": {
+        "th": "อีปาด",
+        "en": "E Pat",
+        "slug": "e-pat"
+      },
+      "district": {
+        "th": "กันทรารมย์",
+        "en": "Kanthararom",
+        "slug": "kanthararom"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thung-mang-04330310003"
+    }
+  }
+]

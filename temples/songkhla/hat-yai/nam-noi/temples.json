@@ -1,0 +1,187 @@
+[
+  {
+    "id": "05901114001",
+    "name": {
+      "th": "วัดน้ำน้อยใน",
+      "en": "Wat Nam Noi Nai (Siri Suwan Charoen)"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Noi, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 3 น้ำน้อย หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "น้ำน้อย",
+        "en": "Nam Noi",
+        "slug": "nam-noi"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-noi-nai-siri-suwan-charoen-05901114001"
+    }
+  },
+  {
+    "id": "05901114002",
+    "name": {
+      "th": "วัดท่านางหอม",
+      "en": "Wat Thananghom"
+    },
+    "address": {
+      "en_full": "Moo 5, Nam Noi, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 5 น้ำน้อย หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "น้ำน้อย",
+        "en": "Nam Noi",
+        "slug": "nam-noi"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thananghom-05901114002"
+    }
+  },
+  {
+    "id": "05901114003",
+    "name": {
+      "th": "วัดศรีษะคีรี",
+      "en": "Wat Sisa Khiri"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Noi, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 4 น้ำน้อย หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "น้ำน้อย",
+        "en": "Nam Noi",
+        "slug": "nam-noi"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sisa-khiri-05901114003"
+    }
+  },
+  {
+    "id": "05901114004",
+    "name": {
+      "th": "วัดน้ำน้อยนอก",
+      "en": "Wat Nam Noi Nok"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Noi, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 1 น้ำน้อย หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "น้ำน้อย",
+        "en": "Nam Noi",
+        "slug": "nam-noi"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-noi-nok-05901114004"
+    }
+  },
+  {
+    "id": "05901114005",
+    "name": {
+      "th": "วัดเนินไศล",
+      "en": "Wat Noen Salai"
+    },
+    "address": {
+      "en_full": "Moo 9, Nam Noi, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 9 น้ำน้อย หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "น้ำน้อย",
+        "en": "Nam Noi",
+        "slug": "nam-noi"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-salai-05901114005"
+    }
+  }
+]

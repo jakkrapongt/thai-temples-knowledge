@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04400909003",
+    "name": {
+      "th": "วัดนามูลพุทธาวาส",
+      "en": "Wat Dong Mun Phutthawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Dun Sat, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 4 ดูนสาด กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ดูนสาด",
+        "en": "Dun Sat",
+        "slug": "dun-sat"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-mun-phutthawat-04400909003"
+    }
+  },
+  {
+    "id": "63240090001",
+    "name": {
+      "th": "วัดถ้ำน้ำรินรัตนาราม",
+      "en": "Wat Tham Nam Rin Rattana Ram"
+    },
+    "address": {
+      "en_full": "Moo 9, Dun Sat, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 9 ภูน้ำเม่น ดูนสาด กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ดูนสาด",
+        "en": "Dun Sat",
+        "slug": "dun-sat"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-nam-rin-rattana-ram-63240090001"
+    }
+  },
+  {
+    "id": "66240090001",
+    "name": {
+      "th": "วัดป่าภูน้ำป๊อก",
+      "en": "Wat Phu Nam Pok"
+    },
+    "address": {
+      "en_full": "Moo 3, Dun Sat, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 3 ตอประดู่ ดูนสาด กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ดูนสาด",
+        "en": "Dun Sat",
+        "slug": "dun-sat"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-nam-pok-66240090001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940203001",
+    "name": {
+      "th": "วัดปุราณประดิษฐ์",
+      "en": "Wat Puran Pradit"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kro, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 4 บางโกระ โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "บางโกระ",
+        "en": "Bang Kro",
+        "slug": "bang-kro"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-puran-pradit-05940203001"
+    }
+  },
+  {
+    "id": "05940203002",
+    "name": {
+      "th": "วัดสุนทรวารี",
+      "en": "Wat Sunthon Wari"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Kro, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 2 บางโกระ โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "บางโกระ",
+        "en": "Bang Kro",
+        "slug": "bang-kro"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunthon-wari-05940203002"
+    }
+  }
+]

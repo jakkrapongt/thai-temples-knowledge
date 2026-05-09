@@ -1,0 +1,39 @@
+[
+  {
+    "id": "68158060001",
+    "name": {
+      "th": "วัดแม่สวดภักดีธรรม",
+      "en": "Wat Mae Suat Phakdi Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Suat, Sop Moei, Mae Hong Son, 58110",
+      "th_full": "หมู่ 1 แม่สวด แม่สวด สบเมย แม่ฮ่องสอน 58110",
+      "subdistrict": {
+        "th": "แม่สวด",
+        "en": "Mae Suat",
+        "slug": "mae-suat"
+      },
+      "district": {
+        "th": "สบเมย",
+        "en": "Sop Moei",
+        "slug": "sop-moei"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-suat-phakdi-tham-68158060001"
+    }
+  }
+]

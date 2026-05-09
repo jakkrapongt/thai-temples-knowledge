@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240406001",
+    "name": {
+      "th": "วัดลาดยาว",
+      "en": "Wat Lat Yao"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Kluea, Bang Pakong, Chachoengsao, 24180",
+      "th_full": "หมู่ 5 บางเกลือ บางปะกง ฉะเชิงเทรา 24180",
+      "subdistrict": {
+        "th": "บางเกลือ",
+        "en": "Bang Kluea",
+        "slug": "bang-kluea"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-yao-02240406001"
+    }
+  },
+  {
+    "id": "02240406002",
+    "name": {
+      "th": "วัดบางเกลือ",
+      "en": "Wat Bang Kluea"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Kluea, Bang Pakong, Chachoengsao, 24180",
+      "th_full": "หมู่ 2 บางเกลือ บางปะกง ฉะเชิงเทรา 24180",
+      "subdistrict": {
+        "th": "บางเกลือ",
+        "en": "Bang Kluea",
+        "slug": "bang-kluea"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kluea-02240406002"
+    }
+  }
+]

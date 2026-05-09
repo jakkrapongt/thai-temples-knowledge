@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05820406001",
+    "name": {
+      "th": "วัดไตรมารคสถิต",
+      "en": "Wat Trai Marak Sathit"
+    },
+    "address": {
+      "en_full": "Moo 2, Khok Kloi, Takua Thung, Phangnga, 82140",
+      "th_full": "หมู่ 2 โคกกลอย โคกกลอย ตะกั่วทุ่ง พังงา 82140",
+      "subdistrict": {
+        "th": "โคกกลอย",
+        "en": "Khok Kloi",
+        "slug": "khok-kloi"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trai-marak-sathit-05820406001"
+    }
+  },
+  {
+    "id": "05820406002",
+    "name": {
+      "th": "วัดดอน",
+      "en": "Wat Don Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Khok Kloi, Takua Thung, Phangnga, 82140",
+      "th_full": "หมู่ 4 โคกกลอย ตะกั่วทุ่ง พังงา 82140",
+      "subdistrict": {
+        "th": "โคกกลอย",
+        "en": "Khok Kloi",
+        "slug": "khok-kloi"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-pho-ngam-05820406002"
+    }
+  },
+  {
+    "id": "05820406003",
+    "name": {
+      "th": "วัดราษฎร์โยธี",
+      "en": "Wat Rat Yothi"
+    },
+    "address": {
+      "en_full": "Moo 9, Khok Kloi, Takua Thung, Phangnga, 82140",
+      "th_full": "หมู่ 9 นากลาง โคกกลอย ตะกั่วทุ่ง พังงา 82140",
+      "subdistrict": {
+        "th": "โคกกลอย",
+        "en": "Khok Kloi",
+        "slug": "khok-kloi"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-yothi-05820406003"
+    }
+  }
+]

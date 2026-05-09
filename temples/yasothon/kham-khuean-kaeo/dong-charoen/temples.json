@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04350413001",
+    "name": {
+      "th": "วัดดงพยอม",
+      "en": "Wat Dong Phayom"
+    },
+    "address": {
+      "en_full": "Moo 5, Dong Charoen, Kham Khuean Kaeo, Yasothon, 35110",
+      "th_full": "หมู่ 5 ดงเจริญ คำเขื่อนแก้ว ยโสธร 35110",
+      "subdistrict": {
+        "th": "ดงเจริญ",
+        "en": "Dong Charoen",
+        "slug": "dong-charoen"
+      },
+      "district": {
+        "th": "คำเขื่อนแก้ว",
+        "en": "Kham Khuean Kaeo",
+        "slug": "kham-khuean-kaeo"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-phayom-04350413001"
+    }
+  }
+]

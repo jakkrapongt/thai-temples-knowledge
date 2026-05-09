@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02601007001",
+    "name": {
+      "th": "วัดเขาทอง",
+      "en": "Wat Khaothong"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Thong, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 4 เขาทอง พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "เขาทอง",
+        "en": "Khao Thong",
+        "slug": "khao-thong"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khaothong-02601007001"
+    }
+  },
+  {
+    "id": "02601007002",
+    "name": {
+      "th": "วัดเขาทองพุทธาราม",
+      "en": "Wat Khao Thong Phuttharam"
+    },
+    "address": {
+      "en_full": "Moo 10, Khao Thong, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 10 เขาทอง พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "เขาทอง",
+        "en": "Khao Thong",
+        "slug": "khao-thong"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-thong-phuttharam-02601007002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140712001",
+    "name": {
+      "th": "วัดค่าย",
+      "en": "Wat Khai"
+    },
+    "address": {
+      "en_full": "Moo 1, Khwan Mueang, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 1 ขวัญเมือง บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "ขวัญเมือง",
+        "en": "Khwan Mueang",
+        "slug": "khwan-mueang"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khai-02140712001"
+    }
+  },
+  {
+    "id": "02140712002",
+    "name": {
+      "th": "วัดตะเคียน",
+      "en": "Wat Pak Khlong Takhian"
+    },
+    "address": {
+      "en_full": "Moo 4, Khwan Mueang, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 4 ขวัญเมือง บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "ขวัญเมือง",
+        "en": "Khwan Mueang",
+        "slug": "khwan-mueang"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khlong-takhian-02140712002"
+    }
+  },
+  {
+    "id": "02140712003",
+    "name": {
+      "th": "วัดทอง",
+      "en": "Wat Rom Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Khwan Mueang, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 2 ขวัญเมือง บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "ขวัญเมือง",
+        "en": "Khwan Mueang",
+        "slug": "khwan-mueang"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rom-pho-thong-02140712003"
+    }
+  }
+]

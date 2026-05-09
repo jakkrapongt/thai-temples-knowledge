@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730515001",
+    "name": {
+      "th": "วัดไผ่หูช้าง",
+      "en": "Wat Phai Hu Chang"
+    },
+    "address": {
+      "en_full": "Moo 4, Phai Hu Chang, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 4 ไผ่หูช้าง บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "ไผ่หูช้าง",
+        "en": "Phai Hu Chang",
+        "slug": "phai-hu-chang"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-hu-chang-02730515001"
+    }
+  }
+]

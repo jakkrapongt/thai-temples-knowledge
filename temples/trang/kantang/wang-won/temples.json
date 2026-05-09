@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920205001",
+    "name": {
+      "th": "วัดวารีวง",
+      "en": "Wat Wari Wong"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Won, Kantang, Trang, 92110",
+      "th_full": "หมู่ 1 วังวน กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "วังวน",
+        "en": "Wang Won",
+        "slug": "wang-won"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wari-wong-05920205001"
+    }
+  }
+]

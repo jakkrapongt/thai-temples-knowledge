@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05850204001",
+    "name": {
+      "th": "วัดบางขุนแพ่ง",
+      "en": "Wat Bang Khun Paeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Phra Nuea, La-un, Ranong, 85130",
+      "th_full": "หมู่ 2 บางพระเหนือ ละอุ่น ระนอง 85130",
+      "subdistrict": {
+        "th": "บางพระเหนือ",
+        "en": "Bang Phra Nuea",
+        "slug": "bang-phra-nuea"
+      },
+      "district": {
+        "th": "ละอุ่น",
+        "en": "La-un",
+        "slug": "la-un"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khun-paeng-05850204001"
+    }
+  },
+  {
+    "id": "05850204002",
+    "name": {
+      "th": "วัดระวิมงคลธรรม",
+      "en": "Wat Rawimngkhlthrrm"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Phra Nuea, La-un, Ranong, 85130",
+      "th_full": "หมู่ 5 บางพระเหนือ ละอุ่น ระนอง 85130",
+      "subdistrict": {
+        "th": "บางพระเหนือ",
+        "en": "Bang Phra Nuea",
+        "slug": "bang-phra-nuea"
+      },
+      "district": {
+        "th": "ละอุ่น",
+        "en": "La-un",
+        "slug": "la-un"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rawimngkhlthrrm-05850204002"
+    }
+  }
+]

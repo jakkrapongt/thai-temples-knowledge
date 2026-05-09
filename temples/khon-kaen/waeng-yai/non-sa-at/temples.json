@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04401304002",
+    "name": {
+      "th": "วัดหิมาลัย",
+      "en": "Wat Himalai"
+    },
+    "address": {
+      "en_full": "20, Moo 10, Non Sa-at, Waeng Yai, Khon Kaen, 40330",
+      "th_full": "20 หมู่ 10 กุดหมากเห็บ โนนสะอาด แวงใหญ่ ขอนแก่น 40330",
+      "subdistrict": {
+        "th": "โนนสะอาด",
+        "en": "Non Sa-at",
+        "slug": "non-sa-at"
+      },
+      "district": {
+        "th": "แวงใหญ่",
+        "en": "Waeng Yai",
+        "slug": "waeng-yai"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-himalai-04401304002"
+    }
+  },
+  {
+    "id": "04401305001",
+    "name": {
+      "th": "วัดสระทอง",
+      "en": "Wat Sa Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Non Sa-at, Waeng Yai, Khon Kaen, 40330",
+      "th_full": "หมู่ 2 โนนสะอาด แวงใหญ่ ขอนแก่น 40330",
+      "subdistrict": {
+        "th": "โนนสะอาด",
+        "en": "Non Sa-at",
+        "slug": "non-sa-at"
+      },
+      "district": {
+        "th": "แวงใหญ่",
+        "en": "Waeng Yai",
+        "slug": "waeng-yai"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-thong-04401305001"
+    }
+  },
+  {
+    "id": "04401305002",
+    "name": {
+      "th": "วัดโปร่งจันทร์วนาราม",
+      "en": "Wat Prong Chan Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Non Sa-at, Waeng Yai, Khon Kaen, 40330",
+      "th_full": "หมู่ 3 โนนสะอาด แวงใหญ่ ขอนแก่น 40330",
+      "subdistrict": {
+        "th": "โนนสะอาด",
+        "en": "Non Sa-at",
+        "slug": "non-sa-at"
+      },
+      "district": {
+        "th": "แวงใหญ่",
+        "en": "Waeng Yai",
+        "slug": "waeng-yai"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prong-chan-wanaram-04401305002"
+    }
+  },
+  {
+    "id": "68140130001",
+    "name": {
+      "th": "วัดสุวรรณหงษ์",
+      "en": "Wat Suwannahong Siritham"
+    },
+    "address": {
+      "en_full": "Moo 7, Non Sa-at, Waeng Yai, Khon Kaen, 40330",
+      "th_full": "หมู่ 7 ตลาดน้อย โนนสะอาด แวงใหญ่ ขอนแก่น 40330",
+      "subdistrict": {
+        "th": "โนนสะอาด",
+        "en": "Non Sa-at",
+        "slug": "non-sa-at"
+      },
+      "district": {
+        "th": "แวงใหญ่",
+        "en": "Waeng Yai",
+        "slug": "waeng-yai"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwannahong-siritham-68140130001"
+    }
+  }
+]

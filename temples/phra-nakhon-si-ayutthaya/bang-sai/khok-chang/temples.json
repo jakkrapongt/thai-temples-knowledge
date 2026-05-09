@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140423001",
+    "name": {
+      "th": "วัดป่าคา",
+      "en": "Wat Pa Kha"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Chang, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 3 โคกช้าง บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "โคกช้าง",
+        "en": "Khok Chang",
+        "slug": "khok-chang"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kha-02140423001"
+    }
+  }
+]

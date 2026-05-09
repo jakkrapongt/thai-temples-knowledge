@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02750202001",
+    "name": {
+      "th": "วัดบางสะแก",
+      "en": "Wat Bang Sakae"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Sakae, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 6 บางสะแก บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางสะแก",
+        "en": "Bang Sakae",
+        "slug": "bang-sakae"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sakae-02750202001"
+    }
+  }
+]

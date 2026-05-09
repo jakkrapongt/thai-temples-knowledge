@@ -1,0 +1,175 @@
+# Thai Temple Addresses — Full Reference
+
+> Complete dataset of 43,941 Thai Buddhist temples organized by province.
+> Last updated: 2026-05-09. License: CC-BY-4.0.
+
+## Per-Province Data Files
+
+Each file below contains all temple records for that province, including
+full Thai and English addresses, classification, and denomination.
+
+- [กรุงเทพมหานคร (Bangkok)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/bangkok.txt) — 451 temples, 50 districts
+- [สมุทรปราการ (Samut Prakan)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/samut-prakan.txt) — 112 temples, 6 districts
+- [นนทบุรี (Nonthaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nonthaburi.txt) — 198 temples, 6 districts
+- [ปทุมธานี (Pathum Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/pathum-thani.txt) — 200 temples, 7 districts
+- [พระนครศรีอยุธยา (Phra Nakhon Si Ayutthaya)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phra-nakhon-si-ayutthaya.txt) — 522 temples, 16 districts
+- [อ่างทอง (Ang Thong)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/ang-thong.txt) — 221 temples, 7 districts
+- [ลพบุรี (Loburi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/loburi.txt) — 714 temples, 11 districts
+- [สิงห์บุรี (Sing Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/sing-buri.txt) — 186 temples, 6 districts
+- [ชัยนาท (Chai Nat)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chai-nat.txt) — 285 temples, 8 districts
+- [สระบุรี (Saraburi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/saraburi.txt) — 517 temples, 13 districts
+- [ชลบุรี (Chon Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chon-buri.txt) — 415 temples, 11 districts
+- [ระยอง (Rayong)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/rayong.txt) — 269 temples, 8 districts
+- [จันทบุรี (Chanthaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chanthaburi.txt) — 389 temples, 10 districts
+- [ตราด (Trat)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/trat.txt) — 148 temples, 7 districts
+- [ฉะเชิงเทรา (Chachoengsao)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chachoengsao.txt) — 382 temples, 11 districts
+- [ปราจีนบุรี (Prachin Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/prachin-buri.txt) — 412 temples, 7 districts
+- [นครนายก (Nakhon Nayok)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nakhon-nayok.txt) — 213 temples, 4 districts
+- [สระแก้ว (Sa Kaeo)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/sa-kaeo.txt) — 446 temples, 9 districts
+- [นครราชสีมา (Nakhon Ratchasima)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nakhon-ratchasima.txt) — 2,185 temples, 32 districts
+- [บุรีรัมย์ (Buri Ram)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/buri-ram.txt) — 1,144 temples, 23 districts
+- [สุรินทร์ (Surin)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/surin.txt) — 1,055 temples, 17 districts
+- [ศรีสะเกษ (Si Sa Ket)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/si-sa-ket.txt) — 1,511 temples, 22 districts
+- [อุบลราชธานี (Ubon Ratchathani)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/ubon-ratchathani.txt) — 1,948 temples, 25 districts
+- [ยโสธร (Yasothon)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/yasothon.txt) — 740 temples, 9 districts
+- [ชัยภูมิ (Chaiyaphum)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chaiyaphum.txt) — 1,137 temples, 16 districts
+- [อำนาจเจริญ (Amnat Charoen)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/amnat-charoen.txt) — 418 temples, 7 districts
+- [บึงกาฬ (Buogkan)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/buogkan.txt) — 409 temples, 8 districts
+- [หนองบัวลำภู (Nong Bua Lam Phu)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nong-bua-lam-phu.txt) — 554 temples, 6 districts
+- [ขอนแก่น (Khon Kaen)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/khon-kaen.txt) — 1,664 temples, 26 districts
+- [อุดรธานี (Udon Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/udon-thani.txt) — 1,616 temples, 20 districts
+- [เลย (Loei)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/loei.txt) — 794 temples, 14 districts
+- [หนองคาย (Nong Khai)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nong-khai.txt) — 710 temples, 9 districts
+- [มหาสารคาม (Maha Sarakham)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/maha-sarakham.txt) — 1,154 temples, 13 districts
+- [ร้อยเอ็ด (Roi Et)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/roi-et.txt) — 1,719 temples, 20 districts
+- [กาฬสินธุ์ (Kalasin)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/kalasin.txt) — 1,020 temples, 18 districts
+- [สกลนคร (Sakon Nakhon)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/sakon-nakhon.txt) — 1,335 temples, 18 districts
+- [นครพนม (Nakhon Phanom)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nakhon-phanom.txt) — 865 temples, 12 districts
+- [มุกดาหาร (Mukdahan)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/mukdahan.txt) — 408 temples, 7 districts
+- [เชียงใหม่ (Chiang Mai)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chiang-mai.txt) — 1,447 temples, 25 districts
+- [ลำพูน (Lamphun)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/lamphun.txt) — 461 temples, 8 districts
+- [ลำปาง (Lampang)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/lampang.txt) — 763 temples, 13 districts
+- [อุตรดิตถ์ (Uttaradit)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/uttaradit.txt) — 356 temples, 9 districts
+- [แพร่ (Phrae)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phrae.txt) — 380 temples, 8 districts
+- [น่าน (Nan)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nan.txt) — 481 temples, 15 districts
+- [พะเยา (Phayao)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phayao.txt) — 471 temples, 9 districts
+- [เชียงราย (Chiang Rai)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chiang-rai.txt) — 1,098 temples, 18 districts
+- [แม่ฮ่องสอน (Mae Hong Son)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/mae-hong-son.txt) — 146 temples, 7 districts
+- [นครสวรรค์ (Nakhon Sawan)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nakhon-sawan.txt) — 807 temples, 15 districts
+- [อุทัยธานี (Uthai Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/uthai-thani.txt) — 322 temples, 8 districts
+- [กำแพงเพชร (Kamphaeng Phet)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/kamphaeng-phet.txt) — 635 temples, 11 districts
+- [ตาก (Tak)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/tak.txt) — 282 temples, 9 districts
+- [สุโขทัย (Sukhothai)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/sukhothai.txt) — 390 temples, 9 districts
+- [พิษณุโลก (Phitsanulok)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phitsanulok.txt) — 638 temples, 9 districts
+- [พิจิตร (Phichit)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phichit.txt) — 477 temples, 12 districts
+- [เพชรบูรณ์ (Phetchabun)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phetchabun.txt) — 953 temples, 11 districts
+- [ราชบุรี (Ratchaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/ratchaburi.txt) — 459 temples, 10 districts
+- [กาญจนบุรี (Kanchanaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/kanchanaburi.txt) — 609 temples, 13 districts
+- [สุพรรณบุรี (Suphan Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/suphan-buri.txt) — 601 temples, 10 districts
+- [นครปฐม (Nakhon Pathom)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nakhon-pathom.txt) — 234 temples, 7 districts
+- [สมุทรสาคร (Samut Sakhon)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/samut-sakhon.txt) — 110 temples, 3 districts
+- [สมุทรสงคราม (Samut Songkhram)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/samut-songkhram.txt) — 116 temples, 3 districts
+- [เพชรบุรี (Phetchaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phetchaburi.txt) — 281 temples, 8 districts
+- [ประจวบคีรีขันธ์ (Prachuap Khiri Khan)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/prachuap-khiri-khan.txt) — 251 temples, 8 districts
+- [นครศรีธรรมราช (Nakhon Si Thammarat)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/nakhon-si-thammarat.txt) — 663 temples, 23 districts
+- [กระบี่ (Krabi)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/krabi.txt) — 96 temples, 8 districts
+- [พังงา (Phangnga)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phangnga.txt) — 94 temples, 8 districts
+- [ภูเก็ต (Phuket)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phuket.txt) — 43 temples, 3 districts
+- [สุราษฎร์ธานี (Surat Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/surat-thani.txt) — 374 temples, 19 districts
+- [ระนอง (Ranong)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/ranong.txt) — 46 temples, 5 districts
+- [ชุมพร (Chumphon)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/chumphon.txt) — 255 temples, 8 districts
+- [สงขลา (Songkhla)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/songkhla.txt) — 451 temples, 16 districts
+- [สตูล (Satun)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/satun.txt) — 43 temples, 7 districts
+- [ตรัง (Trang)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/trang.txt) — 179 temples, 10 districts
+- [พัทลุง (Phatthalung)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/phatthalung.txt) — 243 temples, 11 districts
+- [ปัตตานี (Pattani)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/pattani.txt) — 87 temples, 12 districts
+- [ยะลา (Yala)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/yala.txt) — 53 temples, 8 districts
+- [นราธิวาส (Narathiwat)](https://github.com/jakkrapongt/thai-temples-knowledge/blob/main/docs/llms-full/narathiwat.txt) — 80 temples, 13 districts
+
+## Summary Statistics
+
+| Province | Thai Name | Temples | Royal | Districts |
+|----------|-----------|---------|-------|-----------|
+| Bangkok | กรุงเทพมหานคร | 451 | 96 | 50 |
+| Samut Prakan | สมุทรปราการ | 112 | 4 | 6 |
+| Nonthaburi | นนทบุรี | 198 | 6 | 6 |
+| Pathum Thani | ปทุมธานี | 200 | 3 | 7 |
+| Phra Nakhon Si Ayutthaya | พระนครศรีอยุธยา | 522 | 16 | 16 |
+| Ang Thong | อ่างทอง | 221 | 3 | 7 |
+| Loburi | ลพบุรี | 714 | 4 | 11 |
+| Sing Buri | สิงห์บุรี | 186 | 3 | 6 |
+| Chai Nat | ชัยนาท | 285 | 2 | 8 |
+| Saraburi | สระบุรี | 517 | 5 | 13 |
+| Chon Buri | ชลบุรี | 415 | 7 | 11 |
+| Rayong | ระยอง | 269 | 2 | 8 |
+| Chanthaburi | จันทบุรี | 389 | 2 | 10 |
+| Trat | ตราด | 148 | 2 | 7 |
+| Chachoengsao | ฉะเชิงเทรา | 382 | 2 | 11 |
+| Prachin Buri | ปราจีนบุรี | 412 | 2 | 7 |
+| Nakhon Nayok | นครนายก | 213 | 2 | 4 |
+| Sa Kaeo | สระแก้ว | 446 | 1 | 9 |
+| Nakhon Ratchasima | นครราชสีมา | 2,185 | 1 | 32 |
+| Buri Ram | บุรีรัมย์ | 1,144 | 1 | 23 |
+| Surin | สุรินทร์ | 1,055 | 2 | 17 |
+| Si Sa Ket | ศรีสะเกษ | 1,511 | 1 | 22 |
+| Ubon Ratchathani | อุบลราชธานี | 1,948 | 3 | 25 |
+| Yasothon | ยโสธร | 740 | 2 | 9 |
+| Chaiyaphum | ชัยภูมิ | 1,137 | 2 | 16 |
+| Amnat Charoen | อำนาจเจริญ | 418 | 1 | 7 |
+| Buogkan | บึงกาฬ | 409 | 1 | 8 |
+| Nong Bua Lam Phu | หนองบัวลำภู | 554 | 2 | 6 |
+| Khon Kaen | ขอนแก่น | 1,664 | 3 | 26 |
+| Udon Thani | อุดรธานี | 1,616 | 2 | 20 |
+| Loei | เลย | 794 | 1 | 14 |
+| Nong Khai | หนองคาย | 710 | 1 | 9 |
+| Maha Sarakham | มหาสารคาม | 1,154 | 1 | 13 |
+| Roi Et | ร้อยเอ็ด | 1,719 | 3 | 20 |
+| Kalasin | กาฬสินธุ์ | 1,020 | 2 | 18 |
+| Sakon Nakhon | สกลนคร | 1,335 | 2 | 18 |
+| Nakhon Phanom | นครพนม | 865 | 2 | 12 |
+| Mukdahan | มุกดาหาร | 408 | 1 | 7 |
+| Chiang Mai | เชียงใหม่ | 1,447 | 10 | 25 |
+| Lamphun | ลำพูน | 461 | 2 | 8 |
+| Lampang | ลำปาง | 763 | 2 | 13 |
+| Uttaradit | อุตรดิตถ์ | 356 | 2 | 9 |
+| Phrae | แพร่ | 380 | 2 | 8 |
+| Nan | น่าน | 481 | 4 | 15 |
+| Phayao | พะเยา | 471 | 1 | 9 |
+| Chiang Rai | เชียงราย | 1,098 | 3 | 18 |
+| Mae Hong Son | แม่ฮ่องสอน | 146 | 1 | 7 |
+| Nakhon Sawan | นครสวรรค์ | 807 | 4 | 15 |
+| Uthai Thani | อุทัยธานี | 322 | 1 | 8 |
+| Kamphaeng Phet | กำแพงเพชร | 635 | 3 | 11 |
+| Tak | ตาก | 282 | 1 | 9 |
+| Sukhothai | สุโขทัย | 390 | 4 | 9 |
+| Phitsanulok | พิษณุโลก | 638 | 2 | 9 |
+| Phichit | พิจิตร | 477 | 2 | 12 |
+| Phetchabun | เพชรบูรณ์ | 953 | 2 | 11 |
+| Ratchaburi | ราชบุรี | 459 | 8 | 10 |
+| Kanchanaburi | กาญจนบุรี | 609 | 1 | 13 |
+| Suphan Buri | สุพรรณบุรี | 601 | 2 | 10 |
+| Nakhon Pathom | นครปฐม | 234 | 7 | 7 |
+| Samut Sakhon | สมุทรสาคร | 110 | 3 | 3 |
+| Samut Songkhram | สมุทรสงคราม | 116 | 5 | 3 |
+| Phetchaburi | เพชรบุรี | 281 | 4 | 8 |
+| Prachuap Khiri Khan | ประจวบคีรีขันธ์ | 251 | 4 | 8 |
+| Nakhon Si Thammarat | นครศรีธรรมราช | 663 | 4 | 23 |
+| Krabi | กระบี่ | 96 | 2 | 8 |
+| Phangnga | พังงา | 94 | 1 | 8 |
+| Phuket | ภูเก็ต | 43 | 1 | 3 |
+| Surat Thani | สุราษฎร์ธานี | 374 | 4 | 19 |
+| Ranong | ระนอง | 46 | 1 | 5 |
+| Chumphon | ชุมพร | 255 | 3 | 8 |
+| Songkhla | สงขลา | 451 | 5 | 16 |
+| Satun | สตูล | 43 | 1 | 7 |
+| Trang | ตรัง | 179 | 2 | 10 |
+| Phatthalung | พัทลุง | 243 | 1 | 11 |
+| Pattani | ปัตตานี | 87 | 2 | 12 |
+| Yala | ยะลา | 53 | 3 | 8 |
+| Narathiwat | นราธิวาส | 80 | 1 | 13 |
+
+## Source
+
+- Dataset: https://github.com/jakkrapongt/thai-temples-knowledge
+- Original: https://wat-thai.org
+- License: CC-BY-4.0

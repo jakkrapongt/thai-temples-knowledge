@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810603001",
+    "name": {
+      "th": "วัดเขาต่อ",
+      "en": "Wat Khao To"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao To, Plai Phraya, Krabi, 81160",
+      "th_full": "หมู่ 4 เขาต่อ ปลายพระยา กระบี่ 81160",
+      "subdistrict": {
+        "th": "เขาต่อ",
+        "en": "Khao To",
+        "slug": "khao-to"
+      },
+      "district": {
+        "th": "ปลายพระยา",
+        "en": "Plai Phraya",
+        "slug": "plai-phraya"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-to-05810603001"
+    }
+  },
+  {
+    "id": "05810603002",
+    "name": {
+      "th": "วัดบ้านนา",
+      "en": "Wat Ban Na"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao To, Plai Phraya, Krabi, 81160",
+      "th_full": "หมู่ 6 เขาต่อ ปลายพระยา กระบี่ 81160",
+      "subdistrict": {
+        "th": "เขาต่อ",
+        "en": "Khao To",
+        "slug": "khao-to"
+      },
+      "district": {
+        "th": "ปลายพระยา",
+        "en": "Plai Phraya",
+        "slug": "plai-phraya"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-05810603002"
+    }
+  }
+]

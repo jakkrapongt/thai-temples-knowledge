@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02180101001",
+    "name": {
+      "th": "วัดศรีวิชัยวัฒนาราม",
+      "en": "Wat Si Wichai Watthanaram"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Chai Nat, Chai Nat, 17000",
+      "th_full": "ในเมือง เมืองชัยนาท ชัยนาท 17000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-wichai-watthanaram-02180101001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01101802001",
+    "name": {
+      "th": "วัดทองธรรมชาติ",
+      "en": "Wat Thong Thammachat"
+    },
+    "address": {
+      "en_full": "Khlong San, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง คลองสาน เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-thammachat-01101802001"
+    }
+  },
+  {
+    "id": "01101802002",
+    "name": {
+      "th": "วัดทองนพคุณ",
+      "en": "Wat Thong Nopphakhun"
+    },
+    "address": {
+      "en_full": "Khlong San, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง คลองสาน เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-nopphakhun-01101802002"
+    }
+  }
+]

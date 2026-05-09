@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05941203003",
+    "name": {
+      "th": "วัดโพธาราม",
+      "en": "Wat Photharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Pa Rai, Mae Lan, Pattani, 94180",
+      "th_full": "หมู่ 3 ป่าไร่ แม่ลาน ปัตตานี 94180",
+      "subdistrict": {
+        "th": "ป่าไร่",
+        "en": "Pa Rai",
+        "slug": "pa-rai"
+      },
+      "district": {
+        "th": "แม่ลาน",
+        "en": "Mae Lan",
+        "slug": "mae-lan"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-photharam-05941203003"
+    }
+  }
+]

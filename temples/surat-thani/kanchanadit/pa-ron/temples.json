@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840208001",
+    "name": {
+      "th": "วัดวังไทร",
+      "en": "Wat Wang Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Ron, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 1 ป่าร่อน กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ป่าร่อน",
+        "en": "Pa Ron",
+        "slug": "pa-ron"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-sai-05840208001"
+    }
+  },
+  {
+    "id": "64184020001",
+    "name": {
+      "th": "วัดป่าเขาพนมวัง",
+      "en": "Wat Pa Khao Phanom Wang"
+    },
+    "address": {
+      "en_full": "Moo 6, Pa Ron, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 6 ในเกาะ ป่าร่อน กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ป่าร่อน",
+        "en": "Pa Ron",
+        "slug": "pa-ron"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khao-phanom-wang-64184020001"
+    }
+  }
+]

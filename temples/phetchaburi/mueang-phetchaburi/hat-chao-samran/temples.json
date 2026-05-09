@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760117001",
+    "name": {
+      "th": "วัดบางทะลุ",
+      "en": "Wat Bang Thalu"
+    },
+    "address": {
+      "en_full": "Moo 4, Hat Chao Samran, Mueang Phetchaburi, Phetchaburi, 76100",
+      "th_full": "หมู่ 4 หาดเจ้าสำราญ เมืองเพชรบุรี เพชรบุรี 76100",
+      "subdistrict": {
+        "th": "หาดเจ้าสำราญ",
+        "en": "Hat Chao Samran",
+        "slug": "hat-chao-samran"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-thalu-02760117001"
+    }
+  },
+  {
+    "id": "02760117002",
+    "name": {
+      "th": "วัดหาดเจ้าสำราญ",
+      "en": "Wat Hat Chao Samran"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Chao Samran, Mueang Phetchaburi, Phetchaburi, 76100",
+      "th_full": "หมู่ 2 หาดเจ้าสำราญ เมืองเพชรบุรี เพชรบุรี 76100",
+      "subdistrict": {
+        "th": "หาดเจ้าสำราญ",
+        "en": "Hat Chao Samran",
+        "slug": "hat-chao-samran"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-chao-samran-02760117002"
+    }
+  },
+  {
+    "id": "02760117003",
+    "name": {
+      "th": "วัดดอนบ้านใหม่",
+      "en": "Wat Don Ban Mai"
+    },
+    "address": {
+      "en_full": "Moo 4, Hat Chao Samran, Mueang Phetchaburi, Phetchaburi, 76100",
+      "th_full": "หมู่ 4 หาดเจ้าสำราญ เมืองเพชรบุรี เพชรบุรี 76100",
+      "subdistrict": {
+        "th": "หาดเจ้าสำราญ",
+        "en": "Hat Chao Samran",
+        "slug": "hat-chao-samran"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-ban-mai-02760117003"
+    }
+  }
+]

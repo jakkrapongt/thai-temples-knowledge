@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04340107002",
+    "name": {
+      "th": "วัดมงคลโกวิทาราม",
+      "en": "Wat Mongkhon Kowittharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Pathum, Mueang Ubon Ratchathani, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 1 ปทุม เมืองอุบลราชธานี อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "ปทุม",
+        "en": "Pathum",
+        "slug": "pathum"
+      },
+      "district": {
+        "th": "เมืองอุบลราชธานี",
+        "en": "Mueang Ubon Ratchathani",
+        "slug": "mueang-ubon-ratchathani"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-kowittharam-04340107002"
+    }
+  },
+  {
+    "id": "65134010001",
+    "name": {
+      "th": "วัดใหม่ประชาสรรค์",
+      "en": "Wat Mai Pracha San"
+    },
+    "address": {
+      "en_full": "Moo 5, Pathum, Mueang Ubon Ratchathani, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 5 ดงเจริญ ปทุม เมืองอุบลราชธานี อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "ปทุม",
+        "en": "Pathum",
+        "slug": "pathum"
+      },
+      "district": {
+        "th": "เมืองอุบลราชธานี",
+        "en": "Mueang Ubon Ratchathani",
+        "slug": "mueang-ubon-ratchathani"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pracha-san-65134010001"
+    }
+  }
+]

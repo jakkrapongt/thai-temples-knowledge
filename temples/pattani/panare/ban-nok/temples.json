@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940403001",
+    "name": {
+      "th": "วัดพรหมประสิทธิ์",
+      "en": "Wat Phrom Prasit"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Nok, Panare, Pattani, 94130",
+      "th_full": "หมู่ 2 บ้านนอก ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "บ้านนอก",
+        "en": "Ban Nok",
+        "slug": "ban-nok"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-prasit-05940403001"
+    }
+  },
+  {
+    "id": "05940403002",
+    "name": {
+      "th": "วัดประจันตคาม",
+      "en": "Wat Prachantakham"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Nok, Panare, Pattani, 94130",
+      "th_full": "หมู่ 2 บ้านนอก ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "บ้านนอก",
+        "en": "Ban Nok",
+        "slug": "ban-nok"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prachantakham-05940403002"
+    }
+  }
+]

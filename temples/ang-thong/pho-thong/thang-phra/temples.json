@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02150412001",
+    "name": {
+      "th": "วัดจันทร์",
+      "en": "Wat Chan"
+    },
+    "address": {
+      "en_full": "Moo 7, Thang Phra, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 7 ทางพระ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "ทางพระ",
+        "en": "Thang Phra",
+        "slug": "thang-phra"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-02150412001"
+    }
+  },
+  {
+    "id": "02150412002",
+    "name": {
+      "th": "วัดทางพระ",
+      "en": "Wat Thang Phra"
+    },
+    "address": {
+      "en_full": "Moo 1, Thang Phra, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 1 ทางพระ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "ทางพระ",
+        "en": "Thang Phra",
+        "slug": "thang-phra"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thang-phra-02150412002"
+    }
+  },
+  {
+    "id": "02150412003",
+    "name": {
+      "th": "วัดไตรรัตนาราม",
+      "en": "Wat Trai Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Thang Phra, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 6 ทางพระ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "ทางพระ",
+        "en": "Thang Phra",
+        "slug": "thang-phra"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trai-rattanaram-02150412003"
+    }
+  },
+  {
+    "id": "02150412004",
+    "name": {
+      "th": "วัดกาไสย์ธรรมิการาม",
+      "en": "Wat Ka Sai"
+    },
+    "address": {
+      "en_full": "Moo 4, Thang Phra, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 4 ทางพระ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "ทางพระ",
+        "en": "Thang Phra",
+        "slug": "thang-phra"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ka-sai-02150412004"
+    }
+  }
+]

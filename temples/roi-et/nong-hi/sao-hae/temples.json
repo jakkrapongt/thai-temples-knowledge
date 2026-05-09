@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04450616001",
+    "name": {
+      "th": "วัดสาวแห",
+      "en": "Wat Sao Hae"
+    },
+    "address": {
+      "en_full": "Moo 1, Sao Hae, Nong Hi, Roi Et, 45140",
+      "th_full": "หมู่ 1 สาวแห หนองฮี ร้อยเอ็ด 45140",
+      "subdistrict": {
+        "th": "สาวแห",
+        "en": "Sao Hae",
+        "slug": "sao-hae"
+      },
+      "district": {
+        "th": "หนองฮี",
+        "en": "Nong Hi",
+        "slug": "nong-hi"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sao-hae-04450616001"
+    }
+  },
+  {
+    "id": "04450616002",
+    "name": {
+      "th": "วัดดอนแดง",
+      "en": "4"
+    },
+    "address": {
+      "en_full": "Moo 4, Sao Hae, Nong Hi, Roi Et, 45140",
+      "th_full": "หมู่ 4 สาวแห หนองฮี ร้อยเอ็ด 45140",
+      "subdistrict": {
+        "th": "สาวแห",
+        "en": "Sao Hae",
+        "slug": "sao-hae"
+      },
+      "district": {
+        "th": "หนองฮี",
+        "en": "Nong Hi",
+        "slug": "nong-hi"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/4-04450616002"
+    }
+  },
+  {
+    "id": "04450616003",
+    "name": {
+      "th": "วัดหนองแคน",
+      "en": "Wat Nong Khaen"
+    },
+    "address": {
+      "en_full": "Moo 3, Sao Hae, Nong Hi, Roi Et, 45140",
+      "th_full": "หมู่ 3 สาวแห หนองฮี ร้อยเอ็ด 45140",
+      "subdistrict": {
+        "th": "สาวแห",
+        "en": "Sao Hae",
+        "slug": "sao-hae"
+      },
+      "district": {
+        "th": "หนองฮี",
+        "en": "Nong Hi",
+        "slug": "nong-hi"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khaen-04450616003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140305001",
+    "name": {
+      "th": "วัดละมุด",
+      "en": "Wat Lamut"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Chan, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 2 ปากจั่น นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "ปากจั่น",
+        "en": "Pak Chan",
+        "slug": "pak-chan"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lamut-02140305001"
+    }
+  },
+  {
+    "id": "02140305002",
+    "name": {
+      "th": "วัดอ่างทอง",
+      "en": "Wat Ang Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Pak Chan, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 6 ปากจั่น นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "ปากจั่น",
+        "en": "Pak Chan",
+        "slug": "pak-chan"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ang-thong-02140305002"
+    }
+  }
+]

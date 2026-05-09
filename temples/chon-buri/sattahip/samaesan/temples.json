@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02200905001",
+    "name": {
+      "th": "วัดช่องแสมสาร",
+      "en": "Wat Chong Samae San"
+    },
+    "address": {
+      "en_full": "Moo 2, Samaesan, Sattahip, Chon Buri, 20180",
+      "th_full": "หมู่ 2 แสมสาร สัตหีบ ชลบุรี 20180",
+      "subdistrict": {
+        "th": "แสมสาร",
+        "en": "Samaesan",
+        "slug": "samaesan"
+      },
+      "district": {
+        "th": "สัตหีบ",
+        "en": "Sattahip",
+        "slug": "sattahip"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chong-samae-san-02200905001"
+    }
+  }
+]

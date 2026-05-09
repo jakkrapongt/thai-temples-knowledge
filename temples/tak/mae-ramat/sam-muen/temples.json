@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03630405001",
+    "name": {
+      "th": "วัดนาแฮ",
+      "en": "Wat Naaeh"
+    },
+    "address": {
+      "en_full": "Moo 4, Sam Muen, Mae Ramat, Tak, 63140",
+      "th_full": "หมู่ 4 สามหมื่น แม่ระมาด ตาก 63140",
+      "subdistrict": {
+        "th": "สามหมื่น",
+        "en": "Sam Muen",
+        "slug": "sam-muen"
+      },
+      "district": {
+        "th": "แม่ระมาด",
+        "en": "Mae Ramat",
+        "slug": "mae-ramat"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-naaeh-03630405001"
+    }
+  }
+]

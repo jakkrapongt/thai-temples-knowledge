@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04411001001",
+    "name": {
+      "th": "วัดท่าพัก",
+      "en": "Wat Tha Phak"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Kung Thap Ma, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 1 หนองกุงทับม้า วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "หนองกุงทับม้า",
+        "en": "Nong Kung Thap Ma",
+        "slug": "nong-kung-thap-ma"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-phak-04411001001"
+    }
+  },
+  {
+    "id": "04411001002",
+    "name": {
+      "th": "วัดถ้ำมันปลา",
+      "en": "Wat Tham Man Pla"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Kung Thap Ma, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 3 หนองกุงทับม้า วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "หนองกุงทับม้า",
+        "en": "Nong Kung Thap Ma",
+        "slug": "nong-kung-thap-ma"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-man-pla-04411001002"
+    }
+  },
+  {
+    "id": "04411001007",
+    "name": {
+      "th": "วัดเทพนรินทราราม",
+      "en": "Wat Thep Narinthraram"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Kung Thap Ma, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 12 หนองกุงทับม้า วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "หนองกุงทับม้า",
+        "en": "Nong Kung Thap Ma",
+        "slug": "nong-kung-thap-ma"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-narinthraram-04411001007"
+    }
+  },
+  {
+    "id": "65241100001",
+    "name": {
+      "th": "วัดป่าแก้วบำเพ็ญธรรม",
+      "en": "Wat Pa Kaeo Bamphen Tham"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Kung Thap Ma, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 10 ชัยเจริญ หนองกุงทับม้า วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "หนองกุงทับม้า",
+        "en": "Nong Kung Thap Ma",
+        "slug": "nong-kung-thap-ma"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kaeo-bamphen-tham-65241100001"
+    }
+  }
+]

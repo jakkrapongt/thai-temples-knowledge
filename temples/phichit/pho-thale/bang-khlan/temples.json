@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02660608001",
+    "name": {
+      "th": "วัดหิรัญญาราม",
+      "en": "Wat Hiranyaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Khlan, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 5 บางคลาน โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "บางคลาน",
+        "en": "Bang Khlan",
+        "slug": "bang-khlan"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hiranyaram-02660608001"
+    }
+  },
+  {
+    "id": "02660608002",
+    "name": {
+      "th": "วัดคงคาราม",
+      "en": "Wat Khongkharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khlan, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 2 บางคลาน โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "บางคลาน",
+        "en": "Bang Khlan",
+        "slug": "bang-khlan"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkharam-02660608002"
+    }
+  },
+  {
+    "id": "02660608003",
+    "name": {
+      "th": "วัดโพธิ์ศรี",
+      "en": "Wat Pho Si"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Khlan, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 6 บางคลาน โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "บางคลาน",
+        "en": "Bang Khlan",
+        "slug": "bang-khlan"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-02660608003"
+    }
+  }
+]

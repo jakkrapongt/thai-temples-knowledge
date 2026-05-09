@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02160502001",
+    "name": {
+      "th": "วัดท่าราบ",
+      "en": "Wat Tha Lap"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Khu, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 1 บางคู้ ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "บางคู้",
+        "en": "Bang Khu",
+        "slug": "bang-khu"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-lap-02160502001"
+    }
+  },
+  {
+    "id": "02160502002",
+    "name": {
+      "th": "วัดพยัคฆาราม",
+      "en": "Wat Phayakkharam"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Khu, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 9 บางคู้ ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "บางคู้",
+        "en": "Bang Khu",
+        "slug": "bang-khu"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phayakkharam-02160502002"
+    }
+  },
+  {
+    "id": "02160502003",
+    "name": {
+      "th": "วัดปากคลอง",
+      "en": "Wat Pak Khlong"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Khu, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 10 บางคู้ ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "บางคู้",
+        "en": "Bang Khu",
+        "slug": "bang-khu"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khlong-02160502003"
+    }
+  },
+  {
+    "id": "02160502004",
+    "name": {
+      "th": "วัดวิหารขาว",
+      "en": "Wat Wihan Khao"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Khu, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 1 บางคู้ ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "บางคู้",
+        "en": "Bang Khu",
+        "slug": "bang-khu"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wihan-khao-02160502004"
+    }
+  }
+]

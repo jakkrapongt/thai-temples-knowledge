@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810503001",
+    "name": {
+      "th": "วัดนาเหนือ ",
+      "en": "Wat Na Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Nuea, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 2 นาเหนือ อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "นาเหนือ",
+        "en": "Na Nuea",
+        "slug": "na-nuea"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-nuea-05810503001"
+    }
+  },
+  {
+    "id": "05810503002",
+    "name": {
+      "th": "วัดมหาธาตุวชิรมงคล",
+      "en": "Wat Mai Bang Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Nuea, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 3 นาเหนือ อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "นาเหนือ",
+        "en": "Na Nuea",
+        "slug": "na-nuea"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-bang-thong-05810503002"
+    }
+  }
+]

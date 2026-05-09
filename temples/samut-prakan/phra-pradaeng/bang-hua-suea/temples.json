@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110406001",
+    "name": {
+      "th": "วัดบางหัวเสือ",
+      "en": "Wat Bang Hua Suea"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Hua Suea, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 8 บางหัวเสือ พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางหัวเสือ",
+        "en": "Bang Hua Suea",
+        "slug": "bang-hua-suea"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-hua-suea-02110406001"
+    }
+  },
+  {
+    "id": "02110406002",
+    "name": {
+      "th": "วัดบางฝ้าย",
+      "en": "Wat Bang Fai"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Hua Suea, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 11 บางหัวเสือ พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางหัวเสือ",
+        "en": "Bang Hua Suea",
+        "slug": "bang-hua-suea"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-fai-02110406002"
+    }
+  }
+]

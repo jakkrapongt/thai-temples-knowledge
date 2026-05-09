@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05850107001",
+    "name": {
+      "th": "วัดหาดส้มแป้น",
+      "en": "Wat Hat Som Paen"
+    },
+    "address": {
+      "en_full": "Moo 3, Hat Som Paen, Mueang Ranong, Ranong, 85000",
+      "th_full": "หมู่ 3 หาดส้มแป้น เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "หาดส้มแป้น",
+        "en": "Hat Som Paen",
+        "slug": "hat-som-paen"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-som-paen-05850107001"
+    }
+  },
+  {
+    "id": "05850107002",
+    "name": {
+      "th": "วัดตโปทาราม",
+      "en": "Wat Tapo Tharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Som Paen, Mueang Ranong, Ranong, 85000",
+      "th_full": "หมู่ 2 หาดส้มแป้น เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "หาดส้มแป้น",
+        "en": "Hat Som Paen",
+        "slug": "hat-som-paen"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tapo-tharam-05850107002"
+    }
+  }
+]

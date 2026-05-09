@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740109001",
+    "name": {
+      "th": "วัดบางปิ้ง",
+      "en": "Wat Bang Ping"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Di, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 2 นาดี เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "นาดี",
+        "en": "Na Di",
+        "slug": "na-di"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-ping-02740109001"
+    }
+  },
+  {
+    "id": "02740109002",
+    "name": {
+      "th": "วัดเทพนรรัตน์",
+      "en": "Wat Thep Norarat"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Di, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 4 นาดี เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "นาดี",
+        "en": "Na Di",
+        "slug": "na-di"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-norarat-02740109002"
+    }
+  }
+]

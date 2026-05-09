@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02720509001",
+    "name": {
+      "th": "วัดสัปรสเทศ",
+      "en": "Wat Sappartothet"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Yang, Si Prachan, Suphan Buri, 72140",
+      "th_full": "หมู่ 6 วังยาง ศรีประจันต์ สุพรรณบุรี 72140",
+      "subdistrict": {
+        "th": "วังยาง",
+        "en": "Wang Yang",
+        "slug": "wang-yang"
+      },
+      "district": {
+        "th": "ศรีประจันต์",
+        "en": "Si Prachan",
+        "slug": "si-prachan"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sappartothet-02720509001"
+    }
+  },
+  {
+    "id": "02720509002",
+    "name": {
+      "th": "วัดไก่เตี้ย",
+      "en": "Wat Kai Tia"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Yang, Si Prachan, Suphan Buri, 72140",
+      "th_full": "หมู่ 2 วังยาง ศรีประจันต์ สุพรรณบุรี 72140",
+      "subdistrict": {
+        "th": "วังยาง",
+        "en": "Wang Yang",
+        "slug": "wang-yang"
+      },
+      "district": {
+        "th": "ศรีประจันต์",
+        "en": "Si Prachan",
+        "slug": "si-prachan"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kai-tia-02720509002"
+    }
+  },
+  {
+    "id": "02720509003",
+    "name": {
+      "th": "วัดบรรไดทอง",
+      "en": "Wat Bandai Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Yang, Si Prachan, Suphan Buri, 72140",
+      "th_full": "หมู่ 3 วังยาง ศรีประจันต์ สุพรรณบุรี 72140",
+      "subdistrict": {
+        "th": "วังยาง",
+        "en": "Wang Yang",
+        "slug": "wang-yang"
+      },
+      "district": {
+        "th": "ศรีประจันต์",
+        "en": "Si Prachan",
+        "slug": "si-prachan"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bandai-thong-02720509003"
+    }
+  }
+]

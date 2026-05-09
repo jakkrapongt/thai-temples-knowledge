@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04450501001",
+    "name": {
+      "th": "วัดดอนไผ่",
+      "en": "Wat Don Phai"
+    },
+    "address": {
+      "en_full": "Moo 10, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 10 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phai-04450501001"
+    }
+  },
+  {
+    "id": "04450501002",
+    "name": {
+      "th": "วัดเหล่าแถม",
+      "en": "Wat Lao Thaem"
+    },
+    "address": {
+      "en_full": "Moo 3, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 3 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-thaem-04450501002"
+    }
+  },
+  {
+    "id": "04450501003",
+    "name": {
+      "th": "วัดนิเวศน์",
+      "en": "Wat Niwet"
+    },
+    "address": {
+      "en_full": "Moo 1, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 1 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-niwet-04450501003"
+    }
+  },
+  {
+    "id": "04450501004",
+    "name": {
+      "th": "วัดประตูชัย(บ้านคำไฮ)",
+      "en": "Wat Ban Pratu Chai"
+    },
+    "address": {
+      "en_full": "Moo 7, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 7 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pratu-chai-04450501004"
+    }
+  },
+  {
+    "id": "04450501005",
+    "name": {
+      "th": "วัดชัยคาม",
+      "en": "Wat Si Udom Chaiyakham"
+    },
+    "address": {
+      "en_full": "Moo 6, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 6 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-udom-chaiyakham-04450501005"
+    }
+  },
+  {
+    "id": "04450501006",
+    "name": {
+      "th": "วัดบ้านหนองบัว(วารีอุบล)",
+      "en": "Wat Ban Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 9, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 9 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-bua-04450501006"
+    }
+  },
+  {
+    "id": "04450501007",
+    "name": {
+      "th": "วัดเอกสัตย์บำรุง",
+      "en": "Wat Ekkasat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 1, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 1 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ekkasat-bamrung-04450501007"
+    }
+  },
+  {
+    "id": "04450501008",
+    "name": {
+      "th": "วัดท่าเยี่ยม",
+      "en": "Wat Tha Yiam"
+    },
+    "address": {
+      "en_full": "Moo 4, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 4 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-yiam-04450501008"
+    }
+  },
+  {
+    "id": "04450501009",
+    "name": {
+      "th": "วัดตะโมม",
+      "en": "Wat Ta Mom"
+    },
+    "address": {
+      "en_full": "Moo 13, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 13 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-mom-04450501009"
+    }
+  },
+  {
+    "id": "04450501010",
+    "name": {
+      "th": "วัดกลางเก่า",
+      "en": "Wat Klang Kao"
+    },
+    "address": {
+      "en_full": "Moo 2, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 2 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-kao-04450501010"
+    }
+  },
+  {
+    "id": "04450501012",
+    "name": {
+      "th": "วัดบ้านจอมพล",
+      "en": "Wat Ban Chomphon"
+    },
+    "address": {
+      "en_full": "Moo 2, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 2 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chomphon-04450501012"
+    }
+  },
+  {
+    "id": "04450501013",
+    "name": {
+      "th": "วัดประดู่ศรีไพรวรรณ",
+      "en": "Wat Pradu Si Phraiwan"
+    },
+    "address": {
+      "en_full": "Moo 8, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 8 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradu-si-phraiwan-04450501013"
+    }
+  },
+  {
+    "id": "04450501014",
+    "name": {
+      "th": "วัดโพธิ์สว่าง",
+      "en": "Wat Pho Sawang"
+    },
+    "address": {
+      "en_full": "Moo 11, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 11 นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-sawang-04450501014"
+    }
+  },
+  {
+    "id": "63145050001",
+    "name": {
+      "th": "วัดสุขสิทธาราม",
+      "en": "Wat Suk Sittharam"
+    },
+    "address": {
+      "en_full": "Moo 12, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 12 หนองเดิด นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suk-sittharam-63145050001"
+    }
+  },
+  {
+    "id": "63245050001",
+    "name": {
+      "th": "วัดป่าศรีพระลานชัย",
+      "en": "Wat Pa Si Phra Lan Chai"
+    },
+    "address": {
+      "en_full": "Moo 11, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 11 ตาเสือ นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-phra-lan-chai-63245050001"
+    }
+  },
+  {
+    "id": "67245050002",
+    "name": {
+      "th": "วัดป่าทองสมบูรณ์",
+      "en": "Wat Pa Thong Somboon"
+    },
+    "address": {
+      "en_full": "Moo 7, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 7 ประตูชัย นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thong-somboon-67245050002"
+    }
+  },
+  {
+    "id": "68245050001",
+    "name": {
+      "th": "วัดป่าดอนวิเวก",
+      "en": "Wat Pa Don Wiwek"
+    },
+    "address": {
+      "en_full": "Moo 3, Niwet, Thawat Buri, Roi Et, 45170",
+      "th_full": "หมู่ 3 เหล่าแถม นิเวศน์ ธวัชบุรี ร้อยเอ็ด 45170",
+      "subdistrict": {
+        "th": "นิเวศน์",
+        "en": "Niwet",
+        "slug": "niwet"
+      },
+      "district": {
+        "th": "ธวัชบุรี",
+        "en": "Thawat Buri",
+        "slug": "thawat-buri"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-don-wiwek-68245050001"
+    }
+  }
+]

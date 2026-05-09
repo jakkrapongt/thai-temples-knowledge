@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03540805001",
+    "name": {
+      "th": "วัดสะเลียม",
+      "en": "Wat Saliam"
+    },
+    "address": {
+      "en_full": "Moo 1, Tamnak Tham, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 1 ตำหนักธรรม หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "ตำหนักธรรม",
+        "en": "Tamnak Tham",
+        "slug": "tamnak-tham"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saliam-03540805001"
+    }
+  }
+]

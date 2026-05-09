@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840108001",
+    "name": {
+      "th": "วัดชลธาร",
+      "en": "Wat Chon Than"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Sai, Mueang Surat Thani, Surat Thani, 84000",
+      "th_full": "หมู่ 2 บางไทร เมืองสุราษฎร์ธานี สุราษฎร์ธานี 84000",
+      "subdistrict": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "district": {
+        "th": "เมืองสุราษฎร์ธานี",
+        "en": "Mueang Surat Thani",
+        "slug": "mueang-surat-thani"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chon-than-05840108001"
+    }
+  },
+  {
+    "id": "05840108002",
+    "name": {
+      "th": "วัดบางกล้วย",
+      "en": "Wat Bang Kluai"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Sai, Mueang Surat Thani, Surat Thani, 84000",
+      "th_full": "หมู่ 3 บางไทร เมืองสุราษฎร์ธานี สุราษฎร์ธานี 84000",
+      "subdistrict": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "district": {
+        "th": "เมืองสุราษฎร์ธานี",
+        "en": "Mueang Surat Thani",
+        "slug": "mueang-surat-thani"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kluai-05840108002"
+    }
+  }
+]

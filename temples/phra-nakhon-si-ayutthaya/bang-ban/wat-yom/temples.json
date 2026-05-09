@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140502001",
+    "name": {
+      "th": "วัดยม",
+      "en": "Wat Yom"
+    },
+    "address": {
+      "en_full": "Moo 1, Wat Yom, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 1 วัดยม บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "วัดยม",
+        "en": "Wat Yom",
+        "slug": "wat-yom"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yom-02140502001"
+    }
+  },
+  {
+    "id": "02140502002",
+    "name": {
+      "th": "วัดนกกระจาบ",
+      "en": "Wat Nok Krachap"
+    },
+    "address": {
+      "en_full": "Moo 3, Wat Yom, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 3 วัดยม บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "วัดยม",
+        "en": "Wat Yom",
+        "slug": "wat-yom"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nok-krachap-02140502002"
+    }
+  },
+  {
+    "id": "02140502003",
+    "name": {
+      "th": "วัดธรรมจักร์",
+      "en": "Wat Thammachak"
+    },
+    "address": {
+      "en_full": "Moo 2, Wat Yom, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 2 ขอม วัดยม บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "วัดยม",
+        "en": "Wat Yom",
+        "slug": "wat-yom"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammachak-02140502003"
+    }
+  }
+]

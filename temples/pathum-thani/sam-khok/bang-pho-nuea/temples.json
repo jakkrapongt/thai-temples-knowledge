@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130705001",
+    "name": {
+      "th": "วัดบางนา",
+      "en": "Wat Bueng Ba"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Pho Nuea, Sam Khok, Pathum Thani, 12160",
+      "th_full": "หมู่ 1 บางโพธิ์เหนือ สามโคก ปทุมธานี 12160",
+      "subdistrict": {
+        "th": "บางโพธิ์เหนือ",
+        "en": "Bang Pho Nuea",
+        "slug": "bang-pho-nuea"
+      },
+      "district": {
+        "th": "สามโคก",
+        "en": "Sam Khok",
+        "slug": "sam-khok"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-ba-02130705001"
+    }
+  },
+  {
+    "id": "02130705002",
+    "name": {
+      "th": "วัดวิมลภาวนาราม",
+      "en": "Wat Wimon Phawana Ram"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Pho Nuea, Sam Khok, Pathum Thani, 12160",
+      "th_full": "หมู่ 3 บางโพธิ์เหนือ สามโคก ปทุมธานี 12160",
+      "subdistrict": {
+        "th": "บางโพธิ์เหนือ",
+        "en": "Bang Pho Nuea",
+        "slug": "bang-pho-nuea"
+      },
+      "district": {
+        "th": "สามโคก",
+        "en": "Sam Khok",
+        "slug": "sam-khok"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wimon-phawana-ram-02130705002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940405001",
+    "name": {
+      "th": "วัดควนใน",
+      "en": "Wan Khuan Nai"
+    },
+    "address": {
+      "en_full": "Moo 3, Khuan, Panare, Pattani, 94190",
+      "th_full": "หมู่ 3 ควน ปะนาเระ ปัตตานี 94190",
+      "subdistrict": {
+        "th": "ควน",
+        "en": "Khuan",
+        "slug": "khuan"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wan-khuan-nai-05940405001"
+    }
+  },
+  {
+    "id": "05940405002",
+    "name": {
+      "th": "วัดควนนอก",
+      "en": "Wat Khuan Nok"
+    },
+    "address": {
+      "en_full": "Moo 2, Khuan, Panare, Pattani, 94190",
+      "th_full": "หมู่ 2 ควน ปะนาเระ ปัตตานี 94190",
+      "subdistrict": {
+        "th": "ควน",
+        "en": "Khuan",
+        "slug": "khuan"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-nok-05940405002"
+    }
+  }
+]

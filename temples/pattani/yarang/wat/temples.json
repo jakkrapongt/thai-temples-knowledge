@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05941007001",
+    "name": {
+      "th": "วัดคามวาสิการาม",
+      "en": "Wat Khamara Sikaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Wat, Yarang, Pattani, 94160",
+      "th_full": "หมู่ 3 วัด ยะรัง ปัตตานี 94160",
+      "subdistrict": {
+        "th": "วัด",
+        "en": "Wat",
+        "slug": "wat"
+      },
+      "district": {
+        "th": "ยะรัง",
+        "en": "Yarang",
+        "slug": "yarang"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khamara-sikaram-05941007001"
+    }
+  }
+]

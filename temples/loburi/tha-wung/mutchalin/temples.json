@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02160511001",
+    "name": {
+      "th": "วัดมุจลินท์",
+      "en": "Wat Mutchalin"
+    },
+    "address": {
+      "en_full": "Moo 4, Mutchalin, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 4 มุจลินท์ ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "มุจลินท์",
+        "en": "Mutchalin",
+        "slug": "mutchalin"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mutchalin-02160511001"
+    }
+  }
+]

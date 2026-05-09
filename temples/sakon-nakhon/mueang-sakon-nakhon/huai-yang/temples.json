@@ -1,0 +1,557 @@
+[
+  {
+    "id": "04470112001",
+    "name": {
+      "th": "วัดศรีสระพังทอง",
+      "en": "Wat Si Sa Phang Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 3 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sa-phang-thong-04470112001"
+    }
+  },
+  {
+    "id": "04470112002",
+    "name": {
+      "th": "วัดพะเนาว์(บ้านพะเนาว์)",
+      "en": "Wat Pha Nao"
+    },
+    "address": {
+      "en_full": "Moo 7, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 7 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-nao-04470112002"
+    }
+  },
+  {
+    "id": "04470112003",
+    "name": {
+      "th": "วัดบ้านห้วยยาง",
+      "en": "Wat Ban Huai Yang"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 2 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-huai-yang-04470112003"
+    }
+  },
+  {
+    "id": "04470112004",
+    "name": {
+      "th": "วัดบ้านบอน",
+      "en": "Wat Ban Non"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 5 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-04470112004"
+    }
+  },
+  {
+    "id": "04470112005",
+    "name": {
+      "th": "วัดนาคำ",
+      "en": "Wat Na Kham"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 4 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-kham-04470112005"
+    }
+  },
+  {
+    "id": "04470112006",
+    "name": {
+      "th": "วัดโอภาสสกลธรรมาราม",
+      "en": "Wat Ophas Sakon Thamma Ram"
+    },
+    "address": {
+      "en_full": "Moo 11, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 11 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ophas-sakon-thamma-ram-04470112006"
+    }
+  },
+  {
+    "id": "04470112007",
+    "name": {
+      "th": "วัดดอนสีดาราม",
+      "en": "Wat Don Sidaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 10 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sidaram-04470112007"
+    }
+  },
+  {
+    "id": "04470112008",
+    "name": {
+      "th": "วัดพรมพิพักษ์",
+      "en": "Wat Phrom Phiphak"
+    },
+    "address": {
+      "en_full": "Moo 15, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 15 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-phiphak-04470112008"
+    }
+  },
+  {
+    "id": "04470112014",
+    "name": {
+      "th": "วัดสังคมโพธาราม",
+      "en": "Wat Sangkhom Photharam"
+    },
+    "address": {
+      "en_full": "5, Moo 1, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "5 หมู่ 1 ศรีวิชา ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sangkhom-photharam-04470112014"
+    }
+  },
+  {
+    "id": "04470112015",
+    "name": {
+      "th": "วัดคลองไผ่พัฒนา",
+      "en": "Wat Pa Khlong Phai Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 13, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 13 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khlong-phai-phatthana-04470112015"
+    }
+  },
+  {
+    "id": "04470112016",
+    "name": {
+      "th": "วัดป่าลาดสมบูรณ์ใหม่",
+      "en": "Wat Pa Lat Sombun Mai"
+    },
+    "address": {
+      "en_full": "Moo 16, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 16 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-lat-sombun-mai-04470112016"
+    }
+  },
+  {
+    "id": "04470112017",
+    "name": {
+      "th": "วัดจันวรรณาราม",
+      "en": "Wat Chanwannaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 2 ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanwannaram-04470112017"
+    }
+  },
+  {
+    "id": "62147010001",
+    "name": {
+      "th": "วัดเชิงดอยเทพนิมิตร",
+      "en": "Wat Choeng Doi Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 9, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 9 ม่วง ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-doi-thep-nimit-62147010001"
+    }
+  },
+  {
+    "id": "62147010002",
+    "name": {
+      "th": "วัดสมยศเจริญธรรม",
+      "en": "Wat Somyot Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 6 เหล่า ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-somyot-charoen-tham-62147010002"
+    }
+  },
+  {
+    "id": "62247010002",
+    "name": {
+      "th": "วัดอัมพวันสุทธาวาส",
+      "en": "Wat Amphawan Sutthawat"
+    },
+    "address": {
+      "en_full": "Moo 12, Huai Yang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 12 ลาดสมบูรณ์ ห้วยยาง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-sutthawat-62247010002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "63267110002",
+    "name": {
+      "th": "วัดชื่นจิตรธรรมาราม",
+      "en": "Wat Chuen Chit Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Rim Si Muang, Thung Samo, Phetchabun, 67270",
+      "th_full": "หมู่ 6 ชื่นจิตร ริมสีม่วง เขาค้อ เพชรบูรณ์ 67270",
+      "subdistrict": {
+        "th": "ริมสีม่วง",
+        "en": "Rim Si Muang",
+        "slug": "rim-si-muang"
+      },
+      "district": {
+        "th": "เขาค้อ",
+        "en": "Thung Samo",
+        "slug": "thung-samo"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chuen-chit-thammaram-63267110002"
+    }
+  }
+]

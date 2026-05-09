@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05840209001",
+    "name": {
+      "th": "วัดวชิรประดิษฐ์",
+      "en": "Wat Wachira Pradit"
+    },
+    "address": {
+      "en_full": "Moo 4, Takhian Thong, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 4 ตะเคียนทอง กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ตะเคียนทอง",
+        "en": "Takhian Thong",
+        "slug": "takhian-thong"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wachira-pradit-05840209001"
+    }
+  },
+  {
+    "id": "05840209002",
+    "name": {
+      "th": "วัดแสงประดิษฐ์",
+      "en": "Wat Saeng Pradit"
+    },
+    "address": {
+      "en_full": "Moo 4, Takhian Thong, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 4 ตะเคียนทอง กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ตะเคียนทอง",
+        "en": "Takhian Thong",
+        "slug": "takhian-thong"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-pradit-05840209002"
+    }
+  },
+  {
+    "id": "05840209003",
+    "name": {
+      "th": "วัดนิกรประสาท",
+      "en": "Wat Nikon Prasat"
+    },
+    "address": {
+      "en_full": "Moo 2, Takhian Thong, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 2 ตะเคียนทอง กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "ตะเคียนทอง",
+        "en": "Takhian Thong",
+        "slug": "takhian-thong"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikon-prasat-05840209003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05940202002",
+    "name": {
+      "th": "วัดหน้าเกตุ",
+      "en": "Wat Na Ket"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Ket, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 1 นาเกตุ โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "นาเกตุ",
+        "en": "Na Ket",
+        "slug": "na-ket"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-ket-05940202002"
+    }
+  },
+  {
+    "id": "05940202004",
+    "name": {
+      "th": "วัดหัวควน",
+      "en": "Wat Hua Khuan (Tham Nikhom)"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Ket, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 6 นาเกตุ โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "นาเกตุ",
+        "en": "Na Ket",
+        "slug": "na-ket"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-khuan-tham-nikhom-05940202004"
+    }
+  },
+  {
+    "id": "63194020001",
+    "name": {
+      "th": "วัดชะเมาสิริธรรม",
+      "en": "Wat Chamao Siri Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Ket, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 2 ชะเมา นาเกตุ โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "นาเกตุ",
+        "en": "Na Ket",
+        "slug": "na-ket"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chamao-siri-tham-63194020001"
+    }
+  }
+]

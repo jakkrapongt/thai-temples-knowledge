@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02710512001",
+    "name": {
+      "th": "วัดพระแท่นดงรัง",
+      "en": "Wat Phra Thaen Dong Rang Worawihan"
+    },
+    "address": {
+      "en_full": "Moo 10, Phra Thaen, Tha Maka, Kanchanaburi, 71130",
+      "th_full": "หมู่ 10 พระแท่น ท่ามะกา กาญจนบุรี 71130",
+      "subdistrict": {
+        "th": "พระแท่น",
+        "en": "Phra Thaen",
+        "slug": "phra-thaen"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71130"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-thaen-dong-rang-worawihan-02710512001"
+    }
+  },
+  {
+    "id": "02710512002",
+    "name": {
+      "th": "วัดหมอสอ (วังคา)",
+      "en": "Wat Mo So"
+    },
+    "address": {
+      "en_full": "Moo 8, Phra Thaen, Tha Maka, Kanchanaburi, 71130",
+      "th_full": "หมู่ 8 พระแท่น ท่ามะกา กาญจนบุรี 71130",
+      "subdistrict": {
+        "th": "พระแท่น",
+        "en": "Phra Thaen",
+        "slug": "phra-thaen"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-so-02710512002"
+    }
+  },
+  {
+    "id": "02710512003",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Phra Thaen, Tha Maka, Kanchanaburi, 71130",
+      "th_full": "หมู่ 4 พระแท่น ท่ามะกา กาญจนบุรี 71130",
+      "subdistrict": {
+        "th": "พระแท่น",
+        "en": "Phra Thaen",
+        "slug": "phra-thaen"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-sattharam-02710512003"
+    }
+  }
+]

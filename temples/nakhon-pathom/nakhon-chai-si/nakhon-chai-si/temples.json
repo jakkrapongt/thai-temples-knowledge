@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730301001",
+    "name": {
+      "th": "วัดกลางบางแก้ว",
+      "en": "Wat Klang Bang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Nakhon Chai Si, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 2 นครชัยศรี นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-bang-kaeo-02730301001"
+    }
+  },
+  {
+    "id": "02730301002",
+    "name": {
+      "th": "วัดใหม่สุประดิษฐาราม",
+      "en": "Wat Mai Supadittharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Nakhon Chai Si, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 3 นครชัยศรี นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-supadittharam-02730301002"
+    }
+  }
+]

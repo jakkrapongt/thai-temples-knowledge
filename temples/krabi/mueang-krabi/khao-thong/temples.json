@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05810106001",
+    "name": {
+      "th": "วัดในสระ",
+      "en": "Wat Nai Sa"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Thong, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 1 เขาทอง เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "เขาทอง",
+        "en": "Khao Thong",
+        "slug": "khao-thong"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nai-sa-05810106001"
+    }
+  }
+]

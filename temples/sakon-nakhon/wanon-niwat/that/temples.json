@@ -1,0 +1,779 @@
+[
+  {
+    "id": "04470806001",
+    "name": {
+      "th": "วัดสุนทรียาราม",
+      "en": "Wat Sunthariyaram"
+    },
+    "address": {
+      "en_full": "That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunthariyaram-04470806001"
+    }
+  },
+  {
+    "id": "04470806002",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 1, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 1 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-04470806002"
+    }
+  },
+  {
+    "id": "04470806003",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 2, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 2 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04470806003"
+    }
+  },
+  {
+    "id": "04470806004",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 4, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 4 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04470806004"
+    }
+  },
+  {
+    "id": "04470806005",
+    "name": {
+      "th": "วัดศรีสุมังค์",
+      "en": "Wat Si Sumang"
+    },
+    "address": {
+      "en_full": "Moo 8, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 8 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sumang-04470806005"
+    }
+  },
+  {
+    "id": "04470806006",
+    "name": {
+      "th": "วัดจอมแจ้ง",
+      "en": "Wat Chom Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 9, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 9 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-chaeng-04470806006"
+    }
+  },
+  {
+    "id": "04470806007",
+    "name": {
+      "th": "วัดเกาะฉิมพลี(เกาะสิมพลี)",
+      "en": "Wat Ko Chimpli"
+    },
+    "address": {
+      "en_full": "Moo 3, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 3 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-chimpli-04470806007"
+    }
+  },
+  {
+    "id": "04470806008",
+    "name": {
+      "th": "วัดศรีสะอาด",
+      "en": "Wat Si Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 12, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 12 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sa-at-04470806008"
+    }
+  },
+  {
+    "id": "04470806009",
+    "name": {
+      "th": "วัดศรีชมชื่น",
+      "en": "Wat Si Chom Chuen"
+    },
+    "address": {
+      "en_full": "Moo 11, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 11 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chom-chuen-04470806009"
+    }
+  },
+  {
+    "id": "04470806010",
+    "name": {
+      "th": "วัดธาตุศรีทอง",
+      "en": "Wat Pa That Sithong"
+    },
+    "address": {
+      "en_full": "Moo 14, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 14 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-that-sithong-04470806010"
+    }
+  },
+  {
+    "id": "04470806011",
+    "name": {
+      "th": "วัดประกวดคีรีขันธ์",
+      "en": "Wat Prakuat Khirikhan"
+    },
+    "address": {
+      "en_full": "Moo 6, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 6 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prakuat-khirikhan-04470806011"
+    }
+  },
+  {
+    "id": "04470806016",
+    "name": {
+      "th": "วัดศรีสมพร",
+      "en": "Wat Si Somphon"
+    },
+    "address": {
+      "en_full": "Moo 5, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 5 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-somphon-04470806016"
+    }
+  },
+  {
+    "id": "04470806017",
+    "name": {
+      "th": "วัดป่าหนองนาแซง",
+      "en": "Wat Pa Nong Na Saeng"
+    },
+    "address": {
+      "en_full": "Moo 20, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 20 หนองนาแซง ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-na-saeng-04470806017"
+    }
+  },
+  {
+    "id": "04470806018",
+    "name": {
+      "th": "วัดศรีสวัสดิ์",
+      "en": "Wat Si Sawat"
+    },
+    "address": {
+      "en_full": "Moo 7, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 7 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawat-04470806018"
+    }
+  },
+  {
+    "id": "04470806019",
+    "name": {
+      "th": "วัดป่าอุดมสังฆกิจ",
+      "en": "Wat Pa Udom Sangkhakit"
+    },
+    "address": {
+      "en_full": "Moo 16, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 16 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-udom-sangkhakit-04470806019"
+    }
+  },
+  {
+    "id": "04470806020",
+    "name": {
+      "th": "วัดป่าโนนแต้",
+      "en": "Wat Pa Non Tae"
+    },
+    "address": {
+      "en_full": "Moo 6, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 6 ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-non-tae-04470806020"
+    }
+  },
+  {
+    "id": "64147080001",
+    "name": {
+      "th": "วัดแสงสว่างอาราม",
+      "en": "Wat Saeng Sawang Aram"
+    },
+    "address": {
+      "en_full": "Moo 13, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 13 ห้วยไร่ ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-sawang-aram-64147080001"
+    }
+  },
+  {
+    "id": "65247080001",
+    "name": {
+      "th": "วัดป่าวังน้ำเย็น",
+      "en": "Wat Pa Wang Nam Yen"
+    },
+    "address": {
+      "en_full": "Moo 18, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 18 วังน้ำเย็น ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wang-nam-yen-65247080001"
+    }
+  },
+  {
+    "id": "66147080001",
+    "name": {
+      "th": "วัดนาสมบูรณ์วนาราม",
+      "en": "Wat Na Sombun Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 17, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 17 นาสมบูรณ์ ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-sombun-wanaram-66147080001"
+    }
+  },
+  {
+    "id": "66147080003",
+    "name": {
+      "th": "วัดศรีชมพู",
+      "en": "Wat Si Chomphu"
+    },
+    "address": {
+      "en_full": "Moo 19, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 19 วังใหม่ ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chomphu-66147080003"
+    }
+  },
+  {
+    "id": "66247080001",
+    "name": {
+      "th": "วัดป่าโนนขมิ้น",
+      "en": "Wat Pa Non Khamin"
+    },
+    "address": {
+      "en_full": "Moo 6, That, Wanon Niwat, Sakon Nakhon, 47120",
+      "th_full": "หมู่ 6 โนนแต้ ธาตุ วานรนิวาส สกลนคร 47120",
+      "subdistrict": {
+        "th": "ธาตุ",
+        "en": "That",
+        "slug": "that"
+      },
+      "district": {
+        "th": "วานรนิวาส",
+        "en": "Wanon Niwat",
+        "slug": "wanon-niwat"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-non-khamin-66247080001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540801001",
+    "name": {
+      "th": "วัดแม่คำมี",
+      "en": "Wat Mae Kham Mi"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Kham Mi, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 1 แม่คำมี หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "แม่คำมี",
+        "en": "Mae Kham Mi",
+        "slug": "mae-kham-mi"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-kham-mi-03540801001"
+    }
+  },
+  {
+    "id": "03540801002",
+    "name": {
+      "th": "วัดตำหนักธรรม",
+      "en": "Wat Tamnak Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Kham Mi, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 2 แม่คำมี หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "แม่คำมี",
+        "en": "Mae Kham Mi",
+        "slug": "mae-kham-mi"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tamnak-tham-03540801002"
+    }
+  }
+]

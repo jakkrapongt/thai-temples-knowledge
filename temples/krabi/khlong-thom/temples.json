@@ -1,0 +1,520 @@
+[
+  {
+    "id": "05810401001",
+    "name": {
+      "th": "วัดคลองท่อมใต้",
+      "en": "Wat Khlong Thom"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Thom Tai, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 2 คลองท่อมใต้ คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "คลองท่อมใต้",
+        "en": "Khlong Thom Tai",
+        "slug": "khlong-thom-tai"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-thom-05810401001"
+    }
+  },
+  {
+    "id": "05810402001",
+    "name": {
+      "th": "วัดบางคราม",
+      "en": "Wat Bang Khram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Thom Nuea, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 4 คลองท่อมเหนือ คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "คลองท่อมเหนือ",
+        "en": "Khlong Thom Nuea",
+        "slug": "khlong-thom-nuea"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khram-05810402001"
+    }
+  },
+  {
+    "id": "05810403001",
+    "name": {
+      "th": "วัดคลองพน",
+      "en": "Wat Khlong Phon"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Phon, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 1 คลองพน คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "คลองพน",
+        "en": "Khlong Phon",
+        "slug": "khlong-phon"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phon-05810403001"
+    }
+  },
+  {
+    "id": "05810403002",
+    "name": {
+      "th": "วัดคลองแรด",
+      "en": "Wat Ban Khlong Raet"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Phon, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 7 คลองพน คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "คลองพน",
+        "en": "Khlong Phon",
+        "slug": "khlong-phon"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khlong-raet-05810403002"
+    }
+  },
+  {
+    "id": "05810403003",
+    "name": {
+      "th": "วัดป่าไตรสรณคมน์",
+      "en": "Wat Pa Traisoranakom"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Phon, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 2 คลองพน คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "คลองพน",
+        "en": "Khlong Phon",
+        "slug": "khlong-phon"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-traisoranakom-05810403003"
+    }
+  },
+  {
+    "id": "05810404001",
+    "name": {
+      "th": "วัดทรายขาว",
+      "en": "Wat Sai Khao"
+    },
+    "address": {
+      "en_full": "Moo 2, Sai Khao, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 2 ทรายขาว คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "ทรายขาว",
+        "en": "Sai Khao",
+        "slug": "sai-khao"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-khao-05810404001"
+    }
+  },
+  {
+    "id": "05810406001",
+    "name": {
+      "th": "วัดพรุดินนา",
+      "en": "Wat Phru Din Na"
+    },
+    "address": {
+      "en_full": "Moo 2, Phru Din Na, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 2 พรุดินนา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "พรุดินนา",
+        "en": "Phru Din Na",
+        "slug": "phru-din-na"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phru-din-na-05810406001"
+    }
+  },
+  {
+    "id": "05810406002",
+    "name": {
+      "th": "วัดควนใหม่",
+      "en": "Wat Khuan Mai"
+    },
+    "address": {
+      "en_full": "Moo 4, Phru Din Na, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 4 พรุดินนา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "พรุดินนา",
+        "en": "Phru Din Na",
+        "slug": "phru-din-na"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-mai-05810406002"
+    }
+  },
+  {
+    "id": "05810406003",
+    "name": {
+      "th": "วัดเขาสามหน่วย",
+      "en": "Wat Khao Sam Nuai"
+    },
+    "address": {
+      "en_full": "Moo 3, Phru Din Na, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 3 พรุดินนา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "พรุดินนา",
+        "en": "Phru Din Na",
+        "slug": "phru-din-na"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-sam-nuai-05810406003"
+    }
+  },
+  {
+    "id": "05810407001",
+    "name": {
+      "th": "วัดพรุเตย",
+      "en": "Wat Phru Toei Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, Phela, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 4 เพหลา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "เพหลา",
+        "en": "Phela",
+        "slug": "phela"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phru-toei-nuea-05810407001"
+    }
+  },
+  {
+    "id": "05810407002",
+    "name": {
+      "th": "วัดเพหลา",
+      "en": "Wat Phe La"
+    },
+    "address": {
+      "en_full": "Moo 1, Phela, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 1 เพหลา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "เพหลา",
+        "en": "Phela",
+        "slug": "phela"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phe-la-05810407002"
+    }
+  },
+  {
+    "id": "65181040001",
+    "name": {
+      "th": "วัดบางใหญ่ธรรมาราม",
+      "en": "Wat Bang Yai Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Phela, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 6 บางใหญ่ เพหลา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "เพหลา",
+        "en": "Phela",
+        "slug": "phela"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-yai-thammaram-65181040001"
+    }
+  },
+  {
+    "id": "66181040001",
+    "name": {
+      "th": "วัดมะขามแก้ว",
+      "en": "Wat Makham Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 3, Phela, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 3 พรุเตย เพหลา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "เพหลา",
+        "en": "Phela",
+        "slug": "phela"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makham-kaeo-66181040001"
+    }
+  },
+  {
+    "id": "68181040001",
+    "name": {
+      "th": "วัดควนหวายแดง",
+      "en": "Wat Khuan Wai Daeng"
+    },
+    "address": {
+      "en_full": "Moo 9, Phru Din Na, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 9 ควนหวายแดง พรุดินนา คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "พรุดินนา",
+        "en": "Phru Din Na",
+        "slug": "phru-din-na"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-wai-daeng-68181040001"
+    }
+  }
+]

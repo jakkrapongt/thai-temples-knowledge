@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02160506001",
+    "name": {
+      "th": "วัดคลองเม่า",
+      "en": "Wat Khlong Mao"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Salut, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 6 โคกสลุด ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "โคกสลุด",
+        "en": "Khok Salut",
+        "slug": "khok-salut"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-mao-02160506001"
+    }
+  }
+]

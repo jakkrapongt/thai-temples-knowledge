@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02200501001",
+    "name": {
+      "th": "วัดพานทอง",
+      "en": "Wat Phan Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Phan Thong, Phan Thong, Chon Buri, 20160",
+      "th_full": "หมู่ 2 พานทอง พานทอง ชลบุรี 20160",
+      "subdistrict": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "district": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phan-thong-02200501001"
+    }
+  },
+  {
+    "id": "02200501002",
+    "name": {
+      "th": "วัดโคกท่าเจริญ",
+      "en": "Wat Khok Tha Charoen"
+    },
+    "address": {
+      "en_full": "Moo 8, Phan Thong, Phan Thong, Chon Buri, 20160",
+      "th_full": "หมู่ 8 พานทอง พานทอง ชลบุรี 20160",
+      "subdistrict": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "district": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-tha-charoen-02200501002"
+    }
+  }
+]

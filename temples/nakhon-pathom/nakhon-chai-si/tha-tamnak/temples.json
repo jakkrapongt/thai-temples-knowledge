@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730304001",
+    "name": {
+      "th": "วัดท่าตำหนัก",
+      "en": "Wat Tha Tamnak"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Tamnak, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 3 ท่าตำหนัก นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "ท่าตำหนัก",
+        "en": "Tha Tamnak",
+        "slug": "tha-tamnak"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-tamnak-02730304001"
+    }
+  }
+]

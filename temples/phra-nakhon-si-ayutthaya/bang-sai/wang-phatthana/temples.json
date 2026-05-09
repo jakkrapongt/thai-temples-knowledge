@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141306001",
+    "name": {
+      "th": "วัดวังชะโด",
+      "en": "Wat Wang Chado"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Phatthana, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 2 วังพัฒนา บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "วังพัฒนา",
+        "en": "Wang Phatthana",
+        "slug": "wang-phatthana"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-chado-02141306001"
+    }
+  },
+  {
+    "id": "02141306002",
+    "name": {
+      "th": "วัดดอนพัฒนาราม",
+      "en": "Wat Don Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Wang Phatthana, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 7 วังพัฒนา บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "วังพัฒนา",
+        "en": "Wang Phatthana",
+        "slug": "wang-phatthana"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phatthanaram-02141306002"
+    }
+  },
+  {
+    "id": "02141306003",
+    "name": {
+      "th": "วัดใหม่หนองคต",
+      "en": "Wat Mai Nong Khot."
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Phatthana, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 3 วังพัฒนา บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "วังพัฒนา",
+        "en": "Wang Phatthana",
+        "slug": "wang-phatthana"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-nong-khot-02141306003"
+    }
+  }
+]

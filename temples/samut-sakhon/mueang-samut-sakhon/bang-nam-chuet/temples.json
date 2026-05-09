@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740112001",
+    "name": {
+      "th": "วัดโพธิ์แจ้",
+      "en": "Wat Pho Chae"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Nam Chuet, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 3 บางน้ำจืด เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "บางน้ำจืด",
+        "en": "Bang Nam Chuet",
+        "slug": "bang-nam-chuet"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chae-02740112001"
+    }
+  },
+  {
+    "id": "02740112002",
+    "name": {
+      "th": "วัดเทพธงชัย",
+      "en": "Wat Thep Thong Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Nam Chuet, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 1 บางน้ำจืด เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "บางน้ำจืด",
+        "en": "Bang Nam Chuet",
+        "slug": "bang-nam-chuet"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-thong-chai-02740112002"
+    }
+  }
+]

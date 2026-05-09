@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05801101001",
+    "name": {
+      "th": "วัดท่ายาง",
+      "en": "Wat Tha Yang"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Yang, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 2 ท่ายาง ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-yang-05801101001"
+    }
+  },
+  {
+    "id": "05801101002",
+    "name": {
+      "th": "วัดควนสระบัว",
+      "en": "Wat Khuan Sa Bua"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Yang, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 2 ท่ายาง ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-sa-bua-05801101002"
+    }
+  }
+]

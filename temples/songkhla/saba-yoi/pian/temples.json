@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900603001",
+    "name": {
+      "th": "วัดตำแย",
+      "en": "Wat Tamyae"
+    },
+    "address": {
+      "en_full": "Moo 3, Pian, Saba Yoi, Songkhla, 90210",
+      "th_full": "หมู่ 3 เปียน สะบ้าย้อย สงขลา 90210",
+      "subdistrict": {
+        "th": "เปียน",
+        "en": "Pian",
+        "slug": "pian"
+      },
+      "district": {
+        "th": "สะบ้าย้อย",
+        "en": "Saba Yoi",
+        "slug": "saba-yoi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tamyae-05900603001"
+    }
+  },
+  {
+    "id": "05900603002",
+    "name": {
+      "th": "วัดบ้านเก่า",
+      "en": "Wat Ban Kao"
+    },
+    "address": {
+      "en_full": "Moo 3, Pian, Saba Yoi, Songkhla, 90210",
+      "th_full": "หมู่ 3 เปียน สะบ้าย้อย สงขลา 90210",
+      "subdistrict": {
+        "th": "เปียน",
+        "en": "Pian",
+        "slug": "pian"
+      },
+      "district": {
+        "th": "สะบ้าย้อย",
+        "en": "Saba Yoi",
+        "slug": "saba-yoi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kao-05900603002"
+    }
+  },
+  {
+    "id": "05900603003",
+    "name": {
+      "th": "วัดทุ่งเภา",
+      "en": "Wat Thung Phao"
+    },
+    "address": {
+      "en_full": "Moo 5, Pian, Saba Yoi, Songkhla, 90210",
+      "th_full": "หมู่ 5 เปียน สะบ้าย้อย สงขลา 90210",
+      "subdistrict": {
+        "th": "เปียน",
+        "en": "Pian",
+        "slug": "pian"
+      },
+      "district": {
+        "th": "สะบ้าย้อย",
+        "en": "Saba Yoi",
+        "slug": "saba-yoi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-phao-05900603003"
+    }
+  }
+]

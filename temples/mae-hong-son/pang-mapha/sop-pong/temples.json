@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03580701001",
+    "name": {
+      "th": "วัดสบป่อง",
+      "en": "Wat Ban Sop Pong"
+    },
+    "address": {
+      "en_full": "Moo 1, Sop Pong, Pang Mapha, Mae Hong Son, 58150",
+      "th_full": "หมู่ 1 สบป่อง ปางมะผ้า แม่ฮ่องสอน 58150",
+      "subdistrict": {
+        "th": "สบป่อง",
+        "en": "Sop Pong",
+        "slug": "sop-pong"
+      },
+      "district": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sop-pong-03580701001"
+    }
+  },
+  {
+    "id": "67158070001",
+    "name": {
+      "th": "วัดไร่ธรรมาราม",
+      "en": "Wat Rai Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Sop Pong, Pang Mapha, Mae Hong Son, 58150",
+      "th_full": "หมู่ 3 ไร่ สบป่อง ปางมะผ้า แม่ฮ่องสอน 58150",
+      "subdistrict": {
+        "th": "สบป่อง",
+        "en": "Sop Pong",
+        "slug": "sop-pong"
+      },
+      "district": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rai-thammaram-67158070001"
+    }
+  },
+  {
+    "id": "67258070001",
+    "name": {
+      "th": "วัดถ้ำเมยวดีวนาราม",
+      "en": "Wat Tham Mayawadi Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Sop Pong, Pang Mapha, Mae Hong Son, 58150",
+      "th_full": "หมู่ 3 ไร่ สบป่อง ปางมะผ้า แม่ฮ่องสอน 58150",
+      "subdistrict": {
+        "th": "สบป่อง",
+        "en": "Sop Pong",
+        "slug": "sop-pong"
+      },
+      "district": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-mayawadi-wanaram-67258070001"
+    }
+  }
+]

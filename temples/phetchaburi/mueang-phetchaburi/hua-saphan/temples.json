@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760118001",
+    "name": {
+      "th": "วัดเขมาภิรัตการาม",
+      "en": "Wat Khema Phirattika"
+    },
+    "address": {
+      "en_full": "Moo 10, Hua Saphan, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 10 หัวสะพาน เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หัวสะพาน",
+        "en": "Hua Saphan",
+        "slug": "hua-saphan"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khema-phirattika-02760118001"
+    }
+  },
+  {
+    "id": "02760118002",
+    "name": {
+      "th": "วัดบ่อหลวง",
+      "en": "Wat Bo Luang"
+    },
+    "address": {
+      "en_full": "Moo 11, Hua Saphan, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 11 หัวสะพาน เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หัวสะพาน",
+        "en": "Hua Saphan",
+        "slug": "hua-saphan"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-luang-02760118002"
+    }
+  },
+  {
+    "id": "02760118003",
+    "name": {
+      "th": "วัดเสาวคนธ์",
+      "en": "Wat Saowakhon"
+    },
+    "address": {
+      "en_full": "Moo 9, Hua Saphan, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 9 หัวสะพาน เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หัวสะพาน",
+        "en": "Hua Saphan",
+        "slug": "hua-saphan"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saowakhon-02760118003"
+    }
+  }
+]

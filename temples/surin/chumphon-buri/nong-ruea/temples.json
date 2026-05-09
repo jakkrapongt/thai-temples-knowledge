@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04320203004",
+    "name": {
+      "th": "วัดทุ่งสว่าง",
+      "en": "Wat Thung Sawang Hua Nakham"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Ruea, Chumphon Buri, Surin, 32190",
+      "th_full": "หมู่ 5 หนองเรือ ชุมพลบุรี สุรินทร์ 32190",
+      "subdistrict": {
+        "th": "หนองเรือ",
+        "en": "Nong Ruea",
+        "slug": "nong-ruea"
+      },
+      "district": {
+        "th": "ชุมพลบุรี",
+        "en": "Chumphon Buri",
+        "slug": "chumphon-buri"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-hua-nakham-04320203004"
+    }
+  }
+]

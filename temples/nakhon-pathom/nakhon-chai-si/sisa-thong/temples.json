@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730312001",
+    "name": {
+      "th": "วัดศรีษะทอง",
+      "en": "Wat Srisa Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Sisa Thong, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 1 ศีรษะทอง นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "ศีรษะทอง",
+        "en": "Sisa Thong",
+        "slug": "sisa-thong"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-srisa-thong-02730312001"
+    }
+  },
+  {
+    "id": "02730312002",
+    "name": {
+      "th": "วัดเสถียรรัตนาราม",
+      "en": "Wat Sathian Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Sisa Thong, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 4 ศีรษะทอง นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "ศีรษะทอง",
+        "en": "Sisa Thong",
+        "slug": "sisa-thong"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sathian-rattanaram-02730312002"
+    }
+  }
+]

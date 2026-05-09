@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240516001",
+    "name": {
+      "th": "วัดแสนภูดาษ",
+      "en": "Wat Saen Phu Dat"
+    },
+    "address": {
+      "en_full": "Moo 2, Saen Phu Dat, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 2 แสนภูดาษ บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "แสนภูดาษ",
+        "en": "Saen Phu Dat",
+        "slug": "saen-phu-dat"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saen-phu-dat-02240516001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02610507001",
+    "name": {
+      "th": "วัดหมกแถว",
+      "en": "Wat Mok Thaeo"
+    },
+    "address": {
+      "en_full": "88, Moo 1, Mok Thaeo, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "88 หมู่ 1 หมกแถว หมกแถว หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "หมกแถว",
+        "en": "Mok Thaeo",
+        "slug": "mok-thaeo"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mok-thaeo-02610507001"
+    }
+  },
+  {
+    "id": "02610507002",
+    "name": {
+      "th": "วัดดงเศรษฐี ",
+      "en": "Wat Dong Setthi"
+    },
+    "address": {
+      "en_full": "Moo 2, Mok Thaeo, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "หมู่ 2 หมกแถว หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "หมกแถว",
+        "en": "Mok Thaeo",
+        "slug": "mok-thaeo"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-setthi-02610507002"
+    }
+  }
+]

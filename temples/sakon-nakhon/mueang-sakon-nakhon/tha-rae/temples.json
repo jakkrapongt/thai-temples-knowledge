@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04470107001",
+    "name": {
+      "th": "วัดประดู่ธรรมาวาส",
+      "en": "Wat Pradu Thammawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Rae, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 2 ท่าแร่ เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ท่าแร่",
+        "en": "Tha Rae",
+        "slug": "tha-rae"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradu-thammawat-04470107001"
+    }
+  }
+]

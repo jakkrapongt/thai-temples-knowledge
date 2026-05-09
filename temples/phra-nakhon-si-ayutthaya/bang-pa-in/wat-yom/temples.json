@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140608001",
+    "name": {
+      "th": "วัดยม",
+      "en": "Wat Yom"
+    },
+    "address": {
+      "en_full": "Moo 1, Wat Yom, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 1 วัดยม บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "วัดยม",
+        "en": "Wat Yom",
+        "slug": "wat-yom"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yom-02140608001"
+    }
+  },
+  {
+    "id": "02140608002",
+    "name": {
+      "th": "วัดลาดระโหง",
+      "en": "Wat Lat Rahong"
+    },
+    "address": {
+      "en_full": "Moo 5, Wat Yom, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 5 วัดยม บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "วัดยม",
+        "en": "Wat Yom",
+        "slug": "wat-yom"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-rahong-02140608002"
+    }
+  },
+  {
+    "id": "02140608003",
+    "name": {
+      "th": "วัดกลาง",
+      "en": "Wat Klang Khun Phaen"
+    },
+    "address": {
+      "en_full": "Moo 4, Wat Yom, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 4 วัดยม บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "วัดยม",
+        "en": "Wat Yom",
+        "slug": "wat-yom"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-khun-phaen-02140608003"
+    }
+  }
+]

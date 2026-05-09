@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140311001",
+    "name": {
+      "th": "วัดใหญ่เทพนิมิตร",
+      "en": "Wat Yai Thepnimit"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Thai, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 2 สามไถ นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "สามไถ",
+        "en": "Sam Thai",
+        "slug": "sam-thai"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-thepnimit-02140311001"
+    }
+  },
+  {
+    "id": "02140311002",
+    "name": {
+      "th": "วัดสามไถ",
+      "en": "Wat Sam Thai"
+    },
+    "address": {
+      "en_full": "Moo 1, Sam Thai, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 1 สามไถ นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "สามไถ",
+        "en": "Sam Thai",
+        "slug": "sam-thai"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-thai-02140311002"
+    }
+  }
+]

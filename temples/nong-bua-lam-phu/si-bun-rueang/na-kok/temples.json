@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04390205001",
+    "name": {
+      "th": "วัดป่ารัตนศิลาอาสน์",
+      "en": "Wat Pa Rattana Sila Asan"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 3 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-rattana-sila-asan-04390205001"
+    }
+  },
+  {
+    "id": "04390405001",
+    "name": {
+      "th": "วัดจันทราราม",
+      "en": "Wat Chan Thraram"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 8 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-thraram-04390405001"
+    }
+  },
+  {
+    "id": "04390405002",
+    "name": {
+      "th": "วัดทรงธรรมเจริญ",
+      "en": "Wat Song Tham Charoen"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 4 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-tham-charoen-04390405002"
+    }
+  },
+  {
+    "id": "04390405003",
+    "name": {
+      "th": "วัดทุ่งสว่าง",
+      "en": "Wat Thung Sawang"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 5 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-04390405003"
+    }
+  },
+  {
+    "id": "04390405004",
+    "name": {
+      "th": "วัดป่าพุทธศิลาอาสน์",
+      "en": "Wat Pa Phuttha Sila Asan"
+    },
+    "address": {
+      "en_full": "Moo 14, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 14 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phuttha-sila-asan-04390405004"
+    }
+  },
+  {
+    "id": "04390405005",
+    "name": {
+      "th": "วัดศรีแก้ว",
+      "en": "Wat Si Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 6 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-kaeo-04390405005"
+    }
+  },
+  {
+    "id": "04390405006",
+    "name": {
+      "th": "วัดศรีจันทร์",
+      "en": "Wat Si Chan"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 3 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chan-04390405006"
+    }
+  },
+  {
+    "id": "04390405007",
+    "name": {
+      "th": "วัดสว่างเทพนาราม",
+      "en": "Wat Sawang Thep Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 9 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-thep-wanaram-04390405007"
+    }
+  },
+  {
+    "id": "04390405008",
+    "name": {
+      "th": "วัดสุวนาราม",
+      "en": "Wat Suwanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 2 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwanaram-04390405008"
+    }
+  },
+  {
+    "id": "04390405009",
+    "name": {
+      "th": "วัดอรัญญาวาส",
+      "en": "Wat Aranyawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 1 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyawat-04390405009"
+    }
+  },
+  {
+    "id": "04390405014",
+    "name": {
+      "th": "วัดป่าสหธรรมวนาราม",
+      "en": "Wat Pa Saha Tham Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 1 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-saha-tham-wanaram-04390405014"
+    }
+  },
+  {
+    "id": "04390405015",
+    "name": {
+      "th": "วัดสว่างสุขสำราญ",
+      "en": "Wat Sawang Suk Samran"
+    },
+    "address": {
+      "en_full": "Moo 19, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 19 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-suk-samran-04390405015"
+    }
+  },
+  {
+    "id": "04390405016",
+    "name": {
+      "th": "วัดประชานิยม",
+      "en": "Wat Pracha Niyom"
+    },
+    "address": {
+      "en_full": "Moo 10, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 10 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-niyom-04390405016"
+    }
+  },
+  {
+    "id": "04390405017",
+    "name": {
+      "th": "วัดอุทุมพร",
+      "en": "Wat Uthum Phon"
+    },
+    "address": {
+      "en_full": "Moo 11, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 11 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthum-phon-04390405017"
+    }
+  },
+  {
+    "id": "04390405018",
+    "name": {
+      "th": "วัดปทุมวนาราม",
+      "en": "Wat Pathum Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 12, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 12 นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-wanaram-04390405018"
+    }
+  },
+  {
+    "id": "63239040002",
+    "name": {
+      "th": "วัดป่าริมทองพิพัฒนาราม",
+      "en": "Wat Pa Rim Thong Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 23, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 23 ริมทองพัฒนา นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-rim-thong-phatthanaram-63239040002"
+    }
+  },
+  {
+    "id": "66139040002",
+    "name": {
+      "th": "วัดท่าวารีวนาราม",
+      "en": "Wat Tha Wari Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 17, Na Kok, Si Bun Rueang, Nong Bua Lam Phu, 39180",
+      "th_full": "หมู่ 17 ท่าวารี นากอก ศรีบุญเรือง หนองบัวลำภู 39180",
+      "subdistrict": {
+        "th": "นากอก",
+        "en": "Na Kok",
+        "slug": "na-kok"
+      },
+      "district": {
+        "th": "ศรีบุญเรือง",
+        "en": "Si Bun Rueang",
+        "slug": "si-bun-rueang"
+      },
+      "province": {
+        "th": "หนองบัวลำภู",
+        "en": "Nong Bua Lam Phu",
+        "slug": "nong-bua-lam-phu",
+        "code": "39"
+      },
+      "postal_code": "39180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-wari-wanaram-66139040002"
+    }
+  }
+]

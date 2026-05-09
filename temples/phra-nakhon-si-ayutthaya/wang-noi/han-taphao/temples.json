@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141107001",
+    "name": {
+      "th": "วัดวงษ์สวรรค์",
+      "en": "Wat Wong Sawan"
+    },
+    "address": {
+      "en_full": "Moo 1, Han Taphao, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 1 หันตะเภา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "หันตะเภา",
+        "en": "Han Taphao",
+        "slug": "han-taphao"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wong-sawan-02141107001"
+    }
+  },
+  {
+    "id": "02141107002",
+    "name": {
+      "th": "วัดลำบัว",
+      "en": "Wat Lam Bua"
+    },
+    "address": {
+      "en_full": "Moo 3, Han Taphao, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 3 หันตะเภา วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "หันตะเภา",
+        "en": "Han Taphao",
+        "slug": "han-taphao"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-bua-02141107002"
+    }
+  }
+]

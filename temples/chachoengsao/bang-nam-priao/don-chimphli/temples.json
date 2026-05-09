@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02240308001",
+    "name": {
+      "th": "วัดรามัญคลองสิบเจ็ด",
+      "en": "Wat Raman"
+    },
+    "address": {
+      "en_full": "Moo 10, Don Chimphli, Bang Nam Priao, Chachoengsao, 24170",
+      "th_full": "หมู่ 10 ดอนฉิมพลี บางน้ำเปรี้ยว ฉะเชิงเทรา 24170",
+      "subdistrict": {
+        "th": "ดอนฉิมพลี",
+        "en": "Don Chimphli",
+        "slug": "don-chimphli"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-raman-02240308001"
+    }
+  },
+  {
+    "id": "02240308002",
+    "name": {
+      "th": "วัดสุวรรณเตมีย์",
+      "en": "Wat Suwan Temi"
+    },
+    "address": {
+      "en_full": "Moo 11, Don Chimphli, Bang Nam Priao, Chachoengsao, 24170",
+      "th_full": "หมู่ 11 ดอนฉิมพลี บางน้ำเปรี้ยว ฉะเชิงเทรา 24170",
+      "subdistrict": {
+        "th": "ดอนฉิมพลี",
+        "en": "Don Chimphli",
+        "slug": "don-chimphli"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-temi-02240308002"
+    }
+  },
+  {
+    "id": "02240308003",
+    "name": {
+      "th": "วัดตีตะเรด",
+      "en": "Wat Ti Taret"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Chimphli, Bang Nam Priao, Chachoengsao, 24170",
+      "th_full": "หมู่ 2 ดอนฉิมพลี บางน้ำเปรี้ยว ฉะเชิงเทรา 24170",
+      "subdistrict": {
+        "th": "ดอนฉิมพลี",
+        "en": "Don Chimphli",
+        "slug": "don-chimphli"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ti-taret-02240308003"
+    }
+  }
+]

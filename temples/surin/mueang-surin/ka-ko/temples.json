@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04320103002",
+    "name": {
+      "th": "วัดชัยบุรี",
+      "en": "Wat Chai Buri"
+    },
+    "address": {
+      "en_full": "113, Moo 8, Ka Ko, Mueang Surin, Surin, 32000",
+      "th_full": "113 หมู่ 8 กาเกาะ กาเกาะ เมืองสุรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "กาเกาะ",
+        "en": "Ka Ko",
+        "slug": "ka-ko"
+      },
+      "district": {
+        "th": "เมืองสุรินทร์",
+        "en": "Mueang Surin",
+        "slug": "mueang-surin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-buri-04320103002"
+    }
+  },
+  {
+    "id": "04320103004",
+    "name": {
+      "th": "วัดโคกอารักษ์",
+      "en": "Wat Khok Arak"
+    },
+    "address": {
+      "en_full": "Moo 7, Ka Ko, Mueang Surin, Surin, 32000",
+      "th_full": "หมู่ 7 กาเกาะ เมืองสุรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "กาเกาะ",
+        "en": "Ka Ko",
+        "slug": "ka-ko"
+      },
+      "district": {
+        "th": "เมืองสุรินทร์",
+        "en": "Mueang Surin",
+        "slug": "mueang-surin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-arak-04320103004"
+    }
+  },
+  {
+    "id": "65132010001",
+    "name": {
+      "th": "วัดระกาคุณาราม",
+      "en": "Wat Raka Khunaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Ka Ko, Mueang Surin, Surin, 32000",
+      "th_full": "หมู่ 10 ระกากวย กาเกาะ เมืองสุรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "กาเกาะ",
+        "en": "Ka Ko",
+        "slug": "ka-ko"
+      },
+      "district": {
+        "th": "เมืองสุรินทร์",
+        "en": "Mueang Surin",
+        "slug": "mueang-surin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-raka-khunaram-65132010001"
+    }
+  }
+]

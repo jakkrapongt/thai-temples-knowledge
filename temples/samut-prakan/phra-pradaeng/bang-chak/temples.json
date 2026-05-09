@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110403001",
+    "name": {
+      "th": "วัดชมนิมิตร",
+      "en": "Wat Chom Nimit"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Chak, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 3 บางจาก พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-nimit-02110403001"
+    }
+  },
+  {
+    "id": "02110403002",
+    "name": {
+      "th": "วัดชังเรือง",
+      "en": "Wat Chang Rueang Phaowanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Chak, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 7 บางจาก พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-rueang-phaowanaram-02110403002"
+    }
+  }
+]

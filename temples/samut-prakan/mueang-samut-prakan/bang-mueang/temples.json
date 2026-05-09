@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110103001",
+    "name": {
+      "th": "วัดมหาวงษ์",
+      "en": "Wat Maha Wong"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Mueang, Mueang Samut Prakan, Samut Prakan, 10270",
+      "th_full": "หมู่ 3 บางเมือง เมืองสมุทรปราการ สมุทรปราการ 10270",
+      "subdistrict": {
+        "th": "บางเมือง",
+        "en": "Bang Mueang",
+        "slug": "bang-mueang"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-wong-02110103001"
+    }
+  },
+  {
+    "id": "02110103002",
+    "name": {
+      "th": "วัดบางปิ้ง",
+      "en": "Wat Bang Ping"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Mueang, Mueang Samut Prakan, Samut Prakan, 10270",
+      "th_full": "หมู่ 5 บางเมือง เมืองสมุทรปราการ สมุทรปราการ 10270",
+      "subdistrict": {
+        "th": "บางเมือง",
+        "en": "Bang Mueang",
+        "slug": "bang-mueang"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-ping-02110103002"
+    }
+  }
+]

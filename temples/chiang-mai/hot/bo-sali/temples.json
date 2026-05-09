@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03501605001",
+    "name": {
+      "th": "วัดทุ่งหลวง",
+      "en": "Ban Thung Luang"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Sali, Hot, Chiang Mai, 50240",
+      "th_full": "หมู่ 5 บ่อสลี ฮอด เชียงใหม่ 50240",
+      "subdistrict": {
+        "th": "บ่อสลี",
+        "en": "Bo Sali",
+        "slug": "bo-sali"
+      },
+      "district": {
+        "th": "ฮอด",
+        "en": "Hot",
+        "slug": "hot"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/ban-thung-luang-03501605001"
+    }
+  },
+  {
+    "id": "03501605002",
+    "name": {
+      "th": "วัดบ่อสลี",
+      "en": "Wat Ban Bo Sali"
+    },
+    "address": {
+      "en_full": "Moo 6, Bo Sali, Hot, Chiang Mai, 50240",
+      "th_full": "หมู่ 6 บ่อสลี ฮอด เชียงใหม่ 50240",
+      "subdistrict": {
+        "th": "บ่อสลี",
+        "en": "Bo Sali",
+        "slug": "bo-sali"
+      },
+      "district": {
+        "th": "ฮอด",
+        "en": "Hot",
+        "slug": "hot"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-bo-sali-03501605002"
+    }
+  },
+  {
+    "id": "03501605004",
+    "name": {
+      "th": "วัดทุ่งสน",
+      "en": "Wat Thung Son"
+    },
+    "address": {
+      "en_full": "Moo 8, Bo Sali, Hot, Chiang Mai, 50240",
+      "th_full": "หมู่ 8 บ่อสลี ฮอด เชียงใหม่ 50240",
+      "subdistrict": {
+        "th": "บ่อสลี",
+        "en": "Bo Sali",
+        "slug": "bo-sali"
+      },
+      "district": {
+        "th": "ฮอด",
+        "en": "Hot",
+        "slug": "hot"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-son-03501605004"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05820601001",
+    "name": {
+      "th": "วัดนางย่อน",
+      "en": "Wat Nang Yon"
+    },
+    "address": {
+      "en_full": "Moo 2, Khura, Khura Buri, Phangnga, 82150",
+      "th_full": "หมู่ 2 คุระ คุระบุรี พังงา 82150",
+      "subdistrict": {
+        "th": "คุระ",
+        "en": "Khura",
+        "slug": "khura"
+      },
+      "district": {
+        "th": "คุระบุรี",
+        "en": "Khura Buri",
+        "slug": "khura-buri"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-yon-05820601001"
+    }
+  },
+  {
+    "id": "05820601002",
+    "name": {
+      "th": "วัดบ้านเตรียม",
+      "en": "Wat Ban Triam"
+    },
+    "address": {
+      "en_full": "Moo 9, Khura, Khura Buri, Phangnga, 82150",
+      "th_full": "หมู่ 9 บางหว้า คุระ คุระบุรี พังงา 82150",
+      "subdistrict": {
+        "th": "คุระ",
+        "en": "Khura",
+        "slug": "khura"
+      },
+      "district": {
+        "th": "คุระบุรี",
+        "en": "Khura Buri",
+        "slug": "khura-buri"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-triam-05820601002"
+    }
+  }
+]

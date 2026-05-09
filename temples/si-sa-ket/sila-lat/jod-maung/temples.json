@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04332204001",
+    "name": {
+      "th": "วัดโพธาราม",
+      "en": "Wat Khro Tharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Jod Maung, Sila Lat, Si Sa Ket, 33160",
+      "th_full": "หมู่ 4 โจดม่วง ศิลาลาด ศรีสะเกษ 33160",
+      "subdistrict": {
+        "th": "โจดม่วง",
+        "en": "Jod Maung",
+        "slug": "jod-maung"
+      },
+      "district": {
+        "th": "ศิลาลาด",
+        "en": "Sila Lat",
+        "slug": "sila-lat"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khro-tharam-04332204001"
+    }
+  },
+  {
+    "id": "04332204003",
+    "name": {
+      "th": "วัดบ้านชาดโง",
+      "en": "Wat Ban Chat Ngo"
+    },
+    "address": {
+      "en_full": "Moo 8, Jod Maung, Sila Lat, Si Sa Ket, 33160",
+      "th_full": "หมู่ 8 โจดม่วง ศิลาลาด ศรีสะเกษ 33160",
+      "subdistrict": {
+        "th": "โจดม่วง",
+        "en": "Jod Maung",
+        "slug": "jod-maung"
+      },
+      "district": {
+        "th": "ศิลาลาด",
+        "en": "Sila Lat",
+        "slug": "sila-lat"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chat-ngo-04332204003"
+    }
+  },
+  {
+    "id": "04332204004",
+    "name": {
+      "th": "วัดสันติสุขธรรมาราม",
+      "en": "Wat Santi Suk Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Jod Maung, Sila Lat, Si Sa Ket, 33160",
+      "th_full": "หมู่ 7 โจดม่วง ศิลาลาด ศรีสะเกษ 33160",
+      "subdistrict": {
+        "th": "โจดม่วง",
+        "en": "Jod Maung",
+        "slug": "jod-maung"
+      },
+      "district": {
+        "th": "ศิลาลาด",
+        "en": "Sila Lat",
+        "slug": "sila-lat"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santi-suk-thammaram-04332204004"
+    }
+  }
+]

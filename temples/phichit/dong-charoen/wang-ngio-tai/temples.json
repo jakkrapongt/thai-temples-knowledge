@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02660513001",
+    "name": {
+      "th": "วัดบรรพตสุทธาราม",
+      "en": "Wat Banphot Suttharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Ngio Tai, Dong Charoen, Phichit, 66210",
+      "th_full": "หมู่ 5 วังงิ้วใต้ ดงเจริญ พิจิตร 66210",
+      "subdistrict": {
+        "th": "วังงิ้วใต้",
+        "en": "Wang Ngio Tai",
+        "slug": "wang-ngio-tai"
+      },
+      "district": {
+        "th": "ดงเจริญ",
+        "en": "Dong Charoen",
+        "slug": "dong-charoen"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-banphot-suttharam-02660513001"
+    }
+  }
+]

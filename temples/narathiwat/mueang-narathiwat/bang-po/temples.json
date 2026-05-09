@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05960104001",
+    "name": {
+      "th": "วัดบางปอ",
+      "en": "Wat Bang Po"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Po, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 2 บางปอ เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "บางปอ",
+        "en": "Bang Po",
+        "slug": "bang-po"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-po-05960104001"
+    }
+  },
+  {
+    "id": "63196010001",
+    "name": {
+      "th": "วัดขวัญไม้งาม",
+      "en": "Wat Khwan Mai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Po, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 10 ไม้งาม บางปอ เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "บางปอ",
+        "en": "Bang Po",
+        "slug": "bang-po"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khwan-mai-ngam-63196010001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140309001",
+    "name": {
+      "th": "วัดมาบพระจันทร์",
+      "en": "Wat Map Phra Chan"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Pling, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 1 หนองปลิง นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "หนองปลิง",
+        "en": "Nong Pling",
+        "slug": "nong-pling"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-phra-chan-02140309001"
+    }
+  },
+  {
+    "id": "02140309002",
+    "name": {
+      "th": "วัดหนองโคก",
+      "en": "Wat Nong Khok"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Pling, Nakhon Luang, Phra Nakhon Si Ayutthaya, 13260",
+      "th_full": "หมู่ 3 หนองปลิง นครหลวง พระนครศรีอยุธยา 13260",
+      "subdistrict": {
+        "th": "หนองปลิง",
+        "en": "Nong Pling",
+        "slug": "nong-pling"
+      },
+      "district": {
+        "th": "นครหลวง",
+        "en": "Nakhon Luang",
+        "slug": "nakhon-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khok-02140309002"
+    }
+  }
+]

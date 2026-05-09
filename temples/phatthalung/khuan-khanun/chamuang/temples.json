@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05930513001",
+    "name": {
+      "th": "วัดท้ายวัง",
+      "en": "Wat Thai Wang"
+    },
+    "address": {
+      "en_full": "Moo 10, Chamuang, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 10 ชะมวง ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "ชะมวง",
+        "en": "Chamuang",
+        "slug": "chamuang"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-wang-05930513001"
+    }
+  },
+  {
+    "id": "05930513002",
+    "name": {
+      "th": "วัดล้อ",
+      "en": "Tham Khao Lom Monastic Residence"
+    },
+    "address": {
+      "en_full": "Moo 9, Chamuang, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 9 ชะมวง ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "ชะมวง",
+        "en": "Chamuang",
+        "slug": "chamuang"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/tham-khao-lom-monastic-residence-05930513002"
+    }
+  },
+  {
+    "id": "05930513003",
+    "name": {
+      "th": "วัดพิกุลทอง",
+      "en": "Wat Phikun Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Chamuang, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 2 ชะมวง ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "ชะมวง",
+        "en": "Chamuang",
+        "slug": "chamuang"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-thong-05930513003"
+    }
+  }
+]

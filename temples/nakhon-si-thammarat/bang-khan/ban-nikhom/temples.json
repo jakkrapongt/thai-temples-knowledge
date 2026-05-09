@@ -1,0 +1,39 @@
+[
+  {
+    "id": "63180170001",
+    "name": {
+      "th": "วัดนิคมพัฒนาราม",
+      "en": "Wat Klang Nikom Phatthana Ram"
+    },
+    "address": {
+      "en_full": "Moo 10, Ban Nikhom, Bang Khan, Nakhon Si Thammarat, 80360",
+      "th_full": "หมู่ 10 นิคม บ้านนิคม บางขัน นครศรีธรรมราช 80360",
+      "subdistrict": {
+        "th": "บ้านนิคม",
+        "en": "Ban Nikhom",
+        "slug": "ban-nikhom"
+      },
+      "district": {
+        "th": "บางขัน",
+        "en": "Bang Khan",
+        "slug": "bang-khan"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80360"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-nikom-phatthana-ram-63180170001"
+    }
+  }
+]

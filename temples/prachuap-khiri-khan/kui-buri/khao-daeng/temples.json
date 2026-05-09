@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05770203001",
+    "name": {
+      "th": "วัดเขาแดง",
+      "en": "Wat Khao Daeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Daeng, Kui Buri, Prachuap Khiri Khan, 77150",
+      "th_full": "หมู่ 2 เขาแดง กุยบุรี ประจวบคีรีขันธ์ 77150",
+      "subdistrict": {
+        "th": "เขาแดง",
+        "en": "Khao Daeng",
+        "slug": "khao-daeng"
+      },
+      "district": {
+        "th": "กุยบุรี",
+        "en": "Kui Buri",
+        "slug": "kui-buri"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-daeng-05770203001"
+    }
+  },
+  {
+    "id": "05770203002",
+    "name": {
+      "th": "วัดทุ่งน้อย",
+      "en": "Wat Thung Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Daeng, Kui Buri, Prachuap Khiri Khan, 77150",
+      "th_full": "หมู่ 3 เขาแดง กุยบุรี ประจวบคีรีขันธ์ 77150",
+      "subdistrict": {
+        "th": "เขาแดง",
+        "en": "Khao Daeng",
+        "slug": "khao-daeng"
+      },
+      "district": {
+        "th": "กุยบุรี",
+        "en": "Kui Buri",
+        "slug": "kui-buri"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-noi-05770203002"
+    }
+  }
+]

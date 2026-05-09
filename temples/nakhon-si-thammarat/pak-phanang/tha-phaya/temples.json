@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05801216001",
+    "name": {
+      "th": "วัดสระ",
+      "en": "Wat Sa Nang Manora"
+    },
+    "address": {
+      "en_full": "Moo 9, Tha Phaya, Pak Phanang, Nakhon Si Thammarat, 92140",
+      "th_full": "หมู่ 9 ท่าพญา ปากพนัง นครศรีธรรมราช 92140",
+      "subdistrict": {
+        "th": "ท่าพญา",
+        "en": "Tha Phaya",
+        "slug": "tha-phaya"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-nang-manora-05801216001"
+    }
+  }
+]

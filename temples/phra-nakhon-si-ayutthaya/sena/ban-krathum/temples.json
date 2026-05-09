@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141210001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Krathum, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 6 บ้านกระทุ่ม เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "บ้านกระทุ่ม",
+        "en": "Ban Krathum",
+        "slug": "ban-krathum"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-02141210001"
+    }
+  },
+  {
+    "id": "02141210002",
+    "name": {
+      "th": "วัดใบบัว",
+      "en": "Wat Bai Bua"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Krathum, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 2 ใบบัว บ้านกระทุ่ม เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "บ้านกระทุ่ม",
+        "en": "Ban Krathum",
+        "slug": "ban-krathum"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bai-bua-02141210002"
+    }
+  }
+]

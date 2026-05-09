@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230203001",
+    "name": {
+      "th": "วัดเกษมสีมาราม",
+      "en": "Wat Kasem Simaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Hat Lek, Khlong Yai, Trat, 23110",
+      "th_full": "หมู่ 4 หาดเล็ก คลองใหญ่ ตราด 23110",
+      "subdistrict": {
+        "th": "หาดเล็ก",
+        "en": "Hat Lek",
+        "slug": "hat-lek"
+      },
+      "district": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasem-simaram-02230203001"
+    }
+  },
+  {
+    "id": "02230203002",
+    "name": {
+      "th": "วัดคลองมะขาม",
+      "en": "Wat Khlong Makham"
+    },
+    "address": {
+      "en_full": "Moo 1, Hat Lek, Khlong Yai, Trat, 23110",
+      "th_full": "หมู่ 1 หาดเล็ก คลองใหญ่ ตราด 23110",
+      "subdistrict": {
+        "th": "หาดเล็ก",
+        "en": "Hat Lek",
+        "slug": "hat-lek"
+      },
+      "district": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-makham-02230203002"
+    }
+  },
+  {
+    "id": "02230203003",
+    "name": {
+      "th": "วัดหาดทรายแดง",
+      "en": "Wat Hadsaidang Trat"
+    },
+    "address": {
+      "en_full": "Moo 3, Hat Lek, Khlong Yai, Trat, 23110",
+      "th_full": "หมู่ 3 หาดเล็ก คลองใหญ่ ตราด 23110",
+      "subdistrict": {
+        "th": "หาดเล็ก",
+        "en": "Hat Lek",
+        "slug": "hat-lek"
+      },
+      "district": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hadsaidang-trat-02230203003"
+    }
+  }
+]

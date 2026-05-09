@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05901002001",
+    "name": {
+      "th": "วัดหัวถนน",
+      "en": "Wat Hua Din"
+    },
+    "address": {
+      "en_full": "Moo 8, Prik, Sadao, Songkhla, 90120",
+      "th_full": "หมู่ 8 ปริก สะเดา สงขลา 90120",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-din-05901002001"
+    }
+  },
+  {
+    "id": "05901002002",
+    "name": {
+      "th": "วัดบ้านใหม่",
+      "en": "Wat Ban Mai"
+    },
+    "address": {
+      "en_full": "Moo 1, Prik, Sadao, Songkhla, 90120",
+      "th_full": "หมู่ 1 ปริก สะเดา สงขลา 90120",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mai-05901002002"
+    }
+  },
+  {
+    "id": "05901002003",
+    "name": {
+      "th": "วัดควนนิมิต",
+      "en": "Wat Khuan Nimit"
+    },
+    "address": {
+      "en_full": "Moo 10, Prik, Sadao, Songkhla, 90120",
+      "th_full": "หมู่ 10 ปริก สะเดา สงขลา 90120",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-nimit-05901002003"
+    }
+  },
+  {
+    "id": "05901002004",
+    "name": {
+      "th": "วัดบุญศิริประชาชื่น",
+      "en": "Wat Bun Siri Pracha Chuen"
+    },
+    "address": {
+      "en_full": "Moo 11, Prik, Sadao, Songkhla, 90120",
+      "th_full": "หมู่ 11 ปริก สะเดา สงขลา 90120",
+      "subdistrict": {
+        "th": "ปริก",
+        "en": "Prik",
+        "slug": "prik"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-siri-pracha-chuen-05901002004"
+    }
+  }
+]

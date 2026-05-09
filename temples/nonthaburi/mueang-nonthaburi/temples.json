@@ -1,0 +1,1889 @@
+[
+  {
+    "id": "02120101001",
+    "name": {
+      "th": "วัดเขมาภิรตาราม",
+      "en": "Wat Khema Phirataram"
+    },
+    "address": {
+      "en_full": "Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khema-phirataram-02120101001"
+    }
+  },
+  {
+    "id": "02120101002",
+    "name": {
+      "th": "วัดปากน้ำ",
+      "en": "Wat Pak Nam Nonthaburi"
+    },
+    "address": {
+      "en_full": "Moo 9, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 9 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-nam-nonthaburi-02120101002"
+    }
+  },
+  {
+    "id": "02120101003",
+    "name": {
+      "th": "วัดบางแพรกเหนือ",
+      "en": "Wat Bang Phraek Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 2 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phraek-nuea-02120101003"
+    }
+  },
+  {
+    "id": "02120101004",
+    "name": {
+      "th": "วัดลานนาบุญ",
+      "en": "Wat Lan Na Bun"
+    },
+    "address": {
+      "en_full": "Moo 9, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 9 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lan-na-bun-02120101004"
+    }
+  },
+  {
+    "id": "02120101005",
+    "name": {
+      "th": "วัดพลับพลา",
+      "en": "Wat Phlapphla"
+    },
+    "address": {
+      "en_full": "Moo 9, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 9 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phlapphla-02120101005"
+    }
+  },
+  {
+    "id": "02120101006",
+    "name": {
+      "th": "วัดบางแพรกใต้",
+      "en": "Wat Bang Phraek Tai"
+    },
+    "address": {
+      "en_full": "Moo 3, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phraek-tai-02120101006"
+    }
+  },
+  {
+    "id": "02120101007",
+    "name": {
+      "th": "วัดท้ายเมือง",
+      "en": "Wat Thai Mueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 1 ตลาดขวัญ สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-mueang-02120101007"
+    }
+  },
+  {
+    "id": "02120101008",
+    "name": {
+      "th": "วัดนครอินทร์",
+      "en": "Wat Nakhon In"
+    },
+    "address": {
+      "en_full": "Moo 6, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 6 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nakhon-in-02120101008"
+    }
+  },
+  {
+    "id": "02120101009",
+    "name": {
+      "th": "วัดทินกรนิมิต",
+      "en": "Wat Thin Nakon Nimit"
+    },
+    "address": {
+      "en_full": "Moo 4, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thin-nakon-nimit-02120101009"
+    }
+  },
+  {
+    "id": "02120101010",
+    "name": {
+      "th": "วัดบางขวาง",
+      "en": "Wat Bang Khwang"
+    },
+    "address": {
+      "en_full": "Moo 4, Suan Yai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 สวนใหญ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "สวนใหญ่",
+        "en": "Suan Yai",
+        "slug": "suan-yai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khwang-02120101010"
+    }
+  },
+  {
+    "id": "02120103001",
+    "name": {
+      "th": "วัดฝาง",
+      "en": "Wat Fang"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Khen, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางเขน เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางเขน",
+        "en": "Bang Khen",
+        "slug": "bang-khen"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-fang-02120103001"
+    }
+  },
+  {
+    "id": "02120103002",
+    "name": {
+      "th": "วัดกำแพง",
+      "en": "Wat Kumpang"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Khen, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 8 บางเขน เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางเขน",
+        "en": "Bang Khen",
+        "slug": "bang-khen"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kumpang-02120103002"
+    }
+  },
+  {
+    "id": "02120103003",
+    "name": {
+      "th": "วัดโพธิ์ทองล่าง",
+      "en": "Wat Pho Thong Lang Temple"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Khen, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 7 บางเขน เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางเขน",
+        "en": "Bang Khen",
+        "slug": "bang-khen"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thong-lang-temple-02120103003"
+    }
+  },
+  {
+    "id": "02120103004",
+    "name": {
+      "th": "วัดทางหลวง",
+      "en": "Wat Thang Luang"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Khen, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 6 บางเขน เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางเขน",
+        "en": "Bang Khen",
+        "slug": "bang-khen"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thang-luang-02120103004"
+    }
+  },
+  {
+    "id": "02120103005",
+    "name": {
+      "th": "วัดกล้วย",
+      "en": "Wat Kluai"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Khen, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 5 บางเขน เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางเขน",
+        "en": "Bang Khen",
+        "slug": "bang-khen"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kluai-02120103005"
+    }
+  },
+  {
+    "id": "02120103006",
+    "name": {
+      "th": "วัดพุทธปัญญา",
+      "en": "Wat Phuttha Panya"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Khen, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 7 บางเขน เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางเขน",
+        "en": "Bang Khen",
+        "slug": "bang-khen"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-panya-02120103006"
+    }
+  },
+  {
+    "id": "02120104001",
+    "name": {
+      "th": "วัดกลางบางซื่อ",
+      "en": "Wat Klang Bang Sue"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Kraso, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 6 บางกระสอ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกระสอ",
+        "en": "Bang Kraso",
+        "slug": "bang-kraso"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-bang-sue-02120104001"
+    }
+  },
+  {
+    "id": "02120104002",
+    "name": {
+      "th": "วัดแคนอก",
+      "en": "Wat Khae Nok"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Kraso, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 2 บางกระสอ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกระสอ",
+        "en": "Bang Kraso",
+        "slug": "bang-kraso"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khae-nok-02120104002"
+    }
+  },
+  {
+    "id": "02120104003",
+    "name": {
+      "th": "วัดแจ้งศิริสัมพันธ์",
+      "en": "Wat Chaeng Siri Samphan"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Kraso, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 5 บางกระสอ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกระสอ",
+        "en": "Bang Kraso",
+        "slug": "bang-kraso"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-siri-samphan-02120104003"
+    }
+  },
+  {
+    "id": "02120104004",
+    "name": {
+      "th": "วัดสมรโกฎิ",
+      "en": "Wat Samon Kot"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Kraso, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 8 บางกระสอ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกระสอ",
+        "en": "Bang Kraso",
+        "slug": "bang-kraso"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samon-kot-02120104004"
+    }
+  },
+  {
+    "id": "02120104005",
+    "name": {
+      "th": "วัดน้อยนอก",
+      "en": "Wat Noi Nok"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kraso, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 คลองบางกระสอ บางกระสอ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกระสอ",
+        "en": "Bang Kraso",
+        "slug": "bang-kraso"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noi-nok-02120104005"
+    }
+  },
+  {
+    "id": "02120104006",
+    "name": {
+      "th": "วัดบัวขวัญ",
+      "en": "Wat Bua Khwan"
+    },
+    "address": {
+      "en_full": "Bang Kraso, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "บางกระสอ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกระสอ",
+        "en": "Bang Kraso",
+        "slug": "bang-kraso"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-khwan-02120104006"
+    }
+  },
+  {
+    "id": "02120105001",
+    "name": {
+      "th": "วัดตำหนักใต้",
+      "en": "Wat Tamnak Tai"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 ท่าทราย เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tamnak-tai-02120105001"
+    }
+  },
+  {
+    "id": "02120105003",
+    "name": {
+      "th": "วัดชมภูเวก",
+      "en": "Chompoowake Temple"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 ท่าทราย เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/chompoowake-temple-02120105003"
+    }
+  },
+  {
+    "id": "02120106001",
+    "name": {
+      "th": "วัดศาลาลี",
+      "en": "Wat Sala Rit"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-rit-02120106001"
+    }
+  },
+  {
+    "id": "02120106002",
+    "name": {
+      "th": "วัดเขียน",
+      "en": "Wat Khian"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 2 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khian-02120106002"
+    }
+  },
+  {
+    "id": "02120106003",
+    "name": {
+      "th": "วัดอมฤต",
+      "en": "Wat Ammarit"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 1 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ammarit-02120106003"
+    }
+  },
+  {
+    "id": "02120106004",
+    "name": {
+      "th": "วัดตึก",
+      "en": "Wat Tuek"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tuek-02120106004"
+    }
+  },
+  {
+    "id": "02120106005",
+    "name": {
+      "th": "วัดทองนาปรัง",
+      "en": "Wat Thong Na Plang"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 5 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-na-plang-02120106005"
+    }
+  },
+  {
+    "id": "02120106006",
+    "name": {
+      "th": "วัดค้างคาว",
+      "en": "Wat Khangkhao"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khangkhao-02120106006"
+    }
+  },
+  {
+    "id": "02120106007",
+    "name": {
+      "th": "วัดโชติการาม",
+      "en": "Wat Chotikaram (Nonthaburi)"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chotikaram-nonthaburi-02120106007"
+    }
+  },
+  {
+    "id": "02120106008",
+    "name": {
+      "th": "วัดสังฆทาน",
+      "en": "Wat Sangkhathan"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Phai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางไผ่ เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sangkhathan-02120106008"
+    }
+  },
+  {
+    "id": "02120107001",
+    "name": {
+      "th": "วัดพุฒิปรางค์ปราโมทย์",
+      "en": "Watputti prangpramote "
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Si Mueang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 1 บางศรีเมือง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางศรีเมือง",
+        "en": "Bang Si Mueang",
+        "slug": "bang-si-mueang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/watputti-prangpramote-02120107001"
+    }
+  },
+  {
+    "id": "02120107002",
+    "name": {
+      "th": "วัดบางศรีเมือง",
+      "en": "Wat Bang Si Mueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Si Mueang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 1 บางศรีเมือง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางศรีเมือง",
+        "en": "Bang Si Mueang",
+        "slug": "bang-si-mueang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-si-mueang-02120107002"
+    }
+  },
+  {
+    "id": "02120107003",
+    "name": {
+      "th": "วัดเฉลิมพระเกียรติ",
+      "en": "Wat Chalerm Phrakiat"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Si Mueang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางศรีเมือง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางศรีเมือง",
+        "en": "Bang Si Mueang",
+        "slug": "bang-si-mueang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chalerm-phrakiat-02120107003"
+    }
+  },
+  {
+    "id": "02120107004",
+    "name": {
+      "th": "วัดสลักใต้",
+      "en": "Wat Salak Tai"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Si Mueang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางศรีเมือง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางศรีเมือง",
+        "en": "Bang Si Mueang",
+        "slug": "bang-si-mueang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-salak-tai-02120107004"
+    }
+  },
+  {
+    "id": "02120107005",
+    "name": {
+      "th": "วัดป่าเรไร",
+      "en": "Wat Pa Re Rai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Si Mueang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 1 บางศรีเมือง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางศรีเมือง",
+        "en": "Bang Si Mueang",
+        "slug": "bang-si-mueang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-re-rai-02120107005"
+    }
+  },
+  {
+    "id": "02120108001",
+    "name": {
+      "th": "วัดขวัญเมือง",
+      "en": "Wat Khwan Mueang"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 8 บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khwan-mueang-02120108001"
+    }
+  },
+  {
+    "id": "02120108002",
+    "name": {
+      "th": "วัดแคใน",
+      "en": "Wat Kae Nai Temple"
+    },
+    "address": {
+      "en_full": "Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kae-nai-temple-02120108002"
+    }
+  },
+  {
+    "id": "02120108003",
+    "name": {
+      "th": "วัดโบสถ์ดอนพรหม",
+      "en": "Wat Bot Don Phrom"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 10 บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-don-phrom-02120108003"
+    }
+  },
+  {
+    "id": "02120108004",
+    "name": {
+      "th": "วัดบางกร่าง",
+      "en": "Wat Bang Krang"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-krang-02120108004"
+    }
+  },
+  {
+    "id": "02120108005",
+    "name": {
+      "th": "วัดโตนด",
+      "en": "Wat Tanot"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 9 บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanot-02120108005"
+    }
+  },
+  {
+    "id": "02120108006",
+    "name": {
+      "th": "วัดประชารังสรรค์",
+      "en": "Wat Pracha Rangsan"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 10 บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-rangsan-02120108006"
+    }
+  },
+  {
+    "id": "02120108007",
+    "name": {
+      "th": "วัดบางระโหง",
+      "en": "Wat Bang Rahong"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 9 บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-rahong-02120108007"
+    }
+  },
+  {
+    "id": "02120108008",
+    "name": {
+      "th": "วัดปราสาท",
+      "en": "Wat Prasat Nonthaburi"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Krang, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 บางกร่าง เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางกร่าง",
+        "en": "Bang Krang",
+        "slug": "bang-krang"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-nonthaburi-02120108008"
+    }
+  },
+  {
+    "id": "02120109001",
+    "name": {
+      "th": "วัดไทรม้าเหนือ",
+      "en": "Wat Sai Ma Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, Sai Ma, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 ไทรม้า เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ไทรม้า",
+        "en": "Sai Ma",
+        "slug": "sai-ma"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ma-nuea-02120109001"
+    }
+  },
+  {
+    "id": "02120109002",
+    "name": {
+      "th": "วัดไทรม้าใต้",
+      "en": "Wat Sai Ma Tai"
+    },
+    "address": {
+      "en_full": "Moo 4, Sai Ma, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 ไทรม้า เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ไทรม้า",
+        "en": "Sai Ma",
+        "slug": "sai-ma"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ma-tai-02120109002"
+    }
+  },
+  {
+    "id": "02120109003",
+    "name": {
+      "th": "วัดแดงธรรมชาติ",
+      "en": "Wat Daeng Thammachat"
+    },
+    "address": {
+      "en_full": "Moo 1, Sai Ma, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 1 ไทรม้า เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ไทรม้า",
+        "en": "Sai Ma",
+        "slug": "sai-ma"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-daeng-thammachat-02120109003"
+    }
+  },
+  {
+    "id": "02120109004",
+    "name": {
+      "th": "วัดบางนา",
+      "en": "wat bang na"
+    },
+    "address": {
+      "en_full": "Moo 6, Sai Ma, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 6 ไทรม้า เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ไทรม้า",
+        "en": "Sai Ma",
+        "slug": "sai-ma"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-na-02120109004"
+    }
+  },
+  {
+    "id": "02120109005",
+    "name": {
+      "th": "วัดเพลง",
+      "en": "wat phleng"
+    },
+    "address": {
+      "en_full": "Moo 5, Sai Ma, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 5 ไทรม้า เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ไทรม้า",
+        "en": "Sai Ma",
+        "slug": "sai-ma"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phleng-02120109005"
+    }
+  },
+  {
+    "id": "02120110001",
+    "name": {
+      "th": "วัดบางรักน้อย",
+      "en": "Wat Bang Rak Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Rak Noi, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางรักน้อย บางรักน้อย เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางรักน้อย",
+        "en": "Bang Rak Noi",
+        "slug": "bang-rak-noi"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-rak-noi-02120110001"
+    }
+  }
+]

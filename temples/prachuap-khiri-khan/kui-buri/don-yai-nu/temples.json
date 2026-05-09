@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05770204001",
+    "name": {
+      "th": "วัดดอนยายหนู",
+      "en": "Wat Don Yai Nu"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Yai Nu, Kui Buri, Prachuap Khiri Khan, 77150",
+      "th_full": "หมู่ 1 ดอนยายหนู กุยบุรี ประจวบคีรีขันธ์ 77150",
+      "subdistrict": {
+        "th": "ดอนยายหนู",
+        "en": "Don Yai Nu",
+        "slug": "don-yai-nu"
+      },
+      "district": {
+        "th": "กุยบุรี",
+        "en": "Kui Buri",
+        "slug": "kui-buri"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yai-nu-05770204001"
+    }
+  },
+  {
+    "id": "05770204002",
+    "name": {
+      "th": "วัดหนองจอก",
+      "en": "Wat Nong Chok"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Yai Nu, Kui Buri, Prachuap Khiri Khan, 77150",
+      "th_full": "หมู่ 3 ดอนยายหนู กุยบุรี ประจวบคีรีขันธ์ 77150",
+      "subdistrict": {
+        "th": "ดอนยายหนู",
+        "en": "Don Yai Nu",
+        "slug": "don-yai-nu"
+      },
+      "district": {
+        "th": "กุยบุรี",
+        "en": "Kui Buri",
+        "slug": "kui-buri"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-chok-05770204002"
+    }
+  }
+]

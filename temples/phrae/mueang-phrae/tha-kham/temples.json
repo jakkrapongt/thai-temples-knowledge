@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540116001",
+    "name": {
+      "th": "วัดท่าขวัญ",
+      "en": "Wat Tha Khwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kham, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 1 ท่าข้าม เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-khwan-03540116001"
+    }
+  },
+  {
+    "id": "03540116002",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Kham, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 2 ท่าข้าม เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-03540116002"
+    }
+  }
+]

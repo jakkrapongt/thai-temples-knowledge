@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03520902001",
+    "name": {
+      "th": "วัดผาปังหลวง",
+      "en": "Wat Pha Pang Luang"
+    },
+    "address": {
+      "en_full": "Moo 2, Pha Pang, Mae Phrik, Lampang, 52180",
+      "th_full": "หมู่ 2 ผาปัง แม่พริก ลำปาง 52180",
+      "subdistrict": {
+        "th": "ผาปัง",
+        "en": "Pha Pang",
+        "slug": "pha-pang"
+      },
+      "district": {
+        "th": "แม่พริก",
+        "en": "Mae Phrik",
+        "slug": "mae-phrik"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-pang-luang-03520902001"
+    }
+  },
+  {
+    "id": "03520902002",
+    "name": {
+      "th": "วัดห้วยไร่",
+      "en": "Wat Huai Rai"
+    },
+    "address": {
+      "en_full": "Moo 4, Pha Pang, Mae Phrik, Lampang, 52180",
+      "th_full": "หมู่ 4 ผาปัง แม่พริก ลำปาง 52180",
+      "subdistrict": {
+        "th": "ผาปัง",
+        "en": "Pha Pang",
+        "slug": "pha-pang"
+      },
+      "district": {
+        "th": "แม่พริก",
+        "en": "Mae Phrik",
+        "slug": "mae-phrik"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-rai-03520902002"
+    }
+  },
+  {
+    "id": "03520902003",
+    "name": {
+      "th": "วัดผาปังกลาง",
+      "en": "Wat Pha Pang Klang"
+    },
+    "address": {
+      "en_full": "Moo 3, Pha Pang, Mae Phrik, Lampang, 52180",
+      "th_full": "หมู่ 3 ผาปัง แม่พริก ลำปาง 52180",
+      "subdistrict": {
+        "th": "ผาปัง",
+        "en": "Pha Pang",
+        "slug": "pha-pang"
+      },
+      "district": {
+        "th": "แม่พริก",
+        "en": "Mae Phrik",
+        "slug": "mae-phrik"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-pang-klang-03520902003"
+    }
+  }
+]

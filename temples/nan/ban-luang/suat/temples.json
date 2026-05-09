@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03550303001",
+    "name": {
+      "th": "วัดหลวง",
+      "en": "Wat Ban Na Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Suat, Ban Luang, Nan, 55190",
+      "th_full": "หมู่ 1 สวด บ้านหลวง น่าน 55190",
+      "subdistrict": {
+        "th": "สวด",
+        "en": "Suat",
+        "slug": "suat"
+      },
+      "district": {
+        "th": "บ้านหลวง",
+        "en": "Ban Luang",
+        "slug": "ban-luang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-luang-03550303001"
+    }
+  },
+  {
+    "id": "03550303002",
+    "name": {
+      "th": "วัดพี้เหนือ",
+      "en": "Wat Phi Nuea"
+    },
+    "address": {
+      "en_full": "Moo 7, Suat, Ban Luang, Nan, 55190",
+      "th_full": "หมู่ 7 สวด บ้านหลวง น่าน 55190",
+      "subdistrict": {
+        "th": "สวด",
+        "en": "Suat",
+        "slug": "suat"
+      },
+      "district": {
+        "th": "บ้านหลวง",
+        "en": "Ban Luang",
+        "slug": "ban-luang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phi-nuea-03550303002"
+    }
+  }
+]

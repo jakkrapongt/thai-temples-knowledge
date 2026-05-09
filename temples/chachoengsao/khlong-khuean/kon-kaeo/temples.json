@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02241101001",
+    "name": {
+      "th": "วัดก้อนแก้ว",
+      "en": "Wat Kon Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Kon Kaeo, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 4 ก้อนแก้ว คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "ก้อนแก้ว",
+        "en": "Kon Kaeo",
+        "slug": "kon-kaeo"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kon-kaeo-02241101001"
+    }
+  },
+  {
+    "id": "68124110001",
+    "name": {
+      "th": "วัดสมบูรณ์ธรรม",
+      "en": "Wat Sombun Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Kon Kaeo, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 3 ลาดน้ำเค็ม ก้อนแก้ว คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "ก้อนแก้ว",
+        "en": "Kon Kaeo",
+        "slug": "kon-kaeo"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sombun-tham-68124110001"
+    }
+  }
+]

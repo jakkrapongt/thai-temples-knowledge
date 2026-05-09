@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03500507001",
+    "name": {
+      "th": "วัดศิริมังคลาราม",
+      "en": "Wat Siri Mangkhlaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Talat Khwan, Doi Saket, Chiang Mai, 50220",
+      "th_full": "หมู่ 4 ตลาดขวัญ ดอยสะเก็ด เชียงใหม่ 50220",
+      "subdistrict": {
+        "th": "ตลาดขวัญ",
+        "en": "Talat Khwan",
+        "slug": "talat-khwan"
+      },
+      "district": {
+        "th": "ดอยสะเก็ด",
+        "en": "Doi Saket",
+        "slug": "doi-saket"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-mangkhlaram-03500507001"
+    }
+  },
+  {
+    "id": "03500507002",
+    "name": {
+      "th": "วัดวาลุการาม",
+      "en": "Wat Walukaram (Pa Ngae)"
+    },
+    "address": {
+      "en_full": "Moo 4, Talat Khwan, Doi Saket, Chiang Mai, 50220",
+      "th_full": "หมู่ 4 ตลาดขวัญ ดอยสะเก็ด เชียงใหม่ 50220",
+      "subdistrict": {
+        "th": "ตลาดขวัญ",
+        "en": "Talat Khwan",
+        "slug": "talat-khwan"
+      },
+      "district": {
+        "th": "ดอยสะเก็ด",
+        "en": "Doi Saket",
+        "slug": "doi-saket"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-walukaram-pa-ngae-03500507002"
+    }
+  },
+  {
+    "id": "03500507003",
+    "name": {
+      "th": "วัดบ้านถ้ำ",
+      "en": "Wat Hua Nak"
+    },
+    "address": {
+      "en_full": "Moo 3, Talat Khwan, Doi Saket, Chiang Mai, 50220",
+      "th_full": "หมู่ 3 ตลาดขวัญ ดอยสะเก็ด เชียงใหม่ 50220",
+      "subdistrict": {
+        "th": "ตลาดขวัญ",
+        "en": "Talat Khwan",
+        "slug": "talat-khwan"
+      },
+      "district": {
+        "th": "ดอยสะเก็ด",
+        "en": "Doi Saket",
+        "slug": "doi-saket"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-nak-03500507003"
+    }
+  }
+]

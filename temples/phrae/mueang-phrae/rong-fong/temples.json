@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03540119001",
+    "name": {
+      "th": "วัดร่องฟอง",
+      "en": "Wat Rong Fong"
+    },
+    "address": {
+      "en_full": "Moo 4, Rong Fong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 4 ร่องฟอง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ร่องฟอง",
+        "en": "Rong Fong",
+        "slug": "rong-fong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-fong-03540119001"
+    }
+  }
+]

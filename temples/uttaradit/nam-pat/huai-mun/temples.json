@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03530406001",
+    "name": {
+      "th": "วัดห้วยมุ่น",
+      "en": "Wat Huai Mun"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Mun, Nam Pat, Uttaradit, 53110",
+      "th_full": "หมู่ 2 ห้วยมุ่น น้ำปาด อุตรดิตถ์ 53110",
+      "subdistrict": {
+        "th": "ห้วยมุ่น",
+        "en": "Huai Mun",
+        "slug": "huai-mun"
+      },
+      "district": {
+        "th": "น้ำปาด",
+        "en": "Nam Pat",
+        "slug": "nam-pat"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-mun-03530406001"
+    }
+  }
+]

@@ -1,0 +1,594 @@
+[
+  {
+    "id": "04430503001",
+    "name": {
+      "th": "วัดจอมเพชร",
+      "en": "Wat Chom Phet"
+    },
+    "address": {
+      "en_full": "Moo 2, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 2 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-phet-04430503001"
+    }
+  },
+  {
+    "id": "04430503002",
+    "name": {
+      "th": "วัดสิงห์ทองเจติยาราม",
+      "en": "Wat Sing Thong Chetiyaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 1 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-thong-chetiyaram-04430503002"
+    }
+  },
+  {
+    "id": "04430503003",
+    "name": {
+      "th": "วัดนวติตถาราม",
+      "en": "Wat Watikaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 3 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-watikaram-04430503003"
+    }
+  },
+  {
+    "id": "04430503004",
+    "name": {
+      "th": "วัดอรุณรังษี",
+      "en": "Wat Arun Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 3, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 3 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-arun-rangsi-04430503004"
+    }
+  },
+  {
+    "id": "04430503005",
+    "name": {
+      "th": "วัดโพธิการาม",
+      "en": "Wat Phothikaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 5 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phothikaram-04430503005"
+    }
+  },
+  {
+    "id": "04430503006",
+    "name": {
+      "th": "วัดมัชฌิมาวาส",
+      "en": "Wat Matchimawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 2 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-matchimawat-04430503006"
+    }
+  },
+  {
+    "id": "04430503007",
+    "name": {
+      "th": "วัดประชาบาล",
+      "en": "Wat Pracha Ban"
+    },
+    "address": {
+      "en_full": "Moo 7, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 7 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-ban-04430503007"
+    }
+  },
+  {
+    "id": "04430503008",
+    "name": {
+      "th": "วัดอรัญวาสี",
+      "en": "Wat Aranya Wasi"
+    },
+    "address": {
+      "en_full": "Moo 6, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 6 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranya-wasi-04430503008"
+    }
+  },
+  {
+    "id": "04430503009",
+    "name": {
+      "th": "วัดโนนสว่าง",
+      "en": "Wat Non Sawang"
+    },
+    "address": {
+      "en_full": "Moo 4, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 4 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawang-04430503009"
+    }
+  },
+  {
+    "id": "04430503010",
+    "name": {
+      "th": "วัดเทพาราม",
+      "en": "Wat Thepharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 5 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thepharam-04430503010"
+    }
+  },
+  {
+    "id": "04430503011",
+    "name": {
+      "th": "วัดป่าโนนสะอาด",
+      "en": "Wat Pa Non Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 4, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 4 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-non-sa-at-04430503011"
+    }
+  },
+  {
+    "id": "04430503012",
+    "name": {
+      "th": "วัดนิคมดงบัง",
+      "en": "Wat Nikhom Dong Bang"
+    },
+    "address": {
+      "en_full": "Moo 11, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 11 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-dong-bang-04430503012"
+    }
+  },
+  {
+    "id": "04430503013",
+    "name": {
+      "th": "วัดกลุ่มพัฒนา",
+      "en": "Wat Klum Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 10, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 10 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klum-phatthana-04430503013"
+    }
+  },
+  {
+    "id": "04430503014",
+    "name": {
+      "th": "วัดบ้านโนนฤาษี",
+      "en": "Wat Non Ruesi"
+    },
+    "address": {
+      "en_full": "Moo 12, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 12 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-ruesi-04430503014"
+    }
+  },
+  {
+    "id": "04430503015",
+    "name": {
+      "th": "วัดเทวดาราม",
+      "en": "Wat Thewadararam"
+    },
+    "address": {
+      "en_full": "Moo 8, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 8 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thewadararam-04430503015"
+    }
+  },
+  {
+    "id": "04430503018",
+    "name": {
+      "th": "วัดนิคมสามัคคี",
+      "en": "Wat Nikhom Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 9, Kut Bong, Phon Phisai, Nong Khai, 43120",
+      "th_full": "หมู่ 9 กุดบง โพนพิสัย หนองคาย 43120",
+      "subdistrict": {
+        "th": "กุดบง",
+        "en": "Kut Bong",
+        "slug": "kut-bong"
+      },
+      "district": {
+        "th": "โพนพิสัย",
+        "en": "Phon Phisai",
+        "slug": "phon-phisai"
+      },
+      "province": {
+        "th": "หนองคาย",
+        "en": "Nong Khai",
+        "slug": "nong-khai",
+        "code": "43"
+      },
+      "postal_code": "43120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-samakkhi-04430503018"
+    }
+  }
+]

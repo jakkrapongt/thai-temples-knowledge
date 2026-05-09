@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05960901001",
+    "name": {
+      "th": "วัดชลภูผาวนาราม",
+      "en": "Wat Chon Phupha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Mamong, Sukhirin, Narathiwat, 96190",
+      "th_full": "หมู่ 4 มาโมง สุคิริน นราธิวาส 96190",
+      "subdistrict": {
+        "th": "มาโมง",
+        "en": "Mamong",
+        "slug": "mamong"
+      },
+      "district": {
+        "th": "สุคิริน",
+        "en": "Sukhirin",
+        "slug": "sukhirin"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chon-phupha-wanaram-05960901001"
+    }
+  }
+]

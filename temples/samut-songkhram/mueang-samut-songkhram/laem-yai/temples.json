@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02750107001",
+    "name": {
+      "th": "วัดปากสมุทร",
+      "en": "Wat Pak Samut"
+    },
+    "address": {
+      "en_full": "Laem Yai, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "แหลมใหญ่ เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "แหลมใหญ่",
+        "en": "Laem Yai",
+        "slug": "laem-yai"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-samut-02750107001"
+    }
+  }
+]

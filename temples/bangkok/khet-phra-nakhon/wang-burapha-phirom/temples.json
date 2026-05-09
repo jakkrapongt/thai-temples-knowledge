@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01100102001",
+    "name": {
+      "th": "วัดราชบุรณะ",
+      "en": "Wat Ratchaburana"
+    },
+    "address": {
+      "en_full": "Wang Burapha Phirom, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "แขวง วังบูรพาภิรมย์ เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง วังบูรพาภิรมย์",
+        "en": "Wang Burapha Phirom",
+        "slug": "wang-burapha-phirom"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ratchaburana-01100102001"
+    }
+  },
+  {
+    "id": "01100102002",
+    "name": {
+      "th": "วัดทิพยวารีวิหาร",
+      "en": "Wat Thip Wari Wihan"
+    },
+    "address": {
+      "en_full": "Wang Burapha Phirom, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "แขวง วังบูรพาภิรมย์ เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง วังบูรพาภิรมย์",
+        "en": "Wang Burapha Phirom",
+        "slug": "wang-burapha-phirom"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "จีนนิกาย",
+      "denomination_en": "chinese_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thip-wari-wihan-01100102002"
+    }
+  }
+]

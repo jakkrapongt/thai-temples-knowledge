@@ -1,0 +1,36 @@
+# <%= province.name.th %> (<%= province.name.en %>) — Temple Addresses
+
+> <%= province.temple_count.toLocaleString() %> temples in <%= province.name.en %>, Thailand.
+> Last updated: <%= lastUpdated %>. License: CC-BY-4.0.
+
+## Statistics
+
+- Total temples: <%= province.temple_count.toLocaleString() %>
+- Districts: <%= districts.length %>
+- Royal temples: <%= province.stats.by_type.royal_temple || 0 %>
+- Common temples: <%= province.stats.by_type.common_temple || 0 %>
+<% for (const [denom, count] of Object.entries(province.stats.by_denomination)) { -%>
+- <%= denom %>: <%= count %>
+<% } -%>
+
+## All Temples
+<% for (const dist of districts) { %>
+### <%= dist.name.th %> (<%= dist.name.en %>)
+<%   const dKey = `${province.code}|${dist.slug}`;
+     const dTemples = templesByDistrict.get(dKey) || [];
+     const distSubs = subdistricts.filter(s => s.district_id === dist.id);
+     for (const sub of distSubs) { %>
+#### <%= sub.name.th %> (<%= sub.name.en %>)
+<%     const sKey = `${province.code}|${dist.slug}|${sub.slug}`;
+       const sTemples = templesBySubdistrict.get(sKey) || [];
+       for (const t of sTemples) { %>
+- **<%= t.name.th %> (<%= t.name.en %>)**
+  - English: <%= t.address.en_full %>
+  - Thai: <%= t.address.th_full %>
+  - Type: <%= t.classification.type %> (<%= t.classification.type_en %>)
+  - Denomination: <%= t.classification.denomination %> (<%= t.classification.denomination_en %>)
+  - Postal code: <%= t.address.postal_code %>
+  - ID: <%= t.id %>
+<%     }
+     }
+   } %>

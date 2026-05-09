@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02141509001",
+    "name": {
+      "th": "วัดท่า",
+      "en": "Wat Tha"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Na, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 1 บ้านนา มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-02141509001"
+    }
+  },
+  {
+    "id": "02141509002",
+    "name": {
+      "th": "วัดโพธิ์ประสิทธิ์",
+      "en": "Wat Pho Prasit"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Na, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 4 บ้านนา มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-prasit-02141509002"
+    }
+  },
+  {
+    "id": "02141509003",
+    "name": {
+      "th": "วัดกลางทุ่ง",
+      "en": "Wat Klang Thung"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Na, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 2 บ้านนา มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-thung-02141509003"
+    }
+  },
+  {
+    "id": "02141509004",
+    "name": {
+      "th": "วัดป่าศรีถาวรอยุธยา",
+      "en": "Wat Pa Si Thawon Ayutthaya"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Na, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 4 บ้านนา มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-thawon-ayutthaya-02141509004"
+    }
+  }
+]

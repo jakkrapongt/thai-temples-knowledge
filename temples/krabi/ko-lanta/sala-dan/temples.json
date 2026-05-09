@@ -1,0 +1,39 @@
+[
+  {
+    "id": "65181030001",
+    "name": {
+      "th": "วัดศาลาด่าน",
+      "en": "Wat Sala Dan"
+    },
+    "address": {
+      "en_full": "Moo 1, Sala Dan, Ko Lanta, Krabi, 81150",
+      "th_full": "หมู่ 1 ศาลาด่าน ศาลาด่าน เกาะลันตา กระบี่ 81150",
+      "subdistrict": {
+        "th": "ศาลาด่าน",
+        "en": "Sala Dan",
+        "slug": "sala-dan"
+      },
+      "district": {
+        "th": "เกาะลันตา",
+        "en": "Ko Lanta",
+        "slug": "ko-lanta"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-dan-65181030001"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01101204001",
+    "name": {
+      "th": "วัดดอกไม้",
+      "en": "Wat Dok Mai"
+    },
+    "address": {
+      "en_full": "Bang Phongphang, Yan Nawa, Bangkok, 10120",
+      "th_full": "แขวง บางโพงพาง เขต ยานนาวา กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโพงพาง",
+        "en": "Bang Phongphang",
+        "slug": "bang-phongphang"
+      },
+      "district": {
+        "th": "เขต ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dok-mai-01101204001"
+    }
+  },
+  {
+    "id": "01101204002",
+    "name": {
+      "th": "วัดด่าน",
+      "en": "Wat Dan"
+    },
+    "address": {
+      "en_full": "Bang Phongphang, Yan Nawa, Bangkok, 10120",
+      "th_full": "แขวง บางโพงพาง เขต ยานนาวา กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโพงพาง",
+        "en": "Bang Phongphang",
+        "slug": "bang-phongphang"
+      },
+      "district": {
+        "th": "เขต ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dan-01101204002"
+    }
+  },
+  {
+    "id": "01101204003",
+    "name": {
+      "th": "วัดปริวาศ",
+      "en": "Wat Pariwat"
+    },
+    "address": {
+      "en_full": "Bang Phongphang, Yan Nawa, Bangkok, 10120",
+      "th_full": "แขวง บางโพงพาง เขต ยานนาวา กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโพงพาง",
+        "en": "Bang Phongphang",
+        "slug": "bang-phongphang"
+      },
+      "district": {
+        "th": "เขต ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pariwat-01101204003"
+    }
+  },
+  {
+    "id": "01101204004",
+    "name": {
+      "th": "วัดทองบน",
+      "en": "Wat Thong Bon"
+    },
+    "address": {
+      "en_full": "Bang Phongphang, Yan Nawa, Bangkok, 10120",
+      "th_full": "แขวง บางโพงพาง เขต ยานนาวา กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโพงพาง",
+        "en": "Bang Phongphang",
+        "slug": "bang-phongphang"
+      },
+      "district": {
+        "th": "เขต ยานนาวา",
+        "en": "Yan Nawa",
+        "slug": "yan-nawa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-bon-01101204004"
+    }
+  }
+]

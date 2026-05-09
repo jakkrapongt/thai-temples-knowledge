@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310611001",
+    "name": {
+      "th": "วัดหนองตะครองน้อย",
+      "en": "Wat Nong Takhong Noi"
+    },
+    "address": {
+      "en_full": "Moo 8, Khok Wan, Lahan Sai, Buri Ram, 31170",
+      "th_full": "หมู่ 8 โคกว่าน ละหานทราย บุรีรัมย์ 31170",
+      "subdistrict": {
+        "th": "โคกว่าน",
+        "en": "Khok Wan",
+        "slug": "khok-wan"
+      },
+      "district": {
+        "th": "ละหานทราย",
+        "en": "Lahan Sai",
+        "slug": "lahan-sai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-takhong-noi-04310611001"
+    }
+  },
+  {
+    "id": "04310611002",
+    "name": {
+      "th": "วัดป่าสมบูรณ์ธรรมาราม",
+      "en": "Wat Pa Sombun Thamma Ram"
+    },
+    "address": {
+      "en_full": "Moo 5, Khok Wan, Lahan Sai, Buri Ram, 31170",
+      "th_full": "หมู่ 5 โคกว่าน ละหานทราย บุรีรัมย์ 31170",
+      "subdistrict": {
+        "th": "โคกว่าน",
+        "en": "Khok Wan",
+        "slug": "khok-wan"
+      },
+      "district": {
+        "th": "ละหานทราย",
+        "en": "Lahan Sai",
+        "slug": "lahan-sai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sombun-thamma-ram-04310611002"
+    }
+  },
+  {
+    "id": "04310611003",
+    "name": {
+      "th": "วัดบูรพาราม",
+      "en": "Wat Burapharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Khok Wan, Lahan Sai, Buri Ram, 31170",
+      "th_full": "หมู่ 4 โคกว่าน ละหานทราย บุรีรัมย์ 31170",
+      "subdistrict": {
+        "th": "โคกว่าน",
+        "en": "Khok Wan",
+        "slug": "khok-wan"
+      },
+      "district": {
+        "th": "ละหานทราย",
+        "en": "Lahan Sai",
+        "slug": "lahan-sai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burapharam-04310611003"
+    }
+  }
+]

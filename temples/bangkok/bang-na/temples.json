@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01104701001",
+    "name": {
+      "th": "วัดบางนานอก",
+      "en": "Wat Bang Na Nok"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Na, Bang Na, Bangkok, 10260",
+      "th_full": "หมู่ 3 แขวง บางนา เขต บางนา กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "district": {
+        "th": "เขต บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-na-nok-01104701001"
+    }
+  },
+  {
+    "id": "01104701002",
+    "name": {
+      "th": "วัดบางนาใน",
+      "en": "Wat Bang Na Nai Phra Aramluang"
+    },
+    "address": {
+      "en_full": "Bang Na, Bang Na, Bangkok, 10260",
+      "th_full": "แขวง บางนา เขต บางนา กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "district": {
+        "th": "เขต บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-na-nai-phra-aramluang-01104701002"
+    }
+  },
+  {
+    "id": "01104701003",
+    "name": {
+      "th": "วัดผ่องพลอยวิริยาราม",
+      "en": "Wat Phong Phloi"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Na, Bang Na, Bangkok, 10260",
+      "th_full": "หมู่ 7 แขวง บางนา เขต บางนา กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "district": {
+        "th": "เขต บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phong-phloi-01104701003"
+    }
+  },
+  {
+    "id": "01104701004",
+    "name": {
+      "th": "วัดศรีเอี่ยม",
+      "en": "Wat Si Iam"
+    },
+    "address": {
+      "en_full": "Bang Na, Bang Na, Bangkok, 10260",
+      "th_full": "แขวง บางนา เขต บางนา กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "district": {
+        "th": "เขต บางนา",
+        "en": "Bang Na",
+        "slug": "bang-na"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-iam-01104701004"
+    }
+  }
+]

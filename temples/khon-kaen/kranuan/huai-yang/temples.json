@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04400906001",
+    "name": {
+      "th": "วัดสว่างแดนดิน",
+      "en": "Wat Sawang Daen Din"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Yang, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 3 ห้วยยาง กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-daen-din-04400906001"
+    }
+  },
+  {
+    "id": "04400906002",
+    "name": {
+      "th": "วัดโนนกลาง",
+      "en": "Wat Non Klang"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Yang, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 1 ห้วยยาง กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-klang-04400906002"
+    }
+  },
+  {
+    "id": "04400906003",
+    "name": {
+      "th": "วัดศรีสุพร",
+      "en": "Wat Si Suphon"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Yang, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 5 ห้วยยาง กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suphon-04400906003"
+    }
+  },
+  {
+    "id": "04400906007",
+    "name": {
+      "th": "วัดป่าประชาบำรุง",
+      "en": "Wat Pa Pracha Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Yang, Kranuan, Khon Kaen, 40170",
+      "th_full": "หมู่ 2 ห้วยยาง กระนวน ขอนแก่น 40170",
+      "subdistrict": {
+        "th": "ห้วยยาง",
+        "en": "Huai Yang",
+        "slug": "huai-yang"
+      },
+      "district": {
+        "th": "กระนวน",
+        "en": "Kranuan",
+        "slug": "kranuan"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pracha-bamrung-04400906007"
+    }
+  }
+]

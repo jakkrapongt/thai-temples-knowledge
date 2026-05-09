@@ -1,0 +1,224 @@
+[
+  {
+    "id": "05900105001",
+    "name": {
+      "th": "วัดทรายขาว",
+      "en": "Wat Sai Khao"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Wang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 6 ทุ่งหวัง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "ทุ่งหวัง",
+        "en": "Thung Wang",
+        "slug": "thung-wang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-khao-05900105001"
+    }
+  },
+  {
+    "id": "05900105002",
+    "name": {
+      "th": "วัดอ่างทอง",
+      "en": "Wat Ang Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Wang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 1 ทุ่งหวัง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "ทุ่งหวัง",
+        "en": "Thung Wang",
+        "slug": "thung-wang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ang-thong-05900105002"
+    }
+  },
+  {
+    "id": "05900105003",
+    "name": {
+      "th": "วัดทุ่งหวังใน",
+      "en": "Wat Thung Wang Nai"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Wang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 5 ทุ่งหวัง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "ทุ่งหวัง",
+        "en": "Thung Wang",
+        "slug": "thung-wang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-wang-nai-05900105003"
+    }
+  },
+  {
+    "id": "05900105004",
+    "name": {
+      "th": "วัดทุ่งหวังนอก",
+      "en": "Wat Thung Wang Nok"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Wang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 3 ทุ่งหวัง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "ทุ่งหวัง",
+        "en": "Thung Wang",
+        "slug": "thung-wang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-wang-nok-05900105004"
+    }
+  },
+  {
+    "id": "05900105005",
+    "name": {
+      "th": "วัดเขาราม",
+      "en": "Wat Khao Ram"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Wang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 5 ทุ่งหวัง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "ทุ่งหวัง",
+        "en": "Thung Wang",
+        "slug": "thung-wang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-ram-05900105005"
+    }
+  },
+  {
+    "id": "05900105006",
+    "name": {
+      "th": "วัดภูเขาหลง",
+      "en": "templeKhao Long"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Wang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 6 ทุ่งหวัง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "ทุ่งหวัง",
+        "en": "Thung Wang",
+        "slug": "thung-wang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/templekhao-long-05900105006"
+    }
+  }
+]

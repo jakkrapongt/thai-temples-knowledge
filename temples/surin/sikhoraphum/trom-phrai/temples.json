@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04320914001",
+    "name": {
+      "th": "วัดบ้านตรมไพร",
+      "en": "Wat Ban Trom Phrai"
+    },
+    "address": {
+      "en_full": "Moo 1, Trom Phrai, Sikhoraphum, Surin, 32110",
+      "th_full": "หมู่ 1 ตรมไพร ศีขรภูมิ สุรินทร์ 32110",
+      "subdistrict": {
+        "th": "ตรมไพร",
+        "en": "Trom Phrai",
+        "slug": "trom-phrai"
+      },
+      "district": {
+        "th": "ศีขรภูมิ",
+        "en": "Sikhoraphum",
+        "slug": "sikhoraphum"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-trom-phrai-04320914001"
+    }
+  },
+  {
+    "id": "04320914002",
+    "name": {
+      "th": "วัดป่าตามอ",
+      "en": "Wat Pa Ta Mo"
+    },
+    "address": {
+      "en_full": "Moo 6, Trom Phrai, Sikhoraphum, Surin, 32110",
+      "th_full": "หมู่ 6 ตรมไพร ศีขรภูมิ สุรินทร์ 32110",
+      "subdistrict": {
+        "th": "ตรมไพร",
+        "en": "Trom Phrai",
+        "slug": "trom-phrai"
+      },
+      "district": {
+        "th": "ศีขรภูมิ",
+        "en": "Sikhoraphum",
+        "slug": "sikhoraphum"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ta-mo-04320914002"
+    }
+  }
+]

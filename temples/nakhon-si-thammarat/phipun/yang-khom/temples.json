@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800504001",
+    "name": {
+      "th": "วัดทุ่งนาใหม่",
+      "en": "Wat Thungna Mai"
+    },
+    "address": {
+      "en_full": "Moo 4, Yang Khom, Phipun, Nakhon Si Thammarat, 80270",
+      "th_full": "หมู่ 4 ยางค้อม พิปูน นครศรีธรรมราช 80270",
+      "subdistrict": {
+        "th": "ยางค้อม",
+        "en": "Yang Khom",
+        "slug": "yang-khom"
+      },
+      "district": {
+        "th": "พิปูน",
+        "en": "Phipun",
+        "slug": "phipun"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thungna-mai-05800504001"
+    }
+  },
+  {
+    "id": "05800504002",
+    "name": {
+      "th": "วัดยางค้อม",
+      "en": "Wat Yang Khom"
+    },
+    "address": {
+      "en_full": "Moo 5, Yang Khom, Phipun, Nakhon Si Thammarat, 80270",
+      "th_full": "หมู่ 5 ยางค้อม พิปูน นครศรีธรรมราช 80270",
+      "subdistrict": {
+        "th": "ยางค้อม",
+        "en": "Yang Khom",
+        "slug": "yang-khom"
+      },
+      "district": {
+        "th": "พิปูน",
+        "en": "Phipun",
+        "slug": "phipun"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-khom-05800504002"
+    }
+  }
+]

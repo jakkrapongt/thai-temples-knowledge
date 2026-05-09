@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02610102001",
+    "name": {
+      "th": "วัดสังกัสรัตนคีรี",
+      "en": "Wat Sangkat Rattana Khiri"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Suem, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 3 น้ำซึม เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "น้ำซึม",
+        "en": "Nam Suem",
+        "slug": "nam-suem"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sangkat-rattana-khiri-02610102001"
+    }
+  },
+  {
+    "id": "02610102002",
+    "name": {
+      "th": "วัดจันทาราม(ท่าซุง)",
+      "en": "Wat Chantaram (Tha Sung)"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Suem, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 1 น้ำซึม เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "น้ำซึม",
+        "en": "Nam Suem",
+        "slug": "nam-suem"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chantaram-tha-sung-02610102002"
+    }
+  },
+  {
+    "id": "02610102003",
+    "name": {
+      "th": "วัดท่าทอง",
+      "en": "Wat ta sung"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Suem, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 4 น้ำซึม เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "น้ำซึม",
+        "en": "Nam Suem",
+        "slug": "nam-suem"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-sung-02610102003"
+    }
+  },
+  {
+    "id": "02610102004",
+    "name": {
+      "th": "วัดเก่าเมืองอุทัย",
+      "en": "Wat Kao Mueang Uthai"
+    },
+    "address": {
+      "en_full": "Moo 5, Nam Suem, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 5 น้ำซึม เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "น้ำซึม",
+        "en": "Nam Suem",
+        "slug": "nam-suem"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kao-mueang-uthai-02610102004"
+    }
+  }
+]

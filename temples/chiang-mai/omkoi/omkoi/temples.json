@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03501801001",
+    "name": {
+      "th": "วัดแสนทอง",
+      "en": "Wat Saen Top"
+    },
+    "address": {
+      "en_full": "Moo 9, Omkoi, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 9 อมก๋อย อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saen-top-03501801001"
+    }
+  },
+  {
+    "id": "03501801002",
+    "name": {
+      "th": "วัดดวงดีศรัทธาราม",
+      "en": "Wat Duang Di Sattraram"
+    },
+    "address": {
+      "en_full": "Moo 14, Omkoi, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 14 อมก๋อย อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-duang-di-sattraram-03501801002"
+    }
+  }
+]

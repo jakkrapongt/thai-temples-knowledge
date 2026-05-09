@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02160408001",
+    "name": {
+      "th": "วัดโคกสำเริง",
+      "en": "Khok Samroeng Temple "
+    },
+    "address": {
+      "en_full": "Moo 3, Makok Wan, Chai Badan, Loburi, 15230",
+      "th_full": "หมู่ 3 มะกอกหวาน ชัยบาดาล ลพบุรี 15230",
+      "subdistrict": {
+        "th": "มะกอกหวาน",
+        "en": "Makok Wan",
+        "slug": "makok-wan"
+      },
+      "district": {
+        "th": "ชัยบาดาล",
+        "en": "Chai Badan",
+        "slug": "chai-badan"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/khok-samroeng-temple-02160408001"
+    }
+  },
+  {
+    "id": "02160408002",
+    "name": {
+      "th": "วัดมะกอกหวาน",
+      "en": "Wat Makok Wan"
+    },
+    "address": {
+      "en_full": "Moo 2, Makok Wan, Chai Badan, Loburi, 15230",
+      "th_full": "หมู่ 2 มะกอกหวาน ชัยบาดาล ลพบุรี 15230",
+      "subdistrict": {
+        "th": "มะกอกหวาน",
+        "en": "Makok Wan",
+        "slug": "makok-wan"
+      },
+      "district": {
+        "th": "ชัยบาดาล",
+        "en": "Chai Badan",
+        "slug": "chai-badan"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makok-wan-02160408002"
+    }
+  }
+]

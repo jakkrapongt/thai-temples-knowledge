@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140804001",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 4, Lat Nam Khem, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 4 ลาดน้ำเค็ม ลาดน้ำเค็ม ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ลาดน้ำเค็ม",
+        "en": "Lat Nam Khem",
+        "slug": "lat-nam-khem"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-02140804001"
+    }
+  },
+  {
+    "id": "02140804002",
+    "name": {
+      "th": "วัดคงษาสุทธาราม",
+      "en": "Wat Khongkha Suttharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Lat Nam Khem, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 1 ลาดน้ำเค็ม ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ลาดน้ำเค็ม",
+        "en": "Lat Nam Khem",
+        "slug": "lat-nam-khem"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-suttharam-02140804002"
+    }
+  }
+]

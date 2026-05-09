@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04320705001",
+    "name": {
+      "th": "วัดสว่างหนองบัวทอง",
+      "en": "Wat Sawang Nong Bua Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Bua Thong, Rattanaburi, Surin, 32130",
+      "th_full": "หมู่ 4 หนองบัวทอง รัตนบุรี สุรินทร์ 32130",
+      "subdistrict": {
+        "th": "หนองบัวทอง",
+        "en": "Nong Bua Thong",
+        "slug": "nong-bua-thong"
+      },
+      "district": {
+        "th": "รัตนบุรี",
+        "en": "Rattanaburi",
+        "slug": "rattanaburi"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-nong-bua-thong-04320705001"
+    }
+  },
+  {
+    "id": "04320705002",
+    "name": {
+      "th": "วัดจำปา",
+      "en": "Wat Champa Khilek"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Bua Thong, Rattanaburi, Surin, 32130",
+      "th_full": "หมู่ 1 หนองบัวทอง รัตนบุรี สุรินทร์ 32130",
+      "subdistrict": {
+        "th": "หนองบัวทอง",
+        "en": "Nong Bua Thong",
+        "slug": "nong-bua-thong"
+      },
+      "district": {
+        "th": "รัตนบุรี",
+        "en": "Rattanaburi",
+        "slug": "rattanaburi"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-champa-khilek-04320705002"
+    }
+  },
+  {
+    "id": "04320705003",
+    "name": {
+      "th": "วัดบูรพาราม",
+      "en": "Wat Burapharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Bua Thong, Rattanaburi, Surin, 32130",
+      "th_full": "หมู่ 3 หนองบัวทอง รัตนบุรี สุรินทร์ 32130",
+      "subdistrict": {
+        "th": "หนองบัวทอง",
+        "en": "Nong Bua Thong",
+        "slug": "nong-bua-thong"
+      },
+      "district": {
+        "th": "รัตนบุรี",
+        "en": "Rattanaburi",
+        "slug": "rattanaburi"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burapharam-04320705003"
+    }
+  }
+]

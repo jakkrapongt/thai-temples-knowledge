@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02700902001",
+    "name": {
+      "th": "วัดแจ้งเจริญ (แจ้ง)",
+      "en": "Wat Chaeng Charoen"
+    },
+    "address": {
+      "en_full": "Moo 3, Chom Prathat, Wat Pleng, Ratchaburi, 70170",
+      "th_full": "หมู่ 3 จอมประทัด วัดเพลง ราชบุรี 70170",
+      "subdistrict": {
+        "th": "จอมประทัด",
+        "en": "Chom Prathat",
+        "slug": "chom-prathat"
+      },
+      "district": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-charoen-02700902001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03540104001",
+    "name": {
+      "th": "วัดป่าแดง",
+      "en": "Wat Pa Daeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Pa Daeng, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 2 ป่าแดง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ป่าแดง",
+        "en": "Pa Daeng",
+        "slug": "pa-daeng"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-daeng-03540104001"
+    }
+  },
+  {
+    "id": "03540104002",
+    "name": {
+      "th": "วัดหนองแขม",
+      "en": "Wat Nong Khaem"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Daeng, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 1 ป่าแดง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ป่าแดง",
+        "en": "Pa Daeng",
+        "slug": "pa-daeng"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khaem-03540104002"
+    }
+  },
+  {
+    "id": "03540104003",
+    "name": {
+      "th": "วัดสันกลาง",
+      "en": "Wat San Klang"
+    },
+    "address": {
+      "en_full": "Moo 9, Pa Daeng, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 9 ป่าแดง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ป่าแดง",
+        "en": "Pa Daeng",
+        "slug": "pa-daeng"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-klang-03540104003"
+    }
+  }
+]

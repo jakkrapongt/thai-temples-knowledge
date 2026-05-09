@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760607001",
+    "name": {
+      "th": "วัดเขาทะโมน",
+      "en": "Wat Khao Thamon"
+    },
+    "address": {
+      "en_full": "Moo 9, Tha Sen, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 9 ท่าเสน บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ท่าเสน",
+        "en": "Tha Sen",
+        "slug": "tha-sen"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-thamon-02760607001"
+    }
+  },
+  {
+    "id": "02760607002",
+    "name": {
+      "th": "วัดท่าศาลาราม",
+      "en": "Wat Tha Sala"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Sen, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 2 ท่าเสน บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ท่าเสน",
+        "en": "Tha Sen",
+        "slug": "tha-sen"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sala-02760607002"
+    }
+  },
+  {
+    "id": "02760607003",
+    "name": {
+      "th": "วัดหาดทราย",
+      "en": "Wat Hat Sai"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Sen, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 6 ท่าเสน บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ท่าเสน",
+        "en": "Tha Sen",
+        "slug": "tha-sen"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-sai-02760607003"
+    }
+  }
+]

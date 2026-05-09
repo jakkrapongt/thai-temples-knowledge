@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03501908001",
+    "name": {
+      "th": "วัดสันดอนมูล",
+      "en": "Wat San Don Mun"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Kwang, Saraphi, Chiang Mai, 50140",
+      "th_full": "หมู่ 3 ท่ากว้าง สารภี เชียงใหม่ 50140",
+      "subdistrict": {
+        "th": "ท่ากว้าง",
+        "en": "Tha Kwang",
+        "slug": "tha-kwang"
+      },
+      "district": {
+        "th": "สารภี",
+        "en": "Saraphi",
+        "slug": "saraphi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-don-mun-03501908001"
+    }
+  },
+  {
+    "id": "65150190001",
+    "name": {
+      "th": "วัดธรรมชัยวนาราม",
+      "en": "Wat Tham Chaiyaram (Thung Lakhon)"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kwang, Saraphi, Chiang Mai, 50140",
+      "th_full": "หมู่ 1 หัวหลิม ท่ากว้าง สารภี เชียงใหม่ 50140",
+      "subdistrict": {
+        "th": "ท่ากว้าง",
+        "en": "Tha Kwang",
+        "slug": "tha-kwang"
+      },
+      "district": {
+        "th": "สารภี",
+        "en": "Saraphi",
+        "slug": "saraphi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-chaiyaram-thung-lakhon-65150190001"
+    }
+  }
+]

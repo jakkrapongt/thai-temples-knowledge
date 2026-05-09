@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140603001",
+    "name": {
+      "th": "วัดบ้านพาสน์",
+      "en": "Wat Ban Phat"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Pho, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 1 บ้านโพ บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านโพ",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phat-02140603001"
+    }
+  },
+  {
+    "id": "02140603002",
+    "name": {
+      "th": "วัดบ้านเลนสระกระจับ",
+      "en": "Wat Ban Len Sa Kra Chap"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Pho, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 9 เลนสระกระจับ บ้านโพ บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านโพ",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-len-sa-kra-chap-02140603002"
+    }
+  },
+  {
+    "id": "02140603003",
+    "name": {
+      "th": "วัดโพธิ์",
+      "en": "Wat Pho"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Pho, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 3 บ้านโพ บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านโพ",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-02140603003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760112001",
+    "name": {
+      "th": "วัดท่าศิริ",
+      "en": "Wat Tha Siri"
+    },
+    "address": {
+      "en_full": "Moo 2, Ton Mamuang, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 2 ต้นมะม่วง เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "ต้นมะม่วง",
+        "en": "Ton Mamuang",
+        "slug": "ton-mamuang"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-siri-02760112001"
+    }
+  }
+]

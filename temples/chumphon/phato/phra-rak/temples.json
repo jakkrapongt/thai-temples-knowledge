@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860604001",
+    "name": {
+      "th": "วัดบ้านโหมง",
+      "en": "Wat Ban Mong"
+    },
+    "address": {
+      "en_full": "Moo 5, Phra Rak, Phato, Chumphon, 86180",
+      "th_full": "หมู่ 5 พระรักษ์ พะโต๊ะ ชุมพร 86180",
+      "subdistrict": {
+        "th": "พระรักษ์",
+        "en": "Phra Rak",
+        "slug": "phra-rak"
+      },
+      "district": {
+        "th": "พะโต๊ะ",
+        "en": "Phato",
+        "slug": "phato"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mong-05860604001"
+    }
+  },
+  {
+    "id": "05860604002",
+    "name": {
+      "th": "วัดพระรักษ์",
+      "en": "Wat Phrarak Rat Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 1, Phra Rak, Phato, Chumphon, 86180",
+      "th_full": "หมู่ 1 พระรักษ์ พะโต๊ะ ชุมพร 86180",
+      "subdistrict": {
+        "th": "พระรักษ์",
+        "en": "Phra Rak",
+        "slug": "phra-rak"
+      },
+      "district": {
+        "th": "พะโต๊ะ",
+        "en": "Phato",
+        "slug": "phato"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrarak-rat-samakkhi-05860604002"
+    }
+  }
+]

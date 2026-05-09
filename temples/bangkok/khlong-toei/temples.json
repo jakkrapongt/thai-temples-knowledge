@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01103301001",
+    "name": {
+      "th": "วัดคลองเตยนอก",
+      "en": "Wat Khlong Toei Nok"
+    },
+    "address": {
+      "en_full": "Khlong Toei, Khlong Toei, Bangkok, 10110",
+      "th_full": "แขวง คลองเตย เขต คลองเตย กรุงเทพมหานคร 10110",
+      "subdistrict": {
+        "th": "แขวง คลองเตย",
+        "en": "Khlong Toei",
+        "slug": "khlong-toei"
+      },
+      "district": {
+        "th": "เขต คลองเตย",
+        "en": "Khlong Toei",
+        "slug": "khlong-toei"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-toei-nok-01103301001"
+    }
+  },
+  {
+    "id": "01103301002",
+    "name": {
+      "th": "วัดคลองเตยใน",
+      "en": "Wat Khlong Toei Noi"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Toei, Khlong Toei, Bangkok, 10110",
+      "th_full": "หมู่ 6 แขวง คลองเตย เขต คลองเตย กรุงเทพมหานคร 10110",
+      "subdistrict": {
+        "th": "แขวง คลองเตย",
+        "en": "Khlong Toei",
+        "slug": "khlong-toei"
+      },
+      "district": {
+        "th": "เขต คลองเตย",
+        "en": "Khlong Toei",
+        "slug": "khlong-toei"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-toei-noi-01103301002"
+    }
+  },
+  {
+    "id": "01103303001",
+    "name": {
+      "th": "วัดต้นไทรย์",
+      "en": "Wat Ton Sai"
+    },
+    "address": {
+      "en_full": "Moo 6, Phra Khanong, Khlong Toei, Bangkok, 10110",
+      "th_full": "หมู่ 6 แขวง พระโขนง เขต คลองเตย กรุงเทพมหานคร 10110",
+      "subdistrict": {
+        "th": "แขวง พระโขนง",
+        "en": "Phra Khanong",
+        "slug": "phra-khanong"
+      },
+      "district": {
+        "th": "เขต คลองเตย",
+        "en": "Khlong Toei",
+        "slug": "khlong-toei"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-sai-01103303001"
+    }
+  },
+  {
+    "id": "01103303009",
+    "name": {
+      "th": "วัดสะพาน",
+      "en": "Wat Saphan (Ratchaphruek)"
+    },
+    "address": {
+      "en_full": "Moo 13, Phra Khanong, Khlong Toei, Bangkok, 10110",
+      "th_full": "หมู่ 13 แขวง พระโขนง เขต คลองเตย กรุงเทพมหานคร 10110",
+      "subdistrict": {
+        "th": "แขวง พระโขนง",
+        "en": "Phra Khanong",
+        "slug": "phra-khanong"
+      },
+      "district": {
+        "th": "เขต คลองเตย",
+        "en": "Khlong Toei",
+        "slug": "khlong-toei"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saphan-ratchaphruek-01103303009"
+    }
+  }
+]

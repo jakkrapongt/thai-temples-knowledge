@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01101103001",
+    "name": {
+      "th": "วัดบำรุงรื่น",
+      "en": "Wat Bamrung Ruen"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Sam Prawet, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 3 แขวง คลองสามประเวศ เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง คลองสามประเวศ",
+        "en": "Khlong Sam Prawet",
+        "slug": "khlong-sam-prawet"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bamrung-ruen-01101103001"
+    }
+  }
+]

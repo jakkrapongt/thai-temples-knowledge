@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700807001",
+    "name": {
+      "th": "วัดยางงาม",
+      "en": "Wat Yang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Wat Yang Ngam, Pak Tho, Ratchaburi, 70140",
+      "th_full": "หมู่ 1 วัดยางงาม ปากท่อ ราชบุรี 70140",
+      "subdistrict": {
+        "th": "วัดยางงาม",
+        "en": "Wat Yang Ngam",
+        "slug": "wat-yang-ngam"
+      },
+      "district": {
+        "th": "ปากท่อ",
+        "en": "Pak Tho",
+        "slug": "pak-tho"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-ngam-02700807001"
+    }
+  },
+  {
+    "id": "02700807002",
+    "name": {
+      "th": "วัดหัวป่าพรหมสราภิรัต",
+      "en": "Wat Hua Pa"
+    },
+    "address": {
+      "en_full": "Moo 2, Wat Yang Ngam, Pak Tho, Ratchaburi, 70140",
+      "th_full": "หมู่ 2 วัดยางงาม ปากท่อ ราชบุรี 70140",
+      "subdistrict": {
+        "th": "วัดยางงาม",
+        "en": "Wat Yang Ngam",
+        "slug": "wat-yang-ngam"
+      },
+      "district": {
+        "th": "ปากท่อ",
+        "en": "Pak Tho",
+        "slug": "pak-tho"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-pa-02700807002"
+    }
+  }
+]

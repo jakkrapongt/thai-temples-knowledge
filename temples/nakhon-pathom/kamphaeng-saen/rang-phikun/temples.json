@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730213001",
+    "name": {
+      "th": "วัดประชาราษฎร์บำรุง",
+      "en": "Wat Pracha Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 5, Rang Phikun, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 5 รางพิกุล กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "รางพิกุล",
+        "en": "Rang Phikun",
+        "slug": "rang-phikun"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-rat-bamrung-02730213001"
+    }
+  },
+  {
+    "id": "68173020001",
+    "name": {
+      "th": "วัดบาลีเถรวาทสังฆาราม",
+      "en": "Wat Bali Therawat Sangkharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Rang Phikun, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 5 ดอนกำเพา รางพิกุล กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "รางพิกุล",
+        "en": "Rang Phikun",
+        "slug": "rang-phikun"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bali-therawat-sangkharam-68173020001"
+    }
+  }
+]

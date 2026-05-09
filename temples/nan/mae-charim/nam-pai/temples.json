@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03550205001",
+    "name": {
+      "th": "วัดน้ำปาย",
+      "en": "Wat Num Pai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Pai, Mae Charim, Nan, 55170",
+      "th_full": "หมู่ 1 น้ำปาย แม่จริม น่าน 55170",
+      "subdistrict": {
+        "th": "น้ำปาย",
+        "en": "Nam Pai",
+        "slug": "nam-pai"
+      },
+      "district": {
+        "th": "แม่จริม",
+        "en": "Mae Charim",
+        "slug": "mae-charim"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-num-pai-03550205001"
+    }
+  }
+]

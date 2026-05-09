@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04302203001",
+    "name": {
+      "th": "วัดสระซาง",
+      "en": "Wat Sa Sang"
+    },
+    "address": {
+      "en_full": "Moo 5, Thai Charoen, Nong Bunnak, Nakhon Ratchasima, 30410",
+      "th_full": "หมู่ 5 ไทยเจริญ หนองบุญมาก นครราชสีมา 30410",
+      "subdistrict": {
+        "th": "ไทยเจริญ",
+        "en": "Thai Charoen",
+        "slug": "thai-charoen"
+      },
+      "district": {
+        "th": "หนองบุญมาก",
+        "en": "Nong Bunnak",
+        "slug": "nong-bunnak"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30410"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-sang-04302203001"
+    }
+  },
+  {
+    "id": "04302203002",
+    "name": {
+      "th": "วัดบ้านใหม่ไทยเจริญ",
+      "en": "Wat Ban Mai Thai Charoen"
+    },
+    "address": {
+      "en_full": "Moo 1, Thai Charoen, Nong Bunnak, Nakhon Ratchasima, 30410",
+      "th_full": "หมู่ 1 ไทยเจริญ หนองบุญมาก นครราชสีมา 30410",
+      "subdistrict": {
+        "th": "ไทยเจริญ",
+        "en": "Thai Charoen",
+        "slug": "thai-charoen"
+      },
+      "district": {
+        "th": "หนองบุญมาก",
+        "en": "Nong Bunnak",
+        "slug": "nong-bunnak"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30410"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mai-thai-charoen-04302203002"
+    }
+  },
+  {
+    "id": "04302203003",
+    "name": {
+      "th": "วัดซับตะคร้อ",
+      "en": "Wat Ban Sap Takhro"
+    },
+    "address": {
+      "en_full": "Moo 6, Thai Charoen, Nong Bunnak, Nakhon Ratchasima, 30410",
+      "th_full": "หมู่ 6 ไทยเจริญ หนองบุญมาก นครราชสีมา 30410",
+      "subdistrict": {
+        "th": "ไทยเจริญ",
+        "en": "Thai Charoen",
+        "slug": "thai-charoen"
+      },
+      "district": {
+        "th": "หนองบุญมาก",
+        "en": "Nong Bunnak",
+        "slug": "nong-bunnak"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30410"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sap-takhro-04302203003"
+    }
+  }
+]

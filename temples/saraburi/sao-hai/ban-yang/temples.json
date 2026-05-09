@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02191002001",
+    "name": {
+      "th": "วัดเพชร",
+      "en": "Wat Phet"
+    },
+    "address": {
+      "en_full": "Moo 10, Ban Yang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 10 บ้านยาง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phet-02191002001"
+    }
+  },
+  {
+    "id": "02191002002",
+    "name": {
+      "th": "วัดบ้านยาง",
+      "en": "Wat Ban Yang"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Yang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 4 บ้านยาง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-yang-02191002002"
+    }
+  },
+  {
+    "id": "02191002003",
+    "name": {
+      "th": "วัดศรีอุทัย",
+      "en": "Wat Si Uthai"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Yang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 6 บ้านยาง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-uthai-02191002003"
+    }
+  },
+  {
+    "id": "02191002004",
+    "name": {
+      "th": "วัดชัน",
+      "en": "Wat Chan"
+    },
+    "address": {
+      "en_full": "Moo 11, Ban Yang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 11 บ้านยาง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-02191002004"
+    }
+  }
+]

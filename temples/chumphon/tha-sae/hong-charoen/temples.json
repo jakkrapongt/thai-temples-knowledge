@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860207001",
+    "name": {
+      "th": "วัดหงษ์ปิยาราม",
+      "en": "Wat Hong Piyaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Hong Charoen, Tha Sae, Chumphon, 86140",
+      "th_full": "หมู่ 4 หงษ์เจริญ ท่าแซะ ชุมพร 86140",
+      "subdistrict": {
+        "th": "หงษ์เจริญ",
+        "en": "Hong Charoen",
+        "slug": "hong-charoen"
+      },
+      "district": {
+        "th": "ท่าแซะ",
+        "en": "Tha Sae",
+        "slug": "tha-sae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hong-piyaram-05860207001"
+    }
+  },
+  {
+    "id": "05860207002",
+    "name": {
+      "th": "วัดไทถาวร",
+      "en": "Wat Aiththawr"
+    },
+    "address": {
+      "en_full": "Moo 2, Hong Charoen, Tha Sae, Chumphon, 86140",
+      "th_full": "หมู่ 2 หงษ์เจริญ ท่าแซะ ชุมพร 86140",
+      "subdistrict": {
+        "th": "หงษ์เจริญ",
+        "en": "Hong Charoen",
+        "slug": "hong-charoen"
+      },
+      "district": {
+        "th": "ท่าแซะ",
+        "en": "Tha Sae",
+        "slug": "tha-sae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aiththawr-05860207002"
+    }
+  }
+]

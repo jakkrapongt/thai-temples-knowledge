@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04330508001",
+    "name": {
+      "th": "วัดตาอุด",
+      "en": "Wat Ta Ut"
+    },
+    "address": {
+      "en_full": "Moo 1, Ta Ut, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 1 ตาอุด ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ตาอุด",
+        "en": "Ta Ut",
+        "slug": "ta-ut"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-ut-04330508001"
+    }
+  },
+  {
+    "id": "04330508003",
+    "name": {
+      "th": "วัดศรีโกธาราราม",
+      "en": "Wat Si Ko Thara Ram"
+    },
+    "address": {
+      "en_full": "Moo 7, Ta Ut, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 7 ตาอุด ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ตาอุด",
+        "en": "Ta Ut",
+        "slug": "ta-ut"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-ko-thara-ram-04330508003"
+    }
+  }
+]

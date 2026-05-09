@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02141402001",
+    "name": {
+      "th": "วัดเทพกุญชร",
+      "en": "Wat Thep Kunchon"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Chang, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 3 บ้านช้าง อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "บ้านช้าง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-kunchon-02141402001"
+    }
+  }
+]

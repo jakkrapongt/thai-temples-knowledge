@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900507001",
+    "name": {
+      "th": "วัดคงคาสวัสดิ์",
+      "en": "Wat Wat Kongka Sawat"
+    },
+    "address": {
+      "en_full": "Moo 5, Sakom, Thepha, Songkhla, 90150",
+      "th_full": "หมู่ 5 สะกอม เทพา สงขลา 90150",
+      "subdistrict": {
+        "th": "สะกอม",
+        "en": "Sakom",
+        "slug": "sakom"
+      },
+      "district": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wat-kongka-sawat-05900507001"
+    }
+  },
+  {
+    "id": "05900507002",
+    "name": {
+      "th": "วัดเขาแก้ว",
+      "en": "Wat Khao Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 6, Sakom, Thepha, Songkhla, 90150",
+      "th_full": "หมู่ 6 สะกอม เทพา สงขลา 90150",
+      "subdistrict": {
+        "th": "สะกอม",
+        "en": "Sakom",
+        "slug": "sakom"
+      },
+      "district": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kaeo-05900507002"
+    }
+  }
+]

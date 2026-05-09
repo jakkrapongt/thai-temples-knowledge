@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02210801001",
+    "name": {
+      "th": "วัดชากผักกูด",
+      "en": "Wat Chak Phak Kut"
+    },
+    "address": {
+      "en_full": "Moo 5, Nikhom Phatthana, Nikhom Phatthana, Rayong, 21180",
+      "th_full": "หมู่ 5 นิคมพัฒนา นิคมพัฒนา ระยอง 21180",
+      "subdistrict": {
+        "th": "นิคมพัฒนา",
+        "en": "Nikhom Phatthana",
+        "slug": "nikhom-phatthana"
+      },
+      "district": {
+        "th": "นิคมพัฒนา",
+        "en": "Nikhom Phatthana",
+        "slug": "nikhom-phatthana"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chak-phak-kut-02210801001"
+    }
+  },
+  {
+    "id": "02210801002",
+    "name": {
+      "th": "วัดหนองบอน",
+      "en": "Wat Nong Bon"
+    },
+    "address": {
+      "en_full": "Moo 4, Nikhom Phatthana, Nikhom Phatthana, Rayong, 21180",
+      "th_full": "หมู่ 4 นิคมพัฒนา นิคมพัฒนา ระยอง 21180",
+      "subdistrict": {
+        "th": "นิคมพัฒนา",
+        "en": "Nikhom Phatthana",
+        "slug": "nikhom-phatthana"
+      },
+      "district": {
+        "th": "นิคมพัฒนา",
+        "en": "Nikhom Phatthana",
+        "slug": "nikhom-phatthana"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bon-02210801002"
+    }
+  }
+]

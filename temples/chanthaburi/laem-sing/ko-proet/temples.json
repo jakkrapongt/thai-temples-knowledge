@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02220602001",
+    "name": {
+      "th": "วัดเขาตาหน่วย",
+      "en": "Wat Khao Ta Nuai"
+    },
+    "address": {
+      "en_full": "Moo 5, Ko Proet, Laem Sing, Chanthaburi, 22130",
+      "th_full": "หมู่ 5 เกาะเปริด แหลมสิงห์ จันทบุรี 22130",
+      "subdistrict": {
+        "th": "เกาะเปริด",
+        "en": "Ko Proet",
+        "slug": "ko-proet"
+      },
+      "district": {
+        "th": "แหลมสิงห์",
+        "en": "Laem Sing",
+        "slug": "laem-sing"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-ta-nuai-02220602001"
+    }
+  },
+  {
+    "id": "02220602002",
+    "name": {
+      "th": "วัดเกาะเปริด",
+      "en": "Wat Ko Prit"
+    },
+    "address": {
+      "en_full": "Moo 3, Ko Proet, Laem Sing, Chanthaburi, 22130",
+      "th_full": "หมู่ 3 เกาะเปริด แหลมสิงห์ จันทบุรี 22130",
+      "subdistrict": {
+        "th": "เกาะเปริด",
+        "en": "Ko Proet",
+        "slug": "ko-proet"
+      },
+      "district": {
+        "th": "แหลมสิงห์",
+        "en": "Laem Sing",
+        "slug": "laem-sing"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-prit-02220602002"
+    }
+  }
+]

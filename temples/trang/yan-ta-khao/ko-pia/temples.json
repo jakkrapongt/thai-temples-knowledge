@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920308001",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 4, Ko Pia, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 4 เกาะเปียะ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "เกาะเปียะ",
+        "en": "Ko Pia",
+        "slug": "ko-pia"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-05920308001"
+    }
+  },
+  {
+    "id": "05920308002",
+    "name": {
+      "th": "วัดพิกุลทอง",
+      "en": "Wat Phikun Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Ko Pia, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 2 เกาะเปียะ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "เกาะเปียะ",
+        "en": "Ko Pia",
+        "slug": "ko-pia"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-thong-05920308002"
+    }
+  },
+  {
+    "id": "05920308003",
+    "name": {
+      "th": "วัดใหม่ไทรงาม",
+      "en": "Wat Mai Saingam"
+    },
+    "address": {
+      "en_full": "Moo 6, Ko Pia, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 6 เกาะเปียะ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "เกาะเปียะ",
+        "en": "Ko Pia",
+        "slug": "ko-pia"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-saingam-05920308003"
+    }
+  }
+]

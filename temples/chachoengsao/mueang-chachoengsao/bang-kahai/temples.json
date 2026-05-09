@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240114001",
+    "name": {
+      "th": "วัดบ้านนาเทพธาราม",
+      "en": "Wat Ban Na Theptharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Kahai, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 5 นา บางกระไห เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางกระไห",
+        "en": "Bang Kahai",
+        "slug": "bang-kahai"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-theptharam-02240114001"
+    }
+  },
+  {
+    "id": "02240114002",
+    "name": {
+      "th": "วัดนาคูโมทนามัยปุญญาราม",
+      "en": "Wat Na Khu Mothanamai Punyaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Kahai, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 2 บางกระไห เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางกระไห",
+        "en": "Bang Kahai",
+        "slug": "bang-kahai"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khu-mothanamai-punyaram-02240114002"
+    }
+  }
+]

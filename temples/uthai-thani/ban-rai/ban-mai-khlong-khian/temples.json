@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02610612001",
+    "name": {
+      "th": "วัดเขาว่าน",
+      "en": "Wat Khao Wan"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Mai Khlong Khian, Ban Rai, Uthai Thani, 61180",
+      "th_full": "หมู่ 4 บ้านใหม่คลองเคียน บ้านไร่ อุทัยธานี 61180",
+      "subdistrict": {
+        "th": "บ้านใหม่คลองเคียน",
+        "en": "Ban Mai Khlong Khian",
+        "slug": "ban-mai-khlong-khian"
+      },
+      "district": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-wan-02610612001"
+    }
+  },
+  {
+    "id": "02610612002",
+    "name": {
+      "th": "วัดอุดมสุข",
+      "en": "Wat Udom Suk"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Mai Khlong Khian, Ban Rai, Uthai Thani, 61180",
+      "th_full": "หมู่ 8 บ้านใหม่คลองเคียน บ้านไร่ อุทัยธานี 61180",
+      "subdistrict": {
+        "th": "บ้านใหม่คลองเคียน",
+        "en": "Ban Mai Khlong Khian",
+        "slug": "ban-mai-khlong-khian"
+      },
+      "district": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-udom-suk-02610612002"
+    }
+  }
+]

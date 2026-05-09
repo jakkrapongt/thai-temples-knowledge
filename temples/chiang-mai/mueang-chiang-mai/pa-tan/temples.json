@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03500115001",
+    "name": {
+      "th": "วัดเมืองลัง",
+      "en": "Wat Mueang Lang"
+    },
+    "address": {
+      "en_full": "Moo 3, Pa Tan, Mueang Chiang Mai, Chiang Mai, 50300",
+      "th_full": "หมู่ 3 ป่าตัน เมืองเชียงใหม่ เชียงใหม่ 50300",
+      "subdistrict": {
+        "th": "ป่าตัน",
+        "en": "Pa Tan",
+        "slug": "pa-tan"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50300"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-lang-03500115001"
+    }
+  },
+  {
+    "id": "03500115002",
+    "name": {
+      "th": "วัดบ้านท่อ",
+      "en": "Wat Ban Tho"
+    },
+    "address": {
+      "en_full": "Moo 2, Pa Tan, Mueang Chiang Mai, Chiang Mai, 50300",
+      "th_full": "หมู่ 2 ป่าตัน เมืองเชียงใหม่ เชียงใหม่ 50300",
+      "subdistrict": {
+        "th": "ป่าตัน",
+        "en": "Pa Tan",
+        "slug": "pa-tan"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50300"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tho-03500115002"
+    }
+  },
+  {
+    "id": "03500115003",
+    "name": {
+      "th": "วัดป่าตัน",
+      "en": "Wat Patan"
+    },
+    "address": {
+      "en_full": "Moo 4, Pa Tan, Mueang Chiang Mai, Chiang Mai, 50300",
+      "th_full": "หมู่ 4 ป่าตัน เมืองเชียงใหม่ เชียงใหม่ 50300",
+      "subdistrict": {
+        "th": "ป่าตัน",
+        "en": "Pa Tan",
+        "slug": "pa-tan"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50300"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-patan-03500115003"
+    }
+  }
+]

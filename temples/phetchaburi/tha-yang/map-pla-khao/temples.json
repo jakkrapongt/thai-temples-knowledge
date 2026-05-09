@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760505001",
+    "name": {
+      "th": "วัดตาลกง",
+      "en": "Wat Tan Kong"
+    },
+    "address": {
+      "en_full": "Moo 5, Map Pla Khao, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 5 มาบปลาเค้า ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "มาบปลาเค้า",
+        "en": "Map Pla Khao",
+        "slug": "map-pla-khao"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tan-kong-02760505001"
+    }
+  },
+  {
+    "id": "02760505002",
+    "name": {
+      "th": "วัดอรัญญาราม",
+      "en": "Wat Aranyaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Map Pla Khao, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 3 มาบปลาเค้า ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "มาบปลาเค้า",
+        "en": "Map Pla Khao",
+        "slug": "map-pla-khao"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyaram-02760505002"
+    }
+  },
+  {
+    "id": "02760505003",
+    "name": {
+      "th": "วัดชายนา",
+      "en": "Wat Chai Na"
+    },
+    "address": {
+      "en_full": "Moo 8, Map Pla Khao, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 8 มาบปลาเค้า ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "มาบปลาเค้า",
+        "en": "Map Pla Khao",
+        "slug": "map-pla-khao"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-na-02760505003"
+    }
+  }
+]

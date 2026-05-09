@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05901601001",
+    "name": {
+      "th": "วัดโพธิ์",
+      "en": "Wat Pho"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Hoi Khong, Khlong Hoi Khong, Songkhla, 90230",
+      "th_full": "หมู่ 2 คลองหอยโข่ง คลองหอยโข่ง สงขลา 90230",
+      "subdistrict": {
+        "th": "คลองหอยโข่ง",
+        "en": "Khlong Hoi Khong",
+        "slug": "khlong-hoi-khong"
+      },
+      "district": {
+        "th": "คลองหอยโข่ง",
+        "en": "Khlong Hoi Khong",
+        "slug": "khlong-hoi-khong"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-05901601001"
+    }
+  }
+]

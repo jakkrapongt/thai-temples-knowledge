@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03550302001",
+    "name": {
+      "th": "วัดบำเพ็ญบุญ",
+      "en": "Wat Bamphen Bun"
+    },
+    "address": {
+      "en_full": "Moo 4, Pa Kha Luang, Ban Luang, Nan, 55190",
+      "th_full": "หมู่ 4 ป่าคาหลวง บ้านหลวง น่าน 55190",
+      "subdistrict": {
+        "th": "ป่าคาหลวง",
+        "en": "Pa Kha Luang",
+        "slug": "pa-kha-luang"
+      },
+      "district": {
+        "th": "บ้านหลวง",
+        "en": "Ban Luang",
+        "slug": "ban-luang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bamphen-bun-03550302001"
+    }
+  },
+  {
+    "id": "63155030001",
+    "name": {
+      "th": "วัดพระธาตุกู่เขาเขียว",
+      "en": "Wat Phra That Ku Khao Khiao"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Kha Luang, Ban Luang, Nan, 55190",
+      "th_full": "หมู่ 1 ป่าคา ป่าคาหลวง บ้านหลวง น่าน 55190",
+      "subdistrict": {
+        "th": "ป่าคาหลวง",
+        "en": "Pa Kha Luang",
+        "slug": "pa-kha-luang"
+      },
+      "district": {
+        "th": "บ้านหลวง",
+        "en": "Ban Luang",
+        "slug": "ban-luang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-ku-khao-khiao-63155030001"
+    }
+  }
+]

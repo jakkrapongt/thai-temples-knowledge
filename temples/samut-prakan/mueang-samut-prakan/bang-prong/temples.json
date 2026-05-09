@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02110111001",
+    "name": {
+      "th": "วัดบางโปรง",
+      "en": "Wat Bang Prong"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Prong, Mueang Samut Prakan, Samut Prakan, 10270",
+      "th_full": "หมู่ 2 บางโปรง เมืองสมุทรปราการ สมุทรปราการ 10270",
+      "subdistrict": {
+        "th": "บางโปรง",
+        "en": "Bang Prong",
+        "slug": "bang-prong"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-prong-02110111001"
+    }
+  }
+]

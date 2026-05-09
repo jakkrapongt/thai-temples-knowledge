@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760702001",
+    "name": {
+      "th": "วัดบางขุนไทร",
+      "en": "Wat Bang Khun Sai"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khun Sai, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 2 บางขุนไทร บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "บางขุนไทร",
+        "en": "Bang Khun Sai",
+        "slug": "bang-khun-sai"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khun-sai-02760702001"
+    }
+  },
+  {
+    "id": "02760702002",
+    "name": {
+      "th": "วัดดอนผิงแดด",
+      "en": "Wat Don Phing Daet"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Khun Sai, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 6 บางขุนไทร บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "บางขุนไทร",
+        "en": "Bang Khun Sai",
+        "slug": "bang-khun-sai"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phing-daet-02760702002"
+    }
+  },
+  {
+    "id": "02760702003",
+    "name": {
+      "th": "วัดไทรทอง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Khun Sai, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 1 บางขุนไทร บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "บางขุนไทร",
+        "en": "Bang Khun Sai",
+        "slug": "bang-khun-sai"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-02760702003"
+    }
+  }
+]

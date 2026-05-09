@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920114001",
+    "name": {
+      "th": "วัดต้นปีก",
+      "en": "Wat Ton Pik"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Trut, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 6 หนองตรุด เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "หนองตรุด",
+        "en": "Nong Trut",
+        "slug": "nong-trut"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-pik-05920114001"
+    }
+  },
+  {
+    "id": "05920114002",
+    "name": {
+      "th": "วัดเชี่ยวชาญกิจ",
+      "en": "Wat Chiao Chan"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Trut, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 7 หนองตรุด เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "หนองตรุด",
+        "en": "Nong Trut",
+        "slug": "nong-trut"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chiao-chan-05920114002"
+    }
+  }
+]

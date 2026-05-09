@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05950404001",
+    "name": {
+      "th": "วัดศรีนคร",
+      "en": "Wat Sinakhon"
+    },
+    "address": {
+      "en_full": "Moo 6, Khiri Khet, Than To, Yala, 95150",
+      "th_full": "หมู่ 6 คีรีเขต ธารโต ยะลา 95150",
+      "subdistrict": {
+        "th": "คีรีเขต",
+        "en": "Khiri Khet",
+        "slug": "khiri-khet"
+      },
+      "district": {
+        "th": "ธารโต",
+        "en": "Than To",
+        "slug": "than-to"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sinakhon-05950404001"
+    }
+  },
+  {
+    "id": "05950404002",
+    "name": {
+      "th": "วัดไทยพัฒนาราม",
+      "en": "Wat Thai Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khiri Khet, Than To, Yala, 95150",
+      "th_full": "หมู่ 4 คีรีเขต ธารโต ยะลา 95150",
+      "subdistrict": {
+        "th": "คีรีเขต",
+        "en": "Khiri Khet",
+        "slug": "khiri-khet"
+      },
+      "district": {
+        "th": "ธารโต",
+        "en": "Than To",
+        "slug": "than-to"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-phatthanaram-05950404002"
+    }
+  }
+]

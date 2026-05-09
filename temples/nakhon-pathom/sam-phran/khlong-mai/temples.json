@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730611001",
+    "name": {
+      "th": "วัดบางช้างเหนือ",
+      "en": "Wat Bang Chang Nuea"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Mai, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 3 คลองใหม่ สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "คลองใหม่",
+        "en": "Khlong Mai",
+        "slug": "khlong-mai"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-chang-nuea-02730611001"
+    }
+  }
+]

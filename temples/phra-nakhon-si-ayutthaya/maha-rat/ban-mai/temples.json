@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140707008",
+    "name": {
+      "th": "วัดวชิรธรรมาราม",
+      "en": "Wat Wachira Thamma Ram"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Mai, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 4 บ้านใหม่ มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wachira-thamma-ram-02140707008"
+    }
+  },
+  {
+    "id": "02141512001",
+    "name": {
+      "th": "วัดธรรมรส",
+      "en": "Wat Thammarot"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Mai, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 2 บ้านใหม่ มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammarot-02141512001"
+    }
+  },
+  {
+    "id": "02141512002",
+    "name": {
+      "th": "วัดสุเมธ",
+      "en": "Wat Sumet"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Mai, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 4 บ้านใหม่ มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sumet-02141512002"
+    }
+  }
+]

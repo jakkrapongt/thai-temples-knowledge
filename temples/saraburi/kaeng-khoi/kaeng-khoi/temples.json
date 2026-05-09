@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190201001",
+    "name": {
+      "th": "วัดแก่งคอย",
+      "en": "Wat Kaeng Khoi"
+    },
+    "address": {
+      "en_full": "Kaeng Khoi, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "แก่งคอย แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeng-khoi-02190201001"
+    }
+  },
+  {
+    "id": "02190201002",
+    "name": {
+      "th": "วัดบ้านม่วง",
+      "en": "Wat Ban Muang"
+    },
+    "address": {
+      "en_full": "Kaeng Khoi, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "แก่งคอย แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-muang-02190201002"
+    }
+  }
+]

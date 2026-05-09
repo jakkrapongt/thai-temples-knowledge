@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02750311001",
+    "name": {
+      "th": "วัดเขายี่สาร",
+      "en": "Wat Khao Yi San"
+    },
+    "address": {
+      "en_full": "Moo 1, Yi San, Amphawa, Samut Songkhram, 75110",
+      "th_full": "หมู่ 1 ยี่สาร อัมพวา สมุทรสงคราม 75110",
+      "subdistrict": {
+        "th": "ยี่สาร",
+        "en": "Yi San",
+        "slug": "yi-san"
+      },
+      "district": {
+        "th": "อัมพวา",
+        "en": "Amphawa",
+        "slug": "amphawa"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-yi-san-02750311001"
+    }
+  },
+  {
+    "id": "02750311002",
+    "name": {
+      "th": "วัดบุญนาคประชาสรรค์",
+      "en": "Wat Bun Nak Prachasan"
+    },
+    "address": {
+      "en_full": "Moo 3, Yi San, Amphawa, Samut Songkhram, 75110",
+      "th_full": "หมู่ 3 ยี่สาร อัมพวา สมุทรสงคราม 75110",
+      "subdistrict": {
+        "th": "ยี่สาร",
+        "en": "Yi San",
+        "slug": "yi-san"
+      },
+      "district": {
+        "th": "อัมพวา",
+        "en": "Amphawa",
+        "slug": "amphawa"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-nak-prachasan-02750311002"
+    }
+  }
+]

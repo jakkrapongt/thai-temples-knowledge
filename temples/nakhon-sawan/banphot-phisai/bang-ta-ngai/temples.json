@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600502001",
+    "name": {
+      "th": "วัดมงคลสถิตย์",
+      "en": "Wat Mongkhon Sathit"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Ta Ngai, Banphot Phisai, Nakhon Sawan, 60180",
+      "th_full": "หมู่ 4 บางตาหงาย บรรพตพิสัย นครสวรรค์ 60180",
+      "subdistrict": {
+        "th": "บางตาหงาย",
+        "en": "Bang Ta Ngai",
+        "slug": "bang-ta-ngai"
+      },
+      "district": {
+        "th": "บรรพตพิสัย",
+        "en": "Banphot Phisai",
+        "slug": "banphot-phisai"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-sathit-02600502001"
+    }
+  },
+  {
+    "id": "02600502002",
+    "name": {
+      "th": "วัดวิวิตตาราม",
+      "en": "Wat Wiwittaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Ta Ngai, Banphot Phisai, Nakhon Sawan, 60180",
+      "th_full": "หมู่ 1 บางตาหงาย บรรพตพิสัย นครสวรรค์ 60180",
+      "subdistrict": {
+        "th": "บางตาหงาย",
+        "en": "Bang Ta Ngai",
+        "slug": "bang-ta-ngai"
+      },
+      "district": {
+        "th": "บรรพตพิสัย",
+        "en": "Banphot Phisai",
+        "slug": "banphot-phisai"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiwittaram-02600502002"
+    }
+  },
+  {
+    "id": "02600502003",
+    "name": {
+      "th": "วัดบึงราษฎร์",
+      "en": "Wat Bueng Rat"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Ta Ngai, Banphot Phisai, Nakhon Sawan, 60180",
+      "th_full": "หมู่ 2 บางตาหงาย บรรพตพิสัย นครสวรรค์ 60180",
+      "subdistrict": {
+        "th": "บางตาหงาย",
+        "en": "Bang Ta Ngai",
+        "slug": "bang-ta-ngai"
+      },
+      "district": {
+        "th": "บรรพตพิสัย",
+        "en": "Banphot Phisai",
+        "slug": "banphot-phisai"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-rat-02600502003"
+    }
+  }
+]

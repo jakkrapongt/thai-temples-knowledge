@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05900705001",
+    "name": {
+      "th": "วัดศาลาธรรม์",
+      "en": "Wat Salatham"
+    },
+    "address": {
+      "en_full": "102, Moo 1, Ban Mai, Ranot, Songkhla, 90140",
+      "th_full": "102 หมู่ 1 ศาลาธรรม์ บ้านใหม่ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-salatham-05900705001"
+    }
+  },
+  {
+    "id": "05900705002",
+    "name": {
+      "th": "วัดบ้านใหม่",
+      "en": "Wat Ban Mai"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Mai, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 2 บ้านใหม่ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mai-05900705002"
+    }
+  },
+  {
+    "id": "05900705003",
+    "name": {
+      "th": "วัดหัววัง",
+      "en": "Wat Hua Wang"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Mai, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 5 บ้านใหม่ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-wang-05900705003"
+    }
+  },
+  {
+    "id": "05900705004",
+    "name": {
+      "th": "วัดผักกูด",
+      "en": "Wat Phak Kut"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Mai, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 4 บ้านใหม่ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phak-kut-05900705004"
+    }
+  }
+]

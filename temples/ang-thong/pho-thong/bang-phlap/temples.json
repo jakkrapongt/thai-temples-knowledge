@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150403001",
+    "name": {
+      "th": "วัดเกาะ",
+      "en": "Wat Ko"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Phlap, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 2 บางพลับ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "บางพลับ",
+        "en": "Bang Phlap",
+        "slug": "bang-phlap"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-02150403001"
+    }
+  },
+  {
+    "id": "02150403002",
+    "name": {
+      "th": "วัดท่าอิฐ",
+      "en": "Wat Tha It"
+    },
+    "address": {
+      "en_full": "96, Moo 5, Bang Phlap, Pho Thong, Ang Thong, 14120",
+      "th_full": "96 หมู่ 5 ท่าอิฐ บางพลับ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "บางพลับ",
+        "en": "Bang Phlap",
+        "slug": "bang-phlap"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-it-02150403002"
+    }
+  },
+  {
+    "id": "02150403003",
+    "name": {
+      "th": "วัดกลาง",
+      "en": "Wat Klang Phut Nimit"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Phlap, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 3 บางพลับ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "บางพลับ",
+        "en": "Bang Phlap",
+        "slug": "bang-phlap"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-phut-nimit-02150403003"
+    }
+  }
+]

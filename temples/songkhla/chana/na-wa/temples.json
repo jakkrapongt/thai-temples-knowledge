@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05900305001",
+    "name": {
+      "th": "วัดประจ่า",
+      "en": "Wat Pracha"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Wa, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 6 นาหว้า จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "นาหว้า",
+        "en": "Na Wa",
+        "slug": "na-wa"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-05900305001"
+    }
+  },
+  {
+    "id": "05900305002",
+    "name": {
+      "th": "วัดคลองคล้า",
+      "en": "Wat Khlong Khla"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Wa, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 6 นาหว้า จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "นาหว้า",
+        "en": "Na Wa",
+        "slug": "na-wa"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khla-05900305002"
+    }
+  },
+  {
+    "id": "05900305003",
+    "name": {
+      "th": "วัดควนไม้ไผ่",
+      "en": "Wat Khuan Mai Phai"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Wa, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 8 นาหว้า จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "นาหว้า",
+        "en": "Na Wa",
+        "slug": "na-wa"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-mai-phai-05900305003"
+    }
+  },
+  {
+    "id": "05900305004",
+    "name": {
+      "th": "วัดควนนาหว้า",
+      "en": "Wat Khuan Na Wa"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Wa, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 9 นาหว้า จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "นาหว้า",
+        "en": "Na Wa",
+        "slug": "na-wa"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-na-wa-05900305004"
+    }
+  }
+]

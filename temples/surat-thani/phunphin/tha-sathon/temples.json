@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05841702001",
+    "name": {
+      "th": "วัดท่าสะท้อน",
+      "en": "Wat Tha Sathon"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Sathon, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 3 ท่าสะท้อน พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "ท่าสะท้อน",
+        "en": "Tha Sathon",
+        "slug": "tha-sathon"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sathon-05841702001"
+    }
+  },
+  {
+    "id": "05841702003",
+    "name": {
+      "th": "วัดสุธาฤดีวนาราม",
+      "en": "Wat Suttharuedi Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Sathon, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 2 ท่าสะท้อน พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "ท่าสะท้อน",
+        "en": "Tha Sathon",
+        "slug": "tha-sathon"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suttharuedi-wanaram-05841702003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01102208001",
+    "name": {
+      "th": "วัดมะพร้าวเตี้ย",
+      "en": "Wat Maphrao Tia"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Khwang, Khet Phasi Charoen, Bangkok, 10160",
+      "th_full": "หมู่ 4 แขวง คลองขวาง เขต ภาษีเจริญ กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง คลองขวาง",
+        "en": "Khlong Khwang",
+        "slug": "khlong-khwang"
+      },
+      "district": {
+        "th": "เขต ภาษีเจริญ",
+        "en": "Khet Phasi Charoen",
+        "slug": "khet-phasi-charoen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maphrao-tia-01102208001"
+    }
+  },
+  {
+    "id": "01102208002",
+    "name": {
+      "th": "วัดตะล่อม",
+      "en": "Wat Talom"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Khwang, Khet Phasi Charoen, Bangkok, 10160",
+      "th_full": "หมู่ 1 แขวง คลองขวาง เขต ภาษีเจริญ กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง คลองขวาง",
+        "en": "Khlong Khwang",
+        "slug": "khlong-khwang"
+      },
+      "district": {
+        "th": "เขต ภาษีเจริญ",
+        "en": "Khet Phasi Charoen",
+        "slug": "khet-phasi-charoen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-talom-01102208002"
+    }
+  }
+]

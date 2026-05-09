@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140417001",
+    "name": {
+      "th": "วัดทางยาว",
+      "en": "Wat Tang Yao"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Ma, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 3 บ้านม้า บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "บ้านม้า",
+        "en": "Ban Ma",
+        "slug": "ban-ma"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tang-yao-02140417001"
+    }
+  }
+]

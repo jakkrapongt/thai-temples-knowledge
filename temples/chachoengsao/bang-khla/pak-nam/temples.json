@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02240209001",
+    "name": {
+      "th": "วัดกกสับ",
+      "en": "Wat Kok Sap Nai"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Nam, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 ปากน้ำ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kok-sap-nai-02240209001"
+    }
+  },
+  {
+    "id": "02240209002",
+    "name": {
+      "th": "วัดปากน้ำ",
+      "en": "Wat Pak Nam"
+    },
+    "address": {
+      "en_full": "Moo 7, Pak Nam, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 7 ปากน้ำ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-nam-02240209002"
+    }
+  },
+  {
+    "id": "02240209003",
+    "name": {
+      "th": "วัดมงคลเทพ",
+      "en": "Wat Mongkhon Thep"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Nam, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 2 ปากน้ำ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-thep-02240209003"
+    }
+  }
+]

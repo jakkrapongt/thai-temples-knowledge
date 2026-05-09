@@ -1,0 +1,372 @@
+[
+  {
+    "id": "01103101001",
+    "name": {
+      "th": "วัดลาดบัวขาว",
+      "en": "Wat Lat Bua Khao"
+    },
+    "address": {
+      "en_full": "Bang Kho Laem, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางคอแหลม เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-bua-khao-01103101001"
+    }
+  },
+  {
+    "id": "01103101002",
+    "name": {
+      "th": "วัดอินทร์บรรจงทรงวาดราษฎร์บำรุง",
+      "en": "Funeral Place (Inbanjong Temple)"
+    },
+    "address": {
+      "en_full": "Bang Kho Laem, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางคอแหลม เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/funeral-place-inbanjong-temple-01103101002"
+    }
+  },
+  {
+    "id": "01103102001",
+    "name": {
+      "th": "วัดราชสิงขร",
+      "en": "Wat Rat Singkhon"
+    },
+    "address": {
+      "en_full": "Wat Phraya Krai, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง วัดพระยาไกร เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง วัดพระยาไกร",
+        "en": "Wat Phraya Krai",
+        "slug": "wat-phraya-krai"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-singkhon-01103102001"
+    }
+  },
+  {
+    "id": "01103102002",
+    "name": {
+      "th": "วัดวรจรรยาวาส",
+      "en": "Wat Worachanyawas"
+    },
+    "address": {
+      "en_full": "Wat Phraya Krai, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง วัดพระยาไกร เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง วัดพระยาไกร",
+        "en": "Wat Phraya Krai",
+        "slug": "wat-phraya-krai"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-worachanyawas-01103102002"
+    }
+  },
+  {
+    "id": "01103103001",
+    "name": {
+      "th": "วัดจันทร์ใน",
+      "en": "Wat Chan Nai"
+    },
+    "address": {
+      "en_full": "Bang Khlo, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางโคล่ เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโคล่",
+        "en": "Bang Khlo",
+        "slug": "bang-khlo"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-nai-01103103001"
+    }
+  },
+  {
+    "id": "01103103002",
+    "name": {
+      "th": "วัดจันทร์นอก",
+      "en": "Wat Chan Nok"
+    },
+    "address": {
+      "en_full": "Bang Khlo, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางโคล่ เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโคล่",
+        "en": "Bang Khlo",
+        "slug": "bang-khlo"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-nok-01103103002"
+    }
+  },
+  {
+    "id": "01103103003",
+    "name": {
+      "th": "วัดไผ่เงินโชตนาราม",
+      "en": "Wat Phai Ngoen Chotnaram"
+    },
+    "address": {
+      "en_full": "Bang Khlo, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางโคล่ เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโคล่",
+        "en": "Bang Khlo",
+        "slug": "bang-khlo"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-ngoen-chotnaram-01103103003"
+    }
+  },
+  {
+    "id": "01103103004",
+    "name": {
+      "th": "วัดบางโคล่นอก",
+      "en": "Wat Bang Khlo Nok"
+    },
+    "address": {
+      "en_full": "Bang Khlo, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางโคล่ เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโคล่",
+        "en": "Bang Khlo",
+        "slug": "bang-khlo"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khlo-nok-01103103004"
+    }
+  },
+  {
+    "id": "01103103005",
+    "name": {
+      "th": "วัดเรืองยศสุทธาราม",
+      "en": "Wat Rueang Yot Suttharam"
+    },
+    "address": {
+      "en_full": "Bang Khlo, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางโคล่ เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโคล่",
+        "en": "Bang Khlo",
+        "slug": "bang-khlo"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rueang-yot-suttharam-01103103005"
+    }
+  },
+  {
+    "id": "01103103006",
+    "name": {
+      "th": "วัดไทร",
+      "en": "Wat Sai"
+    },
+    "address": {
+      "en_full": "Bang Khlo, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง บางโคล่ เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง บางโคล่",
+        "en": "Bang Khlo",
+        "slug": "bang-khlo"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-01103103006"
+    }
+  }
+]

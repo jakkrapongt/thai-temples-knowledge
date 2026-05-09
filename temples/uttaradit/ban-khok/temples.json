@@ -1,0 +1,446 @@
+[
+  {
+    "id": "03530601001",
+    "name": {
+      "th": "วัดจอมแจ้ง",
+      "en": "Wat Chom Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Muang Chet Ton, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 2 ม่วงเจ็ดต้น บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "ม่วงเจ็ดต้น",
+        "en": "Muang Chet Ton",
+        "slug": "muang-chet-ton"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-chaeng-03530601001"
+    }
+  },
+  {
+    "id": "03530602001",
+    "name": {
+      "th": "วัดโพธิ์ชัยศรี",
+      "en": "Wat Pho Chai Si"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Khok, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 7 บ้านโคก บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-si-03530602001"
+    }
+  },
+  {
+    "id": "03530602002",
+    "name": {
+      "th": "วัดห้วยครั่ง",
+      "en": "Wat Huai Khrang"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Khok, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 4 บ้านโคก บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-khrang-03530602002"
+    }
+  },
+  {
+    "id": "03530602003",
+    "name": {
+      "th": "วัดโคกเหนือ",
+      "en": "Wat Ban Khok Nuea"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Khok, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 1 บ้านโคก บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-nuea-03530602003"
+    }
+  },
+  {
+    "id": "03530602004",
+    "name": {
+      "th": "วัดโคกใหม่",
+      "en": "Wat Khok Mai"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Khok, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 3 บ้านโคก บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mai-03530602004"
+    }
+  },
+  {
+    "id": "03530602007",
+    "name": {
+      "th": "วัดฟากนา",
+      "en": "Wat Fak Na"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Khok, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 5 บ้านโคก บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-fak-na-03530602007"
+    }
+  },
+  {
+    "id": "03530603001",
+    "name": {
+      "th": "วัดบ่อเบี้ยวนาราม",
+      "en": "Wat Bo Bia Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Bia, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 1 บ่อเบี้ย บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "บ่อเบี้ย",
+        "en": "Bo Bia",
+        "slug": "bo-bia"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-bia-wanaram-03530603001"
+    }
+  },
+  {
+    "id": "03530604001",
+    "name": {
+      "th": "วัดนาขุม",
+      "en": "Wat Na Khum"
+    },
+    "address": {
+      "en_full": "Na Khum, Ban Khok, Uttaradit, 53180",
+      "th_full": "นาขุม บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "นาขุม",
+        "en": "Na Khum",
+        "slug": "na-khum"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khum-03530604001"
+    }
+  },
+  {
+    "id": "03530604002",
+    "name": {
+      "th": "วัดห้วยเหล่า",
+      "en": "Wat Sawang Ban Huai Lao"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Khum, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 2 นาขุม บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "นาขุม",
+        "en": "Na Khum",
+        "slug": "na-khum"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-ban-huai-lao-03530604002"
+    }
+  },
+  {
+    "id": "63153060001",
+    "name": {
+      "th": "วัดโพนหญ้านาง",
+      "en": "Wat Phon Ya Nang"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Khum, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 7 โพนหญ้านางปางควาย นาขุม บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "นาขุม",
+        "en": "Na Khum",
+        "slug": "na-khum"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-ya-nang-63153060001"
+    }
+  },
+  {
+    "id": "64253060001",
+    "name": {
+      "th": "วัดสิริมาตุยาราม",
+      "en": "Wat Siri Matuyaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Chet Ton, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 1 ห้วยน้อยกา ม่วงเจ็ดต้น บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "ม่วงเจ็ดต้น",
+        "en": "Muang Chet Ton",
+        "slug": "muang-chet-ton"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-matuyaram-64253060001"
+    }
+  },
+  {
+    "id": "67153060001",
+    "name": {
+      "th": "วัดป่ากะบาก",
+      "en": "Wat Pa Kabak"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Khok, Ban Khok, Uttaradit, 53180",
+      "th_full": "หมู่ 6 น้อยน้ำแพ บ้านโคก บ้านโคก อุตรดิตถ์ 53180",
+      "subdistrict": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "district": {
+        "th": "บ้านโคก",
+        "en": "Ban Khok",
+        "slug": "ban-khok"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kabak-67153060001"
+    }
+  }
+]

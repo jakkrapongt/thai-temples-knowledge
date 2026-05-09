@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05801906001",
+    "name": {
+      "th": "วัดวังฆ้อง",
+      "en": "Wat Wang Khong"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Tambon, Chulabhorn, Nakhon Si Thammarat, 80130",
+      "th_full": "หมู่ 3 สาม จุฬาภรณ์ นครศรีธรรมราช 80130",
+      "subdistrict": {
+        "th": "สาม",
+        "en": "Sam Tambon",
+        "slug": "sam-tambon"
+      },
+      "district": {
+        "th": "จุฬาภรณ์",
+        "en": "Chulabhorn",
+        "slug": "chulabhorn"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-khong-05801906001"
+    }
+  }
+]

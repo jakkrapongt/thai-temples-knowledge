@@ -1,0 +1,779 @@
+[
+  {
+    "id": "05960201001",
+    "name": {
+      "th": "วัดธารากร",
+      "en": "Wat Tharakon (bang Nam)"
+    },
+    "address": {
+      "en_full": "Moo 4, Chehe, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 4 เจ๊ะเห ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "เจ๊ะเห",
+        "en": "Chehe",
+        "slug": "chehe"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tharakon-bang-nam-05960201001"
+    }
+  },
+  {
+    "id": "05960201002",
+    "name": {
+      "th": "วัดชลธาราสิงเห",
+      "en": "Wat Chon Thara Singhe"
+    },
+    "address": {
+      "en_full": "Moo 3, Chehe, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 3 เจ๊ะเห ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "เจ๊ะเห",
+        "en": "Chehe",
+        "slug": "chehe"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chon-thara-singhe-05960201002"
+    }
+  },
+  {
+    "id": "05960202001",
+    "name": {
+      "th": "วัดคันธาริการาม",
+      "en": "Wat Khantharikan Ram"
+    },
+    "address": {
+      "en_full": "Moo 3, Phrai Wan, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 3 ไพรวัน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ไพรวัน",
+        "en": "Phrai Wan",
+        "slug": "phrai-wan"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khantharikan-ram-05960202001"
+    }
+  },
+  {
+    "id": "05960202002",
+    "name": {
+      "th": "วัดเกาะสวาด",
+      "en": "Wat Ko Sawat"
+    },
+    "address": {
+      "en_full": "Moo 5, Phrai Wan, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 5 ไพรวัน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ไพรวัน",
+        "en": "Phrai Wan",
+        "slug": "phrai-wan"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-sawat-05960202002"
+    }
+  },
+  {
+    "id": "05960202003",
+    "name": {
+      "th": "วัดทรายขาว",
+      "en": "Wat Sai Khao"
+    },
+    "address": {
+      "en_full": "Moo 2, Phrai Wan, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 2 ทรายขาว ไพรวัน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ไพรวัน",
+        "en": "Phrai Wan",
+        "slug": "phrai-wan"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-khao-05960202003"
+    }
+  },
+  {
+    "id": "05960202004",
+    "name": {
+      "th": "วัดหิรัญวดี",
+      "en": "Wat Hiran Wadi"
+    },
+    "address": {
+      "en_full": "Moo 4, Phrai Wan, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 4 คลองไหล ไพรวัน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ไพรวัน",
+        "en": "Phrai Wan",
+        "slug": "phrai-wan"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hiran-wadi-05960202004"
+    }
+  },
+  {
+    "id": "05960202005",
+    "name": {
+      "th": "วัดท่ามะปราง",
+      "en": "Wat Tha Maprang"
+    },
+    "address": {
+      "en_full": "Moo 3, Phrai Wan, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 3 ไพรวัน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ไพรวัน",
+        "en": "Phrai Wan",
+        "slug": "phrai-wan"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-maprang-05960202005"
+    }
+  },
+  {
+    "id": "05960203001",
+    "name": {
+      "th": "วัดพระพุทธ",
+      "en": "Phra Phuttha Thaksin Ming Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 3, Phron, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 3 พร่อน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "พร่อน",
+        "en": "Phron",
+        "slug": "phron"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/phra-phuttha-thaksin-ming-mongkhon-05960203001"
+    }
+  },
+  {
+    "id": "05960203002",
+    "name": {
+      "th": "วัดโคกมะม่วง",
+      "en": "Wat Khok Mamuang"
+    },
+    "address": {
+      "en_full": "Moo 4, Phron, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 4 พร่อน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "พร่อน",
+        "en": "Phron",
+        "slug": "phron"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mamuang-05960203002"
+    }
+  },
+  {
+    "id": "05960203003",
+    "name": {
+      "th": "วัดนภาราม",
+      "en": "Wat Napharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Phron, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 6 พร่อน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "พร่อน",
+        "en": "Phron",
+        "slug": "phron"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-napharam-05960203003"
+    }
+  },
+  {
+    "id": "05960203004",
+    "name": {
+      "th": "วัดฉัททันต์สนาน",
+      "en": "Wat Chat Than Sanan"
+    },
+    "address": {
+      "en_full": "Moo 1, Phron, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 1 ปลักช้าง พร่อน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "พร่อน",
+        "en": "Phron",
+        "slug": "phron"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chat-than-sanan-05960203004"
+    }
+  },
+  {
+    "id": "05960203006",
+    "name": {
+      "th": "วัดสิทธิสารประดิษฐ์",
+      "en": "Wat Sitthisan Pradit"
+    },
+    "address": {
+      "en_full": "Moo 5, Phron, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 5 พร่อน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "พร่อน",
+        "en": "Phron",
+        "slug": "phron"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sitthisan-pradit-05960203006"
+    }
+  },
+  {
+    "id": "05960204001",
+    "name": {
+      "th": "วัดปิบผลิวัน",
+      "en": "Wat Pip Phi Wan (ta Pang)"
+    },
+    "address": {
+      "en_full": "Moo 2, Sala Mai, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 2 ตะปัง ศาลาใหม่ ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ศาลาใหม่",
+        "en": "Sala Mai",
+        "slug": "sala-mai"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pip-phi-wan-ta-pang-05960204001"
+    }
+  },
+  {
+    "id": "05960204002",
+    "name": {
+      "th": "วัดโคกมะเฟือง",
+      "en": "Wat Khok Mafueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Sala Mai, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 1 ศาลาใหม่ ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ศาลาใหม่",
+        "en": "Sala Mai",
+        "slug": "sala-mai"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mafueang-05960204002"
+    }
+  },
+  {
+    "id": "05960205001",
+    "name": {
+      "th": "วัดบุณณาราม",
+      "en": "Wat Bunnaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Khun Thong, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 3 บางขุนทอง ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "บางขุนทอง",
+        "en": "Bang Khun Thong",
+        "slug": "bang-khun-thong"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunnaram-05960205001"
+    }
+  },
+  {
+    "id": "05960205002",
+    "name": {
+      "th": "วัดรัตนานุสรณ์",
+      "en": "Wat Rattana Nuson"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Khun Thong, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 4 บางขุนทอง ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "บางขุนทอง",
+        "en": "Bang Khun Thong",
+        "slug": "bang-khun-thong"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rattana-nuson-05960205002"
+    }
+  },
+  {
+    "id": "05960205003",
+    "name": {
+      "th": "วัดบางขุนทอง",
+      "en": "Wat Bang Khun Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khun Thong, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 2 บางขุนทอง ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "บางขุนทอง",
+        "en": "Bang Khun Thong",
+        "slug": "bang-khun-thong"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khun-thong-05960205003"
+    }
+  },
+  {
+    "id": "05960206001",
+    "name": {
+      "th": "วัดเกษมประทีป",
+      "en": "Wat Kasem Prathip"
+    },
+    "address": {
+      "en_full": "Moo 2, Ko Sathon, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 2 เกาะสะท้อน เกาะสะท้อน ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "เกาะสะท้อน",
+        "en": "Ko Sathon",
+        "slug": "ko-sathon"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasem-prathip-05960206001"
+    }
+  },
+  {
+    "id": "05960207001",
+    "name": {
+      "th": "วัดเกษตรธิการาม",
+      "en": "Wat Kasetthikaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Nak, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 2 นานาค ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "นานาค",
+        "en": "Na Nak",
+        "slug": "na-nak"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasetthikaram-05960207001"
+    }
+  },
+  {
+    "id": "05960208001",
+    "name": {
+      "th": "วัดโฆษิต",
+      "en": "Wat Khosit"
+    },
+    "address": {
+      "en_full": "Moo 2, Khosit, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 2 โฆษิต ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "โฆษิต",
+        "en": "Khosit",
+        "slug": "khosit"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khosit-05960208001"
+    }
+  },
+  {
+    "id": "62196020001",
+    "name": {
+      "th": "วัดอรัญญิการาม",
+      "en": "Wat Aranyikaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Khun Thong, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 5 โคกชุมบก บางขุนทอง ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "บางขุนทอง",
+        "en": "Bang Khun Thong",
+        "slug": "bang-khun-thong"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyikaram-62196020001"
+    }
+  }
+]

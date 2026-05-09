@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920616001",
+    "name": {
+      "th": "วัดหูแกง",
+      "en": "Wat Hu Kaeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Wong, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 4 นาวง ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "นาวง",
+        "en": "Na Wong",
+        "slug": "na-wong"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hu-kaeng-05920616001"
+    }
+  },
+  {
+    "id": "05920616002",
+    "name": {
+      "th": "วัดเขาปินะ",
+      "en": "Wat Khao Pi Na"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Wong, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 3 นาวง ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "นาวง",
+        "en": "Na Wong",
+        "slug": "na-wong"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-pi-na-05920616002"
+    }
+  }
+]

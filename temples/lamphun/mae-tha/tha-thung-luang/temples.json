@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03510205001",
+    "name": {
+      "th": "วัดทาทุ่งหลวง",
+      "en": "Wat Tha Tung Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Thung Luang, Mae Tha, Lamphun, 51170",
+      "th_full": "หมู่ 1 ทาทุ่งหลวง แม่ทา ลำพูน 51170",
+      "subdistrict": {
+        "th": "ทาทุ่งหลวง",
+        "en": "Tha Thung Luang",
+        "slug": "tha-thung-luang"
+      },
+      "district": {
+        "th": "แม่ทา",
+        "en": "Mae Tha",
+        "slug": "mae-tha"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-tung-luang-03510205001"
+    }
+  },
+  {
+    "id": "03510205002",
+    "name": {
+      "th": "วัดทาหนองยางไคล",
+      "en": "Wat Tha Nong Yang Khlai"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Thung Luang, Mae Tha, Lamphun, 51170",
+      "th_full": "หมู่ 4 ทาทุ่งหลวง แม่ทา ลำพูน 51170",
+      "subdistrict": {
+        "th": "ทาทุ่งหลวง",
+        "en": "Tha Thung Luang",
+        "slug": "tha-thung-luang"
+      },
+      "district": {
+        "th": "แม่ทา",
+        "en": "Mae Tha",
+        "slug": "mae-tha"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-nong-yang-khlai-03510205002"
+    }
+  },
+  {
+    "id": "03510205003",
+    "name": {
+      "th": "วัดศรีมงคล",
+      "en": "Wat Si Mongkhon (Wat Mueang Luek)"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Thung Luang, Mae Tha, Lamphun, 51170",
+      "th_full": "หมู่ 2 ทาทุ่งหลวง แม่ทา ลำพูน 51170",
+      "subdistrict": {
+        "th": "ทาทุ่งหลวง",
+        "en": "Tha Thung Luang",
+        "slug": "tha-thung-luang"
+      },
+      "district": {
+        "th": "แม่ทา",
+        "en": "Mae Tha",
+        "slug": "mae-tha"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mongkhon-wat-mueang-luek-03510205003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930201001",
+    "name": {
+      "th": "วัดเขาวงก์",
+      "en": "Wat Khao Wong"
+    },
+    "address": {
+      "en_full": "Moo 2, Kong Ra, Kong Ra, Phatthalung, 93180",
+      "th_full": "หมู่ 2 กงหรา กงหรา พัทลุง 93180",
+      "subdistrict": {
+        "th": "กงหรา",
+        "en": "Kong Ra",
+        "slug": "kong-ra"
+      },
+      "district": {
+        "th": "กงหรา",
+        "en": "Kong Ra",
+        "slug": "kong-ra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-wong-05930201001"
+    }
+  },
+  {
+    "id": "05930201002",
+    "name": {
+      "th": "วัดกงหราใหม่",
+      "en": "Wat Kong Ra Mai"
+    },
+    "address": {
+      "en_full": "Moo 6, Kong Ra, Kong Ra, Phatthalung, 93180",
+      "th_full": "หมู่ 6 กงหรา กงหรา พัทลุง 93180",
+      "subdistrict": {
+        "th": "กงหรา",
+        "en": "Kong Ra",
+        "slug": "kong-ra"
+      },
+      "district": {
+        "th": "กงหรา",
+        "en": "Kong Ra",
+        "slug": "kong-ra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kong-ra-mai-05930201002"
+    }
+  }
+]

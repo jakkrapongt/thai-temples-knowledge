@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03501803001",
+    "name": {
+      "th": "วัดจอมแจ้ง",
+      "en": "Wat Chom Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Tuen, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 2 แม่ตื่น อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "แม่ตื่น",
+        "en": "Mae Tuen",
+        "slug": "mae-tuen"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-chaeng-03501803001"
+    }
+  },
+  {
+    "id": "03501803002",
+    "name": {
+      "th": "วัดดอยชัยมงคล",
+      "en": "Wat Doi Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Tuen, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 1 แม่ตื่น อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "แม่ตื่น",
+        "en": "Mae Tuen",
+        "slug": "mae-tuen"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doi-chai-mongkhon-03501803002"
+    }
+  },
+  {
+    "id": "03501803003",
+    "name": {
+      "th": "วัดป่าคา",
+      "en": "Wat Pa Kha"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Tuen, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 3 แม่ตื่น อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "แม่ตื่น",
+        "en": "Mae Tuen",
+        "slug": "mae-tuen"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kha-03501803003"
+    }
+  }
+]

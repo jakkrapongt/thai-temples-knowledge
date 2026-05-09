@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841801001",
+    "name": {
+      "th": "วัดสมัยสุวรรณ",
+      "en": "Wat Samai Suwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Song Phraek, Chai Buri, Surat Thani, 84350",
+      "th_full": "หมู่ 1 สองแพรก ชัยบุรี สุราษฎร์ธานี 84350",
+      "subdistrict": {
+        "th": "สองแพรก",
+        "en": "Song Phraek",
+        "slug": "song-phraek"
+      },
+      "district": {
+        "th": "ชัยบุรี",
+        "en": "Chai Buri",
+        "slug": "chai-buri"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samai-suwan-05841801001"
+    }
+  }
+]

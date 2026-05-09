@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02230308001",
+    "name": {
+      "th": "วัดคลองใหญ่",
+      "en": "Wat Khlong Yai"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Nonsi, Khao Saming, Trat, 23130",
+      "th_full": "หมู่ 2 ทุ่งนนทรี เขาสมิง ตราด 23130",
+      "subdistrict": {
+        "th": "ทุ่งนนทรี",
+        "en": "Thung Nonsi",
+        "slug": "thung-nonsi"
+      },
+      "district": {
+        "th": "เขาสมิง",
+        "en": "Khao Saming",
+        "slug": "khao-saming"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-yai-02230308001"
+    }
+  },
+  {
+    "id": "02230308002",
+    "name": {
+      "th": "วัดชากกลาง",
+      "en": "Wat Chak Klang"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Nonsi, Khao Saming, Trat, 23130",
+      "th_full": "หมู่ 3 ทุ่งนนทรี เขาสมิง ตราด 23130",
+      "subdistrict": {
+        "th": "ทุ่งนนทรี",
+        "en": "Thung Nonsi",
+        "slug": "thung-nonsi"
+      },
+      "district": {
+        "th": "เขาสมิง",
+        "en": "Khao Saming",
+        "slug": "khao-saming"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chak-klang-02230308002"
+    }
+  }
+]

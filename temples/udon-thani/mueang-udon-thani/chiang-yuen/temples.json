@@ -1,0 +1,779 @@
+[
+  {
+    "id": "04410108001",
+    "name": {
+      "th": "วัดศิริกัญญาทองประเสริฐ",
+      "en": "Wat Siri Kanya Thong Prasoet"
+    },
+    "address": {
+      "en_full": "Moo 11, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 11 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-kanya-thong-prasoet-04410108001"
+    }
+  },
+  {
+    "id": "04410108002",
+    "name": {
+      "th": "วัดธาตุมังคลาราม",
+      "en": "Wat That Mangkhalaram"
+    },
+    "address": {
+      "en_full": "Moo 1-2, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 1-2 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-that-mangkhalaram-04410108002"
+    }
+  },
+  {
+    "id": "04410108003",
+    "name": {
+      "th": "วัดพุทธวงศ์",
+      "en": "Wat Phutthawong"
+    },
+    "address": {
+      "en_full": "Moo 9, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 9 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutthawong-04410108003"
+    }
+  },
+  {
+    "id": "04410108004",
+    "name": {
+      "th": "วัดโพธิ์ศรี",
+      "en": "Wat Pho Si"
+    },
+    "address": {
+      "en_full": "Moo 6, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 6 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-04410108004"
+    }
+  },
+  {
+    "id": "04410108005",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 7, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 7 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-04410108005"
+    }
+  },
+  {
+    "id": "04410108006",
+    "name": {
+      "th": "วัดป่าสันติยาราม",
+      "en": "Wat Pa Santi Yaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 11 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-santi-yaram-04410108006"
+    }
+  },
+  {
+    "id": "04410108007",
+    "name": {
+      "th": "วัดโนนอร่าม",
+      "en": "Wat Non Aram"
+    },
+    "address": {
+      "en_full": "Moo 5, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 5 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-aram-04410108007"
+    }
+  },
+  {
+    "id": "04410108008",
+    "name": {
+      "th": "วัดศรีอุดม",
+      "en": "Wat Si Udom"
+    },
+    "address": {
+      "en_full": "Moo 3, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 3 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-udom-04410108008"
+    }
+  },
+  {
+    "id": "04410108009",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 8, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 8 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04410108009"
+    }
+  },
+  {
+    "id": "04410108010",
+    "name": {
+      "th": "วัดป่าชัยพฤกษ์",
+      "en": "Wat Pa Chai Phruek"
+    },
+    "address": {
+      "en_full": "Moo 9, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 9 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chai-phruek-04410108010"
+    }
+  },
+  {
+    "id": "04410108011",
+    "name": {
+      "th": "วัดโนนสวรรค์เนรมิต",
+      "en": "Wat Non Sawan Neramit"
+    },
+    "address": {
+      "en_full": "Moo 13, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 13 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawan-neramit-04410108011"
+    }
+  },
+  {
+    "id": "04410108012",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 4, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 4 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-04410108012"
+    }
+  },
+  {
+    "id": "04410108013",
+    "name": {
+      "th": "วัดบ้านหนองตอ",
+      "en": "Wat Ban Nong Bu"
+    },
+    "address": {
+      "en_full": "Moo 5, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 5 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-bu-04410108013"
+    }
+  },
+  {
+    "id": "04410108016",
+    "name": {
+      "th": "วัดป่าสมบูรณ์จิต",
+      "en": "Wat Pa Sombun Chit"
+    },
+    "address": {
+      "en_full": "Moo 8, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 8 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sombun-chit-04410108016"
+    }
+  },
+  {
+    "id": "04410108017",
+    "name": {
+      "th": "วัดโนนป่าตาล",
+      "en": "Wat Non Pa Tan"
+    },
+    "address": {
+      "en_full": "Moo 6, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 6 เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-pa-tan-04410108017"
+    }
+  },
+  {
+    "id": "63141010003",
+    "name": {
+      "th": "วัดป่าหนองเป็ด",
+      "en": "Wat Pa Nong Pet"
+    },
+    "address": {
+      "en_full": "Moo 6, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 6 หนองเป็ด เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-pet-63141010003"
+    }
+  },
+  {
+    "id": "63141010004",
+    "name": {
+      "th": "วัดโพธิญาณมงคล",
+      "en": "Wat Pho Thiyan Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 9, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 9 หนองหลอด เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thiyan-mongkhon-63141010004"
+    }
+  },
+  {
+    "id": "66141010001",
+    "name": {
+      "th": "วัดจันทรศรัทธาธรรม",
+      "en": "Wat Chan Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 10, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 10 จำปา เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-sattha-tham-66141010001"
+    }
+  },
+  {
+    "id": "66141010005",
+    "name": {
+      "th": "วัดป่าศรีอโศกธรรมาราม",
+      "en": "Wat Pa Si Asok Thamararam"
+    },
+    "address": {
+      "en_full": "Moo 14, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 14 เชียงยืน เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-asok-thamararam-66141010005"
+    }
+  },
+  {
+    "id": "66241010001",
+    "name": {
+      "th": "วัดป่าบ่อน้อย",
+      "en": "Wat Pa Bo Noi"
+    },
+    "address": {
+      "en_full": "Moo 11, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 11 บ่อน้อย เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bo-noi-66241010001"
+    }
+  },
+  {
+    "id": "68141010001",
+    "name": {
+      "th": "วัดโพธิธรรมอ่อนสาราม",
+      "en": "Wat Pho Thamm On Sa Ram"
+    },
+    "address": {
+      "en_full": "Moo 8, Chiang Yuen, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 8 หนองน้ำเค็ม เชียงยืน เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "เชียงยืน",
+        "en": "Chiang Yuen",
+        "slug": "chiang-yuen"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thamm-on-sa-ram-68141010001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02601011001",
+    "name": {
+      "th": "วัดสระทะเล",
+      "en": "Wat Sa Thale"
+    },
+    "address": {
+      "en_full": "Moo 3, Sa Thale, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 3 สระทะเล พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "สระทะเล",
+        "en": "Sa Thale",
+        "slug": "sa-thale"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-thale-02601011001"
+    }
+  },
+  {
+    "id": "02601011002",
+    "name": {
+      "th": "วัดเทพพรสวรรค์ธารหวาย",
+      "en": "Wat Than Wai"
+    },
+    "address": {
+      "en_full": "Moo 11, Sa Thale, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 11 สระทะเล พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "สระทะเล",
+        "en": "Sa Thale",
+        "slug": "sa-thale"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-than-wai-02601011002"
+    }
+  },
+  {
+    "id": "02601011003",
+    "name": {
+      "th": "วัดศรีเพ็งวนาราม",
+      "en": "Wat Si Pheng Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Sa Thale, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 8 สระทะเล พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "สระทะเล",
+        "en": "Sa Thale",
+        "slug": "sa-thale"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-pheng-wanaram-02601011003"
+    }
+  }
+]

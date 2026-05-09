@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02180203001",
+    "name": {
+      "th": "วัดศรีเจริญ",
+      "en": "Wat Si Charoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Sila Dan, Manorom, Chai Nat, 17110",
+      "th_full": "หมู่ 2 ศิลาดาน มโนรมย์ ชัยนาท 17110",
+      "subdistrict": {
+        "th": "ศิลาดาน",
+        "en": "Sila Dan",
+        "slug": "sila-dan"
+      },
+      "district": {
+        "th": "มโนรมย์",
+        "en": "Manorom",
+        "slug": "manorom"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-charoen-02180203001"
+    }
+  },
+  {
+    "id": "02180203002",
+    "name": {
+      "th": "วัดธรรมขันธ์",
+      "en": "Wat Thammakhan"
+    },
+    "address": {
+      "en_full": "Moo 2, Sila Dan, Manorom, Chai Nat, 17110",
+      "th_full": "หมู่ 2 ศิลาดาน มโนรมย์ ชัยนาท 17110",
+      "subdistrict": {
+        "th": "ศิลาดาน",
+        "en": "Sila Dan",
+        "slug": "sila-dan"
+      },
+      "district": {
+        "th": "มโนรมย์",
+        "en": "Manorom",
+        "slug": "manorom"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammakhan-02180203002"
+    }
+  }
+]

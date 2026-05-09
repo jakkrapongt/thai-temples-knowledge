@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01100111001",
+    "name": {
+      "th": "วัดอินทรวิหาร",
+      "en": "Wat In Thara Wihan"
+    },
+    "address": {
+      "en_full": "Bang Khun Phrom, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "แขวง บางขุนพรหม เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง บางขุนพรหม",
+        "en": "Bang Khun Phrom",
+        "slug": "bang-khun-phrom"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-in-thara-wihan-01100111001"
+    }
+  },
+  {
+    "id": "01100111002",
+    "name": {
+      "th": "วัดมกุฏกษัตริยาราม",
+      "en": "Makutkasattriyaram Temple"
+    },
+    "address": {
+      "en_full": "Bang Khun Phrom, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "แขวง บางขุนพรหม เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง บางขุนพรหม",
+        "en": "Bang Khun Phrom",
+        "slug": "bang-khun-phrom"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/makutkasattriyaram-temple-01100111002"
+    }
+  }
+]

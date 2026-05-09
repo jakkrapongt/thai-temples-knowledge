@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02750111001",
+    "name": {
+      "th": "วัดบางจะเกร็ง",
+      "en": "Wat Bang Chakreng"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Chakreng, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 2 บางจะเกร็ง เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "บางจะเกร็ง",
+        "en": "Bang Chakreng",
+        "slug": "bang-chakreng"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-chakreng-02750111001"
+    }
+  },
+  {
+    "id": "02750111002",
+    "name": {
+      "th": "วัดศรัทธาธรรม",
+      "en": "Wat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Chakreng, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 1 บางจะเกร็ง เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "บางจะเกร็ง",
+        "en": "Bang Chakreng",
+        "slug": "bang-chakreng"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-satthatham-02750111002"
+    }
+  }
+]

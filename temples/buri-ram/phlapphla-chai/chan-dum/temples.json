@@ -1,0 +1,446 @@
+[
+  {
+    "id": "04311501001",
+    "name": {
+      "th": "วัดบ้านจันดุม",
+      "en": "Wat Ban Chan Dum"
+    },
+    "address": {
+      "en_full": "Moo 2, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 2 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chan-dum-04311501001"
+    }
+  },
+  {
+    "id": "04311501002",
+    "name": {
+      "th": "วัดโคกเจริญ",
+      "en": "Wat Khok Charoen Sathatham"
+    },
+    "address": {
+      "en_full": "Moo 15, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 15 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-charoen-sathatham-04311501002"
+    }
+  },
+  {
+    "id": "04311501003",
+    "name": {
+      "th": "วัดบ้านแพงพวย",
+      "en": "Wat Ban Phaeng Phuai"
+    },
+    "address": {
+      "en_full": "Moo 4, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 4 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phaeng-phuai-04311501003"
+    }
+  },
+  {
+    "id": "04311501004",
+    "name": {
+      "th": "วัดศิริมงคล",
+      "en": "Wat Siri Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 3, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 3 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-mongkhon-04311501004"
+    }
+  },
+  {
+    "id": "04311501005",
+    "name": {
+      "th": "วัดบ้านปลัด",
+      "en": "Wat Ban Palat Mum"
+    },
+    "address": {
+      "en_full": "Moo 1, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 1 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-palat-mum-04311501005"
+    }
+  },
+  {
+    "id": "04311501006",
+    "name": {
+      "th": "วัดมะขามเจรอะ",
+      "en": "Wat Makham Choeroe"
+    },
+    "address": {
+      "en_full": "Moo 7, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 7 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makham-choeroe-04311501006"
+    }
+  },
+  {
+    "id": "04311501007",
+    "name": {
+      "th": "วัดโคกชุม",
+      "en": "Wat Khok Chumphon"
+    },
+    "address": {
+      "en_full": "Moo 5, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 5 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-chumphon-04311501007"
+    }
+  },
+  {
+    "id": "04311501008",
+    "name": {
+      "th": "วัดป่าปลัดพัฒนา",
+      "en": "Wat Pa Palat Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 18, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 18 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-palat-phatthana-04311501008"
+    }
+  },
+  {
+    "id": "04311501009",
+    "name": {
+      "th": "วัดปราสาท",
+      "en": "Wat Prasat Silaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 6 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-silaram-04311501009"
+    }
+  },
+  {
+    "id": "04311501010",
+    "name": {
+      "th": "วัดอนุคามาวาส",
+      "en": "Wat Anukhamawat"
+    },
+    "address": {
+      "en_full": "Moo 10, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 10 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anukhamawat-04311501010"
+    }
+  },
+  {
+    "id": "04311501011",
+    "name": {
+      "th": "วัดห้วยอุดม",
+      "en": "Wat Ban Huai Udom"
+    },
+    "address": {
+      "en_full": "Moo 9, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 9 จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-huai-udom-04311501011"
+    }
+  },
+  {
+    "id": "63231150001",
+    "name": {
+      "th": "วัดป่าโคกมะขาม",
+      "en": "Wat Pa Khok Makham"
+    },
+    "address": {
+      "en_full": "Moo 12, Chan Dum, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 12 โคกมะขาม จันดุม พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "จันดุม",
+        "en": "Chan Dum",
+        "slug": "chan-dum"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khok-makham-63231150001"
+    }
+  }
+]

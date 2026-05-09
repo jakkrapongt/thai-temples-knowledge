@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01103801001",
+    "name": {
+      "th": "วัดลาดพร้าว",
+      "en": "Wat Lat Phrao"
+    },
+    "address": {
+      "en_full": "Moo 9, Lat Phrao, Lat Phrao, Bangkok, 10230",
+      "th_full": "หมู่ 9 แขวง ลาดพร้าว เขต ลาดพร้าว กรุงเทพมหานคร 10230",
+      "subdistrict": {
+        "th": "แขวง ลาดพร้าว",
+        "en": "Lat Phrao",
+        "slug": "lat-phrao"
+      },
+      "district": {
+        "th": "เขต ลาดพร้าว",
+        "en": "Lat Phrao",
+        "slug": "lat-phrao"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-phrao-01103801001"
+    }
+  },
+  {
+    "id": "01103801002",
+    "name": {
+      "th": "วัดสิริกมลาวาส",
+      "en": "Wat Siri Kamalawat"
+    },
+    "address": {
+      "en_full": "Moo 11, Lat Phrao, Lat Phrao, Bangkok, 10230",
+      "th_full": "หมู่ 11 แขวง ลาดพร้าว เขต ลาดพร้าว กรุงเทพมหานคร 10230",
+      "subdistrict": {
+        "th": "แขวง ลาดพร้าว",
+        "en": "Lat Phrao",
+        "slug": "lat-phrao"
+      },
+      "district": {
+        "th": "เขต ลาดพร้าว",
+        "en": "Lat Phrao",
+        "slug": "lat-phrao"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-kamalawat-01103801002"
+    }
+  },
+  {
+    "id": "01103801003",
+    "name": {
+      "th": "วัดสาครสุ่นประชาสรรค์",
+      "en": "Wat Mai Sakhon Sun Prachasan"
+    },
+    "address": {
+      "en_full": "Moo 2, Lat Phrao, Lat Phrao, Bangkok, 10230",
+      "th_full": "หมู่ 2 แขวง ลาดพร้าว เขต ลาดพร้าว กรุงเทพมหานคร 10230",
+      "subdistrict": {
+        "th": "แขวง ลาดพร้าว",
+        "en": "Lat Phrao",
+        "slug": "lat-phrao"
+      },
+      "district": {
+        "th": "เขต ลาดพร้าว",
+        "en": "Lat Phrao",
+        "slug": "lat-phrao"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-sakhon-sun-prachasan-01103801003"
+    }
+  }
+]

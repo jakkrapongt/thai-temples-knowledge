@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141408001",
+    "name": {
+      "th": "วัดหนองน้ำส้ม",
+      "en": "Wat Nong Nam Som"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Nam Som, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 3 หนองน้ำส้ม อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "หนองน้ำส้ม",
+        "en": "Nong Nam Som",
+        "slug": "nong-nam-som"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-nam-som-02141408001"
+    }
+  },
+  {
+    "id": "02141408002",
+    "name": {
+      "th": "วัดขนอน",
+      "en": "Wat Khanon"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Nam Som, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 6 หนองน้ำส้ม อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "หนองน้ำส้ม",
+        "en": "Nong Nam Som",
+        "slug": "nong-nam-som"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khanon-02141408002"
+    }
+  }
+]

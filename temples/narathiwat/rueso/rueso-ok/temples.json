@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05960607001",
+    "name": {
+      "th": "วัดไพโรจน์ประชาราม",
+      "en": "Wat Phairot Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Rueso Ok, Rueso, Narathiwat, 96150",
+      "th_full": "หมู่ 2 รือเสาะออก รือเสาะ นราธิวาส 96150",
+      "subdistrict": {
+        "th": "รือเสาะออก",
+        "en": "Rueso Ok",
+        "slug": "rueso-ok"
+      },
+      "district": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phairot-pracharam-05960607001"
+    }
+  },
+  {
+    "id": "05960607002",
+    "name": {
+      "th": "วัดสวนธรรม",
+      "en": "Wat Suan Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Rueso Ok, Rueso, Narathiwat, 96150",
+      "th_full": "หมู่ 2 ปลายนา รือเสาะออก รือเสาะ นราธิวาส 96150",
+      "subdistrict": {
+        "th": "รือเสาะออก",
+        "en": "Rueso Ok",
+        "slug": "rueso-ok"
+      },
+      "district": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-tham-05960607002"
+    }
+  }
+]

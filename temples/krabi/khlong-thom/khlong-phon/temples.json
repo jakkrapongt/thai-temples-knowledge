@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05810403001",
+    "name": {
+      "th": "วัดคลองพน",
+      "en": "Wat Khlong Phon"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Phon, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 1 คลองพน คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "คลองพน",
+        "en": "Khlong Phon",
+        "slug": "khlong-phon"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phon-05810403001"
+    }
+  },
+  {
+    "id": "05810403002",
+    "name": {
+      "th": "วัดคลองแรด",
+      "en": "Wat Ban Khlong Raet"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Phon, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 7 คลองพน คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "คลองพน",
+        "en": "Khlong Phon",
+        "slug": "khlong-phon"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khlong-raet-05810403002"
+    }
+  },
+  {
+    "id": "05810403003",
+    "name": {
+      "th": "วัดป่าไตรสรณคมน์",
+      "en": "Wat Pa Traisoranakom"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Phon, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 2 คลองพน คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "คลองพน",
+        "en": "Khlong Phon",
+        "slug": "khlong-phon"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-traisoranakom-05810403003"
+    }
+  }
+]

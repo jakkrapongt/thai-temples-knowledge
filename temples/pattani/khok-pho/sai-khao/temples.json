@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940205001",
+    "name": {
+      "th": "วัดทรายขาว",
+      "en": "Wat Sai Khao"
+    },
+    "address": {
+      "en_full": "Moo 3, Sai Khao, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 3 ทรายขาว โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "ทรายขาว",
+        "en": "Sai Khao",
+        "slug": "sai-khao"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-khao-05940205001"
+    }
+  }
+]

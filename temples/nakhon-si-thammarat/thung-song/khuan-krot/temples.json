@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05800904001",
+    "name": {
+      "th": "วัดทะเล",
+      "en": "Wat Thale"
+    },
+    "address": {
+      "en_full": "Moo 6, Khuan Krot, Thung Song, Nakhon Si Thammarat, 80110",
+      "th_full": "หมู่ 6 ควนกรด ทุ่งสง นครศรีธรรมราช 80110",
+      "subdistrict": {
+        "th": "ควนกรด",
+        "en": "Khuan Krot",
+        "slug": "khuan-krot"
+      },
+      "district": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thale-05800904001"
+    }
+  },
+  {
+    "id": "05800904002",
+    "name": {
+      "th": "วัดชายคลอง",
+      "en": "Wat Chai Khlong"
+    },
+    "address": {
+      "en_full": "Moo 4, Khuan Krot, Thung Song, Nakhon Si Thammarat, 80110",
+      "th_full": "หมู่ 4 ควนกรด ทุ่งสง นครศรีธรรมราช 80110",
+      "subdistrict": {
+        "th": "ควนกรด",
+        "en": "Khuan Krot",
+        "slug": "khuan-krot"
+      },
+      "district": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-khlong-05800904002"
+    }
+  },
+  {
+    "id": "05800904003",
+    "name": {
+      "th": "วัดไทรห้อง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Khuan Krot, Thung Song, Nakhon Si Thammarat, 80110",
+      "th_full": "หมู่ 1 ควนกรด ทุ่งสง นครศรีธรรมราช 80110",
+      "subdistrict": {
+        "th": "ควนกรด",
+        "en": "Khuan Krot",
+        "slug": "khuan-krot"
+      },
+      "district": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-05800904003"
+    }
+  }
+]

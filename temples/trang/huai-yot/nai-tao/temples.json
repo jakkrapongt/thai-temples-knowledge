@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920619001",
+    "name": {
+      "th": "วัดถ้ำพระพุทธโกษีย์",
+      "en": "Wat Tham Phraphut Kosi"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Tao, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 1 ในเตา ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "ในเตา",
+        "en": "Nai Tao",
+        "slug": "nai-tao"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-phraphut-kosi-05920619001"
+    }
+  }
+]

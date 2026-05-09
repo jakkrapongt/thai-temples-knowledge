@@ -1,0 +1,3702 @@
+[
+  {
+    "id": "04330101001",
+    "name": {
+      "th": "วัดมหาพุทธาราม",
+      "en": "Wat Maha Phuttharam (Wat Phra To)"
+    },
+    "address": {
+      "en_full": "Mueang Nuea, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "เมืองเหนือ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "เมืองเหนือ",
+        "en": "Mueang Nuea",
+        "slug": "mueang-nuea"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-phuttharam-wat-phra-to-04330101001"
+    }
+  },
+  {
+    "id": "04330103001",
+    "name": {
+      "th": "วัดสิมเก่า",
+      "en": "Wat Sim Kao"
+    },
+    "address": {
+      "en_full": "Moo 2, Khu Sot, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 คูซอด เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "คูซอด",
+        "en": "Khu Sot",
+        "slug": "khu-sot"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sim-kao-04330103001"
+    }
+  },
+  {
+    "id": "04330103002",
+    "name": {
+      "th": "วัดโนนทราย",
+      "en": "Wat Non Sai"
+    },
+    "address": {
+      "en_full": "Moo 8, Khu Sot, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 8 คูซอด เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "คูซอด",
+        "en": "Khu Sot",
+        "slug": "khu-sot"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sai-04330103002"
+    }
+  },
+  {
+    "id": "04330103003",
+    "name": {
+      "th": "วัดคูซอด",
+      "en": "Wat Khu Sot"
+    },
+    "address": {
+      "en_full": "Moo 1, Khu Sot, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 คูซอด เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "คูซอด",
+        "en": "Khu Sot",
+        "slug": "khu-sot"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-sot-04330103003"
+    }
+  },
+  {
+    "id": "04330103004",
+    "name": {
+      "th": "วัดบ้านแดง",
+      "en": "Wat Ban Daeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Khu Sot, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 คูซอด เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "คูซอด",
+        "en": "Khu Sot",
+        "slug": "khu-sot"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-daeng-04330103004"
+    }
+  },
+  {
+    "id": "04330103005",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 6, Khu Sot, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 คูซอด เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "คูซอด",
+        "en": "Khu Sot",
+        "slug": "khu-sot"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04330103005"
+    }
+  },
+  {
+    "id": "04330103006",
+    "name": {
+      "th": "วัดบ้านเวาะ",
+      "en": "Wat Ban Sawai"
+    },
+    "address": {
+      "en_full": "Moo 5, Khu Sot, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 เวาะ คูซอด เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "คูซอด",
+        "en": "Khu Sot",
+        "slug": "khu-sot"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sawai-04330103006"
+    }
+  },
+  {
+    "id": "04330104001",
+    "name": {
+      "th": "วัดหนองแคน",
+      "en": "Wat Ban Nong Khaen"
+    },
+    "address": {
+      "en_full": "Moo 5, Sam, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 ซำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ซำ",
+        "en": "Sam",
+        "slug": "sam"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-khaen-04330104001"
+    }
+  },
+  {
+    "id": "04330104002",
+    "name": {
+      "th": "วัดบ้านซำ",
+      "en": "Wat Ban Sam"
+    },
+    "address": {
+      "en_full": "Moo 1, Sam, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 ซำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ซำ",
+        "en": "Sam",
+        "slug": "sam"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sam-04330104002"
+    }
+  },
+  {
+    "id": "04330104003",
+    "name": {
+      "th": "วัดบ้านเวียง",
+      "en": "Wat Ban Wiang"
+    },
+    "address": {
+      "en_full": "Moo 8, Sam, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 8 ซำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ซำ",
+        "en": "Sam",
+        "slug": "sam"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wiang-04330104003"
+    }
+  },
+  {
+    "id": "04330104004",
+    "name": {
+      "th": "วัดบ้านแทง",
+      "en": "Wat Ban Thaeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 ซำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ซำ",
+        "en": "Sam",
+        "slug": "sam"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thaeng-04330104004"
+    }
+  },
+  {
+    "id": "04330104005",
+    "name": {
+      "th": "วัดบ้านหลุบ",
+      "en": "Wat Ban Lup"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 ซำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ซำ",
+        "en": "Sam",
+        "slug": "sam"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lup-04330104005"
+    }
+  },
+  {
+    "id": "04330105001",
+    "name": {
+      "th": "วัดเหล่ายอด",
+      "en": "Wat Ban Lao Yot"
+    },
+    "address": {
+      "en_full": "Moo 2, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lao-yot-04330105001"
+    }
+  },
+  {
+    "id": "04330105002",
+    "name": {
+      "th": "วัดดงบัง",
+      "en": "Wat Ban Dong Bang"
+    },
+    "address": {
+      "en_full": "Moo 7, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 7 จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dong-bang-04330105002"
+    }
+  },
+  {
+    "id": "04330105003",
+    "name": {
+      "th": "วัดหนองคู",
+      "en": "Wat Nong Khu"
+    },
+    "address": {
+      "en_full": "Moo 4, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khu-04330105003"
+    }
+  },
+  {
+    "id": "04330105004",
+    "name": {
+      "th": "วัดบ้านแดง",
+      "en": "Wat Ban Daeng"
+    },
+    "address": {
+      "en_full": "Moo 10, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 10 จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-daeng-04330105004"
+    }
+  },
+  {
+    "id": "04330105005",
+    "name": {
+      "th": "วัดบ้านจาน",
+      "en": "Wat Ban Chan"
+    },
+    "address": {
+      "en_full": "Moo 1, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chan-04330105005"
+    }
+  },
+  {
+    "id": "04330105006",
+    "name": {
+      "th": "วัดหนองตะเคียน",
+      "en": "Wat Nong Takhian"
+    },
+    "address": {
+      "en_full": "Moo 9, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 9 จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-takhian-04330105006"
+    }
+  },
+  {
+    "id": "04330105007",
+    "name": {
+      "th": "วัดฮ่องขาดพัฒนาราม",
+      "en": "Wat Hong Khat Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hong-khat-phatthanaram-04330105007"
+    }
+  },
+  {
+    "id": "04330106001",
+    "name": {
+      "th": "วัดโพธิ์งาม",
+      "en": "Wat Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Tadop, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 ตะดอบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ตะดอบ",
+        "en": "Tadop",
+        "slug": "tadop"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-ngam-04330106001"
+    }
+  },
+  {
+    "id": "04330106002",
+    "name": {
+      "th": "วัดตะดอบ",
+      "en": "Wat Ban Tadop"
+    },
+    "address": {
+      "en_full": "Moo 1, Tadop, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 ตะดอบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ตะดอบ",
+        "en": "Tadop",
+        "slug": "tadop"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tadop-04330106002"
+    }
+  },
+  {
+    "id": "04330106003",
+    "name": {
+      "th": "วัดบ้านเปือย",
+      "en": "Wat Ban Pueai"
+    },
+    "address": {
+      "en_full": "Moo 2, Tadop, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 ตะดอบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ตะดอบ",
+        "en": "Tadop",
+        "slug": "tadop"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pueai-04330106003"
+    }
+  },
+  {
+    "id": "04330106004",
+    "name": {
+      "th": "วัดหนองเทา",
+      "en": "Wat Nong Thao"
+    },
+    "address": {
+      "en_full": "Moo 5, Tadop, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 ตะดอบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ตะดอบ",
+        "en": "Tadop",
+        "slug": "tadop"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-thao-04330106004"
+    }
+  },
+  {
+    "id": "04330106005",
+    "name": {
+      "th": "วัดนาสูง",
+      "en": "Wat Bu Sung"
+    },
+    "address": {
+      "en_full": "Moo 3, Tadop, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 ตะดอบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ตะดอบ",
+        "en": "Tadop",
+        "slug": "tadop"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bu-sung-04330106005"
+    }
+  },
+  {
+    "id": "04330106006",
+    "name": {
+      "th": "วัดหนองแคน",
+      "en": "Wat Ban Nong Khaen"
+    },
+    "address": {
+      "en_full": "Moo 4, Tadop, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 ตะดอบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ตะดอบ",
+        "en": "Tadop",
+        "slug": "tadop"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-khaen-04330106006"
+    }
+  },
+  {
+    "id": "04330107001",
+    "name": {
+      "th": "วัดหนองสองห้อง",
+      "en": "Wat Nong Song Hong"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-song-hong-04330107001"
+    }
+  },
+  {
+    "id": "04330107002",
+    "name": {
+      "th": "วัดหนองครก",
+      "en": "Wat Nong Khrok"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khrok-04330107002"
+    }
+  },
+  {
+    "id": "04330107003",
+    "name": {
+      "th": "วัดหนองสาด",
+      "en": "Wat Nong Sat"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sat-04330107003"
+    }
+  },
+  {
+    "id": "04330107004",
+    "name": {
+      "th": "วัดป่าศรีสำราญ",
+      "en": "Wat Pa Si Samran"
+    },
+    "address": {
+      "en_full": "Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-samran-04330107004"
+    }
+  },
+  {
+    "id": "04330107005",
+    "name": {
+      "th": "วัดหนองกิโล",
+      "en": "Wat Nong Kilo"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kilo-04330107005"
+    }
+  },
+  {
+    "id": "04330107006",
+    "name": {
+      "th": "วัดคูเมือง",
+      "en": "Wat Khu Mueang"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-mueang-04330107006"
+    }
+  },
+  {
+    "id": "04330107007",
+    "name": {
+      "th": "วัดศรีเกษตรพัฒนาราม",
+      "en": "Wat Si Kaset Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-kaset-phatthanaram-04330107007"
+    }
+  },
+  {
+    "id": "04330111001",
+    "name": {
+      "th": "วัดโพนข่า",
+      "en": "Wat Ban Phon Kha"
+    },
+    "address": {
+      "en_full": "Moo 1, Phon Kha, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 โพนข่า เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพนข่า",
+        "en": "Phon Kha",
+        "slug": "phon-kha"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phon-kha-04330111001"
+    }
+  },
+  {
+    "id": "04330111002",
+    "name": {
+      "th": "วัดบ้านบก",
+      "en": "Wat Ban Bok"
+    },
+    "address": {
+      "en_full": "Moo 3, Phon Kha, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 โพนข่า เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพนข่า",
+        "en": "Phon Kha",
+        "slug": "phon-kha"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-bok-04330111002"
+    }
+  },
+  {
+    "id": "04330111003",
+    "name": {
+      "th": "วัดกุดโง้ง",
+      "en": "Wat Kut Ngong"
+    },
+    "address": {
+      "en_full": "Moo 6, Phon Kha, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 โพนข่า เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพนข่า",
+        "en": "Phon Kha",
+        "slug": "phon-kha"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-ngong-04330111003"
+    }
+  },
+  {
+    "id": "04330111004",
+    "name": {
+      "th": "วัดบ้านกุดโง้ง",
+      "en": "Wat Ban Kut Ngong"
+    },
+    "address": {
+      "en_full": "Moo 6, Phon Kha, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 โพนข่า เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพนข่า",
+        "en": "Phon Kha",
+        "slug": "phon-kha"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kut-ngong-04330111004"
+    }
+  },
+  {
+    "id": "04330111005",
+    "name": {
+      "th": "วัดป่าคำบอน",
+      "en": "Wat Pa Kham Bon"
+    },
+    "address": {
+      "en_full": "Moo 10, Phon Kha, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 10 โพนข่า เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพนข่า",
+        "en": "Phon Kha",
+        "slug": "phon-kha"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kham-bon-04330111005"
+    }
+  },
+  {
+    "id": "04330112001",
+    "name": {
+      "th": "วัดโพนค้อ",
+      "en": "Wat Non Kho"
+    },
+    "address": {
+      "en_full": "Moo 1, Phon Kho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 โพนค้อ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพนค้อ",
+        "en": "Phon Kho",
+        "slug": "phon-kho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-kho-04330112001"
+    }
+  },
+  {
+    "id": "04330116001",
+    "name": {
+      "th": "วัดหญ้าปล้อง",
+      "en": "Wat Ya Plong"
+    },
+    "address": {
+      "en_full": "Moo 1, Ya Plong, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 หญ้าปล้อง เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หญ้าปล้อง",
+        "en": "Ya Plong",
+        "slug": "ya-plong"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ya-plong-04330116001"
+    }
+  },
+  {
+    "id": "04330116002",
+    "name": {
+      "th": "วัดเพียนาม",
+      "en": "Wat Phia Nam"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Phai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 หนองไผ่ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไผ่",
+        "en": "Nong Phai",
+        "slug": "nong-phai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phia-nam-04330116002"
+    }
+  },
+  {
+    "id": "04330116003",
+    "name": {
+      "th": "วัดบ้านเอก",
+      "en": "Wat Ban Ek"
+    },
+    "address": {
+      "en_full": "Moo 5, Ya Plong, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 หญ้าปล้อง เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หญ้าปล้อง",
+        "en": "Ya Plong",
+        "slug": "ya-plong"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ek-04330116003"
+    }
+  },
+  {
+    "id": "04330116004",
+    "name": {
+      "th": "วัดโนนแย้",
+      "en": "Wat Non Yae"
+    },
+    "address": {
+      "en_full": "Moo 7, Ya Plong, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 7 หญ้าปล้อง เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หญ้าปล้อง",
+        "en": "Ya Plong",
+        "slug": "ya-plong"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-yae-04330116004"
+    }
+  },
+  {
+    "id": "04330116005",
+    "name": {
+      "th": "วัดสร้างเรือง",
+      "en": "Wat Sang Rueang"
+    },
+    "address": {
+      "en_full": "Moo 3, Ya Plong, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 หญ้าปล้อง เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หญ้าปล้อง",
+        "en": "Ya Plong",
+        "slug": "ya-plong"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sang-rueang-04330116005"
+    }
+  },
+  {
+    "id": "04330116006",
+    "name": {
+      "th": "วัดวังไฮ",
+      "en": "Wat Wang Hai"
+    },
+    "address": {
+      "en_full": "Moo 4, Ya Plong, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 หญ้าปล้อง เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หญ้าปล้อง",
+        "en": "Ya Plong",
+        "slug": "ya-plong"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-hai-04330116006"
+    }
+  },
+  {
+    "id": "04330116007",
+    "name": {
+      "th": "วัดโนนสำนัก",
+      "en": "Wat Non Samnak"
+    },
+    "address": {
+      "en_full": "Moo 11, Ya Plong, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 11 โนนสำนัก หญ้าปล้อง เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หญ้าปล้อง",
+        "en": "Ya Plong",
+        "slug": "ya-plong"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-samnak-04330116007"
+    }
+  },
+  {
+    "id": "04330118001",
+    "name": {
+      "th": "วัดโนนแกด",
+      "en": "Wat Non Kaet"
+    },
+    "address": {
+      "en_full": "Moo 7, Thum, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 7 ทุ่ม เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ทุ่ม",
+        "en": "Thum",
+        "slug": "thum"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-kaet-04330118001"
+    }
+  },
+  {
+    "id": "04330118002",
+    "name": {
+      "th": "วัดขมิ้น",
+      "en": "Wat Ban Khamim"
+    },
+    "address": {
+      "en_full": "Moo 10, Thum, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 10 ทุ่ม เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ทุ่ม",
+        "en": "Thum",
+        "slug": "thum"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khamim-04330118002"
+    }
+  },
+  {
+    "id": "04330118003",
+    "name": {
+      "th": "วัดทุ่ม",
+      "en": "Wat Nong Thum Khuna Wararam"
+    },
+    "address": {
+      "en_full": "Moo 1, Thum, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 ทุ่ม เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ทุ่ม",
+        "en": "Thum",
+        "slug": "thum"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-thum-khuna-wararam-04330118003"
+    }
+  },
+  {
+    "id": "04330118004",
+    "name": {
+      "th": "วัดหางว่าว",
+      "en": "Wat Ban Hang Wao"
+    },
+    "address": {
+      "en_full": "Moo 4, Thum, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 ทุ่ม เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ทุ่ม",
+        "en": "Thum",
+        "slug": "thum"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-hang-wao-04330118004"
+    }
+  },
+  {
+    "id": "04330118005",
+    "name": {
+      "th": "วัดหนองม่วง",
+      "en": "Wat Nong Muang"
+    },
+    "address": {
+      "en_full": "Moo 8, Thum, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 8 ทุ่ม เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ทุ่ม",
+        "en": "Thum",
+        "slug": "thum"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-muang-04330118005"
+    }
+  },
+  {
+    "id": "04330118006",
+    "name": {
+      "th": "วัดหนองแวง",
+      "en": "Wat Nong Waeng"
+    },
+    "address": {
+      "en_full": "Moo 12, Thum, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 12 ทุ่ม เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ทุ่ม",
+        "en": "Thum",
+        "slug": "thum"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-waeng-04330118006"
+    }
+  },
+  {
+    "id": "04330119001",
+    "name": {
+      "th": "วัดหนองไฮ",
+      "en": "Wat Nong Hai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Hai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 หนองไฮ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไฮ",
+        "en": "Nong Hai",
+        "slug": "nong-hai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hai-04330119001"
+    }
+  },
+  {
+    "id": "04330119002",
+    "name": {
+      "th": "วัดโพนแดง",
+      "en": "Wat Ban Phon Daeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Hai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 หนองไฮ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไฮ",
+        "en": "Nong Hai",
+        "slug": "nong-hai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phon-daeng-04330119002"
+    }
+  },
+  {
+    "id": "04330119003",
+    "name": {
+      "th": "วัดบ้านก่อ",
+      "en": "Wat Ban Ko"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Hai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 9 หนองไฮ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไฮ",
+        "en": "Nong Hai",
+        "slug": "nong-hai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ko-04330119003"
+    }
+  },
+  {
+    "id": "04330121001",
+    "name": {
+      "th": "วัดสำโรง",
+      "en": "Wat Samrong"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Kaeo, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 หนองแก้ว เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองแก้ว",
+        "en": "Nong Kaeo",
+        "slug": "nong-kaeo"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samrong-04330121001"
+    }
+  },
+  {
+    "id": "04330121002",
+    "name": {
+      "th": "วัดโนนอีปัง",
+      "en": "Wat Non I Pang"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Kaeo, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 8 หนองแก้ว เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองแก้ว",
+        "en": "Nong Kaeo",
+        "slug": "nong-kaeo"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-i-pang-04330121002"
+    }
+  },
+  {
+    "id": "04330121003",
+    "name": {
+      "th": "วัดบัวเตย",
+      "en": "Wat Bua Toei"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Kaeo, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 หนองแก้ว เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองแก้ว",
+        "en": "Nong Kaeo",
+        "slug": "nong-kaeo"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-toei-04330121003"
+    }
+  },
+  {
+    "id": "04330121004",
+    "name": {
+      "th": "วัดหนองแก้ว",
+      "en": "Wat Nong Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Kaeo, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 หนองแก้ว เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองแก้ว",
+        "en": "Nong Kaeo",
+        "slug": "nong-kaeo"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kaeo-04330121004"
+    }
+  },
+  {
+    "id": "04330121005",
+    "name": {
+      "th": "วัดโนนดั่ง",
+      "en": "Wat Non Dang"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Kaeo, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 7 หนองแก้ว เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองแก้ว",
+        "en": "Nong Kaeo",
+        "slug": "nong-kaeo"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-dang-04330121005"
+    }
+  },
+  {
+    "id": "04330121007",
+    "name": {
+      "th": "วัดบ้านโพนงัว",
+      "en": "Wat Ban Phon Ngua"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Kaeo, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 10 หนองแก้ว เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองแก้ว",
+        "en": "Nong Kaeo",
+        "slug": "nong-kaeo"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phon-ngua-04330121007"
+    }
+  },
+  {
+    "id": "04330121011",
+    "name": {
+      "th": "วัดหนองหว้า",
+      "en": "Wat Ban Nong Wa"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Kaeo, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 หนองแก้ว เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองแก้ว",
+        "en": "Nong Kaeo",
+        "slug": "nong-kaeo"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-wa-04330121011"
+    }
+  },
+  {
+    "id": "04330122001",
+    "name": {
+      "th": "วัดน้ำคำ",
+      "en": "Wat Nam Kham"
+    },
+    "address": {
+      "en_full": "Moo 6, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-kham-04330122001"
+    }
+  },
+  {
+    "id": "04330122002",
+    "name": {
+      "th": "วัดหนองโน",
+      "en": "Wat Nong No"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-no-04330122002"
+    }
+  },
+  {
+    "id": "04330122003",
+    "name": {
+      "th": "วัดสุขสวาทอารมณ์",
+      "en": "Wat Suk Sawat Arom"
+    },
+    "address": {
+      "en_full": "Moo 7, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 7 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suk-sawat-arom-04330122003"
+    }
+  },
+  {
+    "id": "04330122004",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04330122004"
+    }
+  },
+  {
+    "id": "04330122005",
+    "name": {
+      "th": "วัดขามทอง",
+      "en": "Wat Kham Thong"
+    },
+    "address": {
+      "en_full": "Moo 8, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 8 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-thong-04330122005"
+    }
+  },
+  {
+    "id": "04330122006",
+    "name": {
+      "th": "วัดประชาสามัคคี",
+      "en": "Wat Pracha Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-samakkhi-04330122006"
+    }
+  },
+  {
+    "id": "04330122007",
+    "name": {
+      "th": "วัดบ้านง้อ",
+      "en": "Wat Ban Ngo"
+    },
+    "address": {
+      "en_full": "Moo 2, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ngo-04330122007"
+    }
+  },
+  {
+    "id": "04330122008",
+    "name": {
+      "th": "วัดหนองคำ",
+      "en": "Wat Nong Kham"
+    },
+    "address": {
+      "en_full": "Moo 9, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 9 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kham-04330122008"
+    }
+  },
+  {
+    "id": "04330122009",
+    "name": {
+      "th": "วัดแสงอรุณ",
+      "en": "Wat Saeng Arun"
+    },
+    "address": {
+      "en_full": "Moo 11, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 11 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-arun-04330122009"
+    }
+  },
+  {
+    "id": "04330122010",
+    "name": {
+      "th": "วัดหัวนา",
+      "en": "Wat Hua Na"
+    },
+    "address": {
+      "en_full": "Moo 10, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 10 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-na-04330122010"
+    }
+  },
+  {
+    "id": "04330122011",
+    "name": {
+      "th": "วัดพระธาตุสุพรรณหงส์",
+      "en": "Wat Phrathat Suphannahong"
+    },
+    "address": {
+      "en_full": "Moo 5, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathat-suphannahong-04330122011"
+    }
+  },
+  {
+    "id": "04330122012",
+    "name": {
+      "th": "วัดป่าดอนจันทร์",
+      "en": "Wat Pa Don Chan"
+    },
+    "address": {
+      "en_full": "Moo 12, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 12 น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-don-chan-04330122012"
+    }
+  },
+  {
+    "id": "04330123001",
+    "name": {
+      "th": "วัดโพธิ์",
+      "en": "Wat Pho Yan"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-yan-04330123001"
+    }
+  },
+  {
+    "id": "04330123002",
+    "name": {
+      "th": "วัดโนนจาน",
+      "en": "Wat Non Chan"
+    },
+    "address": {
+      "en_full": "Moo 3, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-chan-04330123002"
+    }
+  },
+  {
+    "id": "04330123003",
+    "name": {
+      "th": "วัดหนองตะมะ",
+      "en": "Wat Ban Nong Tama"
+    },
+    "address": {
+      "en_full": "Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-tama-04330123003"
+    }
+  },
+  {
+    "id": "04330123004",
+    "name": {
+      "th": "วัดพานทา",
+      "en": "Wat Phan Tha"
+    },
+    "address": {
+      "en_full": "Moo 4, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phan-tha-04330123004"
+    }
+  },
+  {
+    "id": "04330123005",
+    "name": {
+      "th": "วัดศรีมิ่งเมือง",
+      "en": "Wat Si Ming Mueang"
+    },
+    "address": {
+      "en_full": "Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-ming-mueang-04330123005"
+    }
+  },
+  {
+    "id": "04330123006",
+    "name": {
+      "th": "วัดกลางสุนทราวาส",
+      "en": "Wat Klang Sunthrawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 4 โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-sunthrawat-04330123006"
+    }
+  },
+  {
+    "id": "04330123007",
+    "name": {
+      "th": "วัดป่าโนนทราย",
+      "en": "Wat Pa Non Sai"
+    },
+    "address": {
+      "en_full": "Moo 9, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 9 โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-non-sai-04330123007"
+    }
+  },
+  {
+    "id": "04330123008",
+    "name": {
+      "th": "วัดบ้านโนนแค",
+      "en": "Wat Ban Non Khae"
+    },
+    "address": {
+      "en_full": "Moo 2, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-khae-04330123008"
+    }
+  },
+  {
+    "id": "04330123012",
+    "name": {
+      "th": "วัดเฉลิมกาญจนาราม",
+      "en": "Wat Chaloem Kanchanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaloem-kanchanaram-04330123012"
+    }
+  },
+  {
+    "id": "04330124001",
+    "name": {
+      "th": "วัดยางกุด",
+      "en": "Wat Yang Kut"
+    },
+    "address": {
+      "en_full": "Moo 5, Mak Khiap, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 หมากเขียบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หมากเขียบ",
+        "en": "Mak Khiap",
+        "slug": "mak-khiap"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-kut-04330124001"
+    }
+  },
+  {
+    "id": "04330124002",
+    "name": {
+      "th": "วัดก้านเหลือง",
+      "en": "Wat Ban Kan Lueang"
+    },
+    "address": {
+      "en_full": "Moo 6, Mak Khiap, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 หมากเขียบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หมากเขียบ",
+        "en": "Mak Khiap",
+        "slug": "mak-khiap"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kan-lueang-04330124002"
+    }
+  },
+  {
+    "id": "04330124003",
+    "name": {
+      "th": "วัดบ้านกลาง",
+      "en": "Wat Ban Klang"
+    },
+    "address": {
+      "en_full": "Moo 3, Mak Khiap, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 หมากเขียบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หมากเขียบ",
+        "en": "Mak Khiap",
+        "slug": "mak-khiap"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-klang-04330124003"
+    }
+  },
+  {
+    "id": "04330124004",
+    "name": {
+      "th": "วัดหมากเขียบ",
+      "en": "Wat Mak Khiap"
+    },
+    "address": {
+      "en_full": "Moo 1, Mak Khiap, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 หมากเขียบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หมากเขียบ",
+        "en": "Mak Khiap",
+        "slug": "mak-khiap"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mak-khiap-04330124004"
+    }
+  },
+  {
+    "id": "04330124005",
+    "name": {
+      "th": "วัดนิคมศิลาราม",
+      "en": "Wat Nikhom Silaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Mak Khiap, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 11 หมากเขียบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หมากเขียบ",
+        "en": "Mak Khiap",
+        "slug": "mak-khiap"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-silaram-04330124005"
+    }
+  },
+  {
+    "id": "04330124006",
+    "name": {
+      "th": "วัดหนองหัวลิง",
+      "en": "Wat Nong Hua Ling"
+    },
+    "address": {
+      "en_full": "Moo 2, Mak Khiap, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 หมากเขียบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หมากเขียบ",
+        "en": "Mak Khiap",
+        "slug": "mak-khiap"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hua-ling-04330124006"
+    }
+  },
+  {
+    "id": "04330127001",
+    "name": {
+      "th": "วัดบ้านหอย",
+      "en": "Wat Ban Hoi"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Phai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 หนองไผ่ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไผ่",
+        "en": "Nong Phai",
+        "slug": "nong-phai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-hoi-04330127001"
+    }
+  },
+  {
+    "id": "04330127002",
+    "name": {
+      "th": "วัดหนองไผ่",
+      "en": "Wat Nong Phai Silaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Phai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 5 หนองไผ่ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไผ่",
+        "en": "Nong Phai",
+        "slug": "nong-phai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phai-silaram-04330127002"
+    }
+  },
+  {
+    "id": "04332204002",
+    "name": {
+      "th": "วัดบ้านโพธิ์",
+      "en": "Wat Ban Pho"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 2 ซำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ซำ",
+        "en": "Sam",
+        "slug": "sam"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pho-04332204002"
+    }
+  },
+  {
+    "id": "63133010001",
+    "name": {
+      "th": "วัดเครือรัตนาราม",
+      "en": "Wat Khruea Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Hai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 แก หนองไฮ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไฮ",
+        "en": "Nong Hai",
+        "slug": "nong-hai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khruea-rattanaram-63133010001"
+    }
+  },
+  {
+    "id": "65233010001",
+    "name": {
+      "th": "วัดป่าบากพัฒนาราม",
+      "en": "Wat Pa Bak Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Khu Sot, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 คูซอด คูซอด เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "คูซอด",
+        "en": "Khu Sot",
+        "slug": "khu-sot"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bak-phatthanaram-65233010001"
+    }
+  },
+  {
+    "id": "65233010002",
+    "name": {
+      "th": "วัดบ้านบก",
+      "en": "Wat Ban Bok"
+    },
+    "address": {
+      "en_full": "Moo 3, Phon Kha, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 บก โพนข่า เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพนข่า",
+        "en": "Phon Kha",
+        "slug": "phon-kha"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-bok-65233010002"
+    }
+  },
+  {
+    "id": "66233010001",
+    "name": {
+      "th": "วัดป่าศรัทธาธรรม",
+      "en": "Wat Pa Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 8, Pho, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 8 พันทาน้อย โพธิ์ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "โพธิ์",
+        "en": "Pho",
+        "slug": "pho"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sattha-tham-66233010001"
+    }
+  },
+  {
+    "id": "67133010001",
+    "name": {
+      "th": "วัดป่าหนองม่วง",
+      "en": "Wat Pa Nong Muang"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Khrok, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 8 หนองม่วง หนองครก เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองครก",
+        "en": "Nong Khrok",
+        "slug": "nong-khrok"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-muang-67133010001"
+    }
+  },
+  {
+    "id": "68133010001",
+    "name": {
+      "th": "วัดไตรนิมิตเจริญธรรม",
+      "en": "Wat Tri Nimit Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Chan, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 บาก จาน เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "จาน",
+        "en": "Chan",
+        "slug": "chan"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tri-nimit-charoen-tham-68133010001"
+    }
+  },
+  {
+    "id": "68133010002",
+    "name": {
+      "th": "วัดป่าโนนเสือ",
+      "en": "Wat Pa Non Suea"
+    },
+    "address": {
+      "en_full": "Moo 1, Tadop, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 1 ตะดอบ ตะดอบ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "ตะดอบ",
+        "en": "Tadop",
+        "slug": "tadop"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-non-suea-68133010002"
+    }
+  },
+  {
+    "id": "68133010003",
+    "name": {
+      "th": "วัดโนนแดงวนาราม",
+      "en": "Wat Non Daeng Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Phai, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 6 โนนแดง หนองไผ่ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "หนองไผ่",
+        "en": "Nong Phai",
+        "slug": "nong-phai"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-daeng-wanaram-68133010003"
+    }
+  },
+  {
+    "id": "68233010003",
+    "name": {
+      "th": "วัดเบญจพุทธาราม",
+      "en": "Wat Benchaphuttharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Kham, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "หมู่ 3 หนองโน น้ำคำ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "น้ำคำ",
+        "en": "Nam Kham",
+        "slug": "nam-kham"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-benchaphuttharam-68233010003"
+    }
+  }
+]

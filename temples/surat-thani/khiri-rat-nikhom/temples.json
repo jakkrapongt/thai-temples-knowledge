@@ -1,0 +1,668 @@
+[
+  {
+    "id": "05840801001",
+    "name": {
+      "th": "วัดปราการ",
+      "en": "Wat Prakan"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Khanon, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 2 ท่าขนอน คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ท่าขนอน",
+        "en": "Tha Khanon",
+        "slug": "tha-khanon"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prakan-05840801001"
+    }
+  },
+  {
+    "id": "05840802001",
+    "name": {
+      "th": "วัดวนาราม",
+      "en": "Wat Som Wang Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Yang, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 6 บ้านยาง คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-som-wang-wanaram-05840802001"
+    }
+  },
+  {
+    "id": "05840802002",
+    "name": {
+      "th": "วัดนิลาราม",
+      "en": "Wat Nilaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Yang, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 9 บ้านยาง คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nilaram-05840802002"
+    }
+  },
+  {
+    "id": "05840802003",
+    "name": {
+      "th": "วัดเสริมนิมิต",
+      "en": "Wat Soem Nimit"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Yang, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 2 บ้านยาง คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-soem-nimit-05840802003"
+    }
+  },
+  {
+    "id": "05840803001",
+    "name": {
+      "th": "วัดน้ำหัก",
+      "en": "Wat Nam Hak"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Hak, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 4 น้ำหัก คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "น้ำหัก",
+        "en": "Nam Hak",
+        "slug": "nam-hak"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-hak-05840803001"
+    }
+  },
+  {
+    "id": "05840806001",
+    "name": {
+      "th": "วัดโกศาวาส",
+      "en": "Wat Kosa Wat"
+    },
+    "address": {
+      "en_full": "Moo 2, Kapao, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 2 กะเปา คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "กะเปา",
+        "en": "Kapao",
+        "slug": "kapao"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kosa-wat-05840806001"
+    }
+  },
+  {
+    "id": "05840806002",
+    "name": {
+      "th": "วัดพระมหาธาตุคีรีอินทรวิหาร",
+      "en": "Wat Phra Mahathat Khiri Inthrawihan"
+    },
+    "address": {
+      "en_full": "Moo 5, Kapao, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 5 กะเปา คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "กะเปา",
+        "en": "Kapao",
+        "slug": "kapao"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-mahathat-khiri-inthrawihan-05840806002"
+    }
+  },
+  {
+    "id": "05840807001",
+    "name": {
+      "th": "วัดเกษตราราม",
+      "en": "Wat Kasettaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Kradan, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 3 ท่ากระดาน คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasettaram-05840807001"
+    }
+  },
+  {
+    "id": "05840807002",
+    "name": {
+      "th": "วัดดิตถาราม",
+      "en": "Wat Dit Pharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kradan, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 1 ท่ากระดาน คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dit-pharam-05840807002"
+    }
+  },
+  {
+    "id": "05840807003",
+    "name": {
+      "th": "วัดถ้ำสมิงพราย",
+      "en": "Wat Tham Saming Phrai"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Kradan, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 8 ท่ากระดาน คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-saming-phrai-05840807003"
+    }
+  },
+  {
+    "id": "05840808001",
+    "name": {
+      "th": "วัดสถิตย์คีรีรมย์",
+      "en": "Wat Sathit Khirirom"
+    },
+    "address": {
+      "en_full": "Moo 1, Yan Yao, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 1 ย่านยาว คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ย่านยาว",
+        "en": "Yan Yao",
+        "slug": "yan-yao"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sathit-khirirom-05840808001"
+    }
+  },
+  {
+    "id": "05840808002",
+    "name": {
+      "th": "วัดฑีฆาราม",
+      "en": "Wat Thi Kha Ram"
+    },
+    "address": {
+      "en_full": "Moo 4, Yan Yao, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 4 ย่านยาว คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ย่านยาว",
+        "en": "Yan Yao",
+        "slug": "yan-yao"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thi-kha-ram-05840808002"
+    }
+  },
+  {
+    "id": "05840809001",
+    "name": {
+      "th": "วัดถ้ำสิงขร",
+      "en": "Wat Sing Khon"
+    },
+    "address": {
+      "en_full": "Moo 3, Tham Singkhon, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 3 ถ้ำสิงขร คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ถ้ำสิงขร",
+        "en": "Tham Singkhon",
+        "slug": "tham-singkhon"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-khon-05840809001"
+    }
+  },
+  {
+    "id": "05840809002",
+    "name": {
+      "th": "วัดพฤกษาธรรมาราม",
+      "en": "Wat Phrueksa Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Tham Singkhon, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 7 ถ้ำสิงขร คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ถ้ำสิงขร",
+        "en": "Tham Singkhon",
+        "slug": "tham-singkhon"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrueksa-thammaram-05840809002"
+    }
+  },
+  {
+    "id": "05840810001",
+    "name": {
+      "th": "วัดแสงอรุณศรัทธาราม",
+      "en": "Wat Saeng Arun Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Thamniap, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 6 บ้านทำเนียบ คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านทำเนียบ",
+        "en": "Ban Thamniap",
+        "slug": "ban-thamniap"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-arun-sattharam-05840810001"
+    }
+  },
+  {
+    "id": "05840810002",
+    "name": {
+      "th": "วัดเทพนิมิตวนาราม",
+      "en": "Wat Thep Nimit Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Thamniap, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 9 บ้านทำเนียบ คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านทำเนียบ",
+        "en": "Ban Thamniap",
+        "slug": "ban-thamniap"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-wanaram-05840810002"
+    }
+  },
+  {
+    "id": "63184080001",
+    "name": {
+      "th": "วัดควนทองธรรมาราม",
+      "en": "Wat Khuan Thong Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Tham Singkhon, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 10 ร่มจิตต์ ถ้ำสิงขร คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ถ้ำสิงขร",
+        "en": "Tham Singkhon",
+        "slug": "tham-singkhon"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-thong-thammaram-63184080001"
+    }
+  },
+  {
+    "id": "66184080001",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 15, Tha Khanon, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 15 ไทรงาม ท่าขนอน คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ท่าขนอน",
+        "en": "Tha Khanon",
+        "slug": "tha-khanon"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-66184080001"
+    }
+  }
+]

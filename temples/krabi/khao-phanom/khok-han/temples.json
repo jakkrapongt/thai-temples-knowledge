@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05810206001",
+    "name": {
+      "th": "วัดโพธิ์พัฒนา",
+      "en": "Wat Pho Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 2, Khok Han, Khao Phanom, Krabi, 80240",
+      "th_full": "หมู่ 2 โคกหาร เขาพนม กระบี่ 80240",
+      "subdistrict": {
+        "th": "โคกหาร",
+        "en": "Khok Han",
+        "slug": "khok-han"
+      },
+      "district": {
+        "th": "เขาพนม",
+        "en": "Khao Phanom",
+        "slug": "khao-phanom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-phatthana-05810206001"
+    }
+  }
+]

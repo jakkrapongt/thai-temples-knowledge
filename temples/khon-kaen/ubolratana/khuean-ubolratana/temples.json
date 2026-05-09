@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04400803002",
+    "name": {
+      "th": "วัดศรีโนนเรือง",
+      "en": "Wat Si Non Rueang"
+    },
+    "address": {
+      "en_full": "Moo 6, Khuean Ubolratana, Ubolratana, Khon Kaen, 40250",
+      "th_full": "หมู่ 6 เขื่อนอุบลรัตน์ อุบลรัตน์ ขอนแก่น 40250",
+      "subdistrict": {
+        "th": "เขื่อนอุบลรัตน์",
+        "en": "Khuean Ubolratana",
+        "slug": "khuean-ubolratana"
+      },
+      "district": {
+        "th": "อุบลรัตน์",
+        "en": "Ubolratana",
+        "slug": "ubolratana"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-non-rueang-04400803002"
+    }
+  },
+  {
+    "id": "04400803004",
+    "name": {
+      "th": "วัดพระบาทภูพานคำ",
+      "en": "Wat Phra Bat Phu Phan Kham"
+    },
+    "address": {
+      "en_full": "Moo 1, Khuean Ubolratana, Ubolratana, Khon Kaen, 40250",
+      "th_full": "หมู่ 1 เขื่อนอุบลรัตน์ อุบลรัตน์ ขอนแก่น 40250",
+      "subdistrict": {
+        "th": "เขื่อนอุบลรัตน์",
+        "en": "Khuean Ubolratana",
+        "slug": "khuean-ubolratana"
+      },
+      "district": {
+        "th": "อุบลรัตน์",
+        "en": "Ubolratana",
+        "slug": "ubolratana"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-bat-phu-phan-kham-04400803004"
+    }
+  },
+  {
+    "id": "04400803005",
+    "name": {
+      "th": "วัดเขื่อนอุบลรัตน์",
+      "en": "Wat Khuean Ubolratana "
+    },
+    "address": {
+      "en_full": "Moo 3, Khuean Ubolratana, Ubolratana, Khon Kaen, 40250",
+      "th_full": "หมู่ 3 เขื่อนอุบลรัตน์ อุบลรัตน์ ขอนแก่น 40250",
+      "subdistrict": {
+        "th": "เขื่อนอุบลรัตน์",
+        "en": "Khuean Ubolratana",
+        "slug": "khuean-ubolratana"
+      },
+      "district": {
+        "th": "อุบลรัตน์",
+        "en": "Ubolratana",
+        "slug": "ubolratana"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuean-ubolratana-04400803005"
+    }
+  }
+]

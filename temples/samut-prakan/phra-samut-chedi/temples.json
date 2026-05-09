@@ -1,0 +1,594 @@
+[
+  {
+    "id": "02110501001",
+    "name": {
+      "th": "วัดสาขลา",
+      "en": "Wat Sa Khla"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Kluea, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 3 สาขลานาเกลือ นาเกลือ พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "นาเกลือ",
+        "en": "Na Kluea",
+        "slug": "na-kluea"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-khla-02110501001"
+    }
+  },
+  {
+    "id": "02110501002",
+    "name": {
+      "th": "วัดคลองสวน",
+      "en": "Wat Khlong Suan"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Kluea, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 3 นาเกลือ พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "นาเกลือ",
+        "en": "Na Kluea",
+        "slug": "na-kluea"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-suan-02110501002"
+    }
+  },
+  {
+    "id": "02110501003",
+    "name": {
+      "th": "วัดศรีคงคาราม",
+      "en": "Wat Si Khong Kha Ram"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Kluea, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 6 นาเกลือ พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "นาเกลือ",
+        "en": "Na Kluea",
+        "slug": "na-kluea"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-khong-kha-ram-02110501003"
+    }
+  },
+  {
+    "id": "02110501004",
+    "name": {
+      "th": "วัดภาวนาราม",
+      "en": "Wat Phaowanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Kluea, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 1 นาเกลือ พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "นาเกลือ",
+        "en": "Na Kluea",
+        "slug": "na-kluea"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phaowanaram-02110501004"
+    }
+  },
+  {
+    "id": "02110502001",
+    "name": {
+      "th": "วัดคลองมอญ",
+      "en": "Wat Khlong Mon"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Khlong Suan, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 2 บ้านคลองสวน พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "บ้านคลองสวน",
+        "en": "Ban Khlong Suan",
+        "slug": "ban-khlong-suan"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-mon-02110502001"
+    }
+  },
+  {
+    "id": "02110502002",
+    "name": {
+      "th": "วัดจันทร์แก้วเพ็ชรถาวรวนาราม",
+      "en": "Wat Chan Kaeo Phet Thawon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Khlong Suan, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 1 บ้านคลองสวน พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "บ้านคลองสวน",
+        "en": "Ban Khlong Suan",
+        "slug": "ban-khlong-suan"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-kaeo-phet-thawon-wanaram-02110502002"
+    }
+  },
+  {
+    "id": "02110503001",
+    "name": {
+      "th": "วัดคลองพระราม",
+      "en": "Wat Khlong Phra Ram"
+    },
+    "address": {
+      "en_full": "Moo 13, Laem Fa Pha, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 13 แหลมฟ้าผ่า พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "แหลมฟ้าผ่า",
+        "en": "Laem Fa Pha",
+        "slug": "laem-fa-pha"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phra-ram-02110503001"
+    }
+  },
+  {
+    "id": "02110503002",
+    "name": {
+      "th": "วัดไตรมิตรวราราม",
+      "en": "Wat Trai Mit Wararam"
+    },
+    "address": {
+      "en_full": "Moo 1, Laem Fa Pha, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 1 แหลมฟ้าผ่า พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "แหลมฟ้าผ่า",
+        "en": "Laem Fa Pha",
+        "slug": "laem-fa-pha"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trai-mit-wararam-02110503002"
+    }
+  },
+  {
+    "id": "02110503003",
+    "name": {
+      "th": "วัดเอี่ยมประชามิตร",
+      "en": "Wat Iam Prachamit"
+    },
+    "address": {
+      "en_full": "Moo 6, Laem Fa Pha, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 6 แหลมฟ้าผ่า พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "แหลมฟ้าผ่า",
+        "en": "Laem Fa Pha",
+        "slug": "laem-fa-pha"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-iam-prachamit-02110503003"
+    }
+  },
+  {
+    "id": "02110503004",
+    "name": {
+      "th": "วัดทองรำไพ",
+      "en": "Wat Thong Ramphai"
+    },
+    "address": {
+      "en_full": "Moo 7, Laem Fa Pha, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 7 แหลมฟ้าผ่า พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "แหลมฟ้าผ่า",
+        "en": "Laem Fa Pha",
+        "slug": "laem-fa-pha"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-ramphai-02110503004"
+    }
+  },
+  {
+    "id": "02110503005",
+    "name": {
+      "th": "วัดขุนสมุทราวาส",
+      "en": "Wat Khun Samutthawat"
+    },
+    "address": {
+      "en_full": "Moo 9, Laem Fa Pha, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 9 แหลมฟ้าผ่า พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "แหลมฟ้าผ่า",
+        "en": "Laem Fa Pha",
+        "slug": "laem-fa-pha"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-samutthawat-02110503005"
+    }
+  },
+  {
+    "id": "02110504001",
+    "name": {
+      "th": "วัดแค",
+      "en": "Wat Khae"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Klong Bang Pla Kot, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 2 ปากคลองบางปลากด พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "ปากคลองบางปลากด",
+        "en": "Pak Klong Bang Pla Kot",
+        "slug": "pak-klong-bang-pla-kot"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khae-02110504001"
+    }
+  },
+  {
+    "id": "02110504002",
+    "name": {
+      "th": "วัดพระสมุทรเจดีย์",
+      "en": "Wat Phra Samut Chedi"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Klong Bang Pla Kot, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 3 ปากคลองบางปลากด พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "ปากคลองบางปลากด",
+        "en": "Pak Klong Bang Pla Kot",
+        "slug": "pak-klong-bang-pla-kot"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-samut-chedi-02110504002"
+    }
+  },
+  {
+    "id": "02110505001",
+    "name": {
+      "th": "วัดใหญ่",
+      "en": "Wat Bang Phli Yai"
+    },
+    "address": {
+      "en_full": "Moo 3, Nai Khlong Bang Pla Kot, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 3 ในคลองบางปลากด พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "ในคลองบางปลากด",
+        "en": "Nai Khlong Bang Pla Kot",
+        "slug": "nai-khlong-bang-pla-kot"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phli-yai-02110505001"
+    }
+  },
+  {
+    "id": "02110505002",
+    "name": {
+      "th": "วัดใหม่",
+      "en": "Wat Mai (Wat Mai Bang Pla Kot)"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Khlong Bang Pla Kot, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 5 ในคลองบางปลากด พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "ในคลองบางปลากด",
+        "en": "Nai Khlong Bang Pla Kot",
+        "slug": "nai-khlong-bang-pla-kot"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-wat-mai-bang-pla-kot-02110505002"
+    }
+  },
+  {
+    "id": "02110505003",
+    "name": {
+      "th": "วัดคู่สร้าง",
+      "en": "Wat Khu Sang"
+    },
+    "address": {
+      "en_full": "Moo 9, Nai Khlong Bang Pla Kot, Phra Samut Chedi, Samut Prakan, 10290",
+      "th_full": "หมู่ 9 ในคลองบางปลากด พระสมุทรเจดีย์ สมุทรปราการ 10290",
+      "subdistrict": {
+        "th": "ในคลองบางปลากด",
+        "en": "Nai Khlong Bang Pla Kot",
+        "slug": "nai-khlong-bang-pla-kot"
+      },
+      "district": {
+        "th": "พระสมุทรเจดีย์",
+        "en": "Phra Samut Chedi",
+        "slug": "phra-samut-chedi"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-sang-02110505003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02720412001",
+    "name": {
+      "th": "วัดดอนยอ",
+      "en": "Wat Don Yo"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Nam Yen, Bang Pla Ma, Suphan Buri, 72150",
+      "th_full": "หมู่ 5 วังน้ำเย็น บางปลาม้า สุพรรณบุรี 72150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "บางปลาม้า",
+        "en": "Bang Pla Ma",
+        "slug": "bang-pla-ma"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yo-02720412001"
+    }
+  },
+  {
+    "id": "02720412002",
+    "name": {
+      "th": "วัดไผ่มุ้ง",
+      "en": "Wat Phai Mung"
+    },
+    "address": {
+      "en_full": "Moo 4, Wang Nam Yen, Bang Pla Ma, Suphan Buri, 72150",
+      "th_full": "หมู่ 4 วังน้ำเย็น บางปลาม้า สุพรรณบุรี 72150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "บางปลาม้า",
+        "en": "Bang Pla Ma",
+        "slug": "bang-pla-ma"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-mung-02720412002"
+    }
+  },
+  {
+    "id": "02720412003",
+    "name": {
+      "th": "วัดวังน้ำเย็น",
+      "en": "Wat Wang Nam Yen"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Nam Yen, Bang Pla Ma, Suphan Buri, 72150",
+      "th_full": "หมู่ 2 วังน้ำเย็น บางปลาม้า สุพรรณบุรี 72150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "บางปลาม้า",
+        "en": "Bang Pla Ma",
+        "slug": "bang-pla-ma"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-nam-yen-02720412003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200405001",
+    "name": {
+      "th": "วัดเขาไม้แก้ว",
+      "en": "Wat Khao Mai Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Mai Kaeo, Bang Lamung, Chon Buri, 20150",
+      "th_full": "หมู่ 1 เขาไม้แก้ว บางละมุง ชลบุรี 20150",
+      "subdistrict": {
+        "th": "เขาไม้แก้ว",
+        "en": "Khao Mai Kaeo",
+        "slug": "khao-mai-kaeo"
+      },
+      "district": {
+        "th": "บางละมุง",
+        "en": "Bang Lamung",
+        "slug": "bang-lamung"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-mai-kaeo-02200405001"
+    }
+  },
+  {
+    "id": "02200405002",
+    "name": {
+      "th": "วัดสายสุคนธ์",
+      "en": "Wat Sai Sukhon"
+    },
+    "address": {
+      "en_full": "Moo 5, Khao Mai Kaeo, Bang Lamung, Chon Buri, 20150",
+      "th_full": "หมู่ 5 เขาไม้แก้ว บางละมุง ชลบุรี 20150",
+      "subdistrict": {
+        "th": "เขาไม้แก้ว",
+        "en": "Khao Mai Kaeo",
+        "slug": "khao-mai-kaeo"
+      },
+      "district": {
+        "th": "บางละมุง",
+        "en": "Bang Lamung",
+        "slug": "bang-lamung"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-sukhon-02200405002"
+    }
+  },
+  {
+    "id": "68120040001",
+    "name": {
+      "th": "วัดป่าศรัทธานิมิต",
+      "en": "Wat Pa Sattha Nimit"
+    },
+    "address": {
+      "en_full": "Moo 5, Khao Mai Kaeo, Bang Lamung, Chon Buri, 20150",
+      "th_full": "หมู่ 5 ภูไทร เขาไม้แก้ว บางละมุง ชลบุรี 20150",
+      "subdistrict": {
+        "th": "เขาไม้แก้ว",
+        "en": "Khao Mai Kaeo",
+        "slug": "khao-mai-kaeo"
+      },
+      "district": {
+        "th": "บางละมุง",
+        "en": "Bang Lamung",
+        "slug": "bang-lamung"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sattha-nimit-68120040001"
+    }
+  }
+]

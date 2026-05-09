@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310703001",
+    "name": {
+      "th": "วัดบ้านไทร",
+      "en": "Wat Ban Sai"
+    },
+    "address": {
+      "en_full": "124, Moo 3, Ban Sai, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "124 หมู่ 3 ไทร บ้านไทร ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "บ้านไทร",
+        "en": "Ban Sai",
+        "slug": "ban-sai"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sai-04310703001"
+    }
+  },
+  {
+    "id": "04310703002",
+    "name": {
+      "th": "วัดหนองม่วง",
+      "en": "Wat Nong Muang"
+    },
+    "address": {
+      "en_full": "Moo 12, Ban Sai, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 12 บ้านไทร ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "บ้านไทร",
+        "en": "Ban Sai",
+        "slug": "ban-sai"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-muang-04310703002"
+    }
+  },
+  {
+    "id": "04310703003",
+    "name": {
+      "th": "วัดป่าไพบูลย์",
+      "en": "Wat Pa Ban Phaibun"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Sai, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 5 บ้านไทร ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "บ้านไทร",
+        "en": "Ban Sai",
+        "slug": "ban-sai"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ban-phaibun-04310703003"
+    }
+  }
+]

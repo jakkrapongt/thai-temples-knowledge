@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801406001",
+    "name": {
+      "th": "วัดเกล็ดแรด",
+      "en": "Wat Ket Raet"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Khit, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 6 สีขีด สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "สีขีด",
+        "en": "Si Khit",
+        "slug": "si-khit"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ket-raet-05801406001"
+    }
+  },
+  {
+    "id": "63180140002",
+    "name": {
+      "th": "วัดชลคีรีวนาราม",
+      "en": "Wat Chon Kiri Wararam"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Khit, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 7 เขาหมาก สีขีด สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "สีขีด",
+        "en": "Si Khit",
+        "slug": "si-khit"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chon-kiri-wararam-63180140002"
+    }
+  },
+  {
+    "id": "64180140001",
+    "name": {
+      "th": "วัดเขาหัวช้างใน",
+      "en": "Wat Khao Hua Chang Nai"
+    },
+    "address": {
+      "en_full": "Moo 8, Si Khit, Sichon, Nakhon Si Thammarat, 80120",
+      "th_full": "หมู่ 8 เขาหัวช้าง สีขีด สิชล นครศรีธรรมราช 80120",
+      "subdistrict": {
+        "th": "สีขีด",
+        "en": "Si Khit",
+        "slug": "si-khit"
+      },
+      "district": {
+        "th": "สิชล",
+        "en": "Sichon",
+        "slug": "sichon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-hua-chang-nai-64180140001"
+    }
+  }
+]

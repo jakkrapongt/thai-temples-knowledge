@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05800606002",
+    "name": {
+      "th": "วัดเภาเคือง",
+      "en": "Wat Phao Khueang"
+    },
+    "address": {
+      "en_full": "Moo 4, Sai Mak, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 4 ไสหมาก เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "ไสหมาก",
+        "en": "Sai Mak",
+        "slug": "sai-mak"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phao-khueang-05800606002"
+    }
+  },
+  {
+    "id": "05800606003",
+    "name": {
+      "th": "วัดสระเกษ",
+      "en": "Wat Saket"
+    },
+    "address": {
+      "en_full": "Moo 11, Sai Mak, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 11 ไสหมาก เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "ไสหมาก",
+        "en": "Sai Mak",
+        "slug": "sai-mak"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saket-05800606003"
+    }
+  },
+  {
+    "id": "05800606004",
+    "name": {
+      "th": "วัดทาบทอง",
+      "en": "Wat Thap Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Sai Mak, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 2 ไสหมาก เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "ไสหมาก",
+        "en": "Sai Mak",
+        "slug": "sai-mak"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-thong-05800606004"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920210001",
+    "name": {
+      "th": "วัดคีรีกาญจนาราม (ท่าส้ม)",
+      "en": "Wat Siri Kanchanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Nam Ron, Kantang, Trang, 92110",
+      "th_full": "หมู่ 4 บ่อน้ำร้อน กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "บ่อน้ำร้อน",
+        "en": "Bo Nam Ron",
+        "slug": "bo-nam-ron"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-kanchanaram-05920210001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03540201003",
+    "name": {
+      "th": "วัดแม่ทราย",
+      "en": "Wat Mae Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Sai, Rong Kwang, Phrae, 54140",
+      "th_full": "หมู่ 1 แม่ทราย ร้องกวาง แพร่ 54140",
+      "subdistrict": {
+        "th": "แม่ทราย",
+        "en": "Mae Sai",
+        "slug": "mae-sai"
+      },
+      "district": {
+        "th": "ร้องกวาง",
+        "en": "Rong Kwang",
+        "slug": "rong-kwang"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-sai-03540201003"
+    }
+  }
+]

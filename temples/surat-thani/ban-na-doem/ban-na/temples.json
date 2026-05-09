@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841301002",
+    "name": {
+      "th": "วัดห้วยใหญ่",
+      "en": "Wat Huai Yai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Na, Ban Na Doem, Surat Thani, 84240",
+      "th_full": "หมู่ 1 บ้านนา บ้านนาเดิม สุราษฎร์ธานี 84240",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "บ้านนาเดิม",
+        "en": "Ban Na Doem",
+        "slug": "ban-na-doem"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-yai-05841301002"
+    }
+  },
+  {
+    "id": "05841301003",
+    "name": {
+      "th": "วัดทองประธาน",
+      "en": "Wat Thong Prathan"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Na, Ban Na Doem, Surat Thani, 84240",
+      "th_full": "หมู่ 2 บ้านนา บ้านนาเดิม สุราษฎร์ธานี 84240",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "บ้านนาเดิม",
+        "en": "Ban Na Doem",
+        "slug": "ban-na-doem"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-prathan-05841301003"
+    }
+  },
+  {
+    "id": "05841301004",
+    "name": {
+      "th": "วัดสวยศรีพุทธาราม",
+      "en": "Wat Suai Si Phuttharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Na, Ban Na Doem, Surat Thani, 84240",
+      "th_full": "หมู่ 6 บ้านนา บ้านนาเดิม สุราษฎร์ธานี 84240",
+      "subdistrict": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "district": {
+        "th": "บ้านนาเดิม",
+        "en": "Ban Na Doem",
+        "slug": "ban-na-doem"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suai-si-phuttharam-05841301004"
+    }
+  }
+]

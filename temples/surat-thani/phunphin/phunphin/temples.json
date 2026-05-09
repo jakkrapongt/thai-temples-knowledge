@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05841701010",
+    "name": {
+      "th": "วัดทุ่งโพธิ์",
+      "en": "Wat Thung Pho"
+    },
+    "address": {
+      "en_full": "Moo 1, Phunphin, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 1 พุนพิน พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-pho-05841701010"
+    }
+  },
+  {
+    "id": "05841708001",
+    "name": {
+      "th": "วัดสระพัง",
+      "en": "Wat Saphrng"
+    },
+    "address": {
+      "en_full": "Moo 3, Phunphin, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 3 พุนพิน พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saphrng-05841708001"
+    }
+  }
+]

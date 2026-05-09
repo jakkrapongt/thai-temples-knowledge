@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140715001",
+    "name": {
+      "th": "วัดโคก",
+      "en": "Wat Khok Kratai Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Phutlao, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 4 พุทเลา บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "พุทเลา",
+        "en": "Phutlao",
+        "slug": "phutlao"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-kratai-thong-02140715001"
+    }
+  },
+  {
+    "id": "02140715002",
+    "name": {
+      "th": "วัดนนทรีย์",
+      "en": "Wat Non Si"
+    },
+    "address": {
+      "en_full": "Moo 8, Phutlao, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 8 นนทรีย์ พุทเลา บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "พุทเลา",
+        "en": "Phutlao",
+        "slug": "phutlao"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-si-02140715002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02710904003",
+    "name": {
+      "th": "วัดหนองขุย",
+      "en": "Wat Nong Khui"
+    },
+    "address": {
+      "en_full": "180, Moo 4, Nong Sarai, Phanom Thuan, Kanchanaburi, 71140",
+      "th_full": "180 หมู่ 4 หนองขุย หนองสาหร่าย พนมทวน กาญจนบุรี 71140",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "พนมทวน",
+        "en": "Phanom Thuan",
+        "slug": "phanom-thuan"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khui-02710904003"
+    }
+  }
+]

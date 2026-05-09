@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920617001",
+    "name": {
+      "th": "วัดห้วยนาง",
+      "en": "Wat Huai Nang"
+    },
+    "address": {
+      "en_full": "Huai Nang, Huai Yot, Trang, 92130",
+      "th_full": "ห้วยนาง ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "ห้วยนาง",
+        "en": "Huai Nang",
+        "slug": "huai-nang"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-nang-05920617001"
+    }
+  },
+  {
+    "id": "05920617002",
+    "name": {
+      "th": "วัดวังหลาม",
+      "en": "Wat Wang Lam"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Nang, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 1 ห้วยนาง ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "ห้วยนาง",
+        "en": "Huai Nang",
+        "slug": "huai-nang"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-lam-05920617002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02141109001",
+    "name": {
+      "th": "วัดธรรมจริยา",
+      "en": "Wat Tham Chariya"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Ngam, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 2 ข้าวงาม วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "ข้าวงาม",
+        "en": "Khao Ngam",
+        "slug": "khao-ngam"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-chariya-02141109001"
+    }
+  }
+]

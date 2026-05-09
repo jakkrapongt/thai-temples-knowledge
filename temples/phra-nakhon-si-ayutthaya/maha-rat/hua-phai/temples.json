@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02141501001",
+    "name": {
+      "th": "วัดปากคลอง",
+      "en": "Wat Pak Khlong"
+    },
+    "address": {
+      "en_full": "Moo 6, Hua Phai, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 6 หัวไผ่ มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "หัวไผ่",
+        "en": "Hua Phai",
+        "slug": "hua-phai"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khlong-02141501001"
+    }
+  }
+]

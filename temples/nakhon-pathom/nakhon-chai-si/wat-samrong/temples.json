@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730316001",
+    "name": {
+      "th": "วัดสำโรง",
+      "en": "Wat Samrong"
+    },
+    "address": {
+      "en_full": "Moo 4, Wat Samrong, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 4 วัดสำโรง นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "วัดสำโรง",
+        "en": "Wat Samrong",
+        "slug": "wat-samrong"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samrong-02730316001"
+    }
+  }
+]

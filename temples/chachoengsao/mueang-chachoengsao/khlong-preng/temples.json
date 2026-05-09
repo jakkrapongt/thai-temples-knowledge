@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240116001",
+    "name": {
+      "th": "วัดจรเข้น้อย",
+      "en": "Wat Chorakhe Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Preng, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 4 คลองเปรง เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองเปรง",
+        "en": "Khlong Preng",
+        "slug": "khlong-preng"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chorakhe-noi-02240116001"
+    }
+  },
+  {
+    "id": "02240116002",
+    "name": {
+      "th": "วัดเปร็งไพบูลย์ธัญญาหาร",
+      "en": "Wat Preng Phaibun Thanyaha"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Preng, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 7 คลองเปรง เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองเปรง",
+        "en": "Khlong Preng",
+        "slug": "khlong-preng"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-preng-phaibun-thanyaha-02240116002"
+    }
+  }
+]

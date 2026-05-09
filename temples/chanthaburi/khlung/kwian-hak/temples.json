@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02220203001",
+    "name": {
+      "th": "วัดเกวียนหัก",
+      "en": "Wat Kwian Hak"
+    },
+    "address": {
+      "en_full": "Moo 7, Kwian Hak, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 7 เกวียนหัก ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "เกวียนหัก",
+        "en": "Kwian Hak",
+        "slug": "kwian-hak"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kwian-hak-02220203001"
+    }
+  },
+  {
+    "id": "02220203002",
+    "name": {
+      "th": "วัดคานรูด",
+      "en": "Wat Khan Rut"
+    },
+    "address": {
+      "en_full": "Moo 4, Kwian Hak, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 4 เกวียนหัก ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "เกวียนหัก",
+        "en": "Kwian Hak",
+        "slug": "kwian-hak"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khan-rut-02220203002"
+    }
+  }
+]

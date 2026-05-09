@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02740106001",
+    "name": {
+      "th": "วัดนาขวาง",
+      "en": "Wat Na Khwang"
+    },
+    "address": {
+      "en_full": "Moo 5, Ka Long, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 5 กาหลง เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "กาหลง",
+        "en": "Ka Long",
+        "slug": "ka-long"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khwang-02740106001"
+    }
+  },
+  {
+    "id": "02740106002",
+    "name": {
+      "th": "วัดกาหลง",
+      "en": "Wat Ka Long"
+    },
+    "address": {
+      "en_full": "Moo 1, Ka Long, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 1 กาหลง เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "กาหลง",
+        "en": "Ka Long",
+        "slug": "ka-long"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ka-long-02740106002"
+    }
+  },
+  {
+    "id": "02740106003",
+    "name": {
+      "th": "วัดแก้วมงคล",
+      "en": "Wat Kaeo Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 7, Ka Long, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 7 กาหลง เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "กาหลง",
+        "en": "Ka Long",
+        "slug": "ka-long"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-mongkhon-02740106003"
+    }
+  }
+]

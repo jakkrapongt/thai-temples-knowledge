@@ -1,0 +1,17 @@
+# Thai Temples by Province / วัดไทยแยกตามจังหวัด
+
+[Home](../)
+
+<% if (aiIntro) { -%>
+<%- aiIntro %>
+
+<% } -%>
+Directory of **<%= totalTemples.toLocaleString() %> Buddhist temples** across all **<%= provinces.length %> provinces** of Thailand. Each province page lists every district and subdistrict with complete temple addresses in Thai and English.
+
+## All Provinces / ทุกจังหวัด
+
+| # | จังหวัด / Province | จำนวนวัด / Temples | อำเภอ / Districts | Link |
+|---|--------------------|--------------------|-------------------|------|
+<% provinces.forEach((p, i) => { -%>
+| <%= i + 1 %> | <%= p.name.th %> (<%= p.name.en %>) | <%= p.temple_count.toLocaleString() %> | <%= p.district_count %> | [Browse](<%= p.slug %>/) |
+<% }) -%>

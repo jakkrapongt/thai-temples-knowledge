@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02160118001",
+    "name": {
+      "th": "วัดข่อยกลาง",
+      "en": "Wat Khoi Klang"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Khoi, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 8 บ้านข่อย เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "บ้านข่อย",
+        "en": "Ban Khoi",
+        "slug": "ban-khoi"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khoi-klang-02160118001"
+    }
+  },
+  {
+    "id": "02160118002",
+    "name": {
+      "th": "วัดข่อยใต้",
+      "en": "Wat Khoi Tai"
+    },
+    "address": {
+      "en_full": "Moo 10, Ban Khoi, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 10 บ้านข่อย เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "บ้านข่อย",
+        "en": "Ban Khoi",
+        "slug": "ban-khoi"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khoi-tai-02160118002"
+    }
+  },
+  {
+    "id": "02160118003",
+    "name": {
+      "th": "วัดข่อยเหนือ",
+      "en": "Wat Khoi Nuea"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Khoi, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 6 บ้านข่อย เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "บ้านข่อย",
+        "en": "Ban Khoi",
+        "slug": "ban-khoi"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khoi-nuea-02160118003"
+    }
+  }
+]

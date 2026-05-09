@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230111001",
+    "name": {
+      "th": "วัดวรุณดิตถาราม",
+      "en": "Wat Warun Dittaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kum, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 1 ท่ากุ่ม เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "ท่ากุ่ม",
+        "en": "Tha Kum",
+        "slug": "tha-kum"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-warun-dittaram-02230111001"
+    }
+  },
+  {
+    "id": "02230111002",
+    "name": {
+      "th": "วัดทุ่งไก่ดัก",
+      "en": "Wat Thung Kai Dak"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Kum, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 4 ท่ากุ่ม เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "ท่ากุ่ม",
+        "en": "Tha Kum",
+        "slug": "tha-kum"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-kai-dak-02230111002"
+    }
+  },
+  {
+    "id": "02230111003",
+    "name": {
+      "th": "วัดคลองขวาง",
+      "en": "Wat Khlong Khwang"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Kum, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 6 ท่ากุ่ม เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "ท่ากุ่ม",
+        "en": "Tha Kum",
+        "slug": "tha-kum"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khwang-02230111003"
+    }
+  }
+]

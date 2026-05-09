@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760405001",
+    "name": {
+      "th": "วัดหนองศาลา",
+      "en": "Wat Nong Sala"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Sala, Cha-am, Phetchaburi, 76120",
+      "th_full": "หมู่ 1 หนองศาลา ชะอำ เพชรบุรี 76120",
+      "subdistrict": {
+        "th": "หนองศาลา",
+        "en": "Nong Sala",
+        "slug": "nong-sala"
+      },
+      "district": {
+        "th": "ชะอำ",
+        "en": "Cha-am",
+        "slug": "cha-am"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sala-02760405001"
+    }
+  }
+]

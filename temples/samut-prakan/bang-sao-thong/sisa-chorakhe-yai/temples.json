@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110603001",
+    "name": {
+      "th": "วัดศรีวารีน้อย",
+      "en": "Wat Si Wari Noi"
+    },
+    "address": {
+      "en_full": "Moo 6, Sisa Chorakhe Yai, Bang Sao Thong, Samut Prakan, 10540",
+      "th_full": "หมู่ 6 ศรีษะจรเข้ใหญ่ บางเสาธง สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "ศรีษะจรเข้ใหญ่",
+        "en": "Sisa Chorakhe Yai",
+        "slug": "sisa-chorakhe-yai"
+      },
+      "district": {
+        "th": "บางเสาธง",
+        "en": "Bang Sao Thong",
+        "slug": "bang-sao-thong"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-wari-noi-02110603001"
+    }
+  },
+  {
+    "id": "02110603002",
+    "name": {
+      "th": "วัดจรเข้ใหญ่",
+      "en": "Wat Chorakhe Yai"
+    },
+    "address": {
+      "en_full": "Moo 5, Sisa Chorakhe Yai, Bang Sao Thong, Samut Prakan, 10540",
+      "th_full": "หมู่ 5 ศรีษะจรเข้ใหญ่ บางเสาธง สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "ศรีษะจรเข้ใหญ่",
+        "en": "Sisa Chorakhe Yai",
+        "slug": "sisa-chorakhe-yai"
+      },
+      "district": {
+        "th": "บางเสาธง",
+        "en": "Bang Sao Thong",
+        "slug": "bang-sao-thong"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chorakhe-yai-02110603002"
+    }
+  }
+]

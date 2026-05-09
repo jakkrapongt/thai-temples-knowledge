@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920110001",
+    "name": {
+      "th": "วัดสาริการาม",
+      "en": "Wat Sarikaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Khok Lo, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 9 โคกหล่อ เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "โคกหล่อ",
+        "en": "Khok Lo",
+        "slug": "khok-lo"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sarikaram-05920110001"
+    }
+  },
+  {
+    "id": "05920110002",
+    "name": {
+      "th": "วัดนิคมประทีป (โคกหล่อ)",
+      "en": "Wat Nikhom Prathip"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Lo, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 6 โคกหล่อ เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "โคกหล่อ",
+        "en": "Khok Lo",
+        "slug": "khok-lo"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-prathip-05920110002"
+    }
+  },
+  {
+    "id": "05920110003",
+    "name": {
+      "th": "วัดทุ่งหวัง",
+      "en": "Wat Thung Wang"
+    },
+    "address": {
+      "en_full": "Moo 12, Khok Lo, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 12 โคกหล่อ เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "โคกหล่อ",
+        "en": "Khok Lo",
+        "slug": "khok-lo"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-wang-05920110003"
+    }
+  }
+]

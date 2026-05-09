@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841302001",
+    "name": {
+      "th": "วัดปัฎนาราม",
+      "en": "Wat Patnaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Ruea, Ban Na Doem, Surat Thani, 84240",
+      "th_full": "หมู่ 3 ท่าเรือ บ้านนาเดิม สุราษฎร์ธานี 84240",
+      "subdistrict": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "district": {
+        "th": "บ้านนาเดิม",
+        "en": "Ban Na Doem",
+        "slug": "ban-na-doem"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-patnaram-05841302001"
+    }
+  }
+]

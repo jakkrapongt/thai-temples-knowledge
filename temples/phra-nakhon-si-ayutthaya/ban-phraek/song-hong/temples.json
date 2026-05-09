@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02141605001",
+    "name": {
+      "th": "วัดใหม่สองห้อง",
+      "en": "Wat Mai Song Hong"
+    },
+    "address": {
+      "en_full": "Moo 5, Song Hong, Ban Phraek, Phra Nakhon Si Ayutthaya, 13240",
+      "th_full": "หมู่ 5 สองห้อง บ้านแพรก พระนครศรีอยุธยา 13240",
+      "subdistrict": {
+        "th": "สองห้อง",
+        "en": "Song Hong",
+        "slug": "song-hong"
+      },
+      "district": {
+        "th": "บ้านแพรก",
+        "en": "Ban Phraek",
+        "slug": "ban-phraek"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-song-hong-02141605001"
+    }
+  }
+]

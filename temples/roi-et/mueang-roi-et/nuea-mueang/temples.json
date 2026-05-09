@@ -1,0 +1,594 @@
+[
+  {
+    "id": "04450103001",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 12, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 12 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-04450103001"
+    }
+  },
+  {
+    "id": "04450103002",
+    "name": {
+      "th": "วัดศรีจันทร์",
+      "en": "Wat Si Chan"
+    },
+    "address": {
+      "en_full": "Moo 8, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 8 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chan-04450103002"
+    }
+  },
+  {
+    "id": "04450103003",
+    "name": {
+      "th": "วัดโพธิ์รังสฤษดิ์",
+      "en": "Wat Pho Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 16, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 16 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-rangsarit-04450103003"
+    }
+  },
+  {
+    "id": "04450103004",
+    "name": {
+      "th": "วัดวิมลนิวาส",
+      "en": "Wat Womon Niwat"
+    },
+    "address": {
+      "en_full": "Moo 3, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 3 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-womon-niwat-04450103004"
+    }
+  },
+  {
+    "id": "04450103005",
+    "name": {
+      "th": "วัดโนนสว่าง",
+      "en": "Wat Non Sawang Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 19, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 19 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawang-samakkhi-04450103005"
+    }
+  },
+  {
+    "id": "04450103006",
+    "name": {
+      "th": "วัดป่าศรีไพรวัน",
+      "en": "Wat Pa Si Phraiwan"
+    },
+    "address": {
+      "en_full": "Moo 17, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 17 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-phraiwan-04450103006"
+    }
+  },
+  {
+    "id": "04450103007",
+    "name": {
+      "th": "วัดสุรชัย",
+      "en": "Wat Surachai"
+    },
+    "address": {
+      "en_full": "Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-surachai-04450103007"
+    }
+  },
+  {
+    "id": "04450103008",
+    "name": {
+      "th": "วัดหนองพังทอง",
+      "en": "Wat Nong Phang Thong"
+    },
+    "address": {
+      "en_full": "Moo 13, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 13 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phang-thong-04450103008"
+    }
+  },
+  {
+    "id": "04450103009",
+    "name": {
+      "th": "วัดกอนประชาราม",
+      "en": "Wat Don Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 2 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-pracharam-04450103009"
+    }
+  },
+  {
+    "id": "04450103010",
+    "name": {
+      "th": "วัดแสนระลึก",
+      "en": "Wat Saen Raluek Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 10 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saen-raluek-wanaram-04450103010"
+    }
+  },
+  {
+    "id": "04450103011",
+    "name": {
+      "th": "วัดดงนางย่อง",
+      "en": "Wat Pa Dong Nang Yong"
+    },
+    "address": {
+      "en_full": "Moo 13, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 13 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-dong-nang-yong-04450103011"
+    }
+  },
+  {
+    "id": "04450103012",
+    "name": {
+      "th": "วัดเกษมทรัพย์พัฒนาราม",
+      "en": "Wat Kasem Sap Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 6 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasem-sap-phatthanaram-04450103012"
+    }
+  },
+  {
+    "id": "04450103013",
+    "name": {
+      "th": "วัดโนนงาม",
+      "en": "Wat Non Ngam Nong Phok"
+    },
+    "address": {
+      "en_full": "Moo 15, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 15 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-ngam-nong-phok-04450103013"
+    }
+  },
+  {
+    "id": "04450103014",
+    "name": {
+      "th": "วัดป่าม่วง",
+      "en": "Wat Pa Muang"
+    },
+    "address": {
+      "en_full": "Moo 21, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 21 เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-muang-04450103014"
+    }
+  },
+  {
+    "id": "63145010004",
+    "name": {
+      "th": "วัดพุทธจักรวนาราม",
+      "en": "Wat Phutthachak Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 16, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 16 โนนเมือง เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutthachak-wanaram-63145010004"
+    }
+  },
+  {
+    "id": "68145010002",
+    "name": {
+      "th": "วัดเทพประทานธรรมาราม",
+      "en": "Wat Thep Prathan Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Nuea Mueang, Mueang Roi Et, Roi Et, 45000",
+      "th_full": "หมู่ 7 โนนสว่าง เหนือเมือง เมืองร้อยเอ็ด ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "เหนือเมือง",
+        "en": "Nuea Mueang",
+        "slug": "nuea-mueang"
+      },
+      "district": {
+        "th": "เมืองร้อยเอ็ด",
+        "en": "Mueang Roi Et",
+        "slug": "mueang-roi-et"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-prathan-thammaram-68145010002"
+    }
+  }
+]

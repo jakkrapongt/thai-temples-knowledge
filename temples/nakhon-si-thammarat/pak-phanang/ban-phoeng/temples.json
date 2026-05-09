@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801215001",
+    "name": {
+      "th": "วัดมุขธาราราม",
+      "en": "Wat Muk Thara Ram"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Phoeng, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 8 บ้านเพิง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "บ้านเพิง",
+        "en": "Ban Phoeng",
+        "slug": "ban-phoeng"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muk-thara-ram-05801215001"
+    }
+  },
+  {
+    "id": "05801215002",
+    "name": {
+      "th": "วัดแจ้ง",
+      "en": "Wat Chaeng Wararam"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Phoeng, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 2 บ้านเพิง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "บ้านเพิง",
+        "en": "Ban Phoeng",
+        "slug": "ban-phoeng"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-wararam-05801215002"
+    }
+  },
+  {
+    "id": "05801215003",
+    "name": {
+      "th": "วัดท่าพญา",
+      "en": "Wat Tha Phaya"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Phoeng, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 7 บ้านเพิง ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "บ้านเพิง",
+        "en": "Ban Phoeng",
+        "slug": "ban-phoeng"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-phaya-05801215003"
+    }
+  }
+]

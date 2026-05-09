@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240210001",
+    "name": {
+      "th": "วัดหนองปลาตะเพียน",
+      "en": "Wat Nong Pla Taphian Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Thonglang, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 5 ท่าทองหลาง บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ท่าทองหลาง",
+        "en": "Tha Thonglang",
+        "slug": "tha-thonglang"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pla-taphian-thong-02240210001"
+    }
+  }
+]

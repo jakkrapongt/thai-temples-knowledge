@@ -1,0 +1,594 @@
+[
+  {
+    "id": "04480111001",
+    "name": {
+      "th": "วัดศรีคุณเมือง",
+      "en": "Wat Si Khun Mueang"
+    },
+    "address": {
+      "en_full": "Moo 16, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 16 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-khun-mueang-04480111001"
+    }
+  },
+  {
+    "id": "04480111002",
+    "name": {
+      "th": "วัดปราโมทย์อันธวัน",
+      "en": "Wat Pramot Anthawan"
+    },
+    "address": {
+      "en_full": "Moo 4, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 4 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pramot-anthawan-04480111002"
+    }
+  },
+  {
+    "id": "04480111003",
+    "name": {
+      "th": "วัดไตรรัตนาราม",
+      "en": "Wat Tairat Naram"
+    },
+    "address": {
+      "en_full": "Moo 9, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 9 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tairat-naram-04480111003"
+    }
+  },
+  {
+    "id": "04480111004",
+    "name": {
+      "th": "วัดศรีมงคล",
+      "en": "Wat Si Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 8, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 8 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mongkhon-04480111004"
+    }
+  },
+  {
+    "id": "04480111005",
+    "name": {
+      "th": "วัดจอมศรี",
+      "en": "Wat Chom Si"
+    },
+    "address": {
+      "en_full": "Moo 2, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 2 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-si-04480111005"
+    }
+  },
+  {
+    "id": "04480111006",
+    "name": {
+      "th": "วัดศรีคุณเมือง",
+      "en": "Wat Pa Si Khun Mueang"
+    },
+    "address": {
+      "en_full": "Moo 6, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 6 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-khun-mueang-04480111006"
+    }
+  },
+  {
+    "id": "04480111007",
+    "name": {
+      "th": "วัดโพนป่าหว้าน(โนนป่าหว้าน)",
+      "en": "Wat Phon Pa Wan (Non Pa Wan)"
+    },
+    "address": {
+      "en_full": "Moo 7, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 7 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-pa-wan-non-pa-wan-04480111007"
+    }
+  },
+  {
+    "id": "04480111008",
+    "name": {
+      "th": "วัดวังไฮ",
+      "en": "Wat Wang Hai"
+    },
+    "address": {
+      "en_full": "Moo 3, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 3 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-hai-04480111008"
+    }
+  },
+  {
+    "id": "04480111009",
+    "name": {
+      "th": "วัดสามัคคีธรรม",
+      "en": "Wat Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 1 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-tham-04480111009"
+    }
+  },
+  {
+    "id": "04480111010",
+    "name": {
+      "th": "วัดโพนค้อ",
+      "en": "Wat Ban Phon Kho"
+    },
+    "address": {
+      "en_full": "Moo 10, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 10 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phon-kho-04480111010"
+    }
+  },
+  {
+    "id": "04480111011",
+    "name": {
+      "th": "วัดหนองยาว",
+      "en": "Wat Ban Nong Yao"
+    },
+    "address": {
+      "en_full": "Moo 11, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 11 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-yao-04480111011"
+    }
+  },
+  {
+    "id": "04480111012",
+    "name": {
+      "th": "วัดคำเตย",
+      "en": "Wat Kham Toei"
+    },
+    "address": {
+      "en_full": "Moo 6, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 6 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-toei-04480111012"
+    }
+  },
+  {
+    "id": "04480111014",
+    "name": {
+      "th": "วัดเทพนิมิต",
+      "en": "Wat Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 12, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 12 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-04480111014"
+    }
+  },
+  {
+    "id": "04480111015",
+    "name": {
+      "th": "วัดหนองกุง",
+      "en": "Wat Nong Kung"
+    },
+    "address": {
+      "en_full": "Moo 12, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 12 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kung-04480111015"
+    }
+  },
+  {
+    "id": "04480111016",
+    "name": {
+      "th": "วัดบ้านเก่าหัวบึง",
+      "en": "Wat Ban Kao Hua Bueng"
+    },
+    "address": {
+      "en_full": "Moo 5, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 5 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kao-hua-bueng-04480111016"
+    }
+  },
+  {
+    "id": "04480111017",
+    "name": {
+      "th": "วัดโพนสวรรค์",
+      "en": "Wat Phon Sawan"
+    },
+    "address": {
+      "en_full": "Moo 2, Kham Toei, Mueang Nakhon Phanom, Nakhon Phanom, 48000",
+      "th_full": "หมู่ 2 คำเตย เมืองนครพนม นครพนม 48000",
+      "subdistrict": {
+        "th": "คำเตย",
+        "en": "Kham Toei",
+        "slug": "kham-toei"
+      },
+      "district": {
+        "th": "เมืองนครพนม",
+        "en": "Mueang Nakhon Phanom",
+        "slug": "mueang-nakhon-phanom"
+      },
+      "province": {
+        "th": "นครพนม",
+        "en": "Nakhon Phanom",
+        "slug": "nakhon-phanom",
+        "code": "48"
+      },
+      "postal_code": "48000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-sawan-04480111017"
+    }
+  }
+]

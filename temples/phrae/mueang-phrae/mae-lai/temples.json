@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03540108001",
+    "name": {
+      "th": "วัดแม่หล่าย",
+      "en": "Wat Mae Lai"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Lai, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 2 แม่หล่าย เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "แม่หล่าย",
+        "en": "Mae Lai",
+        "slug": "mae-lai"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-lai-03540108001"
+    }
+  },
+  {
+    "id": "03540108002",
+    "name": {
+      "th": "วัดกาซ้องเหนือ",
+      "en": "Wat Ka Song Nuea"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Lai, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 3 แม่หล่าย เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "แม่หล่าย",
+        "en": "Mae Lai",
+        "slug": "mae-lai"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ka-song-nuea-03540108002"
+    }
+  },
+  {
+    "id": "03540108003",
+    "name": {
+      "th": "วัดบุญเจริญ",
+      "en": "Wat Bun Charoen"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Lai, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 1 แม่หล่าย เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "แม่หล่าย",
+        "en": "Mae Lai",
+        "slug": "mae-lai"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-charoen-03540108003"
+    }
+  }
+]

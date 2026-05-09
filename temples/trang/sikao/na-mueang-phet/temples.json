@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920505001",
+    "name": {
+      "th": "วัดคูหาวิลัย",
+      "en": "Wat Khuha Wilai"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Mueang Phet, Sikao, Trang, 92000",
+      "th_full": "หมู่ 7 นาเมืองเพชร สิเกา ตรัง 92000",
+      "subdistrict": {
+        "th": "นาเมืองเพชร",
+        "en": "Na Mueang Phet",
+        "slug": "na-mueang-phet"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuha-wilai-05920505001"
+    }
+  },
+  {
+    "id": "05920505002",
+    "name": {
+      "th": "วัดเขาแก้ว",
+      "en": "Wat Khao Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Mueang Phet, Sikao, Trang, 92000",
+      "th_full": "หมู่ 2 นาเมืองเพชร สิเกา ตรัง 92000",
+      "subdistrict": {
+        "th": "นาเมืองเพชร",
+        "en": "Na Mueang Phet",
+        "slug": "na-mueang-phet"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kaeo-05920505002"
+    }
+  }
+]

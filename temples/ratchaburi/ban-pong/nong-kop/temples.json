@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700505001",
+    "name": {
+      "th": "วัดหนองกบ",
+      "en": "Wat Nong Kop"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Kop, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 3 หนองกบ บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "หนองกบ",
+        "en": "Nong Kop",
+        "slug": "nong-kop"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kop-02700505001"
+    }
+  },
+  {
+    "id": "02700505002",
+    "name": {
+      "th": "วัดหนองปลาดุก",
+      "en": "Wat Nong Pla Duk"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Kop, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 6 หนองกบ บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "หนองกบ",
+        "en": "Nong Kop",
+        "slug": "nong-kop"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pla-duk-02700505002"
+    }
+  },
+  {
+    "id": "02700505003",
+    "name": {
+      "th": "วัดบึงกระจับ",
+      "en": "Wat Bueng Krachap"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Kop, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 4 หนองกบ บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "หนองกบ",
+        "en": "Nong Kop",
+        "slug": "nong-kop"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-krachap-02700505003"
+    }
+  }
+]

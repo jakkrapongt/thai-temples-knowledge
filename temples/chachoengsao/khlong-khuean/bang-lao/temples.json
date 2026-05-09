@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02241103001",
+    "name": {
+      "th": "วัดสามร่ม",
+      "en": "Wat Sam Rom"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Lao, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 4 บางเล่า คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางเล่า",
+        "en": "Bang Lao",
+        "slug": "bang-lao"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-rom-02241103001"
+    }
+  }
+]

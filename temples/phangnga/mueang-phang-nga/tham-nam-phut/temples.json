@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820103001",
+    "name": {
+      "th": "วัดสราภิมุข",
+      "en": "Wat Saraphimuk"
+    },
+    "address": {
+      "en_full": "Moo 1, Tham Nam Phut, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 1 ควน ถ้ำน้ำผุด เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "ถ้ำน้ำผุด",
+        "en": "Tham Nam Phut",
+        "slug": "tham-nam-phut"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saraphimuk-05820103001"
+    }
+  }
+]

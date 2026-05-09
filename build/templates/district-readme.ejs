@@ -1,0 +1,40 @@
+# <%= district.name.th %> (<%= district.name.en %>) — Buddhist Temples
+
+[Home](../../../) > [<%= province.name.en %>](../) > **<%= district.name.en %>**
+
+List of **<%= totalTemples %> Buddhist temples** in <%= district.name.th %> (<%= district.name.en %>), <%= province.name.th %> (<%= province.name.en %>), Thailand, with postal addresses in Thai and English.
+
+## Overview / ภาพรวม
+
+| รายการ / Item | จำนวน / Count |
+|---------------|--------------|
+| วัดทั้งหมด / Total Temples | <%= totalTemples %> |
+| ตำบล / Subdistricts | <%= subdistricts.length %> |
+
+<% if (subdistricts.length > 0) { -%>
+## Subdistricts / ตำบล
+
+| # | ตำบล / Subdistrict | จำนวนวัด / Temples | Link |
+|---|--------------------|--------------------|------|
+<% subdistricts.forEach((s, i) => { -%>
+| <%= i + 1 %> | <%= s.name.th %> (<%= s.name.en %>) | <%= s.temple_count %> | [Browse](<%= s.slug %>/) |
+<% }) -%>
+
+<% } -%>
+## All Temples in <%= district.name.en %> / วัดทั้งหมดใน<%= district.name.th %>
+
+| # | วัด / Temple | ตำบล / Subdistrict | ประเภท / Type | นิกาย / Denomination |
+|---|-------------|-------------------|---------------|---------------------|
+<% temples.forEach((t, i) => { -%>
+| <%= i + 1 %> | <%= t.name.th %> (<%= t.name.en %>) | <%= t.address.subdistrict.th %> | <%= t.classification.type %> | <%= t.classification.denomination %> |
+<% }) -%>
+
+## Data Files / ไฟล์ข้อมูล
+
+- [temples.json](temples.json) — All temples in <%= district.name.en %> (JSON)
+- [temples.csv](temples.csv) — CSV format
+- [temples.ndjson](temples.ndjson) — NDJSON streaming format
+
+---
+
+← Back to [<%= province.name.th %> (<%= province.name.en %>)](../)

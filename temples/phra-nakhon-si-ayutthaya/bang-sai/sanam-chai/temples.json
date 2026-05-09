@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140403001",
+    "name": {
+      "th": "วัดสนามไชย",
+      "en": "Wat Sanam Chai"
+    },
+    "address": {
+      "en_full": "Moo 6, Sanam Chai, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 6 สนามชัย บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "สนามชัย",
+        "en": "Sanam Chai",
+        "slug": "sanam-chai"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-chai-02140403001"
+    }
+  },
+  {
+    "id": "02140403002",
+    "name": {
+      "th": "วัดบ้านพาด",
+      "en": "Wat Ban Phat"
+    },
+    "address": {
+      "en_full": "Moo 8, Sanam Chai, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 8 สนามชัย บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "สนามชัย",
+        "en": "Sanam Chai",
+        "slug": "sanam-chai"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phat-02140403002"
+    }
+  }
+]

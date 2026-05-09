@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03501802001",
+    "name": {
+      "th": "วัดบ้านหลวง",
+      "en": "Wat Ban Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Yang Piang, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 1 ยางเปียง อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "ยางเปียง",
+        "en": "Yang Piang",
+        "slug": "yang-piang"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-luang-03501802001"
+    }
+  },
+  {
+    "id": "03501802002",
+    "name": {
+      "th": "วัดยางเปียง",
+      "en": "Wat Yang Piang"
+    },
+    "address": {
+      "en_full": "Moo 2, Yang Piang, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 2 ยางเปียง อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "ยางเปียง",
+        "en": "Yang Piang",
+        "slug": "yang-piang"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-piang-03501802002"
+    }
+  }
+]

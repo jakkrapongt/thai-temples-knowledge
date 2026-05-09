@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940202001",
+    "name": {
+      "th": "วัดมะกรูด",
+      "en": "Wat Makrut"
+    },
+    "address": {
+      "en_full": "Moo 6, Makrut, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 6 มะกรูด โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "มะกรูด",
+        "en": "Makrut",
+        "slug": "makrut"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makrut-05940202001"
+    }
+  },
+  {
+    "id": "05940202003",
+    "name": {
+      "th": "วัดโมลีนิมิต (หรัง)",
+      "en": "Wat Moli Nimit"
+    },
+    "address": {
+      "en_full": "Moo 7, Makrut, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 7 มะกรูด โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "มะกรูด",
+        "en": "Makrut",
+        "slug": "makrut"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-moli-nimit-05940202003"
+    }
+  }
+]

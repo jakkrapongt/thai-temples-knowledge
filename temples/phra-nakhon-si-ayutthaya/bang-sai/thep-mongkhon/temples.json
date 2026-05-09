@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141305001",
+    "name": {
+      "th": "วัดมฤคทายวัน",
+      "en": "Wat Mrigadayavan"
+    },
+    "address": {
+      "en_full": "Moo 8, Thep Mongkhon, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 8 เทพมงคล บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "เทพมงคล",
+        "en": "Thep Mongkhon",
+        "slug": "thep-mongkhon"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mrigadayavan-02141305001"
+    }
+  },
+  {
+    "id": "02141305002",
+    "name": {
+      "th": "วัดเทพมงคล",
+      "en": "Wat Thep Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 5, Thep Mongkhon, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 5 เทพมงคล บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "เทพมงคล",
+        "en": "Thep Mongkhon",
+        "slug": "thep-mongkhon"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-mongkhon-02141305002"
+    }
+  },
+  {
+    "id": "02141305003",
+    "name": {
+      "th": "วัดสุคนธาราม",
+      "en": "Wat Sukhontharam "
+    },
+    "address": {
+      "en_full": "Moo 3, Thep Mongkhon, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 3 เทพมงคล บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "เทพมงคล",
+        "en": "Thep Mongkhon",
+        "slug": "thep-mongkhon"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhontharam-02141305003"
+    }
+  }
+]

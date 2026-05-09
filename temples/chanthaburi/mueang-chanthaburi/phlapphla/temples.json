@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02220111001",
+    "name": {
+      "th": "วัดโป่งแรด",
+      "en": "Wat Pong Raet"
+    },
+    "address": {
+      "en_full": "Moo 2, Phlapphla, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 2 พลับพลา เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "พลับพลา",
+        "en": "Phlapphla",
+        "slug": "phlapphla"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-raet-02220111001"
+    }
+  },
+  {
+    "id": "02220111002",
+    "name": {
+      "th": "วัดพลับพลา",
+      "en": "Phlap Phla Temple"
+    },
+    "address": {
+      "en_full": "Moo 9, Phlapphla, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 9 พลับพลา เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "พลับพลา",
+        "en": "Phlapphla",
+        "slug": "phlapphla"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/phlap-phla-temple-02220111002"
+    }
+  },
+  {
+    "id": "02220111003",
+    "name": {
+      "th": "วัดดอนตาล",
+      "en": "Wat Don Tan"
+    },
+    "address": {
+      "en_full": "Moo 13, Phlapphla, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 13 พลับพลา เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "พลับพลา",
+        "en": "Phlapphla",
+        "slug": "phlapphla"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tan-02220111003"
+    }
+  },
+  {
+    "id": "02220111004",
+    "name": {
+      "th": "วัดดาวเรือง",
+      "en": "WAT DAO RUEANG (WAT THEP THAWON)"
+    },
+    "address": {
+      "en_full": "Moo 10, Phlapphla, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 10 พลับพลา เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "พลับพลา",
+        "en": "Phlapphla",
+        "slug": "phlapphla"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dao-rueang-wat-thep-thawon-02220111004"
+    }
+  }
+]

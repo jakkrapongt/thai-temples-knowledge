@@ -1,0 +1,335 @@
+[
+  {
+    "id": "03650304001",
+    "name": {
+      "th": "วัดบ้านดง",
+      "en": "Wat Ban Dong Si Bunrueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 1 บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dong-si-bunrueang-03650304001"
+    }
+  },
+  {
+    "id": "03650304002",
+    "name": {
+      "th": "วัดห้วยน้ำอุ่น",
+      "en": "Wat Huai Nam Un"
+    },
+    "address": {
+      "en_full": "Moo 10, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 10 บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-nam-un-03650304002"
+    }
+  },
+  {
+    "id": "03650304003",
+    "name": {
+      "th": "วัดนาตาจูม",
+      "en": "Wat Na Ta Chum"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 6 บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-ta-chum-03650304003"
+    }
+  },
+  {
+    "id": "03650304004",
+    "name": {
+      "th": "วัดนาหล่ม",
+      "en": "Wat Na Lom"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 4 บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-lom-03650304004"
+    }
+  },
+  {
+    "id": "03650304005",
+    "name": {
+      "th": "วัดซำหวาย",
+      "en": "Wat Sam Wai"
+    },
+    "address": {
+      "en_full": "Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-wai-03650304005"
+    }
+  },
+  {
+    "id": "03650304006",
+    "name": {
+      "th": "วัดพรสวรรค์วราราม",
+      "en": "Wat Phon Sawan Wararam"
+    },
+    "address": {
+      "en_full": "Moo 13, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 13 บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-sawan-wararam-03650304006"
+    }
+  },
+  {
+    "id": "03650304007",
+    "name": {
+      "th": "วัดชุมแสง",
+      "en": "Wat Chum Saeng Mani"
+    },
+    "address": {
+      "en_full": "Moo 11, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 11 บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chum-saeng-mani-03650304007"
+    }
+  },
+  {
+    "id": "03650304010",
+    "name": {
+      "th": "วัดห้วยน้ำเย็น",
+      "en": "Wat Huai Nam Yen"
+    },
+    "address": {
+      "en_full": "Moo 12, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 12 บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-nam-yen-03650304010"
+    }
+  },
+  {
+    "id": "63165030001",
+    "name": {
+      "th": "วัดน้ำทองน้อย",
+      "en": "Wat Nam Thong Noi"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Dong, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 9 น้ำทองน้อย บ้านดง ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ้านดง",
+        "en": "Ban Dong",
+        "slug": "ban-dong"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-thong-noi-63165030001"
+    }
+  }
+]

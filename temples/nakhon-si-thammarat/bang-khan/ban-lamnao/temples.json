@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05801702001",
+    "name": {
+      "th": "วัดลำนาว",
+      "en": "Wat Lam Nao"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Lamnao, Bang Khan, Nakhon Si Thammarat, 80360",
+      "th_full": "หมู่ 1 บ้านลำนาว บางขัน นครศรีธรรมราช 80360",
+      "subdistrict": {
+        "th": "บ้านลำนาว",
+        "en": "Ban Lamnao",
+        "slug": "ban-lamnao"
+      },
+      "district": {
+        "th": "บางขัน",
+        "en": "Bang Khan",
+        "slug": "bang-khan"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80360"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-nao-05801702001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920607001",
+    "name": {
+      "th": "วัดคีรีวิหาร",
+      "en": "Wat Khiri Wihan"
+    },
+    "address": {
+      "en_full": "Moo 7, Khao Kop, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 7 เขากอบ ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "เขากอบ",
+        "en": "Khao Kop",
+        "slug": "khao-kop"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-wihan-05920607001"
+    }
+  },
+  {
+    "id": "05920607002",
+    "name": {
+      "th": "วัดเขากอบ",
+      "en": "Wat Khao Kop"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Kop, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 1 เขากอบ ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "เขากอบ",
+        "en": "Khao Kop",
+        "slug": "khao-kop"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kop-05920607002"
+    }
+  }
+]

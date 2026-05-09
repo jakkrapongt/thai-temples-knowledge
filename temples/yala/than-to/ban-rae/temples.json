@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950402001",
+    "name": {
+      "th": "วัดบ่อหิน",
+      "en": "Wat Bo Hin"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Rae, Than To, Yala, 95150",
+      "th_full": "หมู่ 4 บ้านแหร ธารโต ยะลา 95150",
+      "subdistrict": {
+        "th": "บ้านแหร",
+        "en": "Ban Rae",
+        "slug": "ban-rae"
+      },
+      "district": {
+        "th": "ธารโต",
+        "en": "Than To",
+        "slug": "than-to"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-hin-05950402001"
+    }
+  }
+]

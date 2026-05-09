@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02160803001",
+    "name": {
+      "th": "วัดทุ่งท่าช้าง",
+      "en": "Wat Thung Tha Chang"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Tha Chang, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 3 ทุ่งท่าช้าง สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "ทุ่งท่าช้าง",
+        "en": "Thung Tha Chang",
+        "slug": "thung-tha-chang"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-tha-chang-02160803001"
+    }
+  }
+]

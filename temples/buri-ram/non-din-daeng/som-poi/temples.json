@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04312002001",
+    "name": {
+      "th": "วัดส้มป่อย",
+      "en": "Wat Sompoi"
+    },
+    "address": {
+      "en_full": "Moo 2, Som Poi, Non Din Daeng, Buri Ram, 31260",
+      "th_full": "หมู่ 2 ส้มป่อย โนนดินแดง บุรีรัมย์ 31260",
+      "subdistrict": {
+        "th": "ส้มป่อย",
+        "en": "Som Poi",
+        "slug": "som-poi"
+      },
+      "district": {
+        "th": "โนนดินแดง",
+        "en": "Non Din Daeng",
+        "slug": "non-din-daeng"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sompoi-04312002001"
+    }
+  },
+  {
+    "id": "04312002003",
+    "name": {
+      "th": "วัดหนองกก",
+      "en": "Wat Nong Kok"
+    },
+    "address": {
+      "en_full": "Moo 1, Som Poi, Non Din Daeng, Buri Ram, 31260",
+      "th_full": "หมู่ 1 ส้มป่อย โนนดินแดง บุรีรัมย์ 31260",
+      "subdistrict": {
+        "th": "ส้มป่อย",
+        "en": "Som Poi",
+        "slug": "som-poi"
+      },
+      "district": {
+        "th": "โนนดินแดง",
+        "en": "Non Din Daeng",
+        "slug": "non-din-daeng"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kok-04312002003"
+    }
+  },
+  {
+    "id": "04312002004",
+    "name": {
+      "th": "วัดหนองสะแกกวน",
+      "en": "Wat Nong Sakae Kuan"
+    },
+    "address": {
+      "en_full": "Moo 6, Som Poi, Non Din Daeng, Buri Ram, 31260",
+      "th_full": "หมู่ 6 ส้มป่อย โนนดินแดง บุรีรัมย์ 31260",
+      "subdistrict": {
+        "th": "ส้มป่อย",
+        "en": "Som Poi",
+        "slug": "som-poi"
+      },
+      "district": {
+        "th": "โนนดินแดง",
+        "en": "Non Din Daeng",
+        "slug": "non-din-daeng"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sakae-kuan-04312002004"
+    }
+  }
+]

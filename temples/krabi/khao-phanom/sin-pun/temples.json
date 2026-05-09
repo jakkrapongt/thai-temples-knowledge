@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05810203001",
+    "name": {
+      "th": "วัดมะม่วงเอน",
+      "en": "Wat Mamuang En"
+    },
+    "address": {
+      "en_full": "Moo 4, Sin Pun, Khao Phanom, Krabi, 80240",
+      "th_full": "หมู่ 4 สินปุน เขาพนม กระบี่ 80240",
+      "subdistrict": {
+        "th": "สินปุน",
+        "en": "Sin Pun",
+        "slug": "sin-pun"
+      },
+      "district": {
+        "th": "เขาพนม",
+        "en": "Khao Phanom",
+        "slug": "khao-phanom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mamuang-en-05810203001"
+    }
+  },
+  {
+    "id": "05810203002",
+    "name": {
+      "th": "วัดโพธิ์แก้วประสิทธิ์",
+      "en": "Wat Pho Kaeo Prasit"
+    },
+    "address": {
+      "en_full": "Moo 7, Sin Pun, Khao Phanom, Krabi, 80240",
+      "th_full": "หมู่ 7 สินปุน เขาพนม กระบี่ 80240",
+      "subdistrict": {
+        "th": "สินปุน",
+        "en": "Sin Pun",
+        "slug": "sin-pun"
+      },
+      "district": {
+        "th": "เขาพนม",
+        "en": "Khao Phanom",
+        "slug": "khao-phanom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-kaeo-prasit-05810203002"
+    }
+  },
+  {
+    "id": "05810203003",
+    "name": {
+      "th": "วัดควนไทรทอง",
+      "en": "Wat Khuan Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Sin Pun, Khao Phanom, Krabi, 80240",
+      "th_full": "หมู่ 2 สินปุน เขาพนม กระบี่ 80240",
+      "subdistrict": {
+        "th": "สินปุน",
+        "en": "Sin Pun",
+        "slug": "sin-pun"
+      },
+      "district": {
+        "th": "เขาพนม",
+        "en": "Khao Phanom",
+        "slug": "khao-phanom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-sai-thong-05810203003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900711001",
+    "name": {
+      "th": "วัดหัวป่า",
+      "en": "Wat Hua Pa"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Khao, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 1 บ้านขาว ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ้านขาว",
+        "en": "Ban Khao",
+        "slug": "ban-khao"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-pa-05900711001"
+    }
+  },
+  {
+    "id": "05900711002",
+    "name": {
+      "th": "วัดบ้านขาว",
+      "en": "Wat Ban Khao"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Khao, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 3 บ้านขาว ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ้านขาว",
+        "en": "Ban Khao",
+        "slug": "ban-khao"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khao-05900711002"
+    }
+  },
+  {
+    "id": "05900711003",
+    "name": {
+      "th": "วัดคูวา",
+      "en": "Wat Khu Wa"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Khao, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 5 บ้านขาว ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ้านขาว",
+        "en": "Ban Khao",
+        "slug": "ban-khao"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-wa-05900711003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710515001",
+    "name": {
+      "th": "วัดเขาสะพายแร้ง",
+      "en": "Wat Khao Saphai Raeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Sanam Yae, Tha Maka, Kanchanaburi, 70190",
+      "th_full": "หมู่ 2 สนามแย้ ท่ามะกา กาญจนบุรี 70190",
+      "subdistrict": {
+        "th": "สนามแย้",
+        "en": "Sanam Yae",
+        "slug": "sanam-yae"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "70190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-saphai-raeng-02710515001"
+    }
+  },
+  {
+    "id": "02710515002",
+    "name": {
+      "th": "วัดสนามแย้",
+      "en": "Wat Sanam Yae"
+    },
+    "address": {
+      "en_full": "Moo 6, Sanam Yae, Tha Maka, Kanchanaburi, 70190",
+      "th_full": "หมู่ 6 สนามแย้ ท่ามะกา กาญจนบุรี 70190",
+      "subdistrict": {
+        "th": "สนามแย้",
+        "en": "Sanam Yae",
+        "slug": "sanam-yae"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "70190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-yae-02710515002"
+    }
+  }
+]

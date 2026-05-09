@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141006001",
+    "name": {
+      "th": "วัดคู้สลอดวุฒิโสภณ",
+      "en": "Wat Khu Salot Wuttisophon"
+    },
+    "address": {
+      "en_full": "Moo 6, Khu Salot, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 6 คู้สลอด ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "คู้สลอด",
+        "en": "Khu Salot",
+        "slug": "khu-salot"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-salot-wuttisophon-02141006001"
+    }
+  },
+  {
+    "id": "02141006002",
+    "name": {
+      "th": "วัดโสภณเจติการาม",
+      "en": "Wat Sophon Chetikaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Khu Salot, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 7 คู้สลอด ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "คู้สลอด",
+        "en": "Khu Salot",
+        "slug": "khu-salot"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sophon-chetikaram-02141006002"
+    }
+  }
+]

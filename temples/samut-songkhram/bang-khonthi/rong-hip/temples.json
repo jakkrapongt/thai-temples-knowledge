@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02750204001",
+    "name": {
+      "th": "วัดบางกล้วย",
+      "en": "Wat Bang Kluai"
+    },
+    "address": {
+      "en_full": "Moo 4, Rong Hip, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 4 โรงหีบ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "โรงหีบ",
+        "en": "Rong Hip",
+        "slug": "rong-hip"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kluai-02750204001"
+    }
+  },
+  {
+    "id": "02750204002",
+    "name": {
+      "th": "วัดปรกราษฎร์รังสฤษฎ์",
+      "en": "Wat Prok Rat Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 2, Rong Hip, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 2 โรงหีบ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "โรงหีบ",
+        "en": "Rong Hip",
+        "slug": "rong-hip"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prok-rat-rangsarit-02750204002"
+    }
+  },
+  {
+    "id": "02750204003",
+    "name": {
+      "th": "วัดเกตการาม",
+      "en": "Wat Ket Karam"
+    },
+    "address": {
+      "en_full": "Moo 3, Rong Hip, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 3 โรงหีบ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "โรงหีบ",
+        "en": "Rong Hip",
+        "slug": "rong-hip"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ket-karam-02750204003"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02670408001",
+    "name": {
+      "th": "วัดลัฎฐิวัน",
+      "en": "Wat Latthiwan"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Ko, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 2 นาเกาะ นาเกาะ หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "นาเกาะ",
+        "en": "Na Ko",
+        "slug": "na-ko"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-latthiwan-02670408001"
+    }
+  },
+  {
+    "id": "02670408002",
+    "name": {
+      "th": "วัดศรีมงคล",
+      "en": "Wat Khiri Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Ko, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 2 นาเกาะ หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "นาเกาะ",
+        "en": "Na Ko",
+        "slug": "na-ko"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-mongkhon-02670408002"
+    }
+  },
+  {
+    "id": "02670408003",
+    "name": {
+      "th": "วัดม่วงเย็น",
+      "en": "Wat Muang Yen"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Ko, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 4 นาเกาะ หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "นาเกาะ",
+        "en": "Na Ko",
+        "slug": "na-ko"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-yen-02670408003"
+    }
+  },
+  {
+    "id": "02670408004",
+    "name": {
+      "th": "วัดห้วยแล้ง",
+      "en": "Wat Huai Laeng"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Ko, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 5 นาเกาะ หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "นาเกาะ",
+        "en": "Na Ko",
+        "slug": "na-ko"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-laeng-02670408004"
+    }
+  }
+]

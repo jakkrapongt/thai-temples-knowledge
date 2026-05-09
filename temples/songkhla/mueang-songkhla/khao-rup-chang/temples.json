@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05900102001",
+    "name": {
+      "th": "วัดเกาะถ้ำ",
+      "en": "Wat Ko Tham"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Rup Chang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 4 เขารูปช้าง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "เขารูปช้าง",
+        "en": "Khao Rup Chang",
+        "slug": "khao-rup-chang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-tham-05900102001"
+    }
+  },
+  {
+    "id": "05900102002",
+    "name": {
+      "th": "วัดเขาแก้ว",
+      "en": "Wat Khao Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Rup Chang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 2 เขารูปช้าง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "เขารูปช้าง",
+        "en": "Khao Rup Chang",
+        "slug": "khao-rup-chang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kaeo-05900102002"
+    }
+  },
+  {
+    "id": "05900102003",
+    "name": {
+      "th": "วัดแช่มอุทิศ",
+      "en": "Wat Cham Authit"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao Rup Chang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 6 เขารูปช้าง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "เขารูปช้าง",
+        "en": "Khao Rup Chang",
+        "slug": "khao-rup-chang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cham-authit-05900102003"
+    }
+  },
+  {
+    "id": "05900102004",
+    "name": {
+      "th": "วัดเขาเก้าแสน",
+      "en": "Wat Khao Kao Saen"
+    },
+    "address": {
+      "en_full": "1, Moo 3, Khao Rup Chang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "1 หมู่ 3 ออกเขา เขารูปช้าง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "เขารูปช้าง",
+        "en": "Khao Rup Chang",
+        "slug": "khao-rup-chang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kao-saen-05900102004"
+    }
+  }
+]

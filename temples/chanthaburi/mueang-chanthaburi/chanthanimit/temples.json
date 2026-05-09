@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02220107001",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Phai Lom Measure"
+    },
+    "address": {
+      "en_full": "Moo 6, Chanthanimit, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 6 จันทนิมิต เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "จันทนิมิต",
+        "en": "Chanthanimit",
+        "slug": "chanthanimit"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/phai-lom-measure-02220107001"
+    }
+  },
+  {
+    "id": "02220107002",
+    "name": {
+      "th": "วัดจันทนาราม",
+      "en": "Wat Chan Thanaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Chanthanimit, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 9 จันทนิมิต เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "จันทนิมิต",
+        "en": "Chanthanimit",
+        "slug": "chanthanimit"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-thanaram-02220107002"
+    }
+  }
+]

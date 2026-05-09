@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02700705001",
+    "name": {
+      "th": "วัดคงคาราม",
+      "en": "Wat Khong Kharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Ta Khot, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 3 คลองตาคต โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "คลองตาคต",
+        "en": "Khlong Ta Khot",
+        "slug": "khlong-ta-khot"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khong-kharam-02700705001"
+    }
+  },
+  {
+    "id": "02700705002",
+    "name": {
+      "th": "วัดป่าไผ่",
+      "en": "Wat Pa Phai"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Ta Khot, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 4 คลองตาคต โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "คลองตาคต",
+        "en": "Khlong Ta Khot",
+        "slug": "khlong-ta-khot"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phai-02700705002"
+    }
+  },
+  {
+    "id": "02700705003",
+    "name": {
+      "th": "วัดบ้านหม้อ",
+      "en": "Wat Ban Mo"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Ta Khot, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 6 คลองตาคต โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "คลองตาคต",
+        "en": "Khlong Ta Khot",
+        "slug": "khlong-ta-khot"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mo-02700705003"
+    }
+  },
+  {
+    "id": "02700705004",
+    "name": {
+      "th": "วัดสันติธรรมาราม",
+      "en": "Wat Santi Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Khlong Ta Khot, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 10 คลองตาคต โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "คลองตาคต",
+        "en": "Khlong Ta Khot",
+        "slug": "khlong-ta-khot"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santi-thammaram-02700705004"
+    }
+  }
+]

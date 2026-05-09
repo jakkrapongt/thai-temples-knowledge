@@ -1,0 +1,520 @@
+[
+  {
+    "id": "03620304001",
+    "name": {
+      "th": "วัดศรีสมบูรณ์",
+      "en": "Wat Si Sombun"
+    },
+    "address": {
+      "en_full": "Moo 5, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 5 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sombun-03620304001"
+    }
+  },
+  {
+    "id": "03620304002",
+    "name": {
+      "th": "วัดคลองใหญ่",
+      "en": "Wat Khlong Yai"
+    },
+    "address": {
+      "en_full": "Moo 4, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 4 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-yai-03620304002"
+    }
+  },
+  {
+    "id": "03620304003",
+    "name": {
+      "th": "วัดหนองน้ำขุ่น",
+      "en": "Wat Nong Nam Khun"
+    },
+    "address": {
+      "en_full": "Moo 5, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 5 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-nam-khun-03620304003"
+    }
+  },
+  {
+    "id": "03620304004",
+    "name": {
+      "th": "วัดสักงาม",
+      "en": "Wat Sak Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 1 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sak-ngam-03620304004"
+    }
+  },
+  {
+    "id": "03620304005",
+    "name": {
+      "th": "วัดหนองปรือ",
+      "en": "Wat Hnngprue"
+    },
+    "address": {
+      "en_full": "Moo 9, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 9 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hnngprue-03620304005"
+    }
+  },
+  {
+    "id": "03620304006",
+    "name": {
+      "th": "วัดธรรมโสฬส",
+      "en": "Wat Tham Soralot"
+    },
+    "address": {
+      "en_full": "Moo 1, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 1 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-soralot-03620304006"
+    }
+  },
+  {
+    "id": "03620304007",
+    "name": {
+      "th": "วัดธรรมประทีป",
+      "en": "Wat Tham Prathip"
+    },
+    "address": {
+      "en_full": "Moo 10, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 10 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-prathip-03620304007"
+    }
+  },
+  {
+    "id": "03620304008",
+    "name": {
+      "th": "วัดคลองแขยง",
+      "en": "Wat Khlong Khayaeng"
+    },
+    "address": {
+      "en_full": "Moo 7, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 7 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khayaeng-03620304008"
+    }
+  },
+  {
+    "id": "03620304009",
+    "name": {
+      "th": "วัดเนินสะอาด",
+      "en": "Wat Noen Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 5, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 5 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sa-at-03620304009"
+    }
+  },
+  {
+    "id": "03620304010",
+    "name": {
+      "th": "วัดมอมะนาว",
+      "en": "Wat Mo Manao"
+    },
+    "address": {
+      "en_full": "Moo 6, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 6 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-manao-03620304010"
+    }
+  },
+  {
+    "id": "03620304011",
+    "name": {
+      "th": "วัดปางลับแล",
+      "en": "Wat Pang Laplae"
+    },
+    "address": {
+      "en_full": "Moo 4, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 4 สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pang-laplae-03620304011"
+    }
+  },
+  {
+    "id": "63162030001",
+    "name": {
+      "th": "วัดธรรมเจริญ",
+      "en": "Wat Tham Charoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 2 เพชรนิยม สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-charoen-63162030001"
+    }
+  },
+  {
+    "id": "63262030001",
+    "name": {
+      "th": "วัดป่าแสงธรรม",
+      "en": "Wat Pa Saeng Tham"
+    },
+    "address": {
+      "en_full": "Moo 5, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 5 สักงาม สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-saeng-tham-63262030001"
+    }
+  },
+  {
+    "id": "63262030002",
+    "name": {
+      "th": "วัดป่าธรรมจักรคีรี",
+      "en": "Wat Pa Thammachak Khiri"
+    },
+    "address": {
+      "en_full": "Moo 1, Sak Ngam, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 1 สักงาม สักงาม คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "สักงาม",
+        "en": "Sak Ngam",
+        "slug": "sak-ngam"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thammachak-khiri-63262030002"
+    }
+  }
+]

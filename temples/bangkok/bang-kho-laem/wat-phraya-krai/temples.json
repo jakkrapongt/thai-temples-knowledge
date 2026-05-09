@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01103102001",
+    "name": {
+      "th": "วัดราชสิงขร",
+      "en": "Wat Rat Singkhon"
+    },
+    "address": {
+      "en_full": "Wat Phraya Krai, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง วัดพระยาไกร เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง วัดพระยาไกร",
+        "en": "Wat Phraya Krai",
+        "slug": "wat-phraya-krai"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-singkhon-01103102001"
+    }
+  },
+  {
+    "id": "01103102002",
+    "name": {
+      "th": "วัดวรจรรยาวาส",
+      "en": "Wat Worachanyawas"
+    },
+    "address": {
+      "en_full": "Wat Phraya Krai, Bang Kho Laem, Bangkok, 10120",
+      "th_full": "แขวง วัดพระยาไกร เขต บางคอแหลม กรุงเทพมหานคร 10120",
+      "subdistrict": {
+        "th": "แขวง วัดพระยาไกร",
+        "en": "Wat Phraya Krai",
+        "slug": "wat-phraya-krai"
+      },
+      "district": {
+        "th": "เขต บางคอแหลม",
+        "en": "Bang Kho Laem",
+        "slug": "bang-kho-laem"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-worachanyawas-01103102002"
+    }
+  }
+]

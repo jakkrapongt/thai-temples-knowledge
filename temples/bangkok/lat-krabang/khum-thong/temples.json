@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01101106001",
+    "name": {
+      "th": "วัดราชโกษา",
+      "en": "Wat Ratchakosa"
+    },
+    "address": {
+      "en_full": "29, Khumthnglamtyting Road, Khum Thong, Lat Krabang, Bangkok, 10520",
+      "th_full": "29 ถนนขุมทอง-ลำต้อยติ่ง แขวง ขุมทอง เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ขุมทอง",
+        "en": "Khum Thong",
+        "slug": "khum-thong"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ratchakosa-01101106001"
+    }
+  },
+  {
+    "id": "01101106002",
+    "name": {
+      "th": "วัดขุมทอง",
+      "en": "Wat Khum Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Khum Thong, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 5 แขวง ขุมทอง เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ขุมทอง",
+        "en": "Khum Thong",
+        "slug": "khum-thong"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khum-thong-01101106002"
+    }
+  },
+  {
+    "id": "01101106003",
+    "name": {
+      "th": "วัดวชิรธรรมาวาส",
+      "en": "Wat Wachirathammawasi"
+    },
+    "address": {
+      "en_full": "Moo 3, Khum Thong, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 3 แขวง ขุมทอง เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ขุมทอง",
+        "en": "Khum Thong",
+        "slug": "khum-thong"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wachirathammawasi-01101106003"
+    }
+  }
+]

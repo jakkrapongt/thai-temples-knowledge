@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02250609001",
+    "name": {
+      "th": "วัดกระทุ่มแพ้ว",
+      "en": "Wat Krathum Phaeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Krathum Phaeo, Ban Sang, Prachin Buri, 25150",
+      "th_full": "หมู่ 4 กระทุ่มแพ้ว บ้านสร้าง ปราจีนบุรี 25150",
+      "subdistrict": {
+        "th": "กระทุ่มแพ้ว",
+        "en": "Krathum Phaeo",
+        "slug": "krathum-phaeo"
+      },
+      "district": {
+        "th": "บ้านสร้าง",
+        "en": "Ban Sang",
+        "slug": "ban-sang"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krathum-phaeo-02250609001"
+    }
+  }
+]

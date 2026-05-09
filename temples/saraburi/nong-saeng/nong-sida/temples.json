@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02190504001",
+    "name": {
+      "th": "วัดบ้านโดน",
+      "en": "Wat Ban Don"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Sida, Nong Saeng, Saraburi, 18170",
+      "th_full": "หมู่ 6 หนองสีดา หนองแซง สระบุรี 18170",
+      "subdistrict": {
+        "th": "หนองสีดา",
+        "en": "Nong Sida",
+        "slug": "nong-sida"
+      },
+      "district": {
+        "th": "หนองแซง",
+        "en": "Nong Saeng",
+        "slug": "nong-saeng"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-don-02190504001"
+    }
+  },
+  {
+    "id": "02190504002",
+    "name": {
+      "th": "วัดบ้านขาม",
+      "en": "Wat Ban Kham"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Sida, Nong Saeng, Saraburi, 18170",
+      "th_full": "หมู่ 3 หนองสีดา หนองแซง สระบุรี 18170",
+      "subdistrict": {
+        "th": "หนองสีดา",
+        "en": "Nong Sida",
+        "slug": "nong-sida"
+      },
+      "district": {
+        "th": "หนองแซง",
+        "en": "Nong Saeng",
+        "slug": "nong-saeng"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kham-02190504002"
+    }
+  },
+  {
+    "id": "02190504003",
+    "name": {
+      "th": "วัดหนองสีดา",
+      "en": "Wat Nong Si Da"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Sida, Nong Saeng, Saraburi, 18170",
+      "th_full": "หมู่ 4 หนองสีดา หนองแซง สระบุรี 18170",
+      "subdistrict": {
+        "th": "หนองสีดา",
+        "en": "Nong Sida",
+        "slug": "nong-sida"
+      },
+      "district": {
+        "th": "หนองแซง",
+        "en": "Nong Saeng",
+        "slug": "nong-saeng"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-si-da-02190504003"
+    }
+  }
+]

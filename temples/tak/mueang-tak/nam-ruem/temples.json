@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03630108001",
+    "name": {
+      "th": "วัดคลองสัก",
+      "en": "Wat Khlngsak"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Ruem, Mueang Tak, Tak, 63000",
+      "th_full": "หมู่ 1 น้ำรึม เมืองตาก ตาก 63000",
+      "subdistrict": {
+        "th": "น้ำรึม",
+        "en": "Nam Ruem",
+        "slug": "nam-ruem"
+      },
+      "district": {
+        "th": "เมืองตาก",
+        "en": "Mueang Tak",
+        "slug": "mueang-tak"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlngsak-03630108001"
+    }
+  },
+  {
+    "id": "03630108004",
+    "name": {
+      "th": "วัดเนินมะคึกวนาราม",
+      "en": "Wat Noen Makhuek"
+    },
+    "address": {
+      "en_full": "Moo 7, Nam Ruem, Mueang Tak, Tak, 63000",
+      "th_full": "หมู่ 7 น้ำรึม เมืองตาก ตาก 63000",
+      "subdistrict": {
+        "th": "น้ำรึม",
+        "en": "Nam Ruem",
+        "slug": "nam-ruem"
+      },
+      "district": {
+        "th": "เมืองตาก",
+        "en": "Mueang Tak",
+        "slug": "mueang-tak"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-makhuek-03630108004"
+    }
+  },
+  {
+    "id": "03630108005",
+    "name": {
+      "th": "วัดบ่อไม้หว้า",
+      "en": "Wat Baimhwa"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Ruem, Mueang Tak, Tak, 63000",
+      "th_full": "หมู่ 3 น้ำรึม เมืองตาก ตาก 63000",
+      "subdistrict": {
+        "th": "น้ำรึม",
+        "en": "Nam Ruem",
+        "slug": "nam-ruem"
+      },
+      "district": {
+        "th": "เมืองตาก",
+        "en": "Mueang Tak",
+        "slug": "mueang-tak"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-baimhwa-03630108005"
+    }
+  }
+]

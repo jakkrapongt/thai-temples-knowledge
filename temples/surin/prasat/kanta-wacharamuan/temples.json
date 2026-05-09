@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04320516001",
+    "name": {
+      "th": "วัดกันทราราม",
+      "en": "Wat Kantharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Kanta Wacharamuan, Prasat, Surin, 32140",
+      "th_full": "หมู่ 1 กันตรวจระมวล ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "กันตรวจระมวล",
+        "en": "Kanta Wacharamuan",
+        "slug": "kanta-wacharamuan"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kantharam-04320516001"
+    }
+  },
+  {
+    "id": "04320516002",
+    "name": {
+      "th": "วัดบ้านทำนบ",
+      "en": "Wat Ban Thamnop"
+    },
+    "address": {
+      "en_full": "Moo 4, Kanta Wacharamuan, Prasat, Surin, 32140",
+      "th_full": "หมู่ 4 กันตรวจระมวล ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "กันตรวจระมวล",
+        "en": "Kanta Wacharamuan",
+        "slug": "kanta-wacharamuan"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thamnop-04320516002"
+    }
+  }
+]

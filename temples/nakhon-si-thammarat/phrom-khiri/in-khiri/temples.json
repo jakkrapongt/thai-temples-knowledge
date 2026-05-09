@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05800203001",
+    "name": {
+      "th": "วัดป่ากิ่ว",
+      "en": "Wat Pa Kio"
+    },
+    "address": {
+      "en_full": "Moo 6, In Khiri, Phrom Khiri, Nakhon Si Thammarat, 80320",
+      "th_full": "หมู่ 6 อินคีรี พรหมคีรี นครศรีธรรมราช 80320",
+      "subdistrict": {
+        "th": "อินคีรี",
+        "en": "In Khiri",
+        "slug": "in-khiri"
+      },
+      "district": {
+        "th": "พรหมคีรี",
+        "en": "Phrom Khiri",
+        "slug": "phrom-khiri"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kio-05800203001"
+    }
+  },
+  {
+    "id": "05800203002",
+    "name": {
+      "th": "วัดโทเอก (หัวตลิ่ง)",
+      "en": "Wat Tho Ek"
+    },
+    "address": {
+      "en_full": "Moo 1, In Khiri, Phrom Khiri, Nakhon Si Thammarat, 80320",
+      "th_full": "หมู่ 1 อินคีรี พรหมคีรี นครศรีธรรมราช 80320",
+      "subdistrict": {
+        "th": "อินคีรี",
+        "en": "In Khiri",
+        "slug": "in-khiri"
+      },
+      "district": {
+        "th": "พรหมคีรี",
+        "en": "Phrom Khiri",
+        "slug": "phrom-khiri"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tho-ek-05800203002"
+    }
+  },
+  {
+    "id": "05800203003",
+    "name": {
+      "th": "วัดสากเหล็ก",
+      "en": "Wat Sak Lek"
+    },
+    "address": {
+      "en_full": "Moo 2, In Khiri, Phrom Khiri, Nakhon Si Thammarat, 80320",
+      "th_full": "หมู่ 2 อินคีรี พรหมคีรี นครศรีธรรมราช 80320",
+      "subdistrict": {
+        "th": "อินคีรี",
+        "en": "In Khiri",
+        "slug": "in-khiri"
+      },
+      "district": {
+        "th": "พรหมคีรี",
+        "en": "Phrom Khiri",
+        "slug": "phrom-khiri"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sak-lek-05800203003"
+    }
+  },
+  {
+    "id": "05800203004",
+    "name": {
+      "th": "วัดโท",
+      "en": "Wat Tho Tham Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, In Khiri, Phrom Khiri, Nakhon Si Thammarat, 80320",
+      "th_full": "หมู่ 7 อินคีรี พรหมคีรี นครศรีธรรมราช 80320",
+      "subdistrict": {
+        "th": "อินคีรี",
+        "en": "In Khiri",
+        "slug": "in-khiri"
+      },
+      "district": {
+        "th": "พรหมคีรี",
+        "en": "Phrom Khiri",
+        "slug": "phrom-khiri"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tho-tham-wanaram-05800203004"
+    }
+  }
+]

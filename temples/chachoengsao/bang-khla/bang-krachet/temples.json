@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02240208001",
+    "name": {
+      "th": "วัดบางกระดาน",
+      "en": "Wat Bang Kradan"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Krachet, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 6 บางกระเจ็ด บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางกระเจ็ด",
+        "en": "Bang Krachet",
+        "slug": "bang-krachet"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kradan-02240208001"
+    }
+  },
+  {
+    "id": "02240208002",
+    "name": {
+      "th": "วัดบางกระเจ็ด",
+      "en": "Wat Bang Krachet"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Krachet, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 บางกระเจ็ด บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางกระเจ็ด",
+        "en": "Bang Krachet",
+        "slug": "bang-krachet"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-krachet-02240208002"
+    }
+  },
+  {
+    "id": "02240208003",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Krachet, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 2 บางกระเจ็ด บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางกระเจ็ด",
+        "en": "Bang Krachet",
+        "slug": "bang-krachet"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-satthatham-02240208003"
+    }
+  }
+]

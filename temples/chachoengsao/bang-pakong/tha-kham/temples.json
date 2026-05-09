@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240410001",
+    "name": {
+      "th": "วัดท่าข้ามเจริญศรัทธา",
+      "en": "Wat Tha Kham Charoen Sattha"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Kham, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 3 ท่าข้าม บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kham-charoen-sattha-02240410001"
+    }
+  },
+  {
+    "id": "02240410002",
+    "name": {
+      "th": "วัดทองนพคุณ",
+      "en": "Wat Thong Nopphakhun"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Kham, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 6 ท่าข้าม บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-nopphakhun-02240410002"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02740110001",
+    "name": {
+      "th": "วัดคลองครุ",
+      "en": "Wat Khlong Khru"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Sai, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 8 ท่าทราย เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khru-02740110001"
+    }
+  },
+  {
+    "id": "02740110002",
+    "name": {
+      "th": "วัดศรีเมือง",
+      "en": "Wat Si Mueang"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Sai, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 3 ท่าทราย เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mueang-02740110002"
+    }
+  },
+  {
+    "id": "02740110003",
+    "name": {
+      "th": "วัดทองธรรมิการาม",
+      "en": "Wat Thong Thammikaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Sai, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 7 ท่าทราย เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-thammikaram-02740110003"
+    }
+  },
+  {
+    "id": "02740110004",
+    "name": {
+      "th": "วัดป่าท่าทราย",
+      "en": "Wat Pa Tha Sai Phuttha Bucha"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Sai, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 5 ท่าทราย เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-tha-sai-phuttha-bucha-02740110004"
+    }
+  }
+]

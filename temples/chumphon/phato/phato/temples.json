@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860601001",
+    "name": {
+      "th": "วัดแหลมทราย",
+      "en": "Wat Laem Sai"
+    },
+    "address": {
+      "en_full": "Moo 2, Phato, Phato, Chumphon, 86180",
+      "th_full": "หมู่ 2 พะโต๊ะ พะโต๊ะ ชุมพร 86180",
+      "subdistrict": {
+        "th": "พะโต๊ะ",
+        "en": "Phato",
+        "slug": "phato"
+      },
+      "district": {
+        "th": "พะโต๊ะ",
+        "en": "Phato",
+        "slug": "phato"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-sai-05860601001"
+    }
+  },
+  {
+    "id": "05860601002",
+    "name": {
+      "th": "วัดควนดอกไม้",
+      "en": "Wat Khuan Dokmai"
+    },
+    "address": {
+      "en_full": "Moo 4, Phato, Phato, Chumphon, 86180",
+      "th_full": "หมู่ 4 พะโต๊ะ พะโต๊ะ ชุมพร 86180",
+      "subdistrict": {
+        "th": "พะโต๊ะ",
+        "en": "Phato",
+        "slug": "phato"
+      },
+      "district": {
+        "th": "พะโต๊ะ",
+        "en": "Phato",
+        "slug": "phato"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-dokmai-05860601002"
+    }
+  }
+]

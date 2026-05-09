@@ -1,0 +1,557 @@
+[
+  {
+    "id": "03620510003",
+    "name": {
+      "th": "วัดหนองหล่ม",
+      "en": "Wat Nong Lom"
+    },
+    "address": {
+      "en_full": "Moo 2, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 2 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-lom-03620510003"
+    }
+  },
+  {
+    "id": "03620510004",
+    "name": {
+      "th": "วัดระหาร",
+      "en": "Wat Rahan"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 1 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rahan-03620510004"
+    }
+  },
+  {
+    "id": "03620901001",
+    "name": {
+      "th": "วัดท่าขึ้น",
+      "en": "Wat Tha Khuen"
+    },
+    "address": {
+      "en_full": "Moo 3, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 3 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-khuen-03620901001"
+    }
+  },
+  {
+    "id": "03620901002",
+    "name": {
+      "th": "วัดหนองไผ่",
+      "en": "Wat Ban Nong Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 11, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 11 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-phai-lom-03620901002"
+    }
+  },
+  {
+    "id": "03620901003",
+    "name": {
+      "th": "วัดโพธิ์ทอง",
+      "en": "Wat Mani Thong Tharam"
+    },
+    "address": {
+      "en_full": "Moo 8, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 8 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-thong-tharam-03620901003"
+    }
+  },
+  {
+    "id": "03620901004",
+    "name": {
+      "th": "วัดเขาชุมแสง",
+      "en": "Wat Mai Khao Chum Saeng"
+    },
+    "address": {
+      "en_full": "Moo 15, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 15 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-khao-chum-saeng-03620901004"
+    }
+  },
+  {
+    "id": "03620901005",
+    "name": {
+      "th": "วัดสุขเกษม",
+      "en": "Wat Suk Kasem"
+    },
+    "address": {
+      "en_full": "Moo 12, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 12 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suk-kasem-03620901005"
+    }
+  },
+  {
+    "id": "03620901006",
+    "name": {
+      "th": "วัดคลองขุด",
+      "en": "Wat Khlong Khut Rat Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 4, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 4 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khut-rat-sattha-tham-03620901006"
+    }
+  },
+  {
+    "id": "03620901007",
+    "name": {
+      "th": "วัดคลองพร้าว",
+      "en": "Wat Khlong Phrao"
+    },
+    "address": {
+      "en_full": "Moo 7, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 7 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phrao-03620901007"
+    }
+  },
+  {
+    "id": "03620901008",
+    "name": {
+      "th": "วัดไทรย้อยพัฒนา",
+      "en": "Wat Sai Yoi Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 10, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 10 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-yoi-phatthana-03620901008"
+    }
+  },
+  {
+    "id": "03620901009",
+    "name": {
+      "th": "วัดหินชะโงก",
+      "en": "Wat Hin Cha-ngok"
+    },
+    "address": {
+      "en_full": "Moo 5, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 5 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hin-cha-ngok-03620901009"
+    }
+  },
+  {
+    "id": "03620901010",
+    "name": {
+      "th": "วัดนาใหม่วนาราม",
+      "en": "Wat Na Mai Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 13, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 13 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-mai-wanaram-03620901010"
+    }
+  },
+  {
+    "id": "03620901013",
+    "name": {
+      "th": "วัดป่าสระหลวง",
+      "en": "Wat Pa Sa Luang"
+    },
+    "address": {
+      "en_full": "Moo 17, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 17 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sa-luang-03620901013"
+    }
+  },
+  {
+    "id": "03620901014",
+    "name": {
+      "th": "วัดมอแสงทอง",
+      "en": "Wat Mo Saeng Thong"
+    },
+    "address": {
+      "en_full": "Moo 17, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 17 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-saeng-thong-03620901014"
+    }
+  },
+  {
+    "id": "03620901015",
+    "name": {
+      "th": "วัดมาบมะกอก",
+      "en": "Wat Map Makok Song Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Pho Thong, Pang Sila Thong, Kamphaeng Phet, 62120",
+      "th_full": "หมู่ 3 โพธิ์ทอง ปางศิลาทอง กำแพงเพชร 62120",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ปางศิลาทอง",
+        "en": "Pang Sila Thong",
+        "slug": "pang-sila-thong"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-makok-song-tham-03620901015"
+    }
+  }
+]

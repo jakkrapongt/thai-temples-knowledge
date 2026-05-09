@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140208001",
+    "name": {
+      "th": "วัดแค",
+      "en": "Wat Khae"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Tha, Tha Ruea, Phra Nakhon Si Ayutthaya, 13130",
+      "th_full": "หมู่ 4 ปากท่า ท่าเรือ พระนครศรีอยุธยา 13130",
+      "subdistrict": {
+        "th": "ปากท่า",
+        "en": "Pak Tha",
+        "slug": "pak-tha"
+      },
+      "district": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khae-02140208001"
+    }
+  },
+  {
+    "id": "02140208002",
+    "name": {
+      "th": "วัดแดง",
+      "en": "Wat Bot Daeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Tha, Tha Ruea, Phra Nakhon Si Ayutthaya, 13130",
+      "th_full": "หมู่ 1 ปากท่า ท่าเรือ พระนครศรีอยุธยา 13130",
+      "subdistrict": {
+        "th": "ปากท่า",
+        "en": "Pak Tha",
+        "slug": "pak-tha"
+      },
+      "district": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-daeng-02140208002"
+    }
+  }
+]

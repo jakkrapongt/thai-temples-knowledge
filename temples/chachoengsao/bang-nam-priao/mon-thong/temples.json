@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240304001",
+    "name": {
+      "th": "วัดคลองสิบแปด",
+      "en": "Wat Khlong Paet"
+    },
+    "address": {
+      "en_full": "Moo 3, Mon Thong, Bang Nam Priao, Chachoengsao, 24150",
+      "th_full": "หมู่ 3 หมอนทอง บางน้ำเปรี้ยว ฉะเชิงเทรา 24150",
+      "subdistrict": {
+        "th": "หมอนทอง",
+        "en": "Mon Thong",
+        "slug": "mon-thong"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-paet-02240304001"
+    }
+  }
+]

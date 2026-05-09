@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01103704001",
+    "name": {
+      "th": "วัดทัศนารุณสุนทริการาม",
+      "en": "Wat That Sanarun Sunthikaram"
+    },
+    "address": {
+      "en_full": "Makkasan, Khet Ratchathewi, Bangkok, 10400",
+      "th_full": "แขวง มักกะสัน เขต ราชเทวี กรุงเทพมหานคร 10400",
+      "subdistrict": {
+        "th": "แขวง มักกะสัน",
+        "en": "Makkasan",
+        "slug": "makkasan"
+      },
+      "district": {
+        "th": "เขต ราชเทวี",
+        "en": "Khet Ratchathewi",
+        "slug": "khet-ratchathewi"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10400"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-that-sanarun-sunthikaram-01103704001"
+    }
+  },
+  {
+    "id": "01103704002",
+    "name": {
+      "th": "วัดดิสหงษาราม",
+      "en": "Wat Dit Hong Saram"
+    },
+    "address": {
+      "en_full": "Makkasan, Khet Ratchathewi, Bangkok, 10400",
+      "th_full": "แขวง มักกะสัน เขต ราชเทวี กรุงเทพมหานคร 10400",
+      "subdistrict": {
+        "th": "แขวง มักกะสัน",
+        "en": "Makkasan",
+        "slug": "makkasan"
+      },
+      "district": {
+        "th": "เขต ราชเทวี",
+        "en": "Khet Ratchathewi",
+        "slug": "khet-ratchathewi"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10400"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dit-hong-saram-01103704002"
+    }
+  }
+]

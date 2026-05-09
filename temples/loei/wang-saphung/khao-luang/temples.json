@@ -1,0 +1,520 @@
+[
+  {
+    "id": "04420911001",
+    "name": {
+      "th": "วัดศรีสว่างจอมแจ้ง",
+      "en": "Wat Si Sawang Chom Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 2 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawang-chom-chaeng-04420911001"
+    }
+  },
+  {
+    "id": "04420911002",
+    "name": {
+      "th": "วัดโนนสว่างพัฒนาราม",
+      "en": "Wat Non Sawang Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 5 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawang-phatthanaram-04420911002"
+    }
+  },
+  {
+    "id": "04420911003",
+    "name": {
+      "th": "วัดอภิราษฎร์บำรุง",
+      "en": "Wat Aphirat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 10, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 10 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aphirat-bamrung-04420911003"
+    }
+  },
+  {
+    "id": "04420911004",
+    "name": {
+      "th": "วัดโพธิ์เย็น",
+      "en": "Wat Pho Yen"
+    },
+    "address": {
+      "en_full": "Moo 8, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 8 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-yen-04420911004"
+    }
+  },
+  {
+    "id": "04420911005",
+    "name": {
+      "th": "วัดโนนสวรรค์",
+      "en": "Wat Non Sawan"
+    },
+    "address": {
+      "en_full": "Moo 7, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 7 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawan-04420911005"
+    }
+  },
+  {
+    "id": "04420911006",
+    "name": {
+      "th": "วัดโพนสว่าง",
+      "en": "Wat Phon Sawang"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 3 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-sawang-04420911006"
+    }
+  },
+  {
+    "id": "04420911007",
+    "name": {
+      "th": "วัดโพธิ์ศรี",
+      "en": "Wat Pho Si"
+    },
+    "address": {
+      "en_full": "Moo 9, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 9 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-04420911007"
+    }
+  },
+  {
+    "id": "04420911008",
+    "name": {
+      "th": "วัดป่านาหนองบง",
+      "en": "Wat Pa Na Nong Bong"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 3 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-na-nong-bong-04420911008"
+    }
+  },
+  {
+    "id": "04420911015",
+    "name": {
+      "th": "วัดถ้ำผาพุง",
+      "en": "Wat Tham Pha Phung"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 4 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-pha-phung-04420911015"
+    }
+  },
+  {
+    "id": "04420911016",
+    "name": {
+      "th": "วัดศรีสะอาด",
+      "en": "Wat Si Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 1 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sa-at-04420911016"
+    }
+  },
+  {
+    "id": "04420911017",
+    "name": {
+      "th": "วัดโนนสว่างพัฒนา",
+      "en": "Wat Non Sawang Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 3 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawang-phatthana-04420911017"
+    }
+  },
+  {
+    "id": "04420911018",
+    "name": {
+      "th": "วัดป่าเทพจินดา",
+      "en": "Wat Pa Thep Chinda"
+    },
+    "address": {
+      "en_full": "Moo 9, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 9 เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-chinda-04420911018"
+    }
+  },
+  {
+    "id": "63142090001",
+    "name": {
+      "th": "วัดป่าพุทธบารมี",
+      "en": "Wat Pa Phuttha Barami"
+    },
+    "address": {
+      "en_full": "Moo 12, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 12 โนนผาพุงพัฒนา เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phuttha-barami-63142090001"
+    }
+  },
+  {
+    "id": "66142090001",
+    "name": {
+      "th": "วัดอรัญญกาวาส",
+      "en": "Wat Aranyakawat"
+    },
+    "address": {
+      "en_full": "Moo 5, Khao Luang, Wang Saphung, Loei, 42130",
+      "th_full": "หมู่ 5 นาซำแซง เขาหลวง วังสะพุง เลย 42130",
+      "subdistrict": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang",
+        "slug": "khao-luang"
+      },
+      "district": {
+        "th": "วังสะพุง",
+        "en": "Wang Saphung",
+        "slug": "wang-saphung"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyakawat-66142090001"
+    }
+  }
+]

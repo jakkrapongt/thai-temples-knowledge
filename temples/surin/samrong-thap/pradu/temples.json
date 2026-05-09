@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04321210001",
+    "name": {
+      "th": "วัดบ้านดู่หัวนา",
+      "en": "Wat Ban Du Hua Na"
+    },
+    "address": {
+      "en_full": "Moo 1, Pradu, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 1 ประดู่ สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "ประดู่",
+        "en": "Pradu",
+        "slug": "pradu"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-du-hua-na-04321210001"
+    }
+  },
+  {
+    "id": "66132120001",
+    "name": {
+      "th": "วัดป่าเซราะนาเทิง",
+      "en": "Wat Pa Serao Na Thoeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Pradu, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 4 นาเทิง ประดู่ สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "ประดู่",
+        "en": "Pradu",
+        "slug": "pradu"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-serao-na-thoeng-66132120001"
+    }
+  }
+]

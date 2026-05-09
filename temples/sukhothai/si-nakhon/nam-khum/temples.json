@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640803001",
+    "name": {
+      "th": "วัดน้ำขุม",
+      "en": "Wat Ban Nam Khum"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Khum, Si Nakhon, Sukhothai, 64180",
+      "th_full": "หมู่ 3 น้ำขุม ศรีนคร สุโขทัย 64180",
+      "subdistrict": {
+        "th": "น้ำขุม",
+        "en": "Nam Khum",
+        "slug": "nam-khum"
+      },
+      "district": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nam-khum-03640803001"
+    }
+  },
+  {
+    "id": "03640803002",
+    "name": {
+      "th": "วัดบ้านคลอง",
+      "en": "Wat Ban Khlong Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Nam Khum, Si Nakhon, Sukhothai, 64180",
+      "th_full": "หมู่ 2 น้ำขุม ศรีนคร สุโขทัย 64180",
+      "subdistrict": {
+        "th": "น้ำขุม",
+        "en": "Nam Khum",
+        "slug": "nam-khum"
+      },
+      "district": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khlong-samakkhi-tham-03640803002"
+    }
+  },
+  {
+    "id": "03640803003",
+    "name": {
+      "th": "วัดใหม่คลองต่าง",
+      "en": "Wat Mai Khlong Tang"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Khum, Si Nakhon, Sukhothai, 64180",
+      "th_full": "หมู่ 1 น้ำขุม ศรีนคร สุโขทัย 64180",
+      "subdistrict": {
+        "th": "น้ำขุม",
+        "en": "Nam Khum",
+        "slug": "nam-khum"
+      },
+      "district": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-khlong-tang-03640803003"
+    }
+  }
+]

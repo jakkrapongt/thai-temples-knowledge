@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02230104001",
+    "name": {
+      "th": "วัดหนองคันทรง",
+      "en": "Wat Nong Khan Song"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Khan Song, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 4 หนองคันทรง เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "หนองคันทรง",
+        "en": "Nong Khan Song",
+        "slug": "nong-khan-song"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khan-song-02230104001"
+    }
+  },
+  {
+    "id": "02230104002",
+    "name": {
+      "th": "วัดแหลมหิน",
+      "en": "Wat Laem Hin"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Khan Song, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 2 หนองคันทรง เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "หนองคันทรง",
+        "en": "Nong Khan Song",
+        "slug": "nong-khan-song"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-hin-02230104002"
+    }
+  }
+]

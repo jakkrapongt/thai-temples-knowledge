@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02180507001",
+    "name": {
+      "th": "วัดโพธิ์งาม",
+      "en": "Wat Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Kam, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 1 ดอนกำ สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ดอนกำ",
+        "en": "Don Kam",
+        "slug": "don-kam"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-ngam-02180507001"
+    }
+  },
+  {
+    "id": "02180507002",
+    "name": {
+      "th": "วัดสนามชัย",
+      "en": "Wat Sanam Chai"
+    },
+    "address": {
+      "en_full": "Moo 7, Don Kam, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 7 ดอนกำ สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ดอนกำ",
+        "en": "Don Kam",
+        "slug": "don-kam"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-chai-02180507002"
+    }
+  },
+  {
+    "id": "02180507003",
+    "name": {
+      "th": "วัดวิหารห้องเดียว",
+      "en": "Wat Wihan Hong Diao"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Kam, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 5 ดอนกำ สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ดอนกำ",
+        "en": "Don Kam",
+        "slug": "don-kam"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wihan-hong-diao-02180507003"
+    }
+  },
+  {
+    "id": "02180507004",
+    "name": {
+      "th": "วัดมณีรัตนาลัยวราราม",
+      "en": "Wat Mani Rattanalai Wararam"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Kam, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 3 ดอนกำ สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ดอนกำ",
+        "en": "Don Kam",
+        "slug": "don-kam"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-rattanalai-wararam-02180507004"
+    }
+  }
+]

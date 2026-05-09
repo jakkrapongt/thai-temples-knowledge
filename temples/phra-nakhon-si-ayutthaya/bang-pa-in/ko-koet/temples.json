@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140611001",
+    "name": {
+      "th": "วัดพยาญาติ",
+      "en": "Wat Phayayat"
+    },
+    "address": {
+      "en_full": "Moo 4, Ko Koet, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 4 เกาะเกิด บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "เกาะเกิด",
+        "en": "Ko Koet",
+        "slug": "ko-koet"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phayayat-02140611001"
+    }
+  },
+  {
+    "id": "02140611002",
+    "name": {
+      "th": "วัดเชิงท่า",
+      "en": "Wat Choeng Tha"
+    },
+    "address": {
+      "en_full": "Moo 3, Ko Koet, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 3 เกาะเกิด บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "เกาะเกิด",
+        "en": "Ko Koet",
+        "slug": "ko-koet"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-tha-02140611002"
+    }
+  }
+]

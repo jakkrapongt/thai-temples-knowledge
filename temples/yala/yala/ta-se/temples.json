@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05950118001",
+    "name": {
+      "th": "วัดศรีพัฒนาราม",
+      "en": "Wat Si Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Ta Se, Yala, Yala, 95000",
+      "th_full": "หมู่ 1 ตาเซะ เมืองยะลา ยะลา 95000",
+      "subdistrict": {
+        "th": "ตาเซะ",
+        "en": "Ta Se",
+        "slug": "ta-se"
+      },
+      "district": {
+        "th": "เมืองยะลา",
+        "en": "Yala",
+        "slug": "yala"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phatthanaram-05950118001"
+    }
+  },
+  {
+    "id": "05950118002",
+    "name": {
+      "th": "วัดพรุทุ่งคอก",
+      "en": "Wat Phru Thung Khok"
+    },
+    "address": {
+      "en_full": "Moo 5, Ta Se, Yala, Yala, 95000",
+      "th_full": "หมู่ 5 ตาเซะ เมืองยะลา ยะลา 95000",
+      "subdistrict": {
+        "th": "ตาเซะ",
+        "en": "Ta Se",
+        "slug": "ta-se"
+      },
+      "district": {
+        "th": "เมืองยะลา",
+        "en": "Yala",
+        "slug": "yala"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phru-thung-khok-05950118002"
+    }
+  }
+]

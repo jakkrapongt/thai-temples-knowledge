@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930607001",
+    "name": {
+      "th": "วัดห้วยลึก",
+      "en": "Wat Huai Luek"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Sai, Pak Phayun, Phatthalung, 93120",
+      "th_full": "หมู่ 1 ดอนทราย ปากพะยูน พัทลุง 93120",
+      "subdistrict": {
+        "th": "ดอนทราย",
+        "en": "Don Sai",
+        "slug": "don-sai"
+      },
+      "district": {
+        "th": "ปากพะยูน",
+        "en": "Pak Phayun",
+        "slug": "pak-phayun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-luek-05930607001"
+    }
+  },
+  {
+    "id": "05930607002",
+    "name": {
+      "th": "วัดหัวเตย",
+      "en": "Wat Hua Toei"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Sai, Pak Phayun, Phatthalung, 93120",
+      "th_full": "หมู่ 3 ดอนทราย ปากพะยูน พัทลุง 93120",
+      "subdistrict": {
+        "th": "ดอนทราย",
+        "en": "Don Sai",
+        "slug": "don-sai"
+      },
+      "district": {
+        "th": "ปากพะยูน",
+        "en": "Pak Phayun",
+        "slug": "pak-phayun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-toei-05930607002"
+    }
+  }
+]

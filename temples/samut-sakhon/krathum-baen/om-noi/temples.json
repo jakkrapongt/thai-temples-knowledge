@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740202001",
+    "name": {
+      "th": "วัดอ้อมน้อย",
+      "en": "Wat Om Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Om Noi, Krathum Baen, Samut Sakhon, 74130",
+      "th_full": "หมู่ 4 อ้อมน้อย กระทุ่มแบน สมุทรสาคร 74130",
+      "subdistrict": {
+        "th": "อ้อมน้อย",
+        "en": "Om Noi",
+        "slug": "om-noi"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-om-noi-02740202001"
+    }
+  },
+  {
+    "id": "02740202002",
+    "name": {
+      "th": "วัดศรีสำราญราษฎร์บำรุง",
+      "en": "Wat Si Samran"
+    },
+    "address": {
+      "en_full": "Moo 12, Om Noi, Krathum Baen, Samut Sakhon, 74130",
+      "th_full": "หมู่ 12 อ้อมน้อย กระทุ่มแบน สมุทรสาคร 74130",
+      "subdistrict": {
+        "th": "อ้อมน้อย",
+        "en": "Om Noi",
+        "slug": "om-noi"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-samran-02740202002"
+    }
+  }
+]

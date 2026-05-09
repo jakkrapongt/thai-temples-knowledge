@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02660116003",
+    "name": {
+      "th": "วัดหนองคล้า",
+      "en": "Wat Nong Khla"
+    },
+    "address": {
+      "en_full": "99, Moo 4, Wang Thap Sai, Sak Lek, Phichit, 66160",
+      "th_full": "99 หมู่ 4 หนองคล้า วังทับไทร สากเหล็ก พิจิตร 66160",
+      "subdistrict": {
+        "th": "วังทับไทร",
+        "en": "Wang Thap Sai",
+        "slug": "wang-thap-sai"
+      },
+      "district": {
+        "th": "สากเหล็ก",
+        "en": "Sak Lek",
+        "slug": "sak-lek"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khla-02660116003"
+    }
+  },
+  {
+    "id": "02660116004",
+    "name": {
+      "th": "วัดหนองสองห้อง",
+      "en": "Wat Nong Song Hong"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Thap Sai, Sak Lek, Phichit, 66160",
+      "th_full": "หมู่ 3 วังทับไทร สากเหล็ก พิจิตร 66160",
+      "subdistrict": {
+        "th": "วังทับไทร",
+        "en": "Wang Thap Sai",
+        "slug": "wang-thap-sai"
+      },
+      "district": {
+        "th": "สากเหล็ก",
+        "en": "Sak Lek",
+        "slug": "sak-lek"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-song-hong-02660116004"
+    }
+  },
+  {
+    "id": "02660905001",
+    "name": {
+      "th": "วัดตลุกหิน",
+      "en": "Wat Taluk Hin"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Thap Sai, Sak Lek, Phichit, 66160",
+      "th_full": "หมู่ 2 วังทับไทร สากเหล็ก พิจิตร 66160",
+      "subdistrict": {
+        "th": "วังทับไทร",
+        "en": "Wang Thap Sai",
+        "slug": "wang-thap-sai"
+      },
+      "district": {
+        "th": "สากเหล็ก",
+        "en": "Sak Lek",
+        "slug": "sak-lek"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-taluk-hin-02660905001"
+    }
+  }
+]

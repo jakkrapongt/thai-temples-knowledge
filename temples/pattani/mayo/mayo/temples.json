@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940501001",
+    "name": {
+      "th": "วัดมาลีนิเวศน์ (มายอ)",
+      "en": "Wat Mali Niwet"
+    },
+    "address": {
+      "en_full": "Moo 1, Mayo, Mayo, Pattani, 94140",
+      "th_full": "หมู่ 1 มายอ มายอ ปัตตานี 94140",
+      "subdistrict": {
+        "th": "มายอ",
+        "en": "Mayo",
+        "slug": "mayo"
+      },
+      "district": {
+        "th": "มายอ",
+        "en": "Mayo",
+        "slug": "mayo"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mali-niwet-05940501001"
+    }
+  }
+]

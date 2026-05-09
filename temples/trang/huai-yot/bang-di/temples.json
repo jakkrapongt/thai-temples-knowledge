@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920605001",
+    "name": {
+      "th": "วัดเหรียง",
+      "en": "Wat Riang"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Di, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 2 บางดี ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "บางดี",
+        "en": "Bang Di",
+        "slug": "bang-di"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-riang-05920605001"
+    }
+  },
+  {
+    "id": "05920605002",
+    "name": {
+      "th": "วัดบางดี",
+      "en": "Wat Bang Di"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Di, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 1 บางดี ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "บางดี",
+        "en": "Bang Di",
+        "slug": "bang-di"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-di-05920605002"
+    }
+  },
+  {
+    "id": "66192060001",
+    "name": {
+      "th": "วัดซาราษฎร์บำรุง",
+      "en": "Wat Sararat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Di, Huai Yot, Trang, 92210",
+      "th_full": "หมู่ 6 ซา บางดี ห้วยยอด ตรัง 92210",
+      "subdistrict": {
+        "th": "บางดี",
+        "en": "Bang Di",
+        "slug": "bang-di"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sararat-bamrung-66192060001"
+    }
+  }
+]

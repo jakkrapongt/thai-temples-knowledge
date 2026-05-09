@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920301001",
+    "name": {
+      "th": "วัดนิกรรังสฤษฎิ์",
+      "en": "Wat Nikon Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 1, Yan Ta Khao, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 1 ย่านตาขาว ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikon-rangsarit-05920301001"
+    }
+  }
+]

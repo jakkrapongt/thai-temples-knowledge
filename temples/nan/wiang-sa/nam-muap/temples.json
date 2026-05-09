@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03550707001",
+    "name": {
+      "th": "วัดน้ำมวบ",
+      "en": "Wat Nam Muap"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Muap, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 3 น้ำมวบ เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "น้ำมวบ",
+        "en": "Nam Muap",
+        "slug": "nam-muap"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-muap-03550707001"
+    }
+  },
+  {
+    "id": "03550707002",
+    "name": {
+      "th": "วัดสาลี้",
+      "en": "Wat Sali"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Muap, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 4 น้ำมวบ เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "น้ำมวบ",
+        "en": "Nam Muap",
+        "slug": "nam-muap"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sali-03550707002"
+    }
+  }
+]

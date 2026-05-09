@@ -1,0 +1,52 @@
+# <%= subdistrict.name.th %> (<%= subdistrict.name.en %>) — Buddhist Temples
+
+[Home](../../../../) > [<%= province.name.en %>](../../) > [<%= district.name.en %>](../) > **<%= subdistrict.name.en %>**
+
+List of **<%= totalTemples %> Buddhist temples** in <%= subdistrict.name.th %> (<%= subdistrict.name.en %>), <%= district.name.th %> (<%= district.name.en %>), <%= province.name.th %> (<%= province.name.en %>), Thailand. Complete postal addresses in Thai and English for each temple.
+
+---
+
+<% temples.forEach((t, i) => { -%>
+### <%= i + 1 %>. <%= t.name.th %> (<%= t.name.en %>)
+
+**ที่อยู่ภาษาอังกฤษ / English Address:**
+
+```
+<%= t.address.en_full %>
+```
+
+**ที่อยู่ภาษาไทย / Thai Address:**
+
+```
+<%= t.address.th_full %>
+```
+
+| Field | Value |
+|-------|-------|
+| ประเภท / Type | <%= t.classification.type %> (<%= t.classification.type_en %>) |
+| นิกาย / Denomination | <%= t.classification.denomination %> (<%= t.classification.denomination_en %>) |
+| รหัสไปรษณีย์ / Postal Code | <%= t.address.postal_code %> |
+| ID | <%= t.id %> |
+
+---
+
+<% }) -%>
+
+## Summary / สรุป
+
+<%= subdistrict.name.en %> in <%= district.name.en %>, <%= province.name.en %> contains <%= totalTemples %> Buddhist temples<% const royalCount = temples.filter(t => t.classification.type_en === 'royal_temple').length; if (royalCount > 0) { %>, including <%= royalCount %> royal temple<%= royalCount > 1 ? 's' : '' %> (พระอารามหลวง)<% } %>.
+<% const denomCount = {}; temples.forEach(t => { if (t.classification.denomination_en) denomCount[t.classification.denomination_en] = (denomCount[t.classification.denomination_en] || 0) + 1; }); -%>
+<% const denomLabels = { maha_nikaya: 'Maha Nikaya (มหานิกาย)', dhammayuttika_nikaya: 'Dhammayuttika (ธรรมยุต)', annam_nikaya: 'Annam Nikaya (อนัมนิกาย)', chinese_nikaya: 'Chinese Nikaya (จีนนิกาย)' }; -%>
+<% const denomParts = Object.entries(denomCount).map(([d, c]) => `${c} ${denomLabels[d] || d}`); -%>
+By denomination: <%= denomParts.join(', ') %>.
+
+Temple names in this subdistrict: <%= temples.map(t => t.name.th + ' (' + t.name.en + ')').join(', ') %>.
+
+## Data Files / ไฟล์ข้อมูล
+
+- [temples.json](temples.json) — All temples in <%= subdistrict.name.en %> (JSON)
+- [temples.csv](temples.csv) — CSV format
+
+---
+
+← Back to [<%= district.name.th %> (<%= district.name.en %>)](../)

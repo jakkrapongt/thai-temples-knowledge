@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02720410001",
+    "name": {
+      "th": "วัดใหม่พิณสุวรรณ",
+      "en": "Wat Mai Phin Suwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Laem, Bang Pla Ma, Suphan Buri, 72150",
+      "th_full": "หมู่ 1 บ้านแหลม บางปลาม้า สุพรรณบุรี 72150",
+      "subdistrict": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "district": {
+        "th": "บางปลาม้า",
+        "en": "Bang Pla Ma",
+        "slug": "bang-pla-ma"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-phin-suwan-02720410001"
+    }
+  },
+  {
+    "id": "02720410002",
+    "name": {
+      "th": "วัดป่าพฤกษ์",
+      "en": "Wat Pa Phruek"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Laem, Bang Pla Ma, Suphan Buri, 72150",
+      "th_full": "หมู่ 3 บ้านแหลม บางปลาม้า สุพรรณบุรี 72150",
+      "subdistrict": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "district": {
+        "th": "บางปลาม้า",
+        "en": "Bang Pla Ma",
+        "slug": "bang-pla-ma"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phruek-02720410002"
+    }
+  },
+  {
+    "id": "02720410003",
+    "name": {
+      "th": "วัดศุขเกษม",
+      "en": "Wat Suk Kasem"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Laem, Bang Pla Ma, Suphan Buri, 72150",
+      "th_full": "หมู่ 5 บ้านแหลม บางปลาม้า สุพรรณบุรี 72150",
+      "subdistrict": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "district": {
+        "th": "บางปลาม้า",
+        "en": "Bang Pla Ma",
+        "slug": "bang-pla-ma"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suk-kasem-02720410003"
+    }
+  }
+]

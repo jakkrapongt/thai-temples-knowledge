@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03560802001",
+    "name": {
+      "th": "วัดม่วงชุม",
+      "en": "Wat Muang Chum Witthaya"
+    },
+    "address": {
+      "en_full": "Moo 5, Pa Sak, Phu Sang, Phayao, 56110",
+      "th_full": "หมู่ 5 ป่าสัก ภูซาง พะเยา 56110",
+      "subdistrict": {
+        "th": "ป่าสัก",
+        "en": "Pa Sak",
+        "slug": "pa-sak"
+      },
+      "district": {
+        "th": "ภูซาง",
+        "en": "Phu Sang",
+        "slug": "phu-sang"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-chum-witthaya-03560802001"
+    }
+  },
+  {
+    "id": "03560802002",
+    "name": {
+      "th": "วัดป่าสัก",
+      "en": "Wat Pa Sak"
+    },
+    "address": {
+      "en_full": "Moo 4, Pa Sak, Phu Sang, Phayao, 56110",
+      "th_full": "หมู่ 4 ป่าสัก ภูซาง พะเยา 56110",
+      "subdistrict": {
+        "th": "ป่าสัก",
+        "en": "Pa Sak",
+        "slug": "pa-sak"
+      },
+      "district": {
+        "th": "ภูซาง",
+        "en": "Phu Sang",
+        "slug": "phu-sang"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sak-03560802002"
+    }
+  },
+  {
+    "id": "03560802003",
+    "name": {
+      "th": "วัดแกใหม่ธรรมนิมิตร",
+      "en": "Wat Kae Mai Thamma Nimit"
+    },
+    "address": {
+      "en_full": "Moo 6, Pa Sak, Phu Sang, Phayao, 56110",
+      "th_full": "หมู่ 6 ป่าสัก ภูซาง พะเยา 56110",
+      "subdistrict": {
+        "th": "ป่าสัก",
+        "en": "Pa Sak",
+        "slug": "pa-sak"
+      },
+      "district": {
+        "th": "ภูซาง",
+        "en": "Phu Sang",
+        "slug": "phu-sang"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kae-mai-thamma-nimit-03560802003"
+    }
+  }
+]

@@ -1,0 +1,964 @@
+[
+  {
+    "id": "04451301001",
+    "name": {
+      "th": "วัดป่าศรีโพนทราย",
+      "en": "Wat Si Phon Sai"
+    },
+    "address": {
+      "en_full": "Moo 2, Phon Sai, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 2 โพนทราย โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phon-sai-04451301001"
+    }
+  },
+  {
+    "id": "04451301002",
+    "name": {
+      "th": "วัดวารีกุฎาราม",
+      "en": "Wat Wari Kuraram"
+    },
+    "address": {
+      "en_full": "Moo 1, Phon Sai, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 1 โพนทราย โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wari-kuraram-04451301002"
+    }
+  },
+  {
+    "id": "04451301003",
+    "name": {
+      "th": "วัดประทุมทอง",
+      "en": "Wat Pathum Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Phon Sai, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 7 โพนทราย โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-thong-04451301003"
+    }
+  },
+  {
+    "id": "04451301004",
+    "name": {
+      "th": "วัดหนองชำวิมลรัตนโกสิทธิ์",
+      "en": "Wat Nong Cham Wimonratanakosits"
+    },
+    "address": {
+      "en_full": "Moo 10, Phon Sai, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 10 โพนทราย โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-cham-wimonratanakosits-04451301004"
+    }
+  },
+  {
+    "id": "04451302001",
+    "name": {
+      "th": "วัดโพธิ์ศรีพุทธิคุณ",
+      "en": "Wat Phosi Phutthi Khun"
+    },
+    "address": {
+      "en_full": "Moo 4, Sam Kha, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 4 สามขา โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "สามขา",
+        "en": "Sam Kha",
+        "slug": "sam-kha"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phosi-phutthi-khun-04451302001"
+    }
+  },
+  {
+    "id": "04451302002",
+    "name": {
+      "th": "วัดสามขา (ชัยมงคล)",
+      "en": "Wat Sam Kha (Chai Mongkhon)"
+    },
+    "address": {
+      "en_full": "Moo 1, Sam Kha, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 1 สามขา โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "สามขา",
+        "en": "Sam Kha",
+        "slug": "sam-kha"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-kha-chai-mongkhon-04451302002"
+    }
+  },
+  {
+    "id": "04451302003",
+    "name": {
+      "th": "วัดสำโรงโพนดวน",
+      "en": "Wat Samrong Phon Duan"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Kha, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 3 สามขา โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "สามขา",
+        "en": "Sam Kha",
+        "slug": "sam-kha"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samrong-phon-duan-04451302003"
+    }
+  },
+  {
+    "id": "04451302004",
+    "name": {
+      "th": "วัดบ้านหนองทุ่ม",
+      "en": "Wat Ban Nong Thum"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Kha, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 2 สามขา โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "สามขา",
+        "en": "Sam Kha",
+        "slug": "sam-kha"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-thum-04451302004"
+    }
+  },
+  {
+    "id": "04451303001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 4, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 4 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04451303001"
+    }
+  },
+  {
+    "id": "04451303002",
+    "name": {
+      "th": "วัดบ้านดงหมากไฟ",
+      "en": "Wat Ban Dong Mak Fai"
+    },
+    "address": {
+      "en_full": "Moo 5, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 5 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dong-mak-fai-04451303002"
+    }
+  },
+  {
+    "id": "04451303003",
+    "name": {
+      "th": "วัดสว่างทุ่งเกษม",
+      "en": "Wat Sawang Thung Kasem"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 7 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-thung-kasem-04451303003"
+    }
+  },
+  {
+    "id": "04451303004",
+    "name": {
+      "th": "วัดบุพผาราม",
+      "en": "Wat Buppharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 6 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-buppharam-04451303004"
+    }
+  },
+  {
+    "id": "04451303005",
+    "name": {
+      "th": "วัดบ่อแก้ว",
+      "en": "Wat Bo Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 11, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 11 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-kaeo-04451303005"
+    }
+  },
+  {
+    "id": "04451303006",
+    "name": {
+      "th": "วัดบ้านสะแบงแตก",
+      "en": "Wat Ban Sabaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 2 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sabaeng-04451303006"
+    }
+  },
+  {
+    "id": "04451303007",
+    "name": {
+      "th": "วัดศิรินาราม",
+      "en": "Wat Siri Naram"
+    },
+    "address": {
+      "en_full": "Moo 3, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 3 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-naram-04451303007"
+    }
+  },
+  {
+    "id": "04451303015",
+    "name": {
+      "th": "วัดป่าพุทธอาณา",
+      "en": "Wat Pa Phuttha Ana"
+    },
+    "address": {
+      "en_full": "Moo 15, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 15 ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phuttha-ana-04451303015"
+    }
+  },
+  {
+    "id": "04451304001",
+    "name": {
+      "th": "วัดธาตุสุนทร",
+      "en": "Wat That Sunthon"
+    },
+    "address": {
+      "en_full": "Moo 1, Yang Kham, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 1 ยางคำ โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ยางคำ",
+        "en": "Yang Kham",
+        "slug": "yang-kham"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-that-sunthon-04451304001"
+    }
+  },
+  {
+    "id": "04451304002",
+    "name": {
+      "th": "วัดบ้านเหล่าข้าว (สมบูรณ์สุนทราราม)",
+      "en": "Wat Ban Lao Khao"
+    },
+    "address": {
+      "en_full": "Moo 3, Yang Kham, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 3 ยางคำ โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ยางคำ",
+        "en": "Yang Kham",
+        "slug": "yang-kham"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lao-khao-04451304002"
+    }
+  },
+  {
+    "id": "04451304003",
+    "name": {
+      "th": "วัดเวฬุวนาราม",
+      "en": "Wat Pa Bon They Weru Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Yang Kham, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 2 ยางคำ โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ยางคำ",
+        "en": "Yang Kham",
+        "slug": "yang-kham"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bon-they-weru-wanaram-04451304003"
+    }
+  },
+  {
+    "id": "04451305001",
+    "name": {
+      "th": "วัดบ้านปลาคูณ (ท่าสมบูรณ์)",
+      "en": "Wat Ban Pla Khun (Tha Sombun)"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Hat Yao, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 1 ท่าหาดยาว โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ท่าหาดยาว",
+        "en": "Tha Hat Yao",
+        "slug": "tha-hat-yao"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pla-khun-tha-sombun-04451305001"
+    }
+  },
+  {
+    "id": "04451305002",
+    "name": {
+      "th": "วัดโพนทอง",
+      "en": "Wat Phon Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Hat Yao, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 6 ท่าหาดยาว โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ท่าหาดยาว",
+        "en": "Tha Hat Yao",
+        "slug": "tha-hat-yao"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-thong-04451305002"
+    }
+  },
+  {
+    "id": "04451305003",
+    "name": {
+      "th": "วัดพลับพลาชัย",
+      "en": "Wat Phlapphla Chai"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Hat Yao, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 8 ท่าหาดยาว โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ท่าหาดยาว",
+        "en": "Tha Hat Yao",
+        "slug": "tha-hat-yao"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phlapphla-chai-04451305003"
+    }
+  },
+  {
+    "id": "04451305004",
+    "name": {
+      "th": "วัดสมุทรชัยศรี",
+      "en": "Wat Samut Chaisi"
+    },
+    "address": {
+      "en_full": "Moo 3-5, Tha Hat Yao, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 3-5 ท่าหาดยาว โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ท่าหาดยาว",
+        "en": "Tha Hat Yao",
+        "slug": "tha-hat-yao"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samut-chaisi-04451305004"
+    }
+  },
+  {
+    "id": "04451305006",
+    "name": {
+      "th": "วัดม่วงน้อย",
+      "en": "Wat Muang Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Hat Yao, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 2 ท่าหาดยาว โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ท่าหาดยาว",
+        "en": "Tha Hat Yao",
+        "slug": "tha-hat-yao"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-noi-04451305006"
+    }
+  },
+  {
+    "id": "62245130001",
+    "name": {
+      "th": "วัดเวฬุวันขันธมาลา",
+      "en": "Wat Weluwan Khanthamala"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Sawang, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 7 โนนเจริญ ศรีสว่าง โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ศรีสว่าง",
+        "en": "Si Sawang",
+        "slug": "si-sawang"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-weluwan-khanthamala-62245130001"
+    }
+  },
+  {
+    "id": "67145130001",
+    "name": {
+      "th": "วัดบ้านโพนทอง",
+      "en": "Wat Ban Phon Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Hat Yao, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 4 ศรีโพนทอง ท่าหาดยาว โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ท่าหาดยาว",
+        "en": "Tha Hat Yao",
+        "slug": "tha-hat-yao"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phon-thong-67145130001"
+    }
+  }
+]

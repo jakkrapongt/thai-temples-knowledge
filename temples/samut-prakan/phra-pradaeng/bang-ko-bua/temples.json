@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02110412001",
+    "name": {
+      "th": "วัดบางกอบัว",
+      "en": "Bang Kor Bua Temple"
+    },
+    "address": {
+      "en_full": "Moo 3, Ephchrhuengs Road, Bang Ko Bua, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 3 ถนนเพชรหึงส์ บางกอบัว พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางกอบัว",
+        "en": "Bang Ko Bua",
+        "slug": "bang-ko-bua"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/bang-kor-bua-temple-02110412001"
+    }
+  }
+]

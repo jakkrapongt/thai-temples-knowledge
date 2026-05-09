@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140618001",
+    "name": {
+      "th": "วัดทำเลไทย",
+      "en": "Wat Thamle Thai"
+    },
+    "address": {
+      "en_full": "Moo 1, Khanon Luang, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 1 ขนอนหลวง บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "ขนอนหลวง",
+        "en": "Khanon Luang",
+        "slug": "khanon-luang"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamle-thai-02140618001"
+    }
+  },
+  {
+    "id": "02140618002",
+    "name": {
+      "th": "วัดโปรดสัตว์",
+      "en": "Wat Prot Sat"
+    },
+    "address": {
+      "en_full": "Moo 2, Khanon Luang, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 2 ขนอนหลวง บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "ขนอนหลวง",
+        "en": "Khanon Luang",
+        "slug": "khanon-luang"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prot-sat-02140618002"
+    }
+  },
+  {
+    "id": "02140618003",
+    "name": {
+      "th": "วัดทองบ่อ",
+      "en": "Wat Thong Bo"
+    },
+    "address": {
+      "en_full": "Moo 4, Khanon Luang, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 4 ขนอนหลวง บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "ขนอนหลวง",
+        "en": "Khanon Luang",
+        "slug": "khanon-luang"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-bo-02140618003"
+    }
+  }
+]

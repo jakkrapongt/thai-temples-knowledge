@@ -1,0 +1,557 @@
+[
+  {
+    "id": "02740201001",
+    "name": {
+      "th": "วัดดอนไก่ดี",
+      "en": "Wat Don Kai Di"
+    },
+    "address": {
+      "en_full": "Talat Krathum Baen, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "ตลาดกระทุ่มแบน กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "ตลาดกระทุ่มแบน",
+        "en": "Talat Krathum Baen",
+        "slug": "talat-krathum-baen"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-kai-di-02740201001"
+    }
+  },
+  {
+    "id": "02740202001",
+    "name": {
+      "th": "วัดอ้อมน้อย",
+      "en": "Wat Om Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Om Noi, Krathum Baen, Samut Sakhon, 74130",
+      "th_full": "หมู่ 4 อ้อมน้อย กระทุ่มแบน สมุทรสาคร 74130",
+      "subdistrict": {
+        "th": "อ้อมน้อย",
+        "en": "Om Noi",
+        "slug": "om-noi"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-om-noi-02740202001"
+    }
+  },
+  {
+    "id": "02740202002",
+    "name": {
+      "th": "วัดศรีสำราญราษฎร์บำรุง",
+      "en": "Wat Si Samran"
+    },
+    "address": {
+      "en_full": "Moo 12, Om Noi, Krathum Baen, Samut Sakhon, 74130",
+      "th_full": "หมู่ 12 อ้อมน้อย กระทุ่มแบน สมุทรสาคร 74130",
+      "subdistrict": {
+        "th": "อ้อมน้อย",
+        "en": "Om Noi",
+        "slug": "om-noi"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-samran-02740202002"
+    }
+  },
+  {
+    "id": "02740203001",
+    "name": {
+      "th": "วัดท่าไม้",
+      "en": "Wat Tamai (Samut Sakhon)"
+    },
+    "address": {
+      "en_full": "Moo 11, Tha Mai, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 11 ท่าไม้ กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "ท่าไม้",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tamai-samut-sakhon-02740203001"
+    }
+  },
+  {
+    "id": "02740203002",
+    "name": {
+      "th": "วัดนางสาว",
+      "en": "Wat Nang Sao"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Mai, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 7 ท่าไม้ กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "ท่าไม้",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-sao-02740203002"
+    }
+  },
+  {
+    "id": "02740204001",
+    "name": {
+      "th": "วัดหนองพะอง",
+      "en": "Wat Mai Nong Pha Ong"
+    },
+    "address": {
+      "en_full": "Moo 7, Suan Luang, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 7 สวนหลวง กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "สวนหลวง",
+        "en": "Suan Luang",
+        "slug": "suan-luang"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-nong-pha-ong-02740204001"
+    }
+  },
+  {
+    "id": "02740205001",
+    "name": {
+      "th": "วัดบางยาง",
+      "en": "Wat Bang Yang"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Yang, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 1 บางยาง กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "บางยาง",
+        "en": "Bang Yang",
+        "slug": "bang-yang"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-yang-02740205001"
+    }
+  },
+  {
+    "id": "02740205002",
+    "name": {
+      "th": "วัดอ่างทอง",
+      "en": "Wat Ang Thong"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Yang, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 11 บางยาง กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "บางยาง",
+        "en": "Bang Yang",
+        "slug": "bang-yang"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ang-thong-02740205002"
+    }
+  },
+  {
+    "id": "02740205003",
+    "name": {
+      "th": "วัดท่ากระบือ",
+      "en": "Wat Tha Krabue"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Yang, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 5 บางยาง กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "บางยาง",
+        "en": "Bang Yang",
+        "slug": "bang-yang"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-krabue-02740205003"
+    }
+  },
+  {
+    "id": "02740206001",
+    "name": {
+      "th": "วัดราษฎร์บำรุง",
+      "en": "Wat Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Maduea, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 2 คลองมะเดื่อ กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "คลองมะเดื่อ",
+        "en": "Khlong Maduea",
+        "slug": "khlong-maduea"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-bamrung-02740206001"
+    }
+  },
+  {
+    "id": "02740206002",
+    "name": {
+      "th": "วัดคลองมะเดื่อ",
+      "en": "Wat Khlong Maduea"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Maduea, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 6 คลองมะเดื่อ กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "คลองมะเดื่อ",
+        "en": "Khlong Maduea",
+        "slug": "khlong-maduea"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-maduea-02740206002"
+    }
+  },
+  {
+    "id": "02740207001",
+    "name": {
+      "th": "วัดหนองนกไข่",
+      "en": "Wat Nong Nok Khai"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Nok Khai, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 4 หนองนกไข่ กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "หนองนกไข่",
+        "en": "Nong Nok Khai",
+        "slug": "nong-nok-khai"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-nok-khai-02740207001"
+    }
+  },
+  {
+    "id": "02740209001",
+    "name": {
+      "th": "วัดสุวรรณรัตนาราม",
+      "en": "Wat Suwan Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khae Rai, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 4 แคราย กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "แคราย",
+        "en": "Khae Rai",
+        "slug": "khae-rai"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-rattanaram-02740209001"
+    }
+  },
+  {
+    "id": "02740209002",
+    "name": {
+      "th": "วัดเกษตรพันธาราม",
+      "en": "Wat Kaset Phantharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Khae Rai, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 2 แคราย กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "แคราย",
+        "en": "Khae Rai",
+        "slug": "khae-rai"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaset-phantharam-02740209002"
+    }
+  },
+  {
+    "id": "02740210001",
+    "name": {
+      "th": "วัดท่าเสา",
+      "en": "Wat Tha Sao"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Sao, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 1 ท่าเสา กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "ท่าเสา",
+        "en": "Tha Sao",
+        "slug": "tha-sao"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sao-02740210001"
+    }
+  }
+]

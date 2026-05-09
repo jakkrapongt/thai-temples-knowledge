@@ -1,0 +1,483 @@
+[
+  {
+    "id": "03570308001",
+    "name": {
+      "th": "วัดลุง",
+      "en": "Wat Lung"
+    },
+    "address": {
+      "en_full": "Moo 3, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 3 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lung-03570308001"
+    }
+  },
+  {
+    "id": "03570308002",
+    "name": {
+      "th": "วัดบ้านเขียะ",
+      "en": "Wat Ban Khae"
+    },
+    "address": {
+      "en_full": "Moo 5, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 5 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khae-03570308002"
+    }
+  },
+  {
+    "id": "03570308003",
+    "name": {
+      "th": "วัดหวาย",
+      "en": "Wat Wai"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 1 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wai-03570308003"
+    }
+  },
+  {
+    "id": "03570308004",
+    "name": {
+      "th": "วัดปากอิงเหนือ",
+      "en": "Wat Pak Ing Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 2 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-ing-nuea-03570308004"
+    }
+  },
+  {
+    "id": "03570308005",
+    "name": {
+      "th": "วัดทุ่งซาง",
+      "en": "Wat Thung Pa Sang"
+    },
+    "address": {
+      "en_full": "Moo 4, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 4 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-pa-sang-03570308005"
+    }
+  },
+  {
+    "id": "03570308006",
+    "name": {
+      "th": "วัดดงหลวง",
+      "en": "Wat Dong Luang"
+    },
+    "address": {
+      "en_full": "Moo 8, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 8 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-luang-03570308006"
+    }
+  },
+  {
+    "id": "03570308007",
+    "name": {
+      "th": "วัดท่าข้ามศรีดอนชัย",
+      "en": "Wat Tha Kham Si Don Chai"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 7 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kham-si-don-chai-03570308007"
+    }
+  },
+  {
+    "id": "03570308008",
+    "name": {
+      "th": "วัดปากอิงใต้",
+      "en": "Wat Pak Ing Tai"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 2 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-ing-tai-03570308008"
+    }
+  },
+  {
+    "id": "03570308009",
+    "name": {
+      "th": "วัดร่องห้า",
+      "en": "Wat Rong Ha"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 6 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-ha-03570308009"
+    }
+  },
+  {
+    "id": "03570308010",
+    "name": {
+      "th": "วัดม่วงเจ็ดต้น",
+      "en": "Wat Muang Chet Ton"
+    },
+    "address": {
+      "en_full": "Moo 9, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 9 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-chet-ton-03570308010"
+    }
+  },
+  {
+    "id": "03570308011",
+    "name": {
+      "th": "วัดท่าเจริญ",
+      "en": "Wat Tha Charoen"
+    },
+    "address": {
+      "en_full": "Moo 10, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 10 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-charoen-03570308011"
+    }
+  },
+  {
+    "id": "03570308012",
+    "name": {
+      "th": "วัดศรีชัยมงคล",
+      "en": "Wat Si Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 12, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 12 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chai-mongkhon-03570308012"
+    }
+  },
+  {
+    "id": "03570308013",
+    "name": {
+      "th": "วัดห้าเจดีย์",
+      "en": "Wat Ha Chedi"
+    },
+    "address": {
+      "en_full": "Moo 11, Si Don Chai, Chiang Khong, Chiang Rai, 57230",
+      "th_full": "หมู่ 11 ศรีดอนชัย เชียงของ เชียงราย 57230",
+      "subdistrict": {
+        "th": "ศรีดอนชัย",
+        "en": "Si Don Chai",
+        "slug": "si-don-chai"
+      },
+      "district": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ha-chedi-03570308013"
+    }
+  }
+]

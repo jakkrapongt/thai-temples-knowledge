@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140609001",
+    "name": {
+      "th": "วัดบ้านกลิ้ง",
+      "en": "Wat Ban Kling"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Pradaeng, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 2 บางประแดง บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บางประแดง",
+        "en": "Bang Pradaeng",
+        "slug": "bang-pradaeng"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kling-02140609001"
+    }
+  },
+  {
+    "id": "02140609002",
+    "name": {
+      "th": "วัดชีปะขาว",
+      "en": "Wat Chi Pakhao"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Pradaeng, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 7 บางประแดง บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บางประแดง",
+        "en": "Bang Pradaeng",
+        "slug": "bang-pradaeng"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chi-pakhao-02140609002"
+    }
+  },
+  {
+    "id": "02140609003",
+    "name": {
+      "th": "วัดทุ่งศรีโพธิ์",
+      "en": "Wat Thung Si Pho"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Pradaeng, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 9 บางประแดง บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บางประแดง",
+        "en": "Bang Pradaeng",
+        "slug": "bang-pradaeng"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-si-pho-02140609003"
+    }
+  }
+]

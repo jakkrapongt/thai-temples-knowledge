@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100203001",
+    "name": {
+      "th": "วัดสุคันธาราม",
+      "en": "Wat Sukhan Tharam"
+    },
+    "address": {
+      "en_full": "Suan Chit Lada, Dusit, Bangkok, 10300",
+      "th_full": "แขวง สวนจิตรลดา เขต ดุสิต กรุงเทพมหานคร 10300",
+      "subdistrict": {
+        "th": "แขวง สวนจิตรลดา",
+        "en": "Suan Chit Lada",
+        "slug": "suan-chit-lada"
+      },
+      "district": {
+        "th": "เขต ดุสิต",
+        "en": "Dusit",
+        "slug": "dusit"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10300"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhan-tharam-01100203001"
+    }
+  }
+]

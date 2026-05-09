@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02170206001",
+    "name": {
+      "th": "วัดบ้านจ่า",
+      "en": "Wat Ban Cha"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Cha, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 5 บ้านจ่า บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "บ้านจ่า",
+        "en": "Ban Cha",
+        "slug": "ban-cha"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-cha-02170206001"
+    }
+  },
+  {
+    "id": "02170206002",
+    "name": {
+      "th": "วัดหนองโขลง",
+      "en": "Wat Nong Khlong"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Cha, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 1 บ้านจ่า บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "บ้านจ่า",
+        "en": "Ban Cha",
+        "slug": "ban-cha"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khlong-02170206002"
+    }
+  },
+  {
+    "id": "02170206003",
+    "name": {
+      "th": "วัดหนองชะโด",
+      "en": "Wat Nong Cha-Do"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Cha, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 4 บ้านจ่า บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "บ้านจ่า",
+        "en": "Ban Cha",
+        "slug": "ban-cha"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-cha-do-02170206003"
+    }
+  }
+]

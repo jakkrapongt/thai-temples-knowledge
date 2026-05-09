@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700901001",
+    "name": {
+      "th": "วัดเกาะศาลพระ",
+      "en": "Wat Ko San Phra"
+    },
+    "address": {
+      "en_full": "Moo 8, Ko San Phra, Wat Pleng, Ratchaburi, 70170",
+      "th_full": "หมู่ 8 เกาะศาลพระ วัดเพลง ราชบุรี 70170",
+      "subdistrict": {
+        "th": "เกาะศาลพระ",
+        "en": "Ko San Phra",
+        "slug": "ko-san-phra"
+      },
+      "district": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-san-phra-02700901001"
+    }
+  },
+  {
+    "id": "02700901002",
+    "name": {
+      "th": "วัดเวียงทุน",
+      "en": "Wat Wiang Thun"
+    },
+    "address": {
+      "en_full": "Moo 2, Ko San Phra, Wat Pleng, Ratchaburi, 70170",
+      "th_full": "หมู่ 2 เกาะศาลพระ วัดเพลง ราชบุรี 70170",
+      "subdistrict": {
+        "th": "เกาะศาลพระ",
+        "en": "Ko San Phra",
+        "slug": "ko-san-phra"
+      },
+      "district": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiang-thun-02700901002"
+    }
+  },
+  {
+    "id": "02700901003",
+    "name": {
+      "th": "วัดหนองเกษร",
+      "en": "Wat Nong Keson"
+    },
+    "address": {
+      "en_full": "Moo 1, Ko San Phra, Wat Pleng, Ratchaburi, 70170",
+      "th_full": "หมู่ 1 เกาะศาลพระ วัดเพลง ราชบุรี 70170",
+      "subdistrict": {
+        "th": "เกาะศาลพระ",
+        "en": "Ko San Phra",
+        "slug": "ko-san-phra"
+      },
+      "district": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-keson-02700901003"
+    }
+  }
+]

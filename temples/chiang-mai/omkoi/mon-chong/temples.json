@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03501804001",
+    "name": {
+      "th": "วัดสะฐาน",
+      "en": "Wat Sa Than"
+    },
+    "address": {
+      "en_full": "Moo 8, Mon Chong, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 8 ม่อนจอง อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "ม่อนจอง",
+        "en": "Mon Chong",
+        "slug": "mon-chong"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-than-03501804001"
+    }
+  },
+  {
+    "id": "03501804002",
+    "name": {
+      "th": "วัดจอมหมอก",
+      "en": "Wat Chom Mok"
+    },
+    "address": {
+      "en_full": "Moo 6, Mon Chong, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 6 ม่อนจอง อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "ม่อนจอง",
+        "en": "Mon Chong",
+        "slug": "mon-chong"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-mok-03501804002"
+    }
+  },
+  {
+    "id": "03501804003",
+    "name": {
+      "th": "วัดสถิตบุญวาส",
+      "en": "Wat Sathit Bunwat"
+    },
+    "address": {
+      "en_full": "Moo 1, Mon Chong, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 1 ม่อนจอง อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "ม่อนจอง",
+        "en": "Mon Chong",
+        "slug": "mon-chong"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sathit-bunwat-03501804003"
+    }
+  },
+  {
+    "id": "03501804004",
+    "name": {
+      "th": "วัดกู่พฤกษาราม",
+      "en": "Wat Ku Phrueksaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Mon Chong, Omkoi, Chiang Mai, 50310",
+      "th_full": "หมู่ 2 ม่อนจอง อมก๋อย เชียงใหม่ 50310",
+      "subdistrict": {
+        "th": "ม่อนจอง",
+        "en": "Mon Chong",
+        "slug": "mon-chong"
+      },
+      "district": {
+        "th": "อมก๋อย",
+        "en": "Omkoi",
+        "slug": "omkoi"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ku-phrueksaram-03501804004"
+    }
+  }
+]

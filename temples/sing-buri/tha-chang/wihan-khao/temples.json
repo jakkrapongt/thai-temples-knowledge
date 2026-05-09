@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02170503001",
+    "name": {
+      "th": "วัดวิหารขาว",
+      "en": "Wat Wihan Khao"
+    },
+    "address": {
+      "en_full": "Moo 2, Wihan Khao, Tha Chang, Sing Buri, 16140",
+      "th_full": "หมู่ 2 วิหารขาว ท่าช้าง สิงห์บุรี 16140",
+      "subdistrict": {
+        "th": "วิหารขาว",
+        "en": "Wihan Khao",
+        "slug": "wihan-khao"
+      },
+      "district": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wihan-khao-02170503001"
+    }
+  }
+]

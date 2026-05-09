@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05820401001",
+    "name": {
+      "th": "วัดลำธาร",
+      "en": "Wat Lam Than"
+    },
+    "address": {
+      "en_full": "Moo 8, Tham, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 8 ถ้ำ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ถ้ำ",
+        "en": "Tham",
+        "slug": "tham"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-than-05820401001"
+    }
+  },
+  {
+    "id": "05820401002",
+    "name": {
+      "th": "วัดไตรรัตนากร",
+      "en": "Wat Trairattanakon"
+    },
+    "address": {
+      "en_full": "Moo 2, Tham, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 ถ้ำ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ถ้ำ",
+        "en": "Tham",
+        "slug": "tham"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trairattanakon-05820401002"
+    }
+  },
+  {
+    "id": "05820401003",
+    "name": {
+      "th": "วัดราษฎร์สโมสร",
+      "en": "Wat Rat Samosorn"
+    },
+    "address": {
+      "en_full": "Moo 6, Tham, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 6 ถ้ำ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ถ้ำ",
+        "en": "Tham",
+        "slug": "tham"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-samosorn-05820401003"
+    }
+  }
+]

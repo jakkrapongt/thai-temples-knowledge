@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05830305001",
+    "name": {
+      "th": "วัดไม้ขาว",
+      "en": "Wat Mai Khao"
+    },
+    "address": {
+      "en_full": "Moo 4, Mai Khao, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 4 ไม้ขาว ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "ไม้ขาว",
+        "en": "Mai Khao",
+        "slug": "mai-khao"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-khao-05830305001"
+    }
+  },
+  {
+    "id": "05830305002",
+    "name": {
+      "th": "วัดท่าฉัตรไชย",
+      "en": "Wat Tha Chat Chai"
+    },
+    "address": {
+      "en_full": "Moo 5, Mai Khao, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 5 ไม้ขาว ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "ไม้ขาว",
+        "en": "Mai Khao",
+        "slug": "mai-khao"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-chat-chai-05830305002"
+    }
+  }
+]

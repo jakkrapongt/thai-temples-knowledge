@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140814001",
+    "name": {
+      "th": "วัดลาดชิด",
+      "en": "Wat Ladchid"
+    },
+    "address": {
+      "en_full": "Moo 6, Lat Chit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 6 ลาดชิด ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ลาดชิด",
+        "en": "Lat Chit",
+        "slug": "lat-chit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ladchid-02140814001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640801001",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Ban Pa Kha Rat Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Si Nakhon, Si Nakhon, Sukhothai, 64180",
+      "th_full": "หมู่ 9 ศรีนคร ศรีนคร สุโขทัย 64180",
+      "subdistrict": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "district": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64180"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pa-kha-rat-sattha-tham-03640801001"
+    }
+  },
+  {
+    "id": "03640801002",
+    "name": {
+      "th": "วัดบ้านเหมือง",
+      "en": "Wat Ban Muaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Nakhon, Si Nakhon, Sukhothai, 64180",
+      "th_full": "หมู่ 2 ศรีนคร ศรีนคร สุโขทัย 64180",
+      "subdistrict": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "district": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-muaeng-03640801002"
+    }
+  },
+  {
+    "id": "03640801003",
+    "name": {
+      "th": "วัดบ่อทองอุดมธรรม",
+      "en": "Wat Bo Thong Udon Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Nakhon, Si Nakhon, Sukhothai, 64180",
+      "th_full": "หมู่ 1 ศรีนคร ศรีนคร สุโขทัย 64180",
+      "subdistrict": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "district": {
+        "th": "ศรีนคร",
+        "en": "Si Nakhon",
+        "slug": "si-nakhon"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-thong-udon-tham-03640801003"
+    }
+  }
+]

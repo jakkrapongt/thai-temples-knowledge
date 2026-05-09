@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730610001",
+    "name": {
+      "th": "วัดนครชื่นชุ่ม",
+      "en": "Wat Nakhon Chuenchum"
+    },
+    "address": {
+      "en_full": "Moo 7, Krathum Lom, Sam Phran, Nakhon Pathom, 73220",
+      "th_full": "หมู่ 7 กระทุ่มล้ม สามพราน นครปฐม 73220",
+      "subdistrict": {
+        "th": "กระทุ่มล้ม",
+        "en": "Krathum Lom",
+        "slug": "krathum-lom"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nakhon-chuenchum-02730610001"
+    }
+  },
+  {
+    "id": "02730610002",
+    "name": {
+      "th": "วัดเพลินเพชร",
+      "en": "Wat Phren  Phet"
+    },
+    "address": {
+      "en_full": "Moo 3, Krathum Lom, Sam Phran, Nakhon Pathom, 73220",
+      "th_full": "หมู่ 3 กระทุ่มล้ม สามพราน นครปฐม 73220",
+      "subdistrict": {
+        "th": "กระทุ่มล้ม",
+        "en": "Krathum Lom",
+        "slug": "krathum-lom"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phren-phet-02730610002"
+    }
+  }
+]

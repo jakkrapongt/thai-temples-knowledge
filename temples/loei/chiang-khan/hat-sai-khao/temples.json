@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04420308001",
+    "name": {
+      "th": "วัดธรรมาสามัคคี",
+      "en": "Wat Thamma Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 1, Hat Sai Khao, Chiang Khan, Loei, 42110",
+      "th_full": "หมู่ 1 หาดทรายขาว เชียงคาน เลย 42110",
+      "subdistrict": {
+        "th": "หาดทรายขาว",
+        "en": "Hat Sai Khao",
+        "slug": "hat-sai-khao"
+      },
+      "district": {
+        "th": "เชียงคาน",
+        "en": "Chiang Khan",
+        "slug": "chiang-khan"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamma-samakkhi-04420308001"
+    }
+  },
+  {
+    "id": "04420308002",
+    "name": {
+      "th": "วัดบ้านผามุม(ผามุมอรัญญา)",
+      "en": "Wat Ban Pha Mum (Pha Mum Aranya)"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Sai Khao, Chiang Khan, Loei, 42110",
+      "th_full": "หมู่ 2 หาดทรายขาว เชียงคาน เลย 42110",
+      "subdistrict": {
+        "th": "หาดทรายขาว",
+        "en": "Hat Sai Khao",
+        "slug": "hat-sai-khao"
+      },
+      "district": {
+        "th": "เชียงคาน",
+        "en": "Chiang Khan",
+        "slug": "chiang-khan"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pha-mum-pha-mum-aranya-04420308002"
+    }
+  },
+  {
+    "id": "63142030002",
+    "name": {
+      "th": "วัดห้วยสีดา",
+      "en": "Wat Huai Si Da"
+    },
+    "address": {
+      "en_full": "Moo 4, Hat Sai Khao, Chiang Khan, Loei, 42110",
+      "th_full": "หมู่ 4 ห้วยสีดา หาดทรายขาว เชียงคาน เลย 42110",
+      "subdistrict": {
+        "th": "หาดทรายขาว",
+        "en": "Hat Sai Khao",
+        "slug": "hat-sai-khao"
+      },
+      "district": {
+        "th": "เชียงคาน",
+        "en": "Chiang Khan",
+        "slug": "chiang-khan"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-si-da-63142030002"
+    }
+  }
+]

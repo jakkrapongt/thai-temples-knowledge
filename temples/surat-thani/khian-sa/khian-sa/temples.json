@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841401001",
+    "name": {
+      "th": "วัดดอนพยอม",
+      "en": "Wat Don Phayom"
+    },
+    "address": {
+      "en_full": "Moo 3, Khian Sa, Khian Sa, Surat Thani, 84260",
+      "th_full": "หมู่ 3 เคียนซา เคียนซา สุราษฎร์ธานี 84260",
+      "subdistrict": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "district": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phayom-05841401001"
+    }
+  },
+  {
+    "id": "05841401002",
+    "name": {
+      "th": "วัดเพ็งประดิษฐาราม",
+      "en": "Wat Pheng Pradit Tharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Khian Sa, Khian Sa, Surat Thani, 84260",
+      "th_full": "หมู่ 1 เคียนซา เคียนซา สุราษฎร์ธานี 84260",
+      "subdistrict": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "district": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pheng-pradit-tharam-05841401002"
+    }
+  },
+  {
+    "id": "65184140001",
+    "name": {
+      "th": "วัดปลายหริกศรัทธาราม",
+      "en": "Wat Plai Harik Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Khian Sa, Khian Sa, Surat Thani, 84260",
+      "th_full": "หมู่ 2 ปลายหริก เคียนซา เคียนซา สุราษฎร์ธานี 84260",
+      "subdistrict": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "district": {
+        "th": "เคียนซา",
+        "en": "Khian Sa",
+        "slug": "khian-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plai-harik-sattharam-65184140001"
+    }
+  }
+]

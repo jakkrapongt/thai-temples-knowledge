@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860307001",
+    "name": {
+      "th": "วัดไชยราช",
+      "en": "Wat Chai Rat"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Chai Rat, Pathio, Chumphon, 86210",
+      "th_full": "หมู่ 4 เขาไชยราช ปะทิว ชุมพร 86210",
+      "subdistrict": {
+        "th": "เขาไชยราช",
+        "en": "Khao Chai Rat",
+        "slug": "khao-chai-rat"
+      },
+      "district": {
+        "th": "ปะทิว",
+        "en": "Pathio",
+        "slug": "pathio"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-rat-05860307001"
+    }
+  },
+  {
+    "id": "05860307003",
+    "name": {
+      "th": "วัดทรายแก้ว",
+      "en": "Wat Sai Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 9, Khao Chai Rat, Pathio, Chumphon, 86210",
+      "th_full": "หมู่ 9 เขาไชยราช ปะทิว ชุมพร 86210",
+      "subdistrict": {
+        "th": "เขาไชยราช",
+        "en": "Khao Chai Rat",
+        "slug": "khao-chai-rat"
+      },
+      "district": {
+        "th": "ปะทิว",
+        "en": "Pathio",
+        "slug": "pathio"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-kaeo-05860307003"
+    }
+  },
+  {
+    "id": "67286030001",
+    "name": {
+      "th": "วัดป่ารูปสูง",
+      "en": "Wat Parupsung"
+    },
+    "address": {
+      "en_full": "Moo 8, Khao Chai Rat, Pathio, Chumphon, 86210",
+      "th_full": "หมู่ 8 ชัยพฤกษ์ เขาไชยราช ปะทิว ชุมพร 86210",
+      "subdistrict": {
+        "th": "เขาไชยราช",
+        "en": "Khao Chai Rat",
+        "slug": "khao-chai-rat"
+      },
+      "district": {
+        "th": "ปะทิว",
+        "en": "Pathio",
+        "slug": "pathio"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-parupsung-67286030001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02750213001",
+    "name": {
+      "th": "วัดปราโมทย์",
+      "en": "Wat Pramote"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Pramot, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 2 บ้านปราโมทย์ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บ้านปราโมทย์",
+        "en": "Ban Pramot",
+        "slug": "ban-pramot"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pramote-02750213001"
+    }
+  }
+]

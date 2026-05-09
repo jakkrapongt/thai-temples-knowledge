@@ -1,0 +1,668 @@
+[
+  {
+    "id": "04470701001",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 9, Nikhom Nam Un, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 9 นิคมน้ำอูน นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04470701001"
+    }
+  },
+  {
+    "id": "04470701002",
+    "name": {
+      "th": "วัดศรีสำราญ",
+      "en": "Wat Si Samran"
+    },
+    "address": {
+      "en_full": "Moo 5, Nikhom Nam Un, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 5 นิคมน้ำอูน นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-samran-04470701002"
+    }
+  },
+  {
+    "id": "04470701003",
+    "name": {
+      "th": "วัดนิคมพัฒนา",
+      "en": "Wat Nikhom Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 3, Nikhom Nam Un, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 3 นิคมพัฒนา นิคมน้ำอูน นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-phatthana-04470701003"
+    }
+  },
+  {
+    "id": "04470701004",
+    "name": {
+      "th": "วัดภูด่านแต้",
+      "en": "Wat Phu Dan Tae"
+    },
+    "address": {
+      "en_full": "Moo 6, Nikhom Nam Un, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 6 นิคมน้ำอูน นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-dan-tae-04470701004"
+    }
+  },
+  {
+    "id": "04470701005",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 7, Nikhom Nam Un, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 7 นิคมน้ำอูน นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-04470701005"
+    }
+  },
+  {
+    "id": "04470702001",
+    "name": {
+      "th": "วัดศิริมงคล",
+      "en": "Wat Siri Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Pling, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 1 หนองปลิง นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองปลิง",
+        "en": "Nong Pling",
+        "slug": "nong-pling"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-mongkhon-04470702001"
+    }
+  },
+  {
+    "id": "04470702002",
+    "name": {
+      "th": "วัดศรีชมภู",
+      "en": "Wat Si Chomphu"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Pling, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 2 หนองปลิง นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองปลิง",
+        "en": "Nong Pling",
+        "slug": "nong-pling"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chomphu-04470702002"
+    }
+  },
+  {
+    "id": "04470702003",
+    "name": {
+      "th": "วัดโพนสูง",
+      "en": "Wat Phon Sung"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Pling, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 5 หนองปลิง นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองปลิง",
+        "en": "Nong Pling",
+        "slug": "nong-pling"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-sung-04470702003"
+    }
+  },
+  {
+    "id": "04470702004",
+    "name": {
+      "th": "วัดทันสมัย",
+      "en": "Wat Than Samai"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Pling, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 3 หนองปลิง นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองปลิง",
+        "en": "Nong Pling",
+        "slug": "nong-pling"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-than-samai-04470702004"
+    }
+  },
+  {
+    "id": "04470702005",
+    "name": {
+      "th": "วัดป่าหนองปลิง",
+      "en": "Wat Pa Nong Pling"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Pling, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 2 หนองปลิง นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองปลิง",
+        "en": "Nong Pling",
+        "slug": "nong-pling"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-pling-04470702005"
+    }
+  },
+  {
+    "id": "04470703001",
+    "name": {
+      "th": "วัดนาล้อม",
+      "en": "Wat Na Lom Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Bua, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 1 หนองบัว นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-lom-wanaram-04470703001"
+    }
+  },
+  {
+    "id": "04470703002",
+    "name": {
+      "th": "วัดโนนสูง",
+      "en": "Wat Non Sung Sittharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Bua, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 3 หนองบัว นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sung-sittharam-04470703002"
+    }
+  },
+  {
+    "id": "04470703003",
+    "name": {
+      "th": "วัดโนนหัวช้าง",
+      "en": "Wat Non Hua Chang"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Bua, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 4 หนองบัว นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-hua-chang-04470703003"
+    }
+  },
+  {
+    "id": "04470704001",
+    "name": {
+      "th": "วัดหนองปลิงพุ่ม",
+      "en": "Wat Nong Pling Phum"
+    },
+    "address": {
+      "en_full": "Moo 3, *Suwannakarm, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 3 สุวรรณคาม นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "สุวรรณคาม",
+        "en": "*Suwannakarm",
+        "slug": "suwannakarm"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pling-phum-04470704001"
+    }
+  },
+  {
+    "id": "04470704002",
+    "name": {
+      "th": "วัดดงภูทอง",
+      "en": "Wat Dong Phu Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, *Suwannakarm, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 7 สุวรรณคาม นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "สุวรรณคาม",
+        "en": "*Suwannakarm",
+        "slug": "suwannakarm"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-phu-thong-04470704002"
+    }
+  },
+  {
+    "id": "04470704003",
+    "name": {
+      "th": "วัดสุวรรณราษฎร์",
+      "en": "Wat Suwannarat"
+    },
+    "address": {
+      "en_full": "Moo 5, *Suwannakarm, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 5 สุวรรณคาม นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "สุวรรณคาม",
+        "en": "*Suwannakarm",
+        "slug": "suwannakarm"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwannarat-04470704003"
+    }
+  },
+  {
+    "id": "04470704004",
+    "name": {
+      "th": "วัดกลางโพธิ์ชัย",
+      "en": "Wat Klang Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, *Suwannakarm, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 1 สุวรรณคาม นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "สุวรรณคาม",
+        "en": "*Suwannakarm",
+        "slug": "suwannakarm"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-pho-chai-04470704004"
+    }
+  },
+  {
+    "id": "63247070001",
+    "name": {
+      "th": "วัดป่าเทพนิมิต",
+      "en": "Wat PhaThep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 1, Nikhom Nam Un, Nikhom Nam Un, Sakon Nakhon, 47270",
+      "th_full": "หมู่ 1 ห้วยเหล็กไฟ นิคมน้ำอูน นิคมน้ำอูน สกลนคร 47270",
+      "subdistrict": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "district": {
+        "th": "นิคมน้ำอูน",
+        "en": "Nikhom Nam Un",
+        "slug": "nikhom-nam-un"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phathep-nimit-63247070001"
+    }
+  }
+]

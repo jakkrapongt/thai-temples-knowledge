@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02250602001",
+    "name": {
+      "th": "วัดบางกระเบา",
+      "en": "Wat Bang Krabao"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Krabao, Ban Sang, Prachin Buri, 25150",
+      "th_full": "หมู่ 6 บางกระเบา บ้านสร้าง ปราจีนบุรี 25150",
+      "subdistrict": {
+        "th": "บางกระเบา",
+        "en": "Bang Krabao",
+        "slug": "bang-krabao"
+      },
+      "district": {
+        "th": "บ้านสร้าง",
+        "en": "Ban Sang",
+        "slug": "ban-sang"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25150"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-krabao-02250602001"
+    }
+  },
+  {
+    "id": "02250602002",
+    "name": {
+      "th": "วัดพระธาตุพงษ์คุณ",
+      "en": "Wat Phrathat Phong Khun"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Krabao, Ban Sang, Prachin Buri, 25150",
+      "th_full": "หมู่ 9 บางกระเบา บ้านสร้าง ปราจีนบุรี 25150",
+      "subdistrict": {
+        "th": "บางกระเบา",
+        "en": "Bang Krabao",
+        "slug": "bang-krabao"
+      },
+      "district": {
+        "th": "บ้านสร้าง",
+        "en": "Ban Sang",
+        "slug": "ban-sang"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathat-phong-khun-02250602002"
+    }
+  }
+]

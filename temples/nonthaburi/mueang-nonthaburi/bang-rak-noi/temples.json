@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02120110001",
+    "name": {
+      "th": "วัดบางรักน้อย",
+      "en": "Wat Bang Rak Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Rak Noi, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 3 บางรักน้อย บางรักน้อย เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "บางรักน้อย",
+        "en": "Bang Rak Noi",
+        "slug": "bang-rak-noi"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-rak-noi-02120110001"
+    }
+  }
+]

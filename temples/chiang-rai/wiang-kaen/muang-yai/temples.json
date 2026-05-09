@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03571301001",
+    "name": {
+      "th": "วัดม่วง",
+      "en": "Wat Muang Rueang"
+    },
+    "address": {
+      "en_full": "Moo 3, Muang Yai, Wiang Kaen, Chiang Rai, 57310",
+      "th_full": "หมู่ 3 ม่วงยาย เวียงแก่น เชียงราย 57310",
+      "subdistrict": {
+        "th": "ม่วงยาย",
+        "en": "Muang Yai",
+        "slug": "muang-yai"
+      },
+      "district": {
+        "th": "เวียงแก่น",
+        "en": "Wiang Kaen",
+        "slug": "wiang-kaen"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-rueang-03571301001"
+    }
+  },
+  {
+    "id": "03571301002",
+    "name": {
+      "th": "วัดยาย",
+      "en": "Wat Yai Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Muang Yai, Wiang Kaen, Chiang Rai, 57310",
+      "th_full": "หมู่ 2 ม่วงยาย เวียงแก่น เชียงราย 57310",
+      "subdistrict": {
+        "th": "ม่วงยาย",
+        "en": "Muang Yai",
+        "slug": "muang-yai"
+      },
+      "district": {
+        "th": "เวียงแก่น",
+        "en": "Wiang Kaen",
+        "slug": "wiang-kaen"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-nuea-03571301002"
+    }
+  },
+  {
+    "id": "03571301003",
+    "name": {
+      "th": "วัดห้วยลึก",
+      "en": "Wat Huai Luek"
+    },
+    "address": {
+      "en_full": "Moo 4, Muang Yai, Wiang Kaen, Chiang Rai, 57310",
+      "th_full": "หมู่ 4 ห้วยลึก ม่วงยาย เวียงแก่น เชียงราย 57310",
+      "subdistrict": {
+        "th": "ม่วงยาย",
+        "en": "Muang Yai",
+        "slug": "muang-yai"
+      },
+      "district": {
+        "th": "เวียงแก่น",
+        "en": "Wiang Kaen",
+        "slug": "wiang-kaen"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-luek-03571301003"
+    }
+  },
+  {
+    "id": "03571301004",
+    "name": {
+      "th": "วัดหลู้",
+      "en": "Wat Lu"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Yai, Wiang Kaen, Chiang Rai, 57310",
+      "th_full": "หมู่ 1 ม่วงยาย เวียงแก่น เชียงราย 57310",
+      "subdistrict": {
+        "th": "ม่วงยาย",
+        "en": "Muang Yai",
+        "slug": "muang-yai"
+      },
+      "district": {
+        "th": "เวียงแก่น",
+        "en": "Wiang Kaen",
+        "slug": "wiang-kaen"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lu-03571301004"
+    }
+  }
+]

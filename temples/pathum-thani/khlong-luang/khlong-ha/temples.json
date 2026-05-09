@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02130205001",
+    "name": {
+      "th": "วัดหัตถสารเกษตร",
+      "en": "Wat Hatthasan Kaset"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Ha, Khlong Luang, Pathum Thani, 12120",
+      "th_full": "หมู่ 8 คลองห้า คลองหลวง ปทุมธานี 12120",
+      "subdistrict": {
+        "th": "คลองห้า",
+        "en": "Khlong Ha",
+        "slug": "khlong-ha"
+      },
+      "district": {
+        "th": "คลองหลวง",
+        "en": "Khlong Luang",
+        "slug": "khlong-luang"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hatthasan-kaset-02130205001"
+    }
+  },
+  {
+    "id": "02130205002",
+    "name": {
+      "th": "วัดศิริจันทาราม",
+      "en": "Wat Siri Chantharam"
+    },
+    "address": {
+      "en_full": "Moo 13, Khlong Ha, Khlong Luang, Pathum Thani, 12120",
+      "th_full": "หมู่ 13 คลองห้า คลองหลวง ปทุมธานี 12120",
+      "subdistrict": {
+        "th": "คลองห้า",
+        "en": "Khlong Ha",
+        "slug": "khlong-ha"
+      },
+      "district": {
+        "th": "คลองหลวง",
+        "en": "Khlong Luang",
+        "slug": "khlong-luang"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-chantharam-02130205002"
+    }
+  },
+  {
+    "id": "02130205003",
+    "name": {
+      "th": "วัดแสวงสามัคคีธรรม",
+      "en": "Wat Sawaeng Samakkhitham"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Ha, Khlong Luang, Pathum Thani, 12120",
+      "th_full": "หมู่ 2 คลองห้า คลองหลวง ปทุมธานี 12120",
+      "subdistrict": {
+        "th": "คลองห้า",
+        "en": "Khlong Ha",
+        "slug": "khlong-ha"
+      },
+      "district": {
+        "th": "คลองหลวง",
+        "en": "Khlong Luang",
+        "slug": "khlong-luang"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawaeng-samakkhitham-02130205003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240106001",
+    "name": {
+      "th": "วัดทดราษฏร์เจริญมณีฤทธิ์",
+      "en": "Wat Thotsarat Charoen Mani Rit"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Phai, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 7 บางไผ่ เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางไผ่",
+        "en": "Bang Phai",
+        "slug": "bang-phai"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thotsarat-charoen-mani-rit-02240106001"
+    }
+  }
+]

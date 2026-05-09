@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210503001",
+    "name": {
+      "th": "วัดเกาะ",
+      "en": "Wat Ko"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Taphan, Ban Khai, Rayong, 21120",
+      "th_full": "หมู่ 1 หนองตะพาน บ้านค่าย ระยอง 21120",
+      "subdistrict": {
+        "th": "หนองตะพาน",
+        "en": "Nong Taphan",
+        "slug": "nong-taphan"
+      },
+      "district": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-02210503001"
+    }
+  },
+  {
+    "id": "02210503002",
+    "name": {
+      "th": "วัดหนองสะพาน",
+      "en": "Wat Nong Saphan"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Taphan, Ban Khai, Rayong, 21120",
+      "th_full": "หมู่ 3 หนองตะพาน บ้านค่าย ระยอง 21120",
+      "subdistrict": {
+        "th": "หนองตะพาน",
+        "en": "Nong Taphan",
+        "slug": "nong-taphan"
+      },
+      "district": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-saphan-02210503002"
+    }
+  },
+  {
+    "id": "02210503003",
+    "name": {
+      "th": "วัดปากป่า",
+      "en": "Wat Pak Pa"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Taphan, Ban Khai, Rayong, 21120",
+      "th_full": "หมู่ 4 หนองตะพาน บ้านค่าย ระยอง 21120",
+      "subdistrict": {
+        "th": "หนองตะพาน",
+        "en": "Nong Taphan",
+        "slug": "nong-taphan"
+      },
+      "district": {
+        "th": "บ้านค่าย",
+        "en": "Ban Khai",
+        "slug": "ban-khai"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-pa-02210503003"
+    }
+  }
+]

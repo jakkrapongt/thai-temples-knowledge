@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05802202001",
+    "name": {
+      "th": "วัดจันดี",
+      "en": "Wat Chan Di"
+    },
+    "address": {
+      "en_full": "Moo 1, Lak Chang, Chang Klang, Nakhon Si Thammarat, 80250",
+      "th_full": "หมู่ 1 หลักช้าง ช้างกลาง นครศรีธรรมราช 80250",
+      "subdistrict": {
+        "th": "หลักช้าง",
+        "en": "Lak Chang",
+        "slug": "lak-chang"
+      },
+      "district": {
+        "th": "ช้างกลาง",
+        "en": "Chang Klang",
+        "slug": "chang-klang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-di-05802202001"
+    }
+  },
+  {
+    "id": "05802202002",
+    "name": {
+      "th": "วัดธาตุน้อย",
+      "en": "-"
+    },
+    "address": {
+      "en_full": "Moo 1, Lak Chang, Chang Klang, Nakhon Si Thammarat, 80250",
+      "th_full": "หมู่ 1 หลักช้าง ช้างกลาง นครศรีธรรมราช 80250",
+      "subdistrict": {
+        "th": "หลักช้าง",
+        "en": "Lak Chang",
+        "slug": "lak-chang"
+      },
+      "district": {
+        "th": "ช้างกลาง",
+        "en": "Chang Klang",
+        "slug": "chang-klang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/-05802202002"
+    }
+  }
+]

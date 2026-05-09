@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130401001",
+    "name": {
+      "th": "วัดแสงมณี",
+      "en": "Wat Saeng Mani"
+    },
+    "address": {
+      "en_full": "Moo 3, Bueng Ba, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 3 บึงบา หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "บึงบา",
+        "en": "Bueng Ba",
+        "slug": "bueng-ba"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-mani-02130401001"
+    }
+  },
+  {
+    "id": "02130401002",
+    "name": {
+      "th": "วัดบึงบาประภาสะวัต",
+      "en": "Wat Bueng Ba Praphasawat"
+    },
+    "address": {
+      "en_full": "Moo 5, Bueng Ba, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 5 บึงบา หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "บึงบา",
+        "en": "Bueng Ba",
+        "slug": "bueng-ba"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-ba-praphasawat-02130401002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03510204005",
+    "name": {
+      "th": "วัดปงแม่ลอบ",
+      "en": "Wat Pong Mae Lop"
+    },
+    "address": {
+      "en_full": "31, Moo 1, Tha Mae Lop, Mae Tha, Lamphun, 51170",
+      "th_full": "31 หมู่ 1 ปงแม่ลอบ ทาแม่ลอบ แม่ทา ลำพูน 51170",
+      "subdistrict": {
+        "th": "ทาแม่ลอบ",
+        "en": "Tha Mae Lop",
+        "slug": "tha-mae-lop"
+      },
+      "district": {
+        "th": "แม่ทา",
+        "en": "Mae Tha",
+        "slug": "mae-tha"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-mae-lop-03510204005"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740303001",
+    "name": {
+      "th": "วัดยกกระบัตร",
+      "en": "Wat Yok Krabat"
+    },
+    "address": {
+      "en_full": "Moo 6, Yokkrabat, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 6 ยกกระบัตร บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "ยกกระบัตร",
+        "en": "Yokkrabat",
+        "slug": "yokkrabat"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yok-krabat-02740303001"
+    }
+  },
+  {
+    "id": "02740303002",
+    "name": {
+      "th": "วัดหลักสี่ราษฎร์สโมสร",
+      "en": "Wat Lak Si Rat Samoson"
+    },
+    "address": {
+      "en_full": "Moo 2, Yokkrabat, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 2 ยกกระบัตร บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "ยกกระบัตร",
+        "en": "Yokkrabat",
+        "slug": "yokkrabat"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-si-rat-samoson-02740303002"
+    }
+  }
+]

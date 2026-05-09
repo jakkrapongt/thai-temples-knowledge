@@ -1,0 +1,261 @@
+[
+  {
+    "id": "05940101001",
+    "name": {
+      "th": "วัดนพวงศาราม",
+      "en": "Wat Nopphawong Saram"
+    },
+    "address": {
+      "en_full": "Moo 1, Sabarang, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 สะบารัง เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "สะบารัง",
+        "en": "Sabarang",
+        "slug": "sabarang"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nopphawong-saram-05940101001"
+    }
+  },
+  {
+    "id": "05940102001",
+    "name": {
+      "th": "วัดตานีนรสโมสร",
+      "en": "Wat Tani Nora Samoson"
+    },
+    "address": {
+      "en_full": "Moo 1, Ano Ru, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 อาเนาะรู เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "อาเนาะรู",
+        "en": "Ano Ru",
+        "slug": "ano-ru"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tani-nora-samoson-05940102001"
+    }
+  },
+  {
+    "id": "05940102002",
+    "name": {
+      "th": "วัดนิกรชนาราม",
+      "en": "Wat Nikon Thanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Ano Ru, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 2 อาเนาะรู เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "อาเนาะรู",
+        "en": "Ano Ru",
+        "slug": "ano-ru"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikon-thanaram-05940102002"
+    }
+  },
+  {
+    "id": "05940108001",
+    "name": {
+      "th": "วัดบ้านดี",
+      "en": "Wat Ban Di"
+    },
+    "address": {
+      "en_full": "Moo 3, Barahom, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 3 บาราโหม เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "บาราโหม",
+        "en": "Barahom",
+        "slug": "barahom"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-di-05940108001"
+    }
+  },
+  {
+    "id": "05940109001",
+    "name": {
+      "th": "วัดสันติการาม",
+      "en": "Wat Santikaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Paka Harang, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 ปะกาฮะรัง เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "ปะกาฮะรัง",
+        "en": "Paka Harang",
+        "slug": "paka-harang"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santikaram-05940109001"
+    }
+  },
+  {
+    "id": "05940110001",
+    "name": {
+      "th": "วัดหลักเมือง",
+      "en": "Wat Lak Mueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ru Samilae, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 รูสะมิแล เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "รูสะมิแล",
+        "en": "Ru Samilae",
+        "slug": "ru-samilae"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-mueang-05940110001"
+    }
+  },
+  {
+    "id": "05940110002",
+    "name": {
+      "th": "วัดขจรประชาราม",
+      "en": "Wat Khachon Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Ru Samilae, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 รูสะมิแล เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "รูสะมิแล",
+        "en": "Ru Samilae",
+        "slug": "ru-samilae"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khachon-pracharam-05940110002"
+    }
+  }
+]

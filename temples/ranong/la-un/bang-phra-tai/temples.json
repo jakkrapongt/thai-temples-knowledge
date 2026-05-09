@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850203001",
+    "name": {
+      "th": "วัดโพธิ์ทอง",
+      "en": "Wat Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Phra Tai, La-un, Ranong, 85130",
+      "th_full": "หมู่ 1 บางพระใต้ ละอุ่น ระนอง 85130",
+      "subdistrict": {
+        "th": "บางพระใต้",
+        "en": "Bang Phra Tai",
+        "slug": "bang-phra-tai"
+      },
+      "district": {
+        "th": "ละอุ่น",
+        "en": "La-un",
+        "slug": "la-un"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thong-05850203001"
+    }
+  }
+]

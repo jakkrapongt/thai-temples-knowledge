@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920204001",
+    "name": {
+      "th": "วัดสีหราษฎร์ศรัทธา",
+      "en": "Wat Siharat Sattha"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Pao, Kantang, Trang, 92110",
+      "th_full": "หมู่ 6 บางเป้า กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "บางเป้า",
+        "en": "Bang Pao",
+        "slug": "bang-pao"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siharat-sattha-05920204001"
+    }
+  },
+  {
+    "id": "05920204002",
+    "name": {
+      "th": "วัดแว่นฟ้าธรรมาวาส",
+      "en": "Wat Waen Fa Thammawat"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Pao, Kantang, Trang, 92110",
+      "th_full": "หมู่ 5 บางเป้า กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "บางเป้า",
+        "en": "Bang Pao",
+        "slug": "bang-pao"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-waen-fa-thammawat-05920204002"
+    }
+  }
+]

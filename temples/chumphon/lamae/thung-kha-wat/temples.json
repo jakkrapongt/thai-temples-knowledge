@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860504001",
+    "name": {
+      "th": "วัดทุ่งคาประชาธรรม",
+      "en": "Wat Thungkhaprachathrrm"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Kha Wat, Lamae, Chumphon, 86170",
+      "th_full": "หมู่ 1 ทุ่งคาวัด ละแม ชุมพร 86170",
+      "subdistrict": {
+        "th": "ทุ่งคาวัด",
+        "en": "Thung Kha Wat",
+        "slug": "thung-kha-wat"
+      },
+      "district": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thungkhaprachathrrm-05860504001"
+    }
+  },
+  {
+    "id": "05860504003",
+    "name": {
+      "th": "วัดโพธิมรรคาริยาราม",
+      "en": "Wat Ophthimrrkhariyaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Kha Wat, Lamae, Chumphon, 86170",
+      "th_full": "หมู่ 3 ทุ่งคาวัด ละแม ชุมพร 86170",
+      "subdistrict": {
+        "th": "ทุ่งคาวัด",
+        "en": "Thung Kha Wat",
+        "slug": "thung-kha-wat"
+      },
+      "district": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ophthimrrkhariyaram-05860504003"
+    }
+  }
+]

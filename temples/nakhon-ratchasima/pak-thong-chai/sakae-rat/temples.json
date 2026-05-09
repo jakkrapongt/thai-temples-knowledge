@@ -1,0 +1,372 @@
+[
+  {
+    "id": "04301411001",
+    "name": {
+      "th": "วัดโพธิ์นิมิตร",
+      "en": "Wat Pho Nimit"
+    },
+    "address": {
+      "en_full": "Moo 9, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 9 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-nimit-04301411001"
+    }
+  },
+  {
+    "id": "04301411002",
+    "name": {
+      "th": "วัดเก่าสะแกราช",
+      "en": "Wat Ban Kao Sakae Rat"
+    },
+    "address": {
+      "en_full": "Moo 7, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 7 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kao-sakae-rat-04301411002"
+    }
+  },
+  {
+    "id": "04301411003",
+    "name": {
+      "th": "วัดบ้านขี้เหล็ก (มหาศรีสวัสดิ์ยาราม)",
+      "en": "Wat Ban Khi Lek (Maha Si Sawat Yaram)"
+    },
+    "address": {
+      "en_full": "Moo 8, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 8 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khi-lek-maha-si-sawat-yaram-04301411003"
+    }
+  },
+  {
+    "id": "04301411004",
+    "name": {
+      "th": "วัดห้วยสะแกราช",
+      "en": "Wat Huai Sakae Rat"
+    },
+    "address": {
+      "en_full": "Moo 1, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 1 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-sakae-rat-04301411004"
+    }
+  },
+  {
+    "id": "04301411005",
+    "name": {
+      "th": "วัดสุขวัฒนาราม",
+      "en": "Wat Suk Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 2 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suk-watthanaram-04301411005"
+    }
+  },
+  {
+    "id": "04301411006",
+    "name": {
+      "th": "วัดชุมพรบวรรังสิยาราม",
+      "en": "Wat Chumphon Bawon Rangsiyaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 3 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chumphon-bawon-rangsiyaram-04301411006"
+    }
+  },
+  {
+    "id": "04301411007",
+    "name": {
+      "th": "วัดคลองเตย",
+      "en": "Wat Khlong Toei"
+    },
+    "address": {
+      "en_full": "Moo 5, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 5 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-toei-04301411007"
+    }
+  },
+  {
+    "id": "04301411008",
+    "name": {
+      "th": "วัดศรีไพโรจน์",
+      "en": "Wat Pa Si Phai Rot"
+    },
+    "address": {
+      "en_full": "Moo 3, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 3 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-phai-rot-04301411008"
+    }
+  },
+  {
+    "id": "04301411009",
+    "name": {
+      "th": "วัดบ้านโป่ง",
+      "en": "Wat Ban Pong"
+    },
+    "address": {
+      "en_full": "Moo 6, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 6 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pong-04301411009"
+    }
+  },
+  {
+    "id": "04301411010",
+    "name": {
+      "th": "วัดป่าเชตวัน",
+      "en": "Wat Pa Chetawan"
+    },
+    "address": {
+      "en_full": "Moo 3, Sakae Rat, Pak Thong Chai, Nakhon Ratchasima, 30150",
+      "th_full": "หมู่ 3 สะแกราช ปักธงชัย นครราชสีมา 30150",
+      "subdistrict": {
+        "th": "สะแกราช",
+        "en": "Sakae Rat",
+        "slug": "sakae-rat"
+      },
+      "district": {
+        "th": "ปักธงชัย",
+        "en": "Pak Thong Chai",
+        "slug": "pak-thong-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chetawan-04301411010"
+    }
+  }
+]

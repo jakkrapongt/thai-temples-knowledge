@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02130504001",
+    "name": {
+      "th": "วัดบ่อทอง",
+      "en": "Wat Bor Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Khu Khwang, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 2 คูขวาง ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คูขวาง",
+        "en": "Khu Khwang",
+        "slug": "khu-khwang"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bor-thong-02130504001"
+    }
+  }
+]

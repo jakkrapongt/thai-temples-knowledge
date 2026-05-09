@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730501001",
+    "name": {
+      "th": "วัดเกษมสุริยัมนาจ",
+      "en": "Wat Kasem Suri Yom Manat"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Len, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 2 บางเลน บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasem-suri-yom-manat-02730501001"
+    }
+  },
+  {
+    "id": "02730501002",
+    "name": {
+      "th": "วัดโฆสิตาราม",
+      "en": "Wat Kositaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Len, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 11 บางเลน บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kositaram-02730501002"
+    }
+  },
+  {
+    "id": "02730501003",
+    "name": {
+      "th": "วัดบางเลน",
+      "en": "Wat Bang Len"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Len, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 9 บางเลน บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-len-02730501003"
+    }
+  }
+]

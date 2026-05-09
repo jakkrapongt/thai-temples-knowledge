@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940801001",
+    "name": {
+      "th": "วัดสารวัน",
+      "en": "Wat Sarawan"
+    },
+    "address": {
+      "en_full": "Moo 2, Sai Thong, Mai Kaen, Pattani, 94220",
+      "th_full": "หมู่ 2 ไทรทอง ไม้แก่น ปัตตานี 94220",
+      "subdistrict": {
+        "th": "ไทรทอง",
+        "en": "Sai Thong",
+        "slug": "sai-thong"
+      },
+      "district": {
+        "th": "ไม้แก่น",
+        "en": "Mai Kaen",
+        "slug": "mai-kaen"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sarawan-05940801001"
+    }
+  }
+]

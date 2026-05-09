@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920501001",
+    "name": {
+      "th": "วัดสิเกา",
+      "en": "Wat Si Kao"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Hin, Sikao, Trang, 92150",
+      "th_full": "หมู่ 1 บ่อหิน สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "บ่อหิน",
+        "en": "Bo Hin",
+        "slug": "bo-hin"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-kao-05920501001"
+    }
+  }
+]

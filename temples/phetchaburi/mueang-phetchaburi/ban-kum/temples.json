@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760106001",
+    "name": {
+      "th": "วัดขุนตรา",
+      "en": "Wat Khun Tra"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Kum, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 2 บ้านกุ่ม เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "บ้านกุ่ม",
+        "en": "Ban Kum",
+        "slug": "ban-kum"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-tra-02760106001"
+    }
+  },
+  {
+    "id": "02760106002",
+    "name": {
+      "th": "วัดบันไดทอง",
+      "en": "Wat Bandai Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Kum, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 5 บ้านกุ่ม เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "บ้านกุ่ม",
+        "en": "Ban Kum",
+        "slug": "ban-kum"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bandai-thong-02760106002"
+    }
+  }
+]

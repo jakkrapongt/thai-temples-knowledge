@@ -1,0 +1,520 @@
+[
+  {
+    "id": "04440304001",
+    "name": {
+      "th": "วัดตาลเรือง",
+      "en": "Wat Tan Rueang"
+    },
+    "address": {
+      "en_full": "Moo 10, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 10 โคกกลาง เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tan-rueang-04440304001"
+    }
+  },
+  {
+    "id": "04440304002",
+    "name": {
+      "th": "วัดสระทอง",
+      "en": "Wat Sa Thong Thep"
+    },
+    "address": {
+      "en_full": "Moo 2, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 2 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-thong-thep-04440304002"
+    }
+  },
+  {
+    "id": "04440304003",
+    "name": {
+      "th": "วัดชัยภาษิต",
+      "en": "Wat Chai Phasit"
+    },
+    "address": {
+      "en_full": "Moo 5, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 5 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-phasit-04440304003"
+    }
+  },
+  {
+    "id": "04440304004",
+    "name": {
+      "th": "วัดศรีอรัญญาวาส",
+      "en": "Wat Si Aranyawat"
+    },
+    "address": {
+      "en_full": "Moo 6, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 6 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-aranyawat-04440304004"
+    }
+  },
+  {
+    "id": "04440304005",
+    "name": {
+      "th": "วัดโนนพยอม",
+      "en": "Wat Non Phayom"
+    },
+    "address": {
+      "en_full": "Moo 7, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 7 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-phayom-04440304005"
+    }
+  },
+  {
+    "id": "04440304006",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 9, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 9 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04440304006"
+    }
+  },
+  {
+    "id": "04440304007",
+    "name": {
+      "th": "วัดเทพประดิษฐ์",
+      "en": "Wat Thep Pradit"
+    },
+    "address": {
+      "en_full": "Moo 1, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 1 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-pradit-04440304007"
+    }
+  },
+  {
+    "id": "04440304008",
+    "name": {
+      "th": "วัดโนนราษี",
+      "en": "Wat Non Rasi"
+    },
+    "address": {
+      "en_full": "Moo 4, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 4 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-rasi-04440304008"
+    }
+  },
+  {
+    "id": "04440304009",
+    "name": {
+      "th": "วัดวังกุง",
+      "en": "Wat Wang Kung"
+    },
+    "address": {
+      "en_full": "Moo 8, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 8 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-kung-04440304009"
+    }
+  },
+  {
+    "id": "04440304010",
+    "name": {
+      "th": "วัดอรัญญิการาม",
+      "en": "Wat Aranyikaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 4 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyikaram-04440304010"
+    }
+  },
+  {
+    "id": "04440304011",
+    "name": {
+      "th": "วัดพรมเสรี",
+      "en": "Wat Phrom Seri"
+    },
+    "address": {
+      "en_full": "Moo 16, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 16 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-seri-04440304011"
+    }
+  },
+  {
+    "id": "04440304012",
+    "name": {
+      "th": "วัดโนนภาษี",
+      "en": "Wat Non Phasi"
+    },
+    "address": {
+      "en_full": "Moo 15, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 15 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-phasi-04440304012"
+    }
+  },
+  {
+    "id": "04440304018",
+    "name": {
+      "th": "วัดโนนสะอาด",
+      "en": "Wat Non Sa-At Non Ngam"
+    },
+    "address": {
+      "en_full": "Moo 3, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 3 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sa-at-non-ngam-04440304018"
+    }
+  },
+  {
+    "id": "04440304019",
+    "name": {
+      "th": "วัดสีแสงสิงห์มีพร",
+      "en": "Wat Si Saeng Sing Miphon"
+    },
+    "address": {
+      "en_full": "Moo 11, Khwao Rai, Kosum Phisai, Maha Sarakham, 44140",
+      "th_full": "หมู่ 11 เขวาไร่ โกสุมพิสัย มหาสารคาม 44140",
+      "subdistrict": {
+        "th": "เขวาไร่",
+        "en": "Khwao Rai",
+        "slug": "khwao-rai"
+      },
+      "district": {
+        "th": "โกสุมพิสัย",
+        "en": "Kosum Phisai",
+        "slug": "kosum-phisai"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-saeng-sing-miphon-04440304019"
+    }
+  }
+]

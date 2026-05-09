@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02601004001",
+    "name": {
+      "th": "วัดบ้านบน",
+      "en": "Wat Ban Bon"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Hak, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 1 ม่วงหัก พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "ม่วงหัก",
+        "en": "Muang Hak",
+        "slug": "muang-hak"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-bon-02601004001"
+    }
+  },
+  {
+    "id": "02601004002",
+    "name": {
+      "th": "วัดคนธารามท้ายวารี(หางน้ำหนองแขม)",
+      "en": "Wat Khon Tharam Thai Wari (Hang Nam Nong Khaem)"
+    },
+    "address": {
+      "en_full": "Moo 8, Muang Hak, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 8 ม่วงหัก พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "ม่วงหัก",
+        "en": "Muang Hak",
+        "slug": "muang-hak"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khon-tharam-thai-wari-hang-nam-nong-khaem-02601004002"
+    }
+  },
+  {
+    "id": "02601004003",
+    "name": {
+      "th": "วัดเขาบ่อพลับ",
+      "en": "Wat Khao Bo Phlap"
+    },
+    "address": {
+      "en_full": "Moo 10, Muang Hak, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 10 ม่วงหัก พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "ม่วงหัก",
+        "en": "Muang Hak",
+        "slug": "muang-hak"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-bo-phlap-02601004003"
+    }
+  }
+]

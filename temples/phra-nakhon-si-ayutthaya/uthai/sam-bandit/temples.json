@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141403001",
+    "name": {
+      "th": "วัดสามบัณฑิต",
+      "en": "Wat Sam Bandit"
+    },
+    "address": {
+      "en_full": "Moo 8, Sam Bandit, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 8 สามบัณฑิต อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "สามบัณฑิต",
+        "en": "Sam Bandit",
+        "slug": "sam-bandit"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-bandit-02141403001"
+    }
+  },
+  {
+    "id": "02141403002",
+    "name": {
+      "th": "วัดกุ่มแต้",
+      "en": "Wat Kum Tae"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Bandit, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 6 สามบัณฑิต อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "สามบัณฑิต",
+        "en": "Sam Bandit",
+        "slug": "sam-bandit"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kum-tae-02141403002"
+    }
+  },
+  {
+    "id": "02141403003",
+    "name": {
+      "th": "วัดดอนพุทรา",
+      "en": "Wat Don Phutsa"
+    },
+    "address": {
+      "en_full": "Moo 10, Sam Bandit, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 10 สามบัณฑิต อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "สามบัณฑิต",
+        "en": "Sam Bandit",
+        "slug": "sam-bandit"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phutsa-02141403003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700903001",
+    "name": {
+      "th": "วัดศรัทธาราษฎร์",
+      "en": "Wat Sattharat"
+    },
+    "address": {
+      "en_full": "Moo 7, Wat Pleng, Wat Pleng, Ratchaburi, 70170",
+      "th_full": "หมู่ 7 วัดเพลง วัดเพลง ราชบุรี 70170",
+      "subdistrict": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "district": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sattharat-02700903001"
+    }
+  },
+  {
+    "id": "02700903002",
+    "name": {
+      "th": "วัดเพลง",
+      "en": "Wat Phleng"
+    },
+    "address": {
+      "en_full": "Moo 5, Wat Pleng, Wat Pleng, Ratchaburi, 70170",
+      "th_full": "หมู่ 5 วัดเพลง วัดเพลง ราชบุรี 70170",
+      "subdistrict": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "district": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phleng-02700903002"
+    }
+  },
+  {
+    "id": "02700903003",
+    "name": {
+      "th": "วัดคลองขนอน",
+      "en": "Wat Khlong Khanon"
+    },
+    "address": {
+      "en_full": "Moo 9, Wat Pleng, Wat Pleng, Ratchaburi, 70170",
+      "th_full": "หมู่ 9 วัดเพลง วัดเพลง ราชบุรี 70170",
+      "subdistrict": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "district": {
+        "th": "วัดเพลง",
+        "en": "Wat Pleng",
+        "slug": "wat-pleng"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khanon-02700903003"
+    }
+  }
+]

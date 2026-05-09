@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920107001",
+    "name": {
+      "th": "วัดโคกมะม่วง",
+      "en": "Wat Khok Mamuang"
+    },
+    "address": {
+      "en_full": "Moo 2, Khuan Pring, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 2 ควนปริง เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "ควนปริง",
+        "en": "Khuan Pring",
+        "slug": "khuan-pring"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mamuang-05920107001"
+    }
+  },
+  {
+    "id": "05920107002",
+    "name": {
+      "th": "วัดควนปริงวนาราม",
+      "en": "Wat Khuan Pring Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khuan Pring, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 4 ควนปริง เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "ควนปริง",
+        "en": "Khuan Pring",
+        "slug": "khuan-pring"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-pring-wanaram-05920107002"
+    }
+  }
+]

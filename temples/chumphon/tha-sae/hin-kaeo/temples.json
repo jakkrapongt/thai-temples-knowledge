@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860208001",
+    "name": {
+      "th": "วัดแก้วประสิทธิ์",
+      "en": "Wat Kaeo Prasit"
+    },
+    "address": {
+      "en_full": "Moo 3, Hin Kaeo, Tha Sae, Chumphon, 86190",
+      "th_full": "หมู่ 3 หินแก้ว ท่าแซะ ชุมพร 86190",
+      "subdistrict": {
+        "th": "หินแก้ว",
+        "en": "Hin Kaeo",
+        "slug": "hin-kaeo"
+      },
+      "district": {
+        "th": "ท่าแซะ",
+        "en": "Tha Sae",
+        "slug": "tha-sae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-prasit-05860208001"
+    }
+  },
+  {
+    "id": "68186020001",
+    "name": {
+      "th": "วัดจันทึง",
+      "en": "Wat Chanthueng"
+    },
+    "address": {
+      "en_full": "Moo 5, Hin Kaeo, Tha Sae, Chumphon, 86190",
+      "th_full": "หมู่ 5 จันทึง หินแก้ว ท่าแซะ ชุมพร 86190",
+      "subdistrict": {
+        "th": "หินแก้ว",
+        "en": "Hin Kaeo",
+        "slug": "hin-kaeo"
+      },
+      "district": {
+        "th": "ท่าแซะ",
+        "en": "Tha Sae",
+        "slug": "tha-sae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanthueng-68186020001"
+    }
+  }
+]

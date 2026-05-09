@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03640605001",
+    "name": {
+      "th": "วัดวังทอง",
+      "en": "Wat Wang Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Thong, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 1 วังทอง ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "วังทอง",
+        "en": "Wang Thong",
+        "slug": "wang-thong"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-thong-03640605001"
+    }
+  }
+]

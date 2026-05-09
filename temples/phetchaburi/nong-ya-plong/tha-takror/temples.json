@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760304001",
+    "name": {
+      "th": "วัดเขาชมพู",
+      "en": "Wat Khao Chomphu"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Takror, Nong Ya Plong, Phetchaburi, 76160",
+      "th_full": "หมู่ 2 ท่าตะคร้อ หนองหญ้าปล้อง เพชรบุรี 76160",
+      "subdistrict": {
+        "th": "ท่าตะคร้อ",
+        "en": "Tha Takror",
+        "slug": "tha-takror"
+      },
+      "district": {
+        "th": "หนองหญ้าปล้อง",
+        "en": "Nong Ya Plong",
+        "slug": "nong-ya-plong"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-chomphu-02760304001"
+    }
+  },
+  {
+    "id": "02760304002",
+    "name": {
+      "th": "วัดป่าเขารักษ์",
+      "en": "Wat Pa Khao Rak"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Takror, Nong Ya Plong, Phetchaburi, 76160",
+      "th_full": "หมู่ 6 ท่าตะคร้อ หนองหญ้าปล้อง เพชรบุรี 76160",
+      "subdistrict": {
+        "th": "ท่าตะคร้อ",
+        "en": "Tha Takror",
+        "slug": "tha-takror"
+      },
+      "district": {
+        "th": "หนองหญ้าปล้อง",
+        "en": "Nong Ya Plong",
+        "slug": "nong-ya-plong"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khao-rak-02760304002"
+    }
+  }
+]

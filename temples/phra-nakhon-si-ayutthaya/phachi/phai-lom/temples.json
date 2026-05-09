@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140906001",
+    "name": {
+      "th": "วัดนาอุ่น",
+      "en": "Wat Na Un"
+    },
+    "address": {
+      "en_full": "Moo 3, Phai Lom, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 3 ไผ่ล้อม ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "ไผ่ล้อม",
+        "en": "Phai Lom",
+        "slug": "phai-lom"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-un-02140906001"
+    }
+  },
+  {
+    "id": "02140906002",
+    "name": {
+      "th": "วัดหัวคุ้ง",
+      "en": "Wat Hua Khung"
+    },
+    "address": {
+      "en_full": "Moo 9, Phai Lom, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 9 ไผ่ล้อม ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "ไผ่ล้อม",
+        "en": "Phai Lom",
+        "slug": "phai-lom"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-khung-02140906002"
+    }
+  },
+  {
+    "id": "02140906003",
+    "name": {
+      "th": "วัดหนองกลาง",
+      "en": "Wat Nong Klang"
+    },
+    "address": {
+      "en_full": "Moo 11, Phai Lom, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 11 ไผ่ล้อม ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "ไผ่ล้อม",
+        "en": "Phai Lom",
+        "slug": "phai-lom"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-klang-02140906003"
+    }
+  }
+]

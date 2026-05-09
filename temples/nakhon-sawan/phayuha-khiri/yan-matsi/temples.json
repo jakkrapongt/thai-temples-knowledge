@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02601006001",
+    "name": {
+      "th": "วัดบางปราบ",
+      "en": "Wat Pang Prap"
+    },
+    "address": {
+      "en_full": "Moo 2, Yan Matsi, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 2 ย่านมัทรี พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "ย่านมัทรี",
+        "en": "Yan Matsi",
+        "slug": "yan-matsi"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pang-prap-02601006001"
+    }
+  },
+  {
+    "id": "02601006002",
+    "name": {
+      "th": "วัดมณีวงษ์",
+      "en": "Wat Mani Wong"
+    },
+    "address": {
+      "en_full": "Moo 3, Yan Matsi, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 3 ย่านมัทรี พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "ย่านมัทรี",
+        "en": "Yan Matsi",
+        "slug": "yan-matsi"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-wong-02601006002"
+    }
+  },
+  {
+    "id": "02601006003",
+    "name": {
+      "th": "วัดย่านมัทรี",
+      "en": "Wat Yan Matsi"
+    },
+    "address": {
+      "en_full": "Moo 2, Yan Matsi, Phayuha Khiri, Nakhon Sawan, 60130",
+      "th_full": "หมู่ 2 ย่านมัทรี พยุหะคีรี นครสวรรค์ 60130",
+      "subdistrict": {
+        "th": "ย่านมัทรี",
+        "en": "Yan Matsi",
+        "slug": "yan-matsi"
+      },
+      "district": {
+        "th": "พยุหะคีรี",
+        "en": "Phayuha Khiri",
+        "slug": "phayuha-khiri"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yan-matsi-02601006003"
+    }
+  }
+]

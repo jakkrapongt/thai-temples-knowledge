@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600102001",
+    "name": {
+      "th": "วัดกลางแดด",
+      "en": "Wat Klang Daet"
+    },
+    "address": {
+      "en_full": "Moo 4, Klang Daet, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 4 กลางแดด เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "กลางแดด",
+        "en": "Klang Daet",
+        "slug": "klang-daet"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-daet-02600102001"
+    }
+  },
+  {
+    "id": "02600102002",
+    "name": {
+      "th": "วัดเกตุคีรี",
+      "en": "Wat Ket Khiri"
+    },
+    "address": {
+      "en_full": "Moo 7, Klang Daet, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 7 กลางแดด เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "กลางแดด",
+        "en": "Klang Daet",
+        "slug": "klang-daet"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ket-khiri-02600102002"
+    }
+  },
+  {
+    "id": "02600102003",
+    "name": {
+      "th": "วัดศาลจ้าว (สกุลณีอนุสรณ์)",
+      "en": "Wat San Chao"
+    },
+    "address": {
+      "en_full": "Moo 1, Klang Daet, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 1 กลางแดด เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "กลางแดด",
+        "en": "Klang Daet",
+        "slug": "klang-daet"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-chao-02600102003"
+    }
+  }
+]

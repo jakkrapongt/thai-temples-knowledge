@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240118001",
+    "name": {
+      "th": "วัดสุทธาวาส",
+      "en": "Wat Sutthawat"
+    },
+    "address": {
+      "en_full": "Moo 13, Khlong Luang Phaeng, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 13 คลองหลวงแพ่ง เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองหลวงแพ่ง",
+        "en": "Khlong Luang Phaeng",
+        "slug": "khlong-luang-phaeng"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthawat-02240118001"
+    }
+  },
+  {
+    "id": "02240118002",
+    "name": {
+      "th": "วัดวีระโชติธรรมาราม",
+      "en": "Wat Virachote Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Luang Phaeng, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 4 คลองหลวงแพ่ง เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองหลวงแพ่ง",
+        "en": "Khlong Luang Phaeng",
+        "slug": "khlong-luang-phaeng"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-virachote-thammaram-02240118002"
+    }
+  }
+]

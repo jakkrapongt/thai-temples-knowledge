@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920905001",
+    "name": {
+      "th": "วัดทอนเหรียญ",
+      "en": "Wat Thon Rian"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Phrai, Ratsada, Trang, 92160",
+      "th_full": "หมู่ 2 เขาไพร รัษฎา ตรัง 92160",
+      "subdistrict": {
+        "th": "เขาไพร",
+        "en": "Khao Phrai",
+        "slug": "khao-phrai"
+      },
+      "district": {
+        "th": "รัษฎา",
+        "en": "Ratsada",
+        "slug": "ratsada"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thon-rian-05920905001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640404001",
+    "name": {
+      "th": "วัดดอนสัก",
+      "en": "Wat Don Sak"
+    },
+    "address": {
+      "en_full": "Moo 3, Krai Klang, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 3 ไกรกลาง กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "ไกรกลาง",
+        "en": "Krai Klang",
+        "slug": "krai-klang"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sak-03640404001"
+    }
+  },
+  {
+    "id": "03640404002",
+    "name": {
+      "th": "วัดศรีเมือง",
+      "en": "Wat Si Mueang"
+    },
+    "address": {
+      "en_full": "Moo 4, Krai Klang, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 4 ไกรกลาง กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "ไกรกลาง",
+        "en": "Krai Klang",
+        "slug": "krai-klang"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mueang-03640404002"
+    }
+  },
+  {
+    "id": "03640404003",
+    "name": {
+      "th": "วัดดอนประดู่",
+      "en": "Wat Don Pradu"
+    },
+    "address": {
+      "en_full": "Moo 2, Krai Klang, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 2 ไกรกลาง กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "ไกรกลาง",
+        "en": "Krai Klang",
+        "slug": "krai-klang"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-pradu-03640404003"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02240104001",
+    "name": {
+      "th": "วัดคลองนา",
+      "en": "Wat Khlongna (Pachin Rungsi)"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Na, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 2 คลองนา เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองนา",
+        "en": "Khlong Na",
+        "slug": "khlong-na"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlongna-pachin-rungsi-02240104001"
+    }
+  },
+  {
+    "id": "02240104002",
+    "name": {
+      "th": "วัดพรหมสุวรรณ",
+      "en": "Wat Phrom Suwan"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Na, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 2 คลองนา เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองนา",
+        "en": "Khlong Na",
+        "slug": "khlong-na"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-suwan-02240104002"
+    }
+  },
+  {
+    "id": "02240105001",
+    "name": {
+      "th": "วัดสุวรรณาราม",
+      "en": "Wat Suwanraram (Don Thong)"
+    },
+    "address": {
+      "en_full": "Moo 12, Khlong Na, Mueang Chachoengsao, Chachoengsao, 24000",
+      "th_full": "หมู่ 12 บางตีนเป็ด เมืองฉะเชิงเทรา ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางตีนเป็ด",
+        "en": "Khlong Na",
+        "slug": "khlong-na"
+      },
+      "district": {
+        "th": "เมืองฉะเชิงเทรา",
+        "en": "Mueang Chachoengsao",
+        "slug": "mueang-chachoengsao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwanraram-don-thong-02240105001"
+    }
+  }
+]

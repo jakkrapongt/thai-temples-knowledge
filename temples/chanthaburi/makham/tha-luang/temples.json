@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02220502001",
+    "name": {
+      "th": "วัดน้ำรัก",
+      "en": "Wat Nam Rak"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Luang, Makham, Chanthaburi, 22150",
+      "th_full": "หมู่ 3 ท่าหลวง มะขาม จันทบุรี 22150",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "มะขาม",
+        "en": "Makham",
+        "slug": "makham"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-rak-02220502001"
+    }
+  },
+  {
+    "id": "02220502002",
+    "name": {
+      "th": "วัดท่าหลวงบน",
+      "en": "Wat Tha Luang Bon"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Luang, Makham, Chanthaburi, 22150",
+      "th_full": "หมู่ 5 ท่าหลวง มะขาม จันทบุรี 22150",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "มะขาม",
+        "en": "Makham",
+        "slug": "makham"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-luang-bon-02220502002"
+    }
+  },
+  {
+    "id": "02220502003",
+    "name": {
+      "th": "วัดทุ่งโตนด",
+      "en": "Wat Thung Tanot"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Luang, Makham, Chanthaburi, 22150",
+      "th_full": "หมู่ 8 ท่าหลวง มะขาม จันทบุรี 22150",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "มะขาม",
+        "en": "Makham",
+        "slug": "makham"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-tanot-02220502003"
+    }
+  },
+  {
+    "id": "02220502004",
+    "name": {
+      "th": "วัดเขาชำปรง",
+      "en": "Wat Khao Cham Prong"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Luang, Makham, Chanthaburi, 22150",
+      "th_full": "หมู่ 8 ท่าหลวง มะขาม จันทบุรี 22150",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "มะขาม",
+        "en": "Makham",
+        "slug": "makham"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-cham-prong-02220502004"
+    }
+  }
+]

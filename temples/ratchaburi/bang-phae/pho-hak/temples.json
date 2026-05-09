@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700607001",
+    "name": {
+      "th": "วัดใหญ่โพหัก",
+      "en": "Wat Yai Phohak"
+    },
+    "address": {
+      "en_full": "Moo 6, Pho Hak, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 6 โพหัก บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "โพหัก",
+        "en": "Pho Hak",
+        "slug": "pho-hak"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-phohak-02700607001"
+    }
+  },
+  {
+    "id": "02700607002",
+    "name": {
+      "th": "วัดสามัคคีธรรม",
+      "en": "Wat Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 11, Pho Hak, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 11 โพหัก บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "โพหัก",
+        "en": "Pho Hak",
+        "slug": "pho-hak"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-tham-02700607002"
+    }
+  },
+  {
+    "id": "02700607003",
+    "name": {
+      "th": "วัดทัพโพธิ์ทอง",
+      "en": "Wat Thap Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Pho Hak, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 2 โพหัก บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "โพหัก",
+        "en": "Pho Hak",
+        "slug": "pho-hak"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-pho-thong-02700607003"
+    }
+  }
+]

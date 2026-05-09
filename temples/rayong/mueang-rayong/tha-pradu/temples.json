@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210101001",
+    "name": {
+      "th": "วัดโขด",
+      "en": "Wat Khot (Thimtharam)"
+    },
+    "address": {
+      "en_full": "Tha Pradu, Mueang Rayong, Rayong, 21000",
+      "th_full": "ท่าประดู่ เมืองระยอง ระยอง 21000",
+      "subdistrict": {
+        "th": "ท่าประดู่",
+        "en": "Tha Pradu",
+        "slug": "tha-pradu"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khot-thimtharam-02210101001"
+    }
+  },
+  {
+    "id": "02210101002",
+    "name": {
+      "th": "วัดลุ่ม",
+      "en": "Wat Lum Mahachai Chumphon"
+    },
+    "address": {
+      "en_full": "Tha Pradu, Mueang Rayong, Rayong, 21000",
+      "th_full": "ท่าประดู่ เมืองระยอง ระยอง 21000",
+      "subdistrict": {
+        "th": "ท่าประดู่",
+        "en": "Tha Pradu",
+        "slug": "tha-pradu"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lum-mahachai-chumphon-02210101002"
+    }
+  },
+  {
+    "id": "02210101003",
+    "name": {
+      "th": "วัดป่าประดู่",
+      "en": "Wat Pa Pradu"
+    },
+    "address": {
+      "en_full": "Tha Pradu, Mueang Rayong, Rayong, 21000",
+      "th_full": "ท่าประดู่ เมืองระยอง ระยอง 21000",
+      "subdistrict": {
+        "th": "ท่าประดู่",
+        "en": "Tha Pradu",
+        "slug": "tha-pradu"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pradu-02210101003"
+    }
+  }
+]

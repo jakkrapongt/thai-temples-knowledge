@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02160804001",
+    "name": {
+      "th": "วัดอัมพุมัญยาราม (ห้วยใหญ่)",
+      "en": "Wat Amphumanyaram (Huai Yai)"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Yai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 1 ห้วยใหญ่ สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "ห้วยใหญ่",
+        "en": "Huai Yai",
+        "slug": "huai-yai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphumanyaram-huai-yai-02160804001"
+    }
+  },
+  {
+    "id": "02160804002",
+    "name": {
+      "th": "วัดสามแยกมาเจริญ",
+      "en": "Wat Sam Yaek Ma Charoen"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Yai, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 4 ห้วยใหญ่ สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "ห้วยใหญ่",
+        "en": "Huai Yai",
+        "slug": "huai-yai"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-yaek-ma-charoen-02160804002"
+    }
+  }
+]

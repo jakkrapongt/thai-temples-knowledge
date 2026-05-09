@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04321302001",
+    "name": {
+      "th": "วัดศิลาอาสนาราม",
+      "en": "Wat Sila Atsanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Sadao, Buachet, Surin, 32230",
+      "th_full": "หมู่ 1 สะเดา บัวเชด สุรินทร์ 32230",
+      "subdistrict": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "district": {
+        "th": "บัวเชด",
+        "en": "Buachet",
+        "slug": "buachet"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-atsanaram-04321302001"
+    }
+  },
+  {
+    "id": "04321302002",
+    "name": {
+      "th": "วัดสังแก",
+      "en": "Wat Sang Kae"
+    },
+    "address": {
+      "en_full": "Moo 2, Sadao, Buachet, Surin, 32230",
+      "th_full": "หมู่ 2 สะเดา บัวเชด สุรินทร์ 32230",
+      "subdistrict": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "district": {
+        "th": "บัวเชด",
+        "en": "Buachet",
+        "slug": "buachet"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sang-kae-04321302002"
+    }
+  },
+  {
+    "id": "04321302004",
+    "name": {
+      "th": "วัดสว่างแสนทอง",
+      "en": "Wat Sawang Saen Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Sadao, Buachet, Surin, 32230",
+      "th_full": "หมู่ 7 สะเดา บัวเชด สุรินทร์ 32230",
+      "subdistrict": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "district": {
+        "th": "บัวเชด",
+        "en": "Buachet",
+        "slug": "buachet"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-saen-thong-04321302004"
+    }
+  }
+]

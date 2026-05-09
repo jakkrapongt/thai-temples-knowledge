@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600105001",
+    "name": {
+      "th": "วัดเกาะหงษ์",
+      "en": "Wat Ko Hong"
+    },
+    "address": {
+      "en_full": "Moo 6, Takhian Luean, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 6 ตะเคียนเลื่อน เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "ตะเคียนเลื่อน",
+        "en": "Takhian Luean",
+        "slug": "takhian-luean"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-hong-02600105001"
+    }
+  },
+  {
+    "id": "02600105002",
+    "name": {
+      "th": "วัดวังยาง",
+      "en": "Wat Wang Yang"
+    },
+    "address": {
+      "en_full": "Moo 11, Takhian Luean, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 11 ตะเคียนเลื่อน เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "ตะเคียนเลื่อน",
+        "en": "Takhian Luean",
+        "slug": "takhian-luean"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-yang-02600105002"
+    }
+  },
+  {
+    "id": "02600105003",
+    "name": {
+      "th": "วัดตะเคียนเลื่อน",
+      "en": "Wat Takhian Luean"
+    },
+    "address": {
+      "en_full": "Moo 1, Takhian Luean, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 1 ตะเคียนเลื่อน เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "ตะเคียนเลื่อน",
+        "en": "Takhian Luean",
+        "slug": "takhian-luean"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takhian-luean-02600105003"
+    }
+  }
+]

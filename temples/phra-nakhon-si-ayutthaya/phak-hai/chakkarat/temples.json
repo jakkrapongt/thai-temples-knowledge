@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140812001",
+    "name": {
+      "th": "วัดจักราช",
+      "en": "Wat Chakkarat"
+    },
+    "address": {
+      "en_full": "Moo 6, Chakkarat, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 6 จักราช ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "จักราช",
+        "en": "Chakkarat",
+        "slug": "chakkarat"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chakkarat-02140812001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840706001",
+    "name": {
+      "th": "วัดเขากอม",
+      "en": "Wat Khao Kom"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Pha, Tha Chana, Surat Thani, 84170",
+      "th_full": "หมู่ 1 คลองพา ท่าชนะ สุราษฎร์ธานี 84170",
+      "subdistrict": {
+        "th": "คลองพา",
+        "en": "Khlong Pha",
+        "slug": "khlong-pha"
+      },
+      "district": {
+        "th": "ท่าชนะ",
+        "en": "Tha Chana",
+        "slug": "tha-chana"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kom-05840706001"
+    }
+  },
+  {
+    "id": "05840706002",
+    "name": {
+      "th": "วัดป่าท่าไท",
+      "en": "Wat Pa Tha Thai"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Pha, Tha Chana, Surat Thani, 84170",
+      "th_full": "หมู่ 7 คลองพา ท่าชนะ สุราษฎร์ธานี 84170",
+      "subdistrict": {
+        "th": "คลองพา",
+        "en": "Khlong Pha",
+        "slug": "khlong-pha"
+      },
+      "district": {
+        "th": "ท่าชนะ",
+        "en": "Tha Chana",
+        "slug": "tha-chana"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-tha-thai-05840706002"
+    }
+  }
+]

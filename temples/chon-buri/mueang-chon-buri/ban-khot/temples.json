@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200103001",
+    "name": {
+      "th": "วัดอุทยานนที",
+      "en": "Wat Utthayan Nathi"
+    },
+    "address": {
+      "en_full": "Ban Khot, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "บ้านโขด เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "บ้านโขด",
+        "en": "Ban Khot",
+        "slug": "ban-khot"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-utthayan-nathi-02200103001"
+    }
+  },
+  {
+    "id": "02200103002",
+    "name": {
+      "th": "วัดน้อย",
+      "en": "Wat Noi"
+    },
+    "address": {
+      "en_full": "Ban Khot, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "บ้านโขด เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "บ้านโขด",
+        "en": "Ban Khot",
+        "slug": "ban-khot"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noi-02200103002"
+    }
+  },
+  {
+    "id": "02200103003",
+    "name": {
+      "th": "วัดโพธิ์",
+      "en": "Wat Pho"
+    },
+    "address": {
+      "en_full": "Ban Khot, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "บ้านโขด เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "บ้านโขด",
+        "en": "Ban Khot",
+        "slug": "ban-khot"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-02200103003"
+    }
+  }
+]

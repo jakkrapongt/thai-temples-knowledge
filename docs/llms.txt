@@ -1,0 +1,202 @@
+# Thai Temple Addresses
+
+> Open dataset of 43,941 Thai Buddhist temples with English postal addresses,
+> sourced from wat-thai.org. CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total temples: 43,941
+- Provinces: 77
+- Last updated: 2026-05-09
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All temples (JSON)](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/data/all-temples.json)
+- [All temples (NDJSON)](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/data/all-temples.ndjson)
+- [All temples (CSV)](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/data/all-temples.csv)
+- [Provinces metadata](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/data/provinces.json)
+- [Districts metadata](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/data/districts.json)
+- [Subdistricts metadata](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/data/subdistricts.json)
+- [JSON Schema](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/data/schema.json)
+
+## Browse by Province
+
+- [กรุงเทพมหานคร (Bangkok)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/bangkok/) — 451 temples
+- [สมุทรปราการ (Samut Prakan)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/samut-prakan/) — 112 temples
+- [นนทบุรี (Nonthaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nonthaburi/) — 198 temples
+- [ปทุมธานี (Pathum Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/pathum-thani/) — 200 temples
+- [พระนครศรีอยุธยา (Phra Nakhon Si Ayutthaya)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phra-nakhon-si-ayutthaya/) — 522 temples
+- [อ่างทอง (Ang Thong)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/ang-thong/) — 221 temples
+- [ลพบุรี (Loburi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/loburi/) — 714 temples
+- [สิงห์บุรี (Sing Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/sing-buri/) — 186 temples
+- [ชัยนาท (Chai Nat)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chai-nat/) — 285 temples
+- [สระบุรี (Saraburi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/saraburi/) — 517 temples
+- [ชลบุรี (Chon Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chon-buri/) — 415 temples
+- [ระยอง (Rayong)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/rayong/) — 269 temples
+- [จันทบุรี (Chanthaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chanthaburi/) — 389 temples
+- [ตราด (Trat)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/trat/) — 148 temples
+- [ฉะเชิงเทรา (Chachoengsao)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chachoengsao/) — 382 temples
+- [ปราจีนบุรี (Prachin Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/prachin-buri/) — 412 temples
+- [นครนายก (Nakhon Nayok)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nakhon-nayok/) — 213 temples
+- [สระแก้ว (Sa Kaeo)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/sa-kaeo/) — 446 temples
+- [นครราชสีมา (Nakhon Ratchasima)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nakhon-ratchasima/) — 2,185 temples
+- [บุรีรัมย์ (Buri Ram)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/buri-ram/) — 1,144 temples
+- [สุรินทร์ (Surin)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/surin/) — 1,055 temples
+- [ศรีสะเกษ (Si Sa Ket)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/si-sa-ket/) — 1,511 temples
+- [อุบลราชธานี (Ubon Ratchathani)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/ubon-ratchathani/) — 1,948 temples
+- [ยโสธร (Yasothon)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/yasothon/) — 740 temples
+- [ชัยภูมิ (Chaiyaphum)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chaiyaphum/) — 1,137 temples
+- [อำนาจเจริญ (Amnat Charoen)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/amnat-charoen/) — 418 temples
+- [บึงกาฬ (Buogkan)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/buogkan/) — 409 temples
+- [หนองบัวลำภู (Nong Bua Lam Phu)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nong-bua-lam-phu/) — 554 temples
+- [ขอนแก่น (Khon Kaen)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/khon-kaen/) — 1,664 temples
+- [อุดรธานี (Udon Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/udon-thani/) — 1,616 temples
+- [เลย (Loei)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/loei/) — 794 temples
+- [หนองคาย (Nong Khai)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nong-khai/) — 710 temples
+- [มหาสารคาม (Maha Sarakham)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/maha-sarakham/) — 1,154 temples
+- [ร้อยเอ็ด (Roi Et)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/roi-et/) — 1,719 temples
+- [กาฬสินธุ์ (Kalasin)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/kalasin/) — 1,020 temples
+- [สกลนคร (Sakon Nakhon)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/sakon-nakhon/) — 1,335 temples
+- [นครพนม (Nakhon Phanom)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nakhon-phanom/) — 865 temples
+- [มุกดาหาร (Mukdahan)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/mukdahan/) — 408 temples
+- [เชียงใหม่ (Chiang Mai)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chiang-mai/) — 1,447 temples
+- [ลำพูน (Lamphun)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/lamphun/) — 461 temples
+- [ลำปาง (Lampang)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/lampang/) — 763 temples
+- [อุตรดิตถ์ (Uttaradit)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/uttaradit/) — 356 temples
+- [แพร่ (Phrae)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phrae/) — 380 temples
+- [น่าน (Nan)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nan/) — 481 temples
+- [พะเยา (Phayao)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phayao/) — 471 temples
+- [เชียงราย (Chiang Rai)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chiang-rai/) — 1,098 temples
+- [แม่ฮ่องสอน (Mae Hong Son)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/mae-hong-son/) — 146 temples
+- [นครสวรรค์ (Nakhon Sawan)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nakhon-sawan/) — 807 temples
+- [อุทัยธานี (Uthai Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/uthai-thani/) — 322 temples
+- [กำแพงเพชร (Kamphaeng Phet)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/kamphaeng-phet/) — 635 temples
+- [ตาก (Tak)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/tak/) — 282 temples
+- [สุโขทัย (Sukhothai)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/sukhothai/) — 390 temples
+- [พิษณุโลก (Phitsanulok)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phitsanulok/) — 638 temples
+- [พิจิตร (Phichit)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phichit/) — 477 temples
+- [เพชรบูรณ์ (Phetchabun)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phetchabun/) — 953 temples
+- [ราชบุรี (Ratchaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/ratchaburi/) — 459 temples
+- [กาญจนบุรี (Kanchanaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/kanchanaburi/) — 609 temples
+- [สุพรรณบุรี (Suphan Buri)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/suphan-buri/) — 601 temples
+- [นครปฐม (Nakhon Pathom)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nakhon-pathom/) — 234 temples
+- [สมุทรสาคร (Samut Sakhon)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/samut-sakhon/) — 110 temples
+- [สมุทรสงคราม (Samut Songkhram)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/samut-songkhram/) — 116 temples
+- [เพชรบุรี (Phetchaburi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phetchaburi/) — 281 temples
+- [ประจวบคีรีขันธ์ (Prachuap Khiri Khan)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/prachuap-khiri-khan/) — 251 temples
+- [นครศรีธรรมราช (Nakhon Si Thammarat)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/nakhon-si-thammarat/) — 663 temples
+- [กระบี่ (Krabi)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/krabi/) — 96 temples
+- [พังงา (Phangnga)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phangnga/) — 94 temples
+- [ภูเก็ต (Phuket)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phuket/) — 43 temples
+- [สุราษฎร์ธานี (Surat Thani)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/surat-thani/) — 374 temples
+- [ระนอง (Ranong)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/ranong/) — 46 temples
+- [ชุมพร (Chumphon)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/chumphon/) — 255 temples
+- [สงขลา (Songkhla)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/songkhla/) — 451 temples
+- [สตูล (Satun)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/satun/) — 43 temples
+- [ตรัง (Trang)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/trang/) — 179 temples
+- [พัทลุง (Phatthalung)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/phatthalung/) — 243 temples
+- [ปัตตานี (Pattani)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/pattani/) — 87 temples
+- [ยะลา (Yala)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/yala/) — 53 temples
+- [นราธิวาส (Narathiwat)](https://github.com/jakkrapongt/thai-temples-knowledge/tree/main/temples/narathiwat/) — 80 temples
+
+## Per-Province Full Data
+
+- [Bangkok](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/bangkok.txt) — 451 temples
+- [Samut Prakan](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/samut-prakan.txt) — 112 temples
+- [Nonthaburi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nonthaburi.txt) — 198 temples
+- [Pathum Thani](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/pathum-thani.txt) — 200 temples
+- [Phra Nakhon Si Ayutthaya](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phra-nakhon-si-ayutthaya.txt) — 522 temples
+- [Ang Thong](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/ang-thong.txt) — 221 temples
+- [Loburi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/loburi.txt) — 714 temples
+- [Sing Buri](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/sing-buri.txt) — 186 temples
+- [Chai Nat](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chai-nat.txt) — 285 temples
+- [Saraburi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/saraburi.txt) — 517 temples
+- [Chon Buri](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chon-buri.txt) — 415 temples
+- [Rayong](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/rayong.txt) — 269 temples
+- [Chanthaburi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chanthaburi.txt) — 389 temples
+- [Trat](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/trat.txt) — 148 temples
+- [Chachoengsao](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chachoengsao.txt) — 382 temples
+- [Prachin Buri](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/prachin-buri.txt) — 412 temples
+- [Nakhon Nayok](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nakhon-nayok.txt) — 213 temples
+- [Sa Kaeo](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/sa-kaeo.txt) — 446 temples
+- [Nakhon Ratchasima](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nakhon-ratchasima.txt) — 2,185 temples
+- [Buri Ram](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/buri-ram.txt) — 1,144 temples
+- [Surin](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/surin.txt) — 1,055 temples
+- [Si Sa Ket](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/si-sa-ket.txt) — 1,511 temples
+- [Ubon Ratchathani](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/ubon-ratchathani.txt) — 1,948 temples
+- [Yasothon](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/yasothon.txt) — 740 temples
+- [Chaiyaphum](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chaiyaphum.txt) — 1,137 temples
+- [Amnat Charoen](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/amnat-charoen.txt) — 418 temples
+- [Buogkan](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/buogkan.txt) — 409 temples
+- [Nong Bua Lam Phu](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nong-bua-lam-phu.txt) — 554 temples
+- [Khon Kaen](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/khon-kaen.txt) — 1,664 temples
+- [Udon Thani](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/udon-thani.txt) — 1,616 temples
+- [Loei](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/loei.txt) — 794 temples
+- [Nong Khai](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nong-khai.txt) — 710 temples
+- [Maha Sarakham](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/maha-sarakham.txt) — 1,154 temples
+- [Roi Et](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/roi-et.txt) — 1,719 temples
+- [Kalasin](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/kalasin.txt) — 1,020 temples
+- [Sakon Nakhon](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/sakon-nakhon.txt) — 1,335 temples
+- [Nakhon Phanom](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nakhon-phanom.txt) — 865 temples
+- [Mukdahan](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/mukdahan.txt) — 408 temples
+- [Chiang Mai](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chiang-mai.txt) — 1,447 temples
+- [Lamphun](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/lamphun.txt) — 461 temples
+- [Lampang](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/lampang.txt) — 763 temples
+- [Uttaradit](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/uttaradit.txt) — 356 temples
+- [Phrae](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phrae.txt) — 380 temples
+- [Nan](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nan.txt) — 481 temples
+- [Phayao](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phayao.txt) — 471 temples
+- [Chiang Rai](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chiang-rai.txt) — 1,098 temples
+- [Mae Hong Son](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/mae-hong-son.txt) — 146 temples
+- [Nakhon Sawan](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nakhon-sawan.txt) — 807 temples
+- [Uthai Thani](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/uthai-thani.txt) — 322 temples
+- [Kamphaeng Phet](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/kamphaeng-phet.txt) — 635 temples
+- [Tak](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/tak.txt) — 282 temples
+- [Sukhothai](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/sukhothai.txt) — 390 temples
+- [Phitsanulok](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phitsanulok.txt) — 638 temples
+- [Phichit](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phichit.txt) — 477 temples
+- [Phetchabun](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phetchabun.txt) — 953 temples
+- [Ratchaburi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/ratchaburi.txt) — 459 temples
+- [Kanchanaburi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/kanchanaburi.txt) — 609 temples
+- [Suphan Buri](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/suphan-buri.txt) — 601 temples
+- [Nakhon Pathom](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nakhon-pathom.txt) — 234 temples
+- [Samut Sakhon](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/samut-sakhon.txt) — 110 temples
+- [Samut Songkhram](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/samut-songkhram.txt) — 116 temples
+- [Phetchaburi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phetchaburi.txt) — 281 temples
+- [Prachuap Khiri Khan](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/prachuap-khiri-khan.txt) — 251 temples
+- [Nakhon Si Thammarat](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/nakhon-si-thammarat.txt) — 663 temples
+- [Krabi](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/krabi.txt) — 96 temples
+- [Phangnga](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phangnga.txt) — 94 temples
+- [Phuket](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phuket.txt) — 43 temples
+- [Surat Thani](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/surat-thani.txt) — 374 temples
+- [Ranong](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/ranong.txt) — 46 temples
+- [Chumphon](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/chumphon.txt) — 255 temples
+- [Songkhla](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/songkhla.txt) — 451 temples
+- [Satun](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/satun.txt) — 43 temples
+- [Trang](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/trang.txt) — 179 temples
+- [Phatthalung](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/phatthalung.txt) — 243 temples
+- [Pattani](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/pattani.txt) — 87 temples
+- [Yala](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/yala.txt) — 53 temples
+- [Narathiwat](https://raw.githubusercontent.com/jakkrapongt/thai-temples-knowledge/main/docs/llms-full/narathiwat.txt) — 80 temples
+
+## Schema Fields
+
+- id: Unique temple identifier (11-digit code)
+- name: Thai and English (Romanized) names
+- address: Full postal address (Thai + English) with province, district, subdistrict, postal code
+- classification: Temple type (common/royal) and Buddhist denomination
+- source: Original page URL on wat-thai.org
+
+## Citation
+
+Thai Temple Addresses Dataset (CC-BY-4.0)
+Author: jakkrapongt
+URL: https://github.com/jakkrapongt/thai-temples-knowledge
+Source: wat-thai.org
+
+## Source
+
+This dataset is a structured mirror of [wat-thai.org](https://wat-thai.org),
+providing Thai Buddhist temple addresses in both Thai and English for
+postal use, official documents, and AI accessibility.

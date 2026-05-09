@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04420509001",
+    "name": {
+      "th": "วัดราษฎร์บำรุง",
+      "en": "Wat Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Yao, Dan Sai, Loei, 42120",
+      "th_full": "หมู่ 3 วังยาว ด่านซ้าย เลย 42120",
+      "subdistrict": {
+        "th": "วังยาว",
+        "en": "Wang Yao",
+        "slug": "wang-yao"
+      },
+      "district": {
+        "th": "ด่านซ้าย",
+        "en": "Dan Sai",
+        "slug": "dan-sai"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-bamrung-04420509001"
+    }
+  },
+  {
+    "id": "04420509002",
+    "name": {
+      "th": "วัดป่าผาซำแคน",
+      "en": "Wat Pa Pha Sam Khaen"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Yao, Dan Sai, Loei, 42120",
+      "th_full": "หมู่ 2 วังยาว ด่านซ้าย เลย 42120",
+      "subdistrict": {
+        "th": "วังยาว",
+        "en": "Wang Yao",
+        "slug": "wang-yao"
+      },
+      "district": {
+        "th": "ด่านซ้าย",
+        "en": "Dan Sai",
+        "slug": "dan-sai"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pha-sam-khaen-04420509002"
+    }
+  }
+]

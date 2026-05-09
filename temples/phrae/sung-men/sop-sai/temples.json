@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03540410001",
+    "name": {
+      "th": "วัดสบสาย",
+      "en": "Wat Sop Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Sop Sai, Sung Men, Phrae, 54130",
+      "th_full": "หมู่ 1 สบสาย สูงเม่น แพร่ 54130",
+      "subdistrict": {
+        "th": "สบสาย",
+        "en": "Sop Sai",
+        "slug": "sop-sai"
+      },
+      "district": {
+        "th": "สูงเม่น",
+        "en": "Sung Men",
+        "slug": "sung-men"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sop-sai-03540410001"
+    }
+  },
+  {
+    "id": "03540410002",
+    "name": {
+      "th": "วัดหาดลี่",
+      "en": "Wat Hat Li"
+    },
+    "address": {
+      "en_full": "Moo 4, Sop Sai, Sung Men, Phrae, 54130",
+      "th_full": "หมู่ 4 สบสาย สูงเม่น แพร่ 54130",
+      "subdistrict": {
+        "th": "สบสาย",
+        "en": "Sop Sai",
+        "slug": "sop-sai"
+      },
+      "district": {
+        "th": "สูงเม่น",
+        "en": "Sung Men",
+        "slug": "sung-men"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-li-03540410002"
+    }
+  },
+  {
+    "id": "03540410003",
+    "name": {
+      "th": "วัดวังวน",
+      "en": "Wat Wang Won"
+    },
+    "address": {
+      "en_full": "Moo 3, Sop Sai, Sung Men, Phrae, 54130",
+      "th_full": "หมู่ 3 สบสาย สูงเม่น แพร่ 54130",
+      "subdistrict": {
+        "th": "สบสาย",
+        "en": "Sop Sai",
+        "slug": "sop-sai"
+      },
+      "district": {
+        "th": "สูงเม่น",
+        "en": "Sung Men",
+        "slug": "sung-men"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-won-03540410003"
+    }
+  }
+]

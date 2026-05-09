@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05850205001",
+    "name": {
+      "th": "วัดปุญญาราม",
+      "en": "Wat Bunyaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kaeo, La-un, Ranong, 85130",
+      "th_full": "หมู่ 4 บางแก้ว ละอุ่น ระนอง 85130",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "ละอุ่น",
+        "en": "La-un",
+        "slug": "la-un"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunyaram-05850205001"
+    }
+  },
+  {
+    "id": "05850205002",
+    "name": {
+      "th": "วัดช่องลม",
+      "en": "Wat Chong Lom"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Kaeo, La-un, Ranong, 85130",
+      "th_full": "หมู่ 2 บางแก้วใหญ่ บางแก้ว ละอุ่น ระนอง 85130",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "ละอุ่น",
+        "en": "La-un",
+        "slug": "la-un"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chong-lom-05850205002"
+    }
+  }
+]

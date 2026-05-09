@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05931101001",
+    "name": {
+      "th": "วัดทุ่งยาว",
+      "en": "Wat Thung Yao"
+    },
+    "address": {
+      "en_full": "Moo 1, Chumphon, Srinagarindra, Phatthalung, 93000",
+      "th_full": "หมู่ 1 ชุมพล ศรีนครินทร์ พัทลุง 93000",
+      "subdistrict": {
+        "th": "ชุมพล",
+        "en": "Chumphon",
+        "slug": "chumphon"
+      },
+      "district": {
+        "th": "ศรีนครินทร์",
+        "en": "Srinagarindra",
+        "slug": "srinagarindra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-yao-05931101001"
+    }
+  },
+  {
+    "id": "05931101002",
+    "name": {
+      "th": "วัดขันประชาสรรค์",
+      "en": "Wat Khan Rae Cha San"
+    },
+    "address": {
+      "en_full": "Moo 4, Chumphon, Srinagarindra, Phatthalung, 93000",
+      "th_full": "หมู่ 4 ชุมพล ศรีนครินทร์ พัทลุง 93000",
+      "subdistrict": {
+        "th": "ชุมพล",
+        "en": "Chumphon",
+        "slug": "chumphon"
+      },
+      "district": {
+        "th": "ศรีนครินทร์",
+        "en": "Srinagarindra",
+        "slug": "srinagarindra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khan-rae-cha-san-05931101002"
+    }
+  },
+  {
+    "id": "05931101003",
+    "name": {
+      "th": "วัดลำกะ",
+      "en": "Wat Lam Ka"
+    },
+    "address": {
+      "en_full": "Moo 3, Chumphon, Srinagarindra, Phatthalung, 93000",
+      "th_full": "หมู่ 3 ชุมพล ศรีนครินทร์ พัทลุง 93000",
+      "subdistrict": {
+        "th": "ชุมพล",
+        "en": "Chumphon",
+        "slug": "chumphon"
+      },
+      "district": {
+        "th": "ศรีนครินทร์",
+        "en": "Srinagarindra",
+        "slug": "srinagarindra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-ka-05931101003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02210112001",
+    "name": {
+      "th": "วัดน้ำคอก(ดอนขุดทอง)",
+      "en": "Wat Nam Khok (Don Khut Thong)"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Khok, Mueang Rayong, Rayong, 21000",
+      "th_full": "หมู่ 1 น้ำคอก เมืองระยอง ระยอง 21000",
+      "subdistrict": {
+        "th": "น้ำคอก",
+        "en": "Nam Khok",
+        "slug": "nam-khok"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-khok-don-khut-thong-02210112001"
+    }
+  }
+]

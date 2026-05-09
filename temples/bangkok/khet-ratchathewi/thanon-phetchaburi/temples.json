@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01103703001",
+    "name": {
+      "th": "วัดพระยายัง",
+      "en": "Wat Phraya Yong"
+    },
+    "address": {
+      "en_full": "Thanon Phetchaburi, Khet Ratchathewi, Bangkok, 10400",
+      "th_full": "แขวง ถนนเพชรบุรี เขต ราชเทวี กรุงเทพมหานคร 10400",
+      "subdistrict": {
+        "th": "แขวง ถนนเพชรบุรี",
+        "en": "Thanon Phetchaburi",
+        "slug": "thanon-phetchaburi"
+      },
+      "district": {
+        "th": "เขต ราชเทวี",
+        "en": "Khet Ratchathewi",
+        "slug": "khet-ratchathewi"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10400"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraya-yong-01103703001"
+    }
+  }
+]

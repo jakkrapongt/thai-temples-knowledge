@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02241104001",
+    "name": {
+      "th": "วัดดอนสนาม",
+      "en": "Wat Don Sanam"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Rong, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 3 บางโรง คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางโรง",
+        "en": "Bang Rong",
+        "slug": "bang-rong"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sanam-02241104001"
+    }
+  },
+  {
+    "id": "02241104002",
+    "name": {
+      "th": "วัดบางโรง",
+      "en": "Wat Bang Rong"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Rong, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 1 บางโรง คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางโรง",
+        "en": "Bang Rong",
+        "slug": "bang-rong"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-rong-02241104002"
+    }
+  },
+  {
+    "id": "02241104003",
+    "name": {
+      "th": "วัดวังขอน",
+      "en": "Wat Wong U"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Rong, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 6 บางโรง คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางโรง",
+        "en": "Bang Rong",
+        "slug": "bang-rong"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wong-u-02241104003"
+    }
+  }
+]

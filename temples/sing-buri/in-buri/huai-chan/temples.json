@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02170609001",
+    "name": {
+      "th": "วัดการ้อง",
+      "en": "Wat Ka Rong"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Chan, In Buri, Sing Buri, 16110",
+      "th_full": "หมู่ 3 ห้วยชัน อินทร์บุรี สิงห์บุรี 16110",
+      "subdistrict": {
+        "th": "ห้วยชัน",
+        "en": "Huai Chan",
+        "slug": "huai-chan"
+      },
+      "district": {
+        "th": "อินทร์บุรี",
+        "en": "In Buri",
+        "slug": "in-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ka-rong-02170609001"
+    }
+  },
+  {
+    "id": "02170609002",
+    "name": {
+      "th": "วัดหนองสุ่ม",
+      "en": "Wat Nong Sum"
+    },
+    "address": {
+      "en_full": "Moo 10, Huai Chan, In Buri, Sing Buri, 16110",
+      "th_full": "หมู่ 10 ห้วยชัน อินทร์บุรี สิงห์บุรี 16110",
+      "subdistrict": {
+        "th": "ห้วยชัน",
+        "en": "Huai Chan",
+        "slug": "huai-chan"
+      },
+      "district": {
+        "th": "อินทร์บุรี",
+        "en": "In Buri",
+        "slug": "in-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sum-02170609002"
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "04401007001",
+    "name": {
+      "th": "วัดสว่าง",
+      "en": "Wat Arun Sawang Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 1, Non Daeng, Non Sila, Khon Kaen, 40110",
+      "th_full": "หมู่ 1 โนนแดง โนนศิลา ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โนนแดง",
+        "en": "Non Daeng",
+        "slug": "non-daeng"
+      },
+      "district": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-arun-sawang-amphawan-04401007001"
+    }
+  },
+  {
+    "id": "04402501002",
+    "name": {
+      "th": "วัดแจ้งศิริ",
+      "en": "Wat Chaeng Siri"
+    },
+    "address": {
+      "en_full": "Moo 6, Non Daeng, Non Sila, Khon Kaen, 40110",
+      "th_full": "หมู่ 6 โนนแดง โนนศิลา ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โนนแดง",
+        "en": "Non Daeng",
+        "slug": "non-daeng"
+      },
+      "district": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-siri-04402501002"
+    }
+  },
+  {
+    "id": "04402505002",
+    "name": {
+      "th": "วัดศรีสุธรรม",
+      "en": "Wat Si Sutham"
+    },
+    "address": {
+      "en_full": "Moo 4, Non Daeng, Non Sila, Khon Kaen, 40110",
+      "th_full": "หมู่ 4 โนนแดง โนนศิลา ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โนนแดง",
+        "en": "Non Daeng",
+        "slug": "non-daeng"
+      },
+      "district": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sutham-04402505002"
+    }
+  },
+  {
+    "id": "63140250005",
+    "name": {
+      "th": "วัดหงษาวดี",
+      "en": "Wat Hongsawadi"
+    },
+    "address": {
+      "en_full": "Moo 2, Non Daeng, Non Sila, Khon Kaen, 40110",
+      "th_full": "หมู่ 2 โนนแดงน้อย โนนแดง โนนศิลา ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โนนแดง",
+        "en": "Non Daeng",
+        "slug": "non-daeng"
+      },
+      "district": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hongsawadi-63140250005"
+    }
+  },
+  {
+    "id": "67140250002",
+    "name": {
+      "th": "วัดดู่น้อยสามัคคีธรรม",
+      "en": "Wat Du Noi Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Non Daeng, Non Sila, Khon Kaen, 40110",
+      "th_full": "หมู่ 7 ดู่น้อย โนนแดง โนนศิลา ขอนแก่น 40110",
+      "subdistrict": {
+        "th": "โนนแดง",
+        "en": "Non Daeng",
+        "slug": "non-daeng"
+      },
+      "district": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-du-noi-samakkhi-tham-67140250002"
+    }
+  }
+]

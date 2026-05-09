@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100703001",
+    "name": {
+      "th": "วัดปทุมวนาราม",
+      "en": "Wat Pathum Wanaram Ratcha Worawihan"
+    },
+    "address": {
+      "en_full": "Pathum Wan, Pathum Wan, Bangkok, 10330",
+      "th_full": "แขวง ปทุมวัน เขต ปทุมวัน กรุงเทพมหานคร 10330",
+      "subdistrict": {
+        "th": "แขวง ปทุมวัน",
+        "en": "Pathum Wan",
+        "slug": "pathum-wan"
+      },
+      "district": {
+        "th": "เขต ปทุมวัน",
+        "en": "Pathum Wan",
+        "slug": "pathum-wan"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10330"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-wanaram-ratcha-worawihan-01100703001"
+    }
+  }
+]

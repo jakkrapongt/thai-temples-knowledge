@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841602001",
+    "name": {
+      "th": "วัดกันหลา",
+      "en": "Wat Kan La"
+    },
+    "address": {
+      "en_full": "Moo 2, Sin Pun, Phrasaeng, Surat Thani, 84210",
+      "th_full": "หมู่ 2 สินปุน พระแสง สุราษฎร์ธานี 84210",
+      "subdistrict": {
+        "th": "สินปุน",
+        "en": "Sin Pun",
+        "slug": "sin-pun"
+      },
+      "district": {
+        "th": "พระแสง",
+        "en": "Phrasaeng",
+        "slug": "phrasaeng"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kan-la-05841602001"
+    }
+  },
+  {
+    "id": "05841602002",
+    "name": {
+      "th": "วัดควนนิยมราษฎร์รังสฤษฏ์",
+      "en": "Wat Khuan Niyom Rat Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 8, Sin Pun, Phrasaeng, Surat Thani, 84210",
+      "th_full": "หมู่ 8 สินปุน พระแสง สุราษฎร์ธานี 84210",
+      "subdistrict": {
+        "th": "สินปุน",
+        "en": "Sin Pun",
+        "slug": "sin-pun"
+      },
+      "district": {
+        "th": "พระแสง",
+        "en": "Phrasaeng",
+        "slug": "phrasaeng"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-niyom-rat-rangsarit-05841602002"
+    }
+  },
+  {
+    "id": "05841605003",
+    "name": {
+      "th": "วัดเมธาวนาราม",
+      "en": "Wat Metha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Sin Pun, Phrasaeng, Surat Thani, 84210",
+      "th_full": "หมู่ 5 สินปุน พระแสง สุราษฎร์ธานี 84210",
+      "subdistrict": {
+        "th": "สินปุน",
+        "en": "Sin Pun",
+        "slug": "sin-pun"
+      },
+      "district": {
+        "th": "พระแสง",
+        "en": "Phrasaeng",
+        "slug": "phrasaeng"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-metha-wanaram-05841605003"
+    }
+  }
+]

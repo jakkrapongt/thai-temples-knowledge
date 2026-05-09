@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860702001",
+    "name": {
+      "th": "วัดพระบรมธาตุสวี",
+      "en": "Wat Phrabrmthatuswi"
+    },
+    "address": {
+      "en_full": "Moo 1, Sawi, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 1 สวี สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrabrmthatuswi-05860702001"
+    }
+  },
+  {
+    "id": "05860702002",
+    "name": {
+      "th": "วัดพะงุ้น",
+      "en": "Wat Pha Ngun"
+    },
+    "address": {
+      "en_full": "Moo 3, Sawi, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 3 สวี สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-ngun-05860702002"
+    }
+  },
+  {
+    "id": "05860702003",
+    "name": {
+      "th": "วัดแหลมปอ",
+      "en": "Wat Laem"
+    },
+    "address": {
+      "en_full": "Moo 4, Sawi, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 4 สวี สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-05860702003"
+    }
+  }
+]

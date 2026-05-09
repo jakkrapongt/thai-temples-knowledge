@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05901404001",
+    "name": {
+      "th": "วัดศาลาโพธิ์",
+      "en": "Wat Sala Pho"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Han, Bang Klam, Songkhla, 90110",
+      "th_full": "หมู่ 4 บ้านหาร บางกล่ำ สงขลา 90110",
+      "subdistrict": {
+        "th": "บ้านหาร",
+        "en": "Ban Han",
+        "slug": "ban-han"
+      },
+      "district": {
+        "th": "บางกล่ำ",
+        "en": "Bang Klam",
+        "slug": "bang-klam"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-pho-05901404001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03550709001",
+    "name": {
+      "th": "วัดสะเลียม",
+      "en": "Wat Saliam"
+    },
+    "address": {
+      "en_full": "Moo 3, Yap Hua Na, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 3 ยาบหัวนา เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "ยาบหัวนา",
+        "en": "Yap Hua Na",
+        "slug": "yap-hua-na"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saliam-03550709001"
+    }
+  },
+  {
+    "id": "03550709002",
+    "name": {
+      "th": "วัดป่าหุ่ง",
+      "en": "Wat Ban Pa Hung"
+    },
+    "address": {
+      "en_full": "Moo 4, Yap Hua Na, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 4 ยาบหัวนา เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "ยาบหัวนา",
+        "en": "Yap Hua Na",
+        "slug": "yap-hua-na"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pa-hung-03550709002"
+    }
+  },
+  {
+    "id": "03550709003",
+    "name": {
+      "th": "วัดห้วยหลอด",
+      "en": "Wat Huai Lot"
+    },
+    "address": {
+      "en_full": "Moo 5, Yap Hua Na, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 5 ยาบหัวนา เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "ยาบหัวนา",
+        "en": "Yap Hua Na",
+        "slug": "yap-hua-na"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-lot-03550709003"
+    }
+  }
+]

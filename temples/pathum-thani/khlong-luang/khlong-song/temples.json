@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02130202001",
+    "name": {
+      "th": "วัดกล้าชอุ่ม",
+      "en": "Wat Kla Cha-um"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Song, Khlong Luang, Pathum Thani, 12120",
+      "th_full": "หมู่ 4 คลองสอง คลองหลวง ปทุมธานี 12120",
+      "subdistrict": {
+        "th": "คลองสอง",
+        "en": "Khlong Song",
+        "slug": "khlong-song"
+      },
+      "district": {
+        "th": "คลองหลวง",
+        "en": "Khlong Luang",
+        "slug": "khlong-luang"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kla-cha-um-02130202001"
+    }
+  },
+  {
+    "id": "02130202002",
+    "name": {
+      "th": "วัดคลองสอง",
+      "en": "Wat Khlong Song"
+    },
+    "address": {
+      "en_full": "Moo 10, Khlong Song, Khlong Luang, Pathum Thani, 12120",
+      "th_full": "หมู่ 10 คลองสอง คลองหลวง ปทุมธานี 12120",
+      "subdistrict": {
+        "th": "คลองสอง",
+        "en": "Khlong Song",
+        "slug": "khlong-song"
+      },
+      "district": {
+        "th": "คลองหลวง",
+        "en": "Khlong Luang",
+        "slug": "khlong-luang"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-song-02130202002"
+    }
+  },
+  {
+    "id": "02130202003",
+    "name": {
+      "th": "วัดทับทิมแดง",
+      "en": "Wat Thapthim Daeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Song, Khlong Luang, Pathum Thani, 12120",
+      "th_full": "หมู่ 6 คลองสอง คลองหลวง ปทุมธานี 12120",
+      "subdistrict": {
+        "th": "คลองสอง",
+        "en": "Khlong Song",
+        "slug": "khlong-song"
+      },
+      "district": {
+        "th": "คลองหลวง",
+        "en": "Khlong Luang",
+        "slug": "khlong-luang"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thapthim-daeng-02130202003"
+    }
+  }
+]

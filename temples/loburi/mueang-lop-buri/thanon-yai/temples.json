@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02160125001",
+    "name": {
+      "th": "วัดถนนใหญ่",
+      "en": "Wat Thanon Yai"
+    },
+    "address": {
+      "en_full": "Moo 11, Thanon Yai, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 11 ถนนใหญ่ ถนนใหญ่ เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "ถนนใหญ่",
+        "en": "Thanon Yai",
+        "slug": "thanon-yai"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thanon-yai-02160125001"
+    }
+  },
+  {
+    "id": "02160125002",
+    "name": {
+      "th": "วัดถนนแค",
+      "en": "Wat Thanon Khae"
+    },
+    "address": {
+      "en_full": "Moo 3, Thanon Yai, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 3 ถนนใหญ่ เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "ถนนใหญ่",
+        "en": "Thanon Yai",
+        "slug": "thanon-yai"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thanon-khae-02160125002"
+    }
+  },
+  {
+    "id": "02160125003",
+    "name": {
+      "th": "วัดซาก",
+      "en": "Wat Sak"
+    },
+    "address": {
+      "en_full": "Moo 6, Thanon Yai, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 6 ถนนใหญ่ เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "ถนนใหญ่",
+        "en": "Thanon Yai",
+        "slug": "thanon-yai"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sak-02160125003"
+    }
+  },
+  {
+    "id": "02160125004",
+    "name": {
+      "th": "วัดป่าเทพเนรมิต",
+      "en": "Wat Pa Thep Neramit"
+    },
+    "address": {
+      "en_full": "Moo 6, Thanon Yai, Mueang Lop Buri, Loburi, 15000",
+      "th_full": "หมู่ 6 ถนนใหญ่ เมืองลพบุรี ลพบุรี 15000",
+      "subdistrict": {
+        "th": "ถนนใหญ่",
+        "en": "Thanon Yai",
+        "slug": "thanon-yai"
+      },
+      "district": {
+        "th": "เมืองลพบุรี",
+        "en": "Mueang Lop Buri",
+        "slug": "mueang-lop-buri"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-neramit-02160125004"
+    }
+  }
+]

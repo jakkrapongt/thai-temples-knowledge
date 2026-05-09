@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02250207001",
+    "name": {
+      "th": "วัดวังบัวทอง",
+      "en": "Wat Wang Bua Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Hat Nang Kaeo, Kabin Buri, Prachin Buri, 25110",
+      "th_full": "หมู่ 4 หาดนางแก้ว กบินทร์บุรี ปราจีนบุรี 25110",
+      "subdistrict": {
+        "th": "หาดนางแก้ว",
+        "en": "Hat Nang Kaeo",
+        "slug": "hat-nang-kaeo"
+      },
+      "district": {
+        "th": "กบินทร์บุรี",
+        "en": "Kabin Buri",
+        "slug": "kabin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-bua-thong-02250207001"
+    }
+  },
+  {
+    "id": "02250207002",
+    "name": {
+      "th": "วัดหาดสูง",
+      "en": "Wat Hat Sugn"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Nang Kaeo, Kabin Buri, Prachin Buri, 25110",
+      "th_full": "หมู่ 2 หาดนางแก้ว กบินทร์บุรี ปราจีนบุรี 25110",
+      "subdistrict": {
+        "th": "หาดนางแก้ว",
+        "en": "Hat Nang Kaeo",
+        "slug": "hat-nang-kaeo"
+      },
+      "district": {
+        "th": "กบินทร์บุรี",
+        "en": "Kabin Buri",
+        "slug": "kabin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-sugn-02250207002"
+    }
+  },
+  {
+    "id": "02250207003",
+    "name": {
+      "th": "วัดป่าหาดนางแก้ว",
+      "en": "Wat Pa Hat Nang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Hat Nang Kaeo, Kabin Buri, Prachin Buri, 25110",
+      "th_full": "หมู่ 1 เพ็ชรเอิม หาดนางแก้ว กบินทร์บุรี ปราจีนบุรี 25110",
+      "subdistrict": {
+        "th": "หาดนางแก้ว",
+        "en": "Hat Nang Kaeo",
+        "slug": "hat-nang-kaeo"
+      },
+      "district": {
+        "th": "กบินทร์บุรี",
+        "en": "Kabin Buri",
+        "slug": "kabin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-hat-nang-kaeo-02250207003"
+    }
+  }
+]

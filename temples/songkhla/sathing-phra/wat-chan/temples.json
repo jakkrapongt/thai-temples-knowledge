@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900209001",
+    "name": {
+      "th": "วัดจันทร์",
+      "en": "Wat Chan"
+    },
+    "address": {
+      "en_full": "Moo 5, Wat Chan, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 5 วัดจันทร์ สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "วัดจันทร์",
+        "en": "Wat Chan",
+        "slug": "wat-chan"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-05900209001"
+    }
+  },
+  {
+    "id": "05900209002",
+    "name": {
+      "th": "วัดบ่อประดู่",
+      "en": "Wat Bo Pradu"
+    },
+    "address": {
+      "en_full": "Moo 3, Wat Chan, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 3 วัดจันทร์ สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "วัดจันทร์",
+        "en": "Wat Chan",
+        "slug": "wat-chan"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-pradu-05900209002"
+    }
+  }
+]

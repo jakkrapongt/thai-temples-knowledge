@@ -1,0 +1,39 @@
+[
+  {
+    "id": "64296060001",
+    "name": {
+      "th": "วัดศรีภิญโญศรัทธาราม",
+      "en": "Wat Si Phinyo Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Sato, Rueso, Narathiwat, 96150",
+      "th_full": "หมู่ 6 ธรรมเจริญ โคกสะตอ รือเสาะ นราธิวาส 96150",
+      "subdistrict": {
+        "th": "โคกสะตอ",
+        "en": "Khok Sato",
+        "slug": "khok-sato"
+      },
+      "district": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phinyo-sattharam-64296060001"
+    }
+  }
+]

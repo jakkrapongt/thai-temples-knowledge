@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240305001",
+    "name": {
+      "th": "วัดบึงน้ำรักษ์",
+      "en": "Wat Bueng Nam Rak"
+    },
+    "address": {
+      "en_full": "Moo 8, Bueng Nam Rak, Bang Nam Priao, Chachoengsao, 24170",
+      "th_full": "หมู่ 8 บึงน้ำรักษ์ บางน้ำเปรี้ยว ฉะเชิงเทรา 24170",
+      "subdistrict": {
+        "th": "บึงน้ำรักษ์",
+        "en": "Bueng Nam Rak",
+        "slug": "bueng-nam-rak"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-nam-rak-02240305001"
+    }
+  },
+  {
+    "id": "02240305002",
+    "name": {
+      "th": "วัดวิเวกวนาราม",
+      "en": "Wat Wiwek Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 14, Bueng Nam Rak, Bang Nam Priao, Chachoengsao, 24170",
+      "th_full": "หมู่ 14 บึงน้ำรักษ์ บางน้ำเปรี้ยว ฉะเชิงเทรา 24170",
+      "subdistrict": {
+        "th": "บึงน้ำรักษ์",
+        "en": "Bueng Nam Rak",
+        "slug": "bueng-nam-rak"
+      },
+      "district": {
+        "th": "บางน้ำเปรี้ยว",
+        "en": "Bang Nam Priao",
+        "slug": "bang-nam-priao"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiwek-wanaram-02240305002"
+    }
+  }
+]

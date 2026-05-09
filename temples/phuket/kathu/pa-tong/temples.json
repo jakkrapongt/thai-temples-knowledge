@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05830202001",
+    "name": {
+      "th": "วัดสุวรรณคีรีวงก์",
+      "en": "Wat Suwan Khiri Wong"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Tong, Kathu, Phuket, 83150",
+      "th_full": "หมู่ 1 ป่าตอง กะทู้ ภูเก็ต 83150",
+      "subdistrict": {
+        "th": "ป่าตอง",
+        "en": "Pa Tong",
+        "slug": "pa-tong"
+      },
+      "district": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khiri-wong-05830202001"
+    }
+  },
+  {
+    "id": "66283020001",
+    "name": {
+      "th": "วัดดอยเทพนิมิต",
+      "en": "Wat Doi Thep Nimit"
+    },
+    "address": {
+      "en_full": "Pa Tong, Kathu, Phuket, 83150",
+      "th_full": "มอญ ป่าตอง กะทู้ ภูเก็ต 83150",
+      "subdistrict": {
+        "th": "ป่าตอง",
+        "en": "Pa Tong",
+        "slug": "pa-tong"
+      },
+      "district": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doi-thep-nimit-66283020001"
+    }
+  }
+]

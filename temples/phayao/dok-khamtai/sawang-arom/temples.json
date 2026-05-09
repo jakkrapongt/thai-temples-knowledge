@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03560511001",
+    "name": {
+      "th": "วัดศรีชุม",
+      "en": "Wat Si Chum"
+    },
+    "address": {
+      "en_full": "Moo 8, Sawang Arom, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 8 สว่างอารมณ์ ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "สว่างอารมณ์",
+        "en": "Sawang Arom",
+        "slug": "sawang-arom"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chum-03560511001"
+    }
+  },
+  {
+    "id": "03560511002",
+    "name": {
+      "th": "วัดบุญโยชน์",
+      "en": "Wat Bun Yot"
+    },
+    "address": {
+      "en_full": "Moo 6, Sawang Arom, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 6 สว่างอารมณ์ ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "สว่างอารมณ์",
+        "en": "Sawang Arom",
+        "slug": "sawang-arom"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-yot-03560511002"
+    }
+  },
+  {
+    "id": "03560511003",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 1, Sawang Arom, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 1 สว่างอารมณ์ ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "สว่างอารมณ์",
+        "en": "Sawang Arom",
+        "slug": "sawang-arom"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-03560511003"
+    }
+  }
+]

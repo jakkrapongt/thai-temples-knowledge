@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730408001",
+    "name": {
+      "th": "วัดลำลูกบัว",
+      "en": "Wat Lam Luk Bua"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Luk Bua, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 4 ลำลูกบัว ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ลำลูกบัว",
+        "en": "Lam Luk Bua",
+        "slug": "lam-luk-bua"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-luk-bua-02730408001"
+    }
+  }
+]

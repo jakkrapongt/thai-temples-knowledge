@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05950306001",
+    "name": {
+      "th": "วัดจินดาพลาราม",
+      "en": "Wat Chinda Phalaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Khuean Bang Lang, Bannang Sata, Yala, 95130",
+      "th_full": "หมู่ 3 เขื่อนบางลาง บันนังสตา ยะลา 95130",
+      "subdistrict": {
+        "th": "เขื่อนบางลาง",
+        "en": "Khuean Bang Lang",
+        "slug": "khuean-bang-lang"
+      },
+      "district": {
+        "th": "บันนังสตา",
+        "en": "Bannang Sata",
+        "slug": "bannang-sata"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chinda-phalaram-05950306001"
+    }
+  },
+  {
+    "id": "05950306002",
+    "name": {
+      "th": "วัดบ้านฉลองชัย",
+      "en": "Wat Ban Chalong Chai"
+    },
+    "address": {
+      "en_full": "Moo 4, Khuean Bang Lang, Bannang Sata, Yala, 95130",
+      "th_full": "หมู่ 4 เขื่อนบางลาง บันนังสตา ยะลา 95130",
+      "subdistrict": {
+        "th": "เขื่อนบางลาง",
+        "en": "Khuean Bang Lang",
+        "slug": "khuean-bang-lang"
+      },
+      "district": {
+        "th": "บันนังสตา",
+        "en": "Bannang Sata",
+        "slug": "bannang-sata"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chalong-chai-05950306002"
+    }
+  }
+]

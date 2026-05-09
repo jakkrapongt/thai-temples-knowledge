@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600501001",
+    "name": {
+      "th": "วัดท่างิ้ว",
+      "en": "Wat Tha Ngio"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Ngio, Banphot Phisai, Nakhon Sawan, 60180",
+      "th_full": "หมู่ 1 ท่างิ้ว บรรพตพิสัย นครสวรรค์ 60180",
+      "subdistrict": {
+        "th": "ท่างิ้ว",
+        "en": "Tha Ngio",
+        "slug": "tha-ngio"
+      },
+      "district": {
+        "th": "บรรพตพิสัย",
+        "en": "Banphot Phisai",
+        "slug": "banphot-phisai"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-ngio-02600501001"
+    }
+  },
+  {
+    "id": "02600501002",
+    "name": {
+      "th": "วัดส้มเสี้ยว",
+      "en": "Wat Som Siao"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Ngio, Banphot Phisai, Nakhon Sawan, 60180",
+      "th_full": "หมู่ 2 ท่างิ้ว บรรพตพิสัย นครสวรรค์ 60180",
+      "subdistrict": {
+        "th": "ท่างิ้ว",
+        "en": "Tha Ngio",
+        "slug": "tha-ngio"
+      },
+      "district": {
+        "th": "บรรพตพิสัย",
+        "en": "Banphot Phisai",
+        "slug": "banphot-phisai"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-som-siao-02600501002"
+    }
+  },
+  {
+    "id": "02600501003",
+    "name": {
+      "th": "วัดมงคลรัตนาราม",
+      "en": "Wat Mongkhon Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Ngio, Banphot Phisai, Nakhon Sawan, 60180",
+      "th_full": "หมู่ 4 ท่างิ้ว บรรพตพิสัย นครสวรรค์ 60180",
+      "subdistrict": {
+        "th": "ท่างิ้ว",
+        "en": "Tha Ngio",
+        "slug": "tha-ngio"
+      },
+      "district": {
+        "th": "บรรพตพิสัย",
+        "en": "Banphot Phisai",
+        "slug": "banphot-phisai"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-rattanaram-02600501003"
+    }
+  }
+]

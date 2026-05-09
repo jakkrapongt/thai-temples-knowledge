@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01102401001",
+    "name": {
+      "th": "วัดแจงร้อน",
+      "en": "Wat Chaeng Ron"
+    },
+    "address": {
+      "en_full": "Moo 1, Rat Burana, Rat Burana, Bangkok, 10140",
+      "th_full": "หมู่ 1 แขวง ราษฎร์บูรณะ เขต ราษฎร์บูรณะ กรุงเทพมหานคร 10140",
+      "subdistrict": {
+        "th": "แขวง ราษฎร์บูรณะ",
+        "en": "Rat Burana",
+        "slug": "rat-burana"
+      },
+      "district": {
+        "th": "เขต ราษฎร์บูรณะ",
+        "en": "Rat Burana",
+        "slug": "rat-burana"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-ron-01102401001"
+    }
+  },
+  {
+    "id": "01102401002",
+    "name": {
+      "th": "วัดสารอด",
+      "en": "Wat Sarot"
+    },
+    "address": {
+      "en_full": "Moo 8, Rat Burana, Rat Burana, Bangkok, 10140",
+      "th_full": "หมู่ 8 แขวง ราษฎร์บูรณะ เขต ราษฎร์บูรณะ กรุงเทพมหานคร 10140",
+      "subdistrict": {
+        "th": "แขวง ราษฎร์บูรณะ",
+        "en": "Rat Burana",
+        "slug": "rat-burana"
+      },
+      "district": {
+        "th": "เขต ราษฎร์บูรณะ",
+        "en": "Rat Burana",
+        "slug": "rat-burana"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sarot-01102401002"
+    }
+  },
+  {
+    "id": "01102401003",
+    "name": {
+      "th": "วัดสน",
+      "en": "Religious Place (Wat Sin Maha Sanit)"
+    },
+    "address": {
+      "en_full": "Moo 5, Rat Burana, Rat Burana, Bangkok, 10140",
+      "th_full": "หมู่ 5 แขวง ราษฎร์บูรณะ เขต ราษฎร์บูรณะ กรุงเทพมหานคร 10140",
+      "subdistrict": {
+        "th": "แขวง ราษฎร์บูรณะ",
+        "en": "Rat Burana",
+        "slug": "rat-burana"
+      },
+      "district": {
+        "th": "เขต ราษฎร์บูรณะ",
+        "en": "Rat Burana",
+        "slug": "rat-burana"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/religious-place-wat-sin-maha-sanit-01102401003"
+    }
+  }
+]

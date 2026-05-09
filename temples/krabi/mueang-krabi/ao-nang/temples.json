@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05810116001",
+    "name": {
+      "th": "วัดคลองสน",
+      "en": "Wat Khlong Son"
+    },
+    "address": {
+      "en_full": "Moo 6, Ao Nang, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 6 อ่าวนาง เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "อ่าวนาง",
+        "en": "Ao Nang",
+        "slug": "ao-nang"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-son-05810116001"
+    }
+  }
+]

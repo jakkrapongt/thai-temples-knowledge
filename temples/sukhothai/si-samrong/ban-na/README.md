@@ -1,0 +1,47 @@
+# บ้านนา (Ban Na) — Buddhist Temples
+
+[Home](../../../../) > [Sukhothai](../../) > [Si Samrong](../) > **Ban Na**
+
+List of **1 Buddhist temples** in บ้านนา (Ban Na), ศรีสำโรง (Si Samrong), สุโขทัย (Sukhothai), Thailand. Complete postal addresses in Thai and English for each temple.
+
+---
+
+### 1. วัดศรีสำราญ (Wat Si Samran)
+
+**ที่อยู่ภาษาอังกฤษ / English Address:**
+
+```
+Moo 1, Ban Na, Si Samrong, Sukhothai, 64120
+```
+
+**ที่อยู่ภาษาไทย / Thai Address:**
+
+```
+หมู่ 1 บ้านนา ศรีสำโรง สุโขทัย 64120
+```
+
+| Field | Value |
+|-------|-------|
+| ประเภท / Type | วัดราษฎร์ (common_temple) |
+| นิกาย / Denomination | มหานิกาย (maha_nikaya) |
+| รหัสไปรษณีย์ / Postal Code | 64120 |
+| ID | 03640604001 |
+
+---
+
+
+## Summary / สรุป
+
+Ban Na in Si Samrong, Sukhothai contains 1 Buddhist temples.
+By denomination: 1 Maha Nikaya (มหานิกาย).
+
+Temple names in this subdistrict: วัดศรีสำราญ (Wat Si Samran).
+
+## Data Files / ไฟล์ข้อมูล
+
+- [temples.json](temples.json) — All temples in Ban Na (JSON)
+- [temples.csv](temples.csv) — CSV format
+
+---
+
+← Back to [ศรีสำโรง (Si Samrong)](../)

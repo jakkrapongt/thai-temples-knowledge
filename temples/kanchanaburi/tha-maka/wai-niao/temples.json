@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02710513001",
+    "name": {
+      "th": "วัดหวายเหนียว",
+      "en": "Wat Wai Nieo"
+    },
+    "address": {
+      "en_full": "Moo 4, Wai Niao, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 4 หวายเหนียว ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "หวายเหนียว",
+        "en": "Wai Niao",
+        "slug": "wai-niao"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wai-nieo-02710513001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140610001",
+    "name": {
+      "th": "วัดสามเรือน",
+      "en": "Wat Sam Ruean"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Ruean, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 2 สามเรือน บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "สามเรือน",
+        "en": "Sam Ruean",
+        "slug": "sam-ruean"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-ruean-02140610001"
+    }
+  }
+]

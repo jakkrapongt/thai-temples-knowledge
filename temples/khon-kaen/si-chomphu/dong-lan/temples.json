@@ -1,0 +1,76 @@
+[
+  {
+    "id": "65240060002",
+    "name": {
+      "th": "วัดป่าเทพนิมิตเขาน้อย",
+      "en": "Wat Pa Thep Nimit Khao Noi"
+    },
+    "address": {
+      "en_full": "Moo 1, Dong Lan, Si Chomphu, Khon Kaen, 40220",
+      "th_full": "หมู่ 1 อ่างทอง ดงลาน สีชมพู ขอนแก่น 40220",
+      "subdistrict": {
+        "th": "ดงลาน",
+        "en": "Dong Lan",
+        "slug": "dong-lan"
+      },
+      "district": {
+        "th": "สีชมพู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-nimit-khao-noi-65240060002"
+    }
+  },
+  {
+    "id": "68140060001",
+    "name": {
+      "th": "วัดถ้ำคีรีบรรพต",
+      "en": "Wat Tham Khri Banphot"
+    },
+    "address": {
+      "en_full": "Moo 2, Dong Lan, Si Chomphu, Khon Kaen, 40220",
+      "th_full": "หมู่ 2 ซำจำปา ดงลาน สีชมพู ขอนแก่น 40220",
+      "subdistrict": {
+        "th": "ดงลาน",
+        "en": "Dong Lan",
+        "slug": "dong-lan"
+      },
+      "district": {
+        "th": "สีชมพู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-khri-banphot-68140060001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05830302001",
+    "name": {
+      "th": "วัดท่าเรือ",
+      "en": "Wat Tha Ruea"
+    },
+    "address": {
+      "en_full": "Moo 3, Si Sunthon, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 3 ศรีสุนทร ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "ศรีสุนทร",
+        "en": "Si Sunthon",
+        "slug": "si-sunthon"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-ruea-05830302001"
+    }
+  },
+  {
+    "id": "05830302002",
+    "name": {
+      "th": "วัดศรีสุนทร",
+      "en": "Wat Si Sunthon"
+    },
+    "address": {
+      "en_full": "Moo 5, Si Sunthon, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 5 ศรีสุนทร ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "ศรีสุนทร",
+        "en": "Si Sunthon",
+        "slug": "si-sunthon"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sunthon-05830302002"
+    }
+  },
+  {
+    "id": "05830302003",
+    "name": {
+      "th": "วัดเทพวนาราม",
+      "en": "Wat Thep Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Sunthon, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 7 ศรีสุนทร ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "ศรีสุนทร",
+        "en": "Si Sunthon",
+        "slug": "si-sunthon"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-wanaram-05830302003"
+    }
+  }
+]

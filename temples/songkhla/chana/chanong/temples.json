@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900310001",
+    "name": {
+      "th": "วัดโคกทราย",
+      "en": "Wat Khok-Sai Chana Songkhla"
+    },
+    "address": {
+      "en_full": "Moo 1, Chanong, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 1 จะโหนง จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "จะโหนง",
+        "en": "Chanong",
+        "slug": "chanong"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sai-chana-songkhla-05900310001"
+    }
+  },
+  {
+    "id": "05900310002",
+    "name": {
+      "th": "วัดขุนทอง",
+      "en": "Wat Khun Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Chanong, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 4 จะโหนง จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "จะโหนง",
+        "en": "Chanong",
+        "slug": "chanong"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-thong-05900310002"
+    }
+  },
+  {
+    "id": "05900310003",
+    "name": {
+      "th": "วัดป่าแจ้งแก้ว",
+      "en": "Wat Pa Chaeng Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 8, Chanong, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 8 จะโหนง จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "จะโหนง",
+        "en": "Chanong",
+        "slug": "chanong"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chaeng-kaeo-05900310003"
+    }
+  }
+]

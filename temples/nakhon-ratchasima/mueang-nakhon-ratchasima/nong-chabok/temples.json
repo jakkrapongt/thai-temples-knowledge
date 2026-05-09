@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04300103001",
+    "name": {
+      "th": "วัดต่างตา",
+      "en": "Wat Tang Ta"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Chabok, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 1 หนองจะบก เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "หนองจะบก",
+        "en": "Nong Chabok",
+        "slug": "nong-chabok"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tang-ta-04300103001"
+    }
+  },
+  {
+    "id": "04300103002",
+    "name": {
+      "th": "วัดหนองปรู",
+      "en": "Wat Nong Pru"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Chabok, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 4 หนองจะบก เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "หนองจะบก",
+        "en": "Nong Chabok",
+        "slug": "nong-chabok"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pru-04300103002"
+    }
+  },
+  {
+    "id": "04300103008",
+    "name": {
+      "th": "วัดวิสุทธิมรรคาราม",
+      "en": "Wat Wisutthi Makkharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Chabok, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 2 หนองจะบก เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "หนองจะบก",
+        "en": "Nong Chabok",
+        "slug": "nong-chabok"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wisutthi-makkharam-04300103008"
+    }
+  }
+]

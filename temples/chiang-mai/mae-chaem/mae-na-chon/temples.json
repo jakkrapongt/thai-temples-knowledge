@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03500305001",
+    "name": {
+      "th": "วัดแม่นาจร",
+      "en": "Wat Mae Na Chon"
+    },
+    "address": {
+      "en_full": "Moo 5, Mae Na Chon, Mae Chaem, Chiang Mai, 50270",
+      "th_full": "หมู่ 5 แม่นาจร แม่แจ่ม เชียงใหม่ 50270",
+      "subdistrict": {
+        "th": "แม่นาจร",
+        "en": "Mae Na Chon",
+        "slug": "mae-na-chon"
+      },
+      "district": {
+        "th": "แม่แจ่ม",
+        "en": "Mae Chaem",
+        "slug": "mae-chaem"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-na-chon-03500305001"
+    }
+  },
+  {
+    "id": "03500305002",
+    "name": {
+      "th": "วัดแม่วาก",
+      "en": "Wat Mae Wak"
+    },
+    "address": {
+      "en_full": "17, Moo 6, Mae Na Chon, Mae Chaem, Chiang Mai, 50270",
+      "th_full": "17 หมู่ 6 แม่วาก แม่นาจร แม่แจ่ม เชียงใหม่ 50270",
+      "subdistrict": {
+        "th": "แม่นาจร",
+        "en": "Mae Na Chon",
+        "slug": "mae-na-chon"
+      },
+      "district": {
+        "th": "แม่แจ่ม",
+        "en": "Mae Chaem",
+        "slug": "mae-chaem"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-wak-03500305002"
+    }
+  }
+]

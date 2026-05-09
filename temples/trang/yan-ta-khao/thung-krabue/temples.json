@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920306001",
+    "name": {
+      "th": "วัดควนอินทนินงาม",
+      "en": "Wat Khuan Inthanan Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Krabue, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 1 ทุ่งกระบือ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "ทุ่งกระบือ",
+        "en": "Thung Krabue",
+        "slug": "thung-krabue"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-inthanan-ngam-05920306001"
+    }
+  },
+  {
+    "id": "63192030001",
+    "name": {
+      "th": "วัดนาโตงไชยาราม",
+      "en": "Wat Na Tong Chaiyaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Krabue, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 5 นาโตง ทุ่งกระบือ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "ทุ่งกระบือ",
+        "en": "Thung Krabue",
+        "slug": "thung-krabue"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-tong-chaiyaram-63192030001"
+    }
+  }
+]

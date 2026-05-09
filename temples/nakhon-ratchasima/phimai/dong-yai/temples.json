@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04301510001",
+    "name": {
+      "th": "วัดโนนโชงโลง",
+      "en": "Wat Non Chong Long"
+    },
+    "address": {
+      "en_full": "Moo 2, Dong Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 ดงใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ดงใหญ่",
+        "en": "Dong Yai",
+        "slug": "dong-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-chong-long-04301510001"
+    }
+  },
+  {
+    "id": "04301510002",
+    "name": {
+      "th": "วัดขามใต้",
+      "en": "Wat Ban Kham Tai"
+    },
+    "address": {
+      "en_full": "Moo 6, Dong Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 ดงใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ดงใหญ่",
+        "en": "Dong Yai",
+        "slug": "dong-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kham-tai-04301510002"
+    }
+  }
+]

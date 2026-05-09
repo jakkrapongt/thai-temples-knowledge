@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01100801001",
+    "name": {
+      "th": "วัดพลับพลาชัย",
+      "en": "Wat Phlapphla Chai"
+    },
+    "address": {
+      "en_full": "Pom Prap, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง ป้อมปราบ เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง ป้อมปราบ",
+        "en": "Pom Prap",
+        "slug": "pom-prap"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phlapphla-chai-01100801001"
+    }
+  },
+  {
+    "id": "01100801002",
+    "name": {
+      "th": "วัดคณิกาผล",
+      "en": "Wat Khanikaphon"
+    },
+    "address": {
+      "en_full": "Pom Prap, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง ป้อมปราบ เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง ป้อมปราบ",
+        "en": "Pom Prap",
+        "slug": "pom-prap"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khanikaphon-01100801002"
+    }
+  },
+  {
+    "id": "01100801003",
+    "name": {
+      "th": "วัดมังกรกมลาวาส",
+      "en": "Wat Mangkon Kammarawat"
+    },
+    "address": {
+      "en_full": "Pom Prap, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง ป้อมปราบ เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง ป้อมปราบ",
+        "en": "Pom Prap",
+        "slug": "pom-prap"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "จีนนิกาย",
+      "denomination_en": "chinese_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mangkon-kammarawat-01100801003"
+    }
+  }
+]

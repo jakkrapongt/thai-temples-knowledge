@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02250104001",
+    "name": {
+      "th": "วัดหัวกรด",
+      "en": "Wat Hua Krot"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Decha, Mueang Prachin Buri, Prachin Buri, 25000",
+      "th_full": "หมู่ 5 บางเดชะ เมืองปราจีนบุรี ปราจีนบุรี 25000",
+      "subdistrict": {
+        "th": "บางเดชะ",
+        "en": "Bang Decha",
+        "slug": "bang-decha"
+      },
+      "district": {
+        "th": "เมืองปราจีนบุรี",
+        "en": "Mueang Prachin Buri",
+        "slug": "mueang-prachin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-krot-02250104001"
+    }
+  },
+  {
+    "id": "02250104002",
+    "name": {
+      "th": "วัดสามัคคีภิรมย์",
+      "en": "Wat Samakkhi Phirom"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Decha, Mueang Prachin Buri, Prachin Buri, 25000",
+      "th_full": "หมู่ 2 บางเดชะ เมืองปราจีนบุรี ปราจีนบุรี 25000",
+      "subdistrict": {
+        "th": "บางเดชะ",
+        "en": "Bang Decha",
+        "slug": "bang-decha"
+      },
+      "district": {
+        "th": "เมืองปราจีนบุรี",
+        "en": "Mueang Prachin Buri",
+        "slug": "mueang-prachin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-phirom-02250104002"
+    }
+  }
+]

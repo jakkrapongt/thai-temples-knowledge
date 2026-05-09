@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05840213001",
+    "name": {
+      "th": "วัดคงคาล้อม",
+      "en": "Wat Khongkha Lom"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Sa, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 1 คลองสระ กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "คลองสระ",
+        "en": "Khlong Sa",
+        "slug": "khlong-sa"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-lom-05840213001"
+    }
+  }
+]

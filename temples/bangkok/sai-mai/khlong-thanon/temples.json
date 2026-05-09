@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01104203001",
+    "name": {
+      "th": "วัดราษฎร์นิยมธรรม",
+      "en": "Wat Rat Niyom Tham"
+    },
+    "address": {
+      "en_full": "41, Soi phhloythin 52, Khlong Thanon, Sai Mai, Bangkok, 10220",
+      "th_full": "41 ซอยพหลโยธิน 52 แขวง คลองถนน เขต สายไหม กรุงเทพมหานคร 10220",
+      "subdistrict": {
+        "th": "แขวง คลองถนน",
+        "en": "Khlong Thanon",
+        "slug": "khlong-thanon"
+      },
+      "district": {
+        "th": "เขต สายไหม",
+        "en": "Sai Mai",
+        "slug": "sai-mai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-niyom-tham-01104203001"
+    }
+  },
+  {
+    "id": "01104203002",
+    "name": {
+      "th": "วัดอมราวราราม",
+      "en": "Wat Ammara Wararam"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Thanon, Sai Mai, Bangkok, 10220",
+      "th_full": "หมู่ 5 แขวง คลองถนน เขต สายไหม กรุงเทพมหานคร 10220",
+      "subdistrict": {
+        "th": "แขวง คลองถนน",
+        "en": "Khlong Thanon",
+        "slug": "khlong-thanon"
+      },
+      "district": {
+        "th": "เขต สายไหม",
+        "en": "Sai Mai",
+        "slug": "sai-mai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ammara-wararam-01104203002"
+    }
+  },
+  {
+    "id": "01104203003",
+    "name": {
+      "th": "วัดเกาะสุวรรณาราม",
+      "en": "Wat Ko Suwanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Thanon, Sai Mai, Bangkok, 10220",
+      "th_full": "หมู่ 3 แขวง คลองถนน เขต สายไหม กรุงเทพมหานคร 10220",
+      "subdistrict": {
+        "th": "แขวง คลองถนน",
+        "en": "Khlong Thanon",
+        "slug": "khlong-thanon"
+      },
+      "district": {
+        "th": "เขต สายไหม",
+        "en": "Sai Mai",
+        "slug": "sai-mai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-suwanaram-01104203003"
+    }
+  }
+]

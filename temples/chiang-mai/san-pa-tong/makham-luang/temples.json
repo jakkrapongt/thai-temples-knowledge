@@ -1,0 +1,483 @@
+[
+  {
+    "id": "03501204001",
+    "name": {
+      "th": "วัดมะขามหลวง",
+      "en": "Wat Makham Luang"
+    },
+    "address": {
+      "en_full": "Moo 2, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 2 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makham-luang-03501204001"
+    }
+  },
+  {
+    "id": "03501204002",
+    "name": {
+      "th": "วัดอุโบสถ",
+      "en": "Baan Pindok Chapel"
+    },
+    "address": {
+      "en_full": "Moo 1, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 1 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/baan-pindok-chapel-03501204002"
+    }
+  },
+  {
+    "id": "03501204003",
+    "name": {
+      "th": "วัดแสงสว่าง",
+      "en": "Wat Seang Sawang"
+    },
+    "address": {
+      "en_full": "Moo 5, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 5 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-seang-sawang-03501204003"
+    }
+  },
+  {
+    "id": "03501204004",
+    "name": {
+      "th": "วัดควรนิมิตร",
+      "en": "Wat Khuan Nimit"
+    },
+    "address": {
+      "en_full": "Moo 1, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 1 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-nimit-03501204004"
+    }
+  },
+  {
+    "id": "03501204005",
+    "name": {
+      "th": "วัดต้นแก้ว",
+      "en": "Wat Ton Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 6, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 6 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-kaeo-03501204005"
+    }
+  },
+  {
+    "id": "03501204008",
+    "name": {
+      "th": "วัดทุ่งตูม",
+      "en": "Wat Thung Tum"
+    },
+    "address": {
+      "en_full": "Moo 2, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 2 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-tum-03501204008"
+    }
+  },
+  {
+    "id": "03501204009",
+    "name": {
+      "th": "วัดป่าจู้",
+      "en": "Wat Pa Chu"
+    },
+    "address": {
+      "en_full": "Moo 4, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 4 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chu-03501204009"
+    }
+  },
+  {
+    "id": "03501204010",
+    "name": {
+      "th": "วัดพระบาทยั้งหวีด",
+      "en": "Wat Phra Bat Yang Wit"
+    },
+    "address": {
+      "en_full": "Moo 11, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 11 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-bat-yang-wit-03501204010"
+    }
+  },
+  {
+    "id": "03501204011",
+    "name": {
+      "th": "วัดสันคะยอม",
+      "en": "Wat San Khayom"
+    },
+    "address": {
+      "en_full": "Moo 3, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 3 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-khayom-03501204011"
+    }
+  },
+  {
+    "id": "03501204013",
+    "name": {
+      "th": "วัดมงคล",
+      "en": "Wat Mongkhon Si Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 7 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-si-wanaram-03501204013"
+    }
+  },
+  {
+    "id": "03501204014",
+    "name": {
+      "th": "วัดข่วงมื่น",
+      "en": "Wat Khuang Muen"
+    },
+    "address": {
+      "en_full": "Moo 8, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 8 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuang-muen-03501204014"
+    }
+  },
+  {
+    "id": "03501204016",
+    "name": {
+      "th": "วัดหนองอึ่ง",
+      "en": "Wat Nong Ueng"
+    },
+    "address": {
+      "en_full": "Moo 5, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 5 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ueng-03501204016"
+    }
+  },
+  {
+    "id": "03501204017",
+    "name": {
+      "th": "วัดทุ่งปุย",
+      "en": "Wat Thung Pui"
+    },
+    "address": {
+      "en_full": "Moo 7, Makham Luang, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 7 มะขามหลวง สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "มะขามหลวง",
+        "en": "Makham Luang",
+        "slug": "makham-luang"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-pui-03501204017"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03580403001",
+    "name": {
+      "th": "วัดทุ่งแล้ง",
+      "en": "Wat Thung Laeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Khong, Mae Sariang, Mae Hong Son, 58110",
+      "th_full": "หมู่ 1 แม่คง แม่สะเรียง แม่ฮ่องสอน 58110",
+      "subdistrict": {
+        "th": "แม่คง",
+        "en": "Mae Khong",
+        "slug": "mae-khong"
+      },
+      "district": {
+        "th": "แม่สะเรียง",
+        "en": "Mae Sariang",
+        "slug": "mae-sariang"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-laeng-03580403001"
+    }
+  },
+  {
+    "id": "03580403002",
+    "name": {
+      "th": "วัดแม่สะลาบ",
+      "en": "Wat Mae Salap"
+    },
+    "address": {
+      "en_full": "Moo 8, Mae Khong, Mae Sariang, Mae Hong Son, 58110",
+      "th_full": "หมู่ 8 แม่คง แม่สะเรียง แม่ฮ่องสอน 58110",
+      "subdistrict": {
+        "th": "แม่คง",
+        "en": "Mae Khong",
+        "slug": "mae-khong"
+      },
+      "district": {
+        "th": "แม่สะเรียง",
+        "en": "Mae Sariang",
+        "slug": "mae-sariang"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-salap-03580403002"
+    }
+  }
+]

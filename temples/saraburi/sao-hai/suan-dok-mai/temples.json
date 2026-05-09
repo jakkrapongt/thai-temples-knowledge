@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02191012001",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 8, Suan Dok Mai, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 8 สวนดอกไม้ เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "สวนดอกไม้",
+        "en": "Suan Dok Mai",
+        "slug": "suan-dok-mai"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-02191012001"
+    }
+  },
+  {
+    "id": "02191012002",
+    "name": {
+      "th": "วัดเจ้าฟ้า",
+      "en": "Wat Chao Fa"
+    },
+    "address": {
+      "en_full": "Moo 2, Suan Dok Mai, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 2 สวนดอกไม้ เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "สวนดอกไม้",
+        "en": "Suan Dok Mai",
+        "slug": "suan-dok-mai"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chao-fa-02191012002"
+    }
+  },
+  {
+    "id": "02191012003",
+    "name": {
+      "th": "วัดสมุหประดิษฐาราม",
+      "en": "Wat Samuha Pradittharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Suan Dok Mai, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 7 สวนดอกไม้ เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "สวนดอกไม้",
+        "en": "Suan Dok Mai",
+        "slug": "suan-dok-mai"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samuha-pradittharam-02191012003"
+    }
+  },
+  {
+    "id": "02191012004",
+    "name": {
+      "th": "วัดสวนดอกไม้",
+      "en": "Wat Suan Dok"
+    },
+    "address": {
+      "en_full": "Moo 7, Suan Dok Mai, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 7 สวนดอกไม้ เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "สวนดอกไม้",
+        "en": "Suan Dok Mai",
+        "slug": "suan-dok-mai"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-dok-02191012004"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740308001",
+    "name": {
+      "th": "วัดเจ็ดริ้ว",
+      "en": "Wat Chet Riu"
+    },
+    "address": {
+      "en_full": "Moo 3, Chet Rio, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 3 เจ็ดริ้ว บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "เจ็ดริ้ว",
+        "en": "Chet Rio",
+        "slug": "chet-rio"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chet-riu-02740308001"
+    }
+  },
+  {
+    "id": "02740308002",
+    "name": {
+      "th": "วัดอุทยาราม",
+      "en": "Wat Utthayaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Chet Rio, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 4 เจ็ดริ้ว บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "เจ็ดริ้ว",
+        "en": "Chet Rio",
+        "slug": "chet-rio"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-utthayaram-02740308002"
+    }
+  }
+]

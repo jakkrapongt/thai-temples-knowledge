@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03650114001",
+    "name": {
+      "th": "วัดยาง",
+      "en": "Wat Yang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Khlong, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 1 บ้านคลอง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "บ้านคลอง",
+        "en": "Ban Khlong",
+        "slug": "ban-khlong"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-03650114001"
+    }
+  },
+  {
+    "id": "03650114002",
+    "name": {
+      "th": "วัดสุดสวาสดิ์",
+      "en": "Wat Sut Sawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Khlong, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 3 บ้านคลอง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "บ้านคลอง",
+        "en": "Ban Khlong",
+        "slug": "ban-khlong"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sut-sawat-03650114002"
+    }
+  },
+  {
+    "id": "03650114004",
+    "name": {
+      "th": "วัดไก่เขี่ย",
+      "en": "Wat Kai Khia"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Khlong, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 2 บ้านคลอง เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "บ้านคลอง",
+        "en": "Ban Khlong",
+        "slug": "ban-khlong"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kai-khia-03650114004"
+    }
+  }
+]

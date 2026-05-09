@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730601001",
+    "name": {
+      "th": "วัดท่าข้าม",
+      "en": "Wat Tha Kham"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Kham, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 3 ท่าข้าม สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kham-02730601001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140516001",
+    "name": {
+      "th": "วัดจุฬามณี",
+      "en": "Wat Chula Mani"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Kum, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 6 กุ่ม บ้านกุ่ม บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "บ้านกุ่ม",
+        "en": "Ban Kum",
+        "slug": "ban-kum"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chula-mani-02140516001"
+    }
+  }
+]

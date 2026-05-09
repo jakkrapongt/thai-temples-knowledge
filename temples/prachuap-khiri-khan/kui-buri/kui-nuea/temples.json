@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05770202001",
+    "name": {
+      "th": "วัดกุยเหนือ",
+      "en": "Wat Kui Nuea"
+    },
+    "address": {
+      "en_full": "Moo 6, Kui Nuea, Kui Buri, Prachuap Khiri Khan, 77150",
+      "th_full": "หมู่ 6 กุยเหนือ กุยบุรี ประจวบคีรีขันธ์ 77150",
+      "subdistrict": {
+        "th": "กุยเหนือ",
+        "en": "Kui Nuea",
+        "slug": "kui-nuea"
+      },
+      "district": {
+        "th": "กุยบุรี",
+        "en": "Kui Buri",
+        "slug": "kui-buri"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kui-nuea-05770202001"
+    }
+  },
+  {
+    "id": "05770202002",
+    "name": {
+      "th": "วัดถ้ำเขาน้อย",
+      "en": "Wat Tham Khao Noi"
+    },
+    "address": {
+      "en_full": "Moo 7, Kui Nuea, Kui Buri, Prachuap Khiri Khan, 77150",
+      "th_full": "หมู่ 7 กุยเหนือ กุยบุรี ประจวบคีรีขันธ์ 77150",
+      "subdistrict": {
+        "th": "กุยเหนือ",
+        "en": "Kui Nuea",
+        "slug": "kui-nuea"
+      },
+      "district": {
+        "th": "กุยบุรี",
+        "en": "Kui Buri",
+        "slug": "kui-buri"
+      },
+      "province": {
+        "th": "ประจวบคีรีขันธ์",
+        "en": "Prachuap Khiri Khan",
+        "slug": "prachuap-khiri-khan",
+        "code": "77"
+      },
+      "postal_code": "77150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-khao-noi-05770202002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05830306001",
+    "name": {
+      "th": "วัดมงคลวราราม",
+      "en": "Wat Mongkhon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Sakhu, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 1 สาคู ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "สาคู",
+        "en": "Sakhu",
+        "slug": "sakhu"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-wanaram-05830306001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310716001",
+    "name": {
+      "th": "วัดห้วยเสลา",
+      "en": "Wat Huai Salao"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Bon, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 2 หนองบอน ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "หนองบอน",
+        "en": "Nong Bon",
+        "slug": "nong-bon"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-salao-04310716001"
+    }
+  },
+  {
+    "id": "63131070002",
+    "name": {
+      "th": "วัดหนองบอน",
+      "en": "Wat Nong Bon"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Bon, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 8 หนองโจรง หนองบอน ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "หนองบอน",
+        "en": "Nong Bon",
+        "slug": "nong-bon"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bon-63131070002"
+    }
+  },
+  {
+    "id": "64131070001",
+    "name": {
+      "th": "วัดโนนเสน่ห์",
+      "en": "Wat Ban Non Sane"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Bon, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 7 โนนเสน่ห์ หนองบอน ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "หนองบอน",
+        "en": "Nong Bon",
+        "slug": "nong-bon"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-sane-64131070001"
+    }
+  }
+]

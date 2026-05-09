@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840303001",
+    "name": {
+      "th": "วัดนอก",
+      "en": "Wat Nok"
+    },
+    "address": {
+      "en_full": "Moo 2, Chaiyakhram, Don Sak, Surat Thani, 84220",
+      "th_full": "หมู่ 2 ไชยคราม ดอนสัก สุราษฎร์ธานี 84220",
+      "subdistrict": {
+        "th": "ไชยคราม",
+        "en": "Chaiyakhram",
+        "slug": "chaiyakhram"
+      },
+      "district": {
+        "th": "ดอนสัก",
+        "en": "Don Sak",
+        "slug": "don-sak"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nok-05840303001"
+    }
+  },
+  {
+    "id": "05840303002",
+    "name": {
+      "th": "วัดสุคนธาราม",
+      "en": "Wat Sukhontharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Chaiyakhram, Don Sak, Surat Thani, 84220",
+      "th_full": "หมู่ 3 ไชยคราม ดอนสัก สุราษฎร์ธานี 84220",
+      "subdistrict": {
+        "th": "ไชยคราม",
+        "en": "Chaiyakhram",
+        "slug": "chaiyakhram"
+      },
+      "district": {
+        "th": "ดอนสัก",
+        "en": "Don Sak",
+        "slug": "don-sak"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhontharam-05840303002"
+    }
+  }
+]

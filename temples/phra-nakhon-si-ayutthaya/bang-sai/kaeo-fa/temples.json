@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02141302001",
+    "name": {
+      "th": "วัดแก้วฟ้า",
+      "en": "Wat Kaeo Fa"
+    },
+    "address": {
+      "en_full": "Moo 1, Kaeo Fa, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 1 แก้วฟ้า บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "แก้วฟ้า",
+        "en": "Kaeo Fa",
+        "slug": "kaeo-fa"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-fa-02141302001"
+    }
+  }
+]

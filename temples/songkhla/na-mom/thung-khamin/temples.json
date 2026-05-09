@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05901203001",
+    "name": {
+      "th": "วัดโพธาราม",
+      "en": "Wat Khongtharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Khamin, Na Mom, Songkhla, 90310",
+      "th_full": "หมู่ 2 ทุ่งขมิ้น นาหม่อม สงขลา 90310",
+      "subdistrict": {
+        "th": "ทุ่งขมิ้น",
+        "en": "Thung Khamin",
+        "slug": "thung-khamin"
+      },
+      "district": {
+        "th": "นาหม่อม",
+        "en": "Na Mom",
+        "slug": "na-mom"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongtharam-05901203001"
+    }
+  },
+  {
+    "id": "05901203002",
+    "name": {
+      "th": "วัดมงคลพิพัฒน์สมาธิ",
+      "en": "Wat Mongkhon Phiphat Samathi"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Khamin, Na Mom, Songkhla, 90310",
+      "th_full": "หมู่ 6 ทุ่งขมิ้น นาหม่อม สงขลา 90310",
+      "subdistrict": {
+        "th": "ทุ่งขมิ้น",
+        "en": "Thung Khamin",
+        "slug": "thung-khamin"
+      },
+      "district": {
+        "th": "นาหม่อม",
+        "en": "Na Mom",
+        "slug": "na-mom"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-phiphat-samathi-05901203002"
+    }
+  },
+  {
+    "id": "05901203003",
+    "name": {
+      "th": "วัดป่าสัก",
+      "en": "Wat Pa Sak"
+    },
+    "address": {
+      "en_full": "Moo 7, Thung Khamin, Na Mom, Songkhla, 90310",
+      "th_full": "หมู่ 7 ทุ่งขมิ้น นาหม่อม สงขลา 90310",
+      "subdistrict": {
+        "th": "ทุ่งขมิ้น",
+        "en": "Thung Khamin",
+        "slug": "thung-khamin"
+      },
+      "district": {
+        "th": "นาหม่อม",
+        "en": "Na Mom",
+        "slug": "na-mom"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sak-05901203003"
+    }
+  }
+]

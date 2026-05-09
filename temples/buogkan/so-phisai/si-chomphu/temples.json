@@ -1,0 +1,557 @@
+[
+  {
+    "id": "04380303001",
+    "name": {
+      "th": "วัดอรัญญารุกขาราม",
+      "en": "Wat Aranyarukkharam"
+    },
+    "address": {
+      "en_full": "Moo 15, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 15 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyarukkharam-04380303001"
+    }
+  },
+  {
+    "id": "04430603001",
+    "name": {
+      "th": "วัดถ้ำจันทร์",
+      "en": "Wat Tham Chan"
+    },
+    "address": {
+      "en_full": "Moo 3, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 3 คำไผ่ ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-chan-04430603001"
+    }
+  },
+  {
+    "id": "04430603002",
+    "name": {
+      "th": "วัดมหาวัน",
+      "en": "Wat Maha Wan"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 2 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-wan-04430603002"
+    }
+  },
+  {
+    "id": "04430603003",
+    "name": {
+      "th": "วัดโนนประเสริฐ",
+      "en": "Wat Non Prasoet"
+    },
+    "address": {
+      "en_full": "Moo 5, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 5 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-prasoet-04430603003"
+    }
+  },
+  {
+    "id": "04430603004",
+    "name": {
+      "th": "วัดศิริมงคลวนาราม",
+      "en": "Wat Siri Mongkhon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 13, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 13 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-mongkhon-wanaram-04430603004"
+    }
+  },
+  {
+    "id": "04430603005",
+    "name": {
+      "th": "วัดศรีชมชื่น",
+      "en": "Wat Si Chom Chuen Samakkhitham"
+    },
+    "address": {
+      "en_full": "Moo 4, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 4 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chom-chuen-samakkhitham-04430603005"
+    }
+  },
+  {
+    "id": "04430603006",
+    "name": {
+      "th": "วัดด่านทรงธรรม",
+      "en": "Wat Dan Songtham"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 2 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dan-songtham-04430603006"
+    }
+  },
+  {
+    "id": "04430603007",
+    "name": {
+      "th": "วัดชมภูวนาวาส",
+      "en": "Wat Chomphu Wanawat"
+    },
+    "address": {
+      "en_full": "Moo 9, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 9 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chomphu-wanawat-04430603007"
+    }
+  },
+  {
+    "id": "04430603008",
+    "name": {
+      "th": "วัดศรีชมพูวนาราม",
+      "en": "Wat Si Chom Chomphu Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 10 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chom-chomphu-wanaram-04430603008"
+    }
+  },
+  {
+    "id": "04430603009",
+    "name": {
+      "th": "วัดห้วยทรายทอง",
+      "en": "Wat Huai Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 11, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 11 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-sai-thong-04430603009"
+    }
+  },
+  {
+    "id": "04430603010",
+    "name": {
+      "th": "วัดศรีสว่าง",
+      "en": "Wat Si Sawamg Arom"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 6 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawamg-arom-04430603010"
+    }
+  },
+  {
+    "id": "04430603011",
+    "name": {
+      "th": "วัดดานสันติธรรม",
+      "en": "Wat Dan Santitham"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 6 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dan-santitham-04430603011"
+    }
+  },
+  {
+    "id": "04430603012",
+    "name": {
+      "th": "วัดป่าดานวิเวก",
+      "en": "Wat Pa Dan Wiwek"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 7 แสงอรุณ ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-dan-wiwek-04430603012"
+    }
+  },
+  {
+    "id": "04430603016",
+    "name": {
+      "th": "วัดป่าสามัคคีธรรม",
+      "en": "Wat Pa Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 14, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 14 ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samakkhi-tham-04430603016"
+    }
+  },
+  {
+    "id": "67138030001",
+    "name": {
+      "th": "วัดชมภูพร",
+      "en": "Wat Chomphu Phon"
+    },
+    "address": {
+      "en_full": "Moo 11, Si Chomphu, So Phisai, Buogkan, 38170",
+      "th_full": "หมู่ 11 ชมภูพร ศรีชมภู โซ่พิสัย บึงกาฬ 38170",
+      "subdistrict": {
+        "th": "ศรีชมภู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "district": {
+        "th": "โซ่พิสัย",
+        "en": "So Phisai",
+        "slug": "so-phisai"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chomphu-phon-67138030001"
+    }
+  }
+]

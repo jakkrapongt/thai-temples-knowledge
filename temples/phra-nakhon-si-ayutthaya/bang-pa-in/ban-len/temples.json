@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140601001",
+    "name": {
+      "th": "วัดกำแพง",
+      "en": "Wat Kamphaeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Len, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 4 บ้านเลน บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านเลน",
+        "en": "Ban Len",
+        "slug": "ban-len"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kamphaeng-02140601001"
+    }
+  },
+  {
+    "id": "02140601002",
+    "name": {
+      "th": "วัดชุมพลนิกายาราม",
+      "en": "Wat Chumphon Nikayaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Len, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 4 บ้านเลน บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านเลน",
+        "en": "Ban Len",
+        "slug": "ban-len"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chumphon-nikayaram-02140601002"
+    }
+  },
+  {
+    "id": "02140601003",
+    "name": {
+      "th": "วัดนิเวศธรรมประวัติ",
+      "en": "Wat Niwet Tham Prawat"
+    },
+    "address": {
+      "en_full": "Moo 12, Ban Len, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 12 บ้านเลน บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านเลน",
+        "en": "Ban Len",
+        "slug": "ban-len"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-niwet-tham-prawat-02140601003"
+    }
+  }
+]

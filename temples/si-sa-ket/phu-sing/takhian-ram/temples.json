@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04331705001",
+    "name": {
+      "th": "วัดตะเคียนราม",
+      "en": "Wat Takhianram"
+    },
+    "address": {
+      "en_full": "Moo 1, Takhian Ram, Phu Sing, Si Sa Ket, 33140",
+      "th_full": "หมู่ 1 ตะเคียนราม ภูสิงห์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ตะเคียนราม",
+        "en": "Takhian Ram",
+        "slug": "takhian-ram"
+      },
+      "district": {
+        "th": "ภูสิงห์",
+        "en": "Phu Sing",
+        "slug": "phu-sing"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takhianram-04331705001"
+    }
+  },
+  {
+    "id": "04331705002",
+    "name": {
+      "th": "วัดระเบาะ",
+      "en": "Wat Rabo"
+    },
+    "address": {
+      "en_full": "Moo 5, Takhian Ram, Phu Sing, Si Sa Ket, 33140",
+      "th_full": "หมู่ 5 ตะเคียนราม ภูสิงห์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ตะเคียนราม",
+        "en": "Takhian Ram",
+        "slug": "takhian-ram"
+      },
+      "district": {
+        "th": "ภูสิงห์",
+        "en": "Phu Sing",
+        "slug": "phu-sing"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rabo-04331705002"
+    }
+  }
+]

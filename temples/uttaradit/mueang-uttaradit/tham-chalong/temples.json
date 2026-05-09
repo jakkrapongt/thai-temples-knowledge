@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03530117001",
+    "name": {
+      "th": "วัดวังถ้ำ",
+      "en": "Wat Wang Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Tham Chalong, Mueang Uttaradit, Uttaradit, 53000",
+      "th_full": "หมู่ 3 ถ้ำฉลอง เมืองอุตรดิตถ์ อุตรดิตถ์ 53000",
+      "subdistrict": {
+        "th": "ถ้ำฉลอง",
+        "en": "Tham Chalong",
+        "slug": "tham-chalong"
+      },
+      "district": {
+        "th": "เมืองอุตรดิตถ์",
+        "en": "Mueang Uttaradit",
+        "slug": "mueang-uttaradit"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-tham-03530117001"
+    }
+  },
+  {
+    "id": "03530117002",
+    "name": {
+      "th": "วัดห้วยฉลองราษฎร์บำรุง",
+      "en": "Wat Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 2, Tham Chalong, Mueang Uttaradit, Uttaradit, 53000",
+      "th_full": "หมู่ 2 ถ้ำฉลอง เมืองอุตรดิตถ์ อุตรดิตถ์ 53000",
+      "subdistrict": {
+        "th": "ถ้ำฉลอง",
+        "en": "Tham Chalong",
+        "slug": "tham-chalong"
+      },
+      "district": {
+        "th": "เมืองอุตรดิตถ์",
+        "en": "Mueang Uttaradit",
+        "slug": "mueang-uttaradit"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-bamrung-03530117002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540105001",
+    "name": {
+      "th": "วัดทุ่งโฮ้งใต้",
+      "en": "Wat Thung Hong Tai"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Hong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 5 ทุ่งโฮ้ง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ทุ่งโฮ้ง",
+        "en": "Thung Hong",
+        "slug": "thung-hong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-hong-tai-03540105001"
+    }
+  },
+  {
+    "id": "03540105002",
+    "name": {
+      "th": "วัดทุ่งโฮ้งเหนือ",
+      "en": "Wat Thung Hong Nuea"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Hong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 5 ทุ่งโฮ้ง เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "ทุ่งโฮ้ง",
+        "en": "Thung Hong",
+        "slug": "thung-hong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-hong-nuea-03540105002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141004001",
+    "name": {
+      "th": "วัดฉัตรทองดำริธรรม",
+      "en": "Wat Chat Thong Damri Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Phraya Banlue, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 6 พระยาบันลือ ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "พระยาบันลือ",
+        "en": "Phraya Banlue",
+        "slug": "phraya-banlue"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chat-thong-damri-tham-02141004001"
+    }
+  },
+  {
+    "id": "02141004002",
+    "name": {
+      "th": "วัดบันลือธรรม",
+      "en": "Wat Banlue Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Phraya Banlue, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 1 พระยาบันลือ ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "พระยาบันลือ",
+        "en": "Phraya Banlue",
+        "slug": "phraya-banlue"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-banlue-tham-02141004002"
+    }
+  },
+  {
+    "id": "02141004003",
+    "name": {
+      "th": "วัดโพธิ์ประสิทธิ์",
+      "en": "Wat Pho Prasit"
+    },
+    "address": {
+      "en_full": "Moo 3, Phraya Banlue, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 3 พระยาบันลือ ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "พระยาบันลือ",
+        "en": "Phraya Banlue",
+        "slug": "phraya-banlue"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-prasit-02141004003"
+    }
+  }
+]

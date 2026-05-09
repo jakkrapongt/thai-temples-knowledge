@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200620001",
+    "name": {
+      "th": "วัดเนินตามาก",
+      "en": "Wat Noen Ta Mak"
+    },
+    "address": {
+      "en_full": "Moo 7, Khok Phlo, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 7 โคกเพลาะ พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "โคกเพลาะ",
+        "en": "Khok Phlo",
+        "slug": "khok-phlo"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-ta-mak-02200620001"
+    }
+  },
+  {
+    "id": "02200620002",
+    "name": {
+      "th": "วัดท่ากระดาน",
+      "en": "Wat Tha Kradan"
+    },
+    "address": {
+      "en_full": "Moo 4, Khok Phlo, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 4 โคกเพลาะ พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "โคกเพลาะ",
+        "en": "Khok Phlo",
+        "slug": "khok-phlo"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kradan-02200620002"
+    }
+  },
+  {
+    "id": "02200620003",
+    "name": {
+      "th": "วัดโคกเพลาะ",
+      "en": "Wat Khok Phlo"
+    },
+    "address": {
+      "en_full": "Moo 2, Khok Phlo, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 2 โคกเพลาะ พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "โคกเพลาะ",
+        "en": "Khok Phlo",
+        "slug": "khok-phlo"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-phlo-02200620003"
+    }
+  }
+]

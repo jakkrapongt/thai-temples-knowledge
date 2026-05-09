@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02191301001",
+    "name": {
+      "th": "วัดถ้ำเจริญสุข",
+      "en": "Wat Tham Charoen Suk"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao Din Phatthana, Chaloem Phra Kiat, Saraburi, 18000",
+      "th_full": "หมู่ 6 เขาดินพัฒนา เฉลิมพระเกียรติ สระบุรี 18000",
+      "subdistrict": {
+        "th": "เขาดินพัฒนา",
+        "en": "Khao Din Phatthana",
+        "slug": "khao-din-phatthana"
+      },
+      "district": {
+        "th": "เฉลิมพระเกียรติ",
+        "en": "Chaloem Phra Kiat",
+        "slug": "chaloem-phra-kiat"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-charoen-suk-02191301001"
+    }
+  }
+]

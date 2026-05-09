@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140816001",
+    "name": {
+      "th": "วัดตาลานใต้",
+      "en": "Wat Talan Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Yai, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 1 ตาลานใต้ บ้านใหญ่ ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "บ้านใหญ่",
+        "en": "Ban Yai",
+        "slug": "ban-yai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-talan-tai-02140816001"
+    }
+  },
+  {
+    "id": "02140816002",
+    "name": {
+      "th": "วัดย่านอ่างทอง",
+      "en": "Wat Yan Ang Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Yai, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 6 ย่านอ่างทอง บ้านใหญ่ ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "บ้านใหญ่",
+        "en": "Ban Yai",
+        "slug": "ban-yai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yan-ang-thong-02140816002"
+    }
+  }
+]

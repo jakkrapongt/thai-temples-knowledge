@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920611001",
+    "name": {
+      "th": "วัดควนไทร",
+      "en": "Wat Khuan Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Khom, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 1 ปากคม ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "ปากคม",
+        "en": "Pak Khom",
+        "slug": "pak-khom"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-sai-05920611001"
+    }
+  },
+  {
+    "id": "05920611002",
+    "name": {
+      "th": "วัดน้ำพราย",
+      "en": "Wat Nam Phrai"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Khom, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 3 ปากคม ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "ปากคม",
+        "en": "Pak Khom",
+        "slug": "pak-khom"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-phrai-05920611002"
+    }
+  }
+]

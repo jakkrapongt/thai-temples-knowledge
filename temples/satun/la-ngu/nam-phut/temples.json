@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05910505001",
+    "name": {
+      "th": "วัดทุ่งนางแก้ว",
+      "en": "Wat Thung Nang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 5, Nam Phut, La-ngu, Satun, 91110",
+      "th_full": "หมู่ 5 น้ำผุด ละงู สตูล 91110",
+      "subdistrict": {
+        "th": "น้ำผุด",
+        "en": "Nam Phut",
+        "slug": "nam-phut"
+      },
+      "district": {
+        "th": "ละงู",
+        "en": "La-ngu",
+        "slug": "la-ngu"
+      },
+      "province": {
+        "th": "สตูล",
+        "en": "Satun",
+        "slug": "satun",
+        "code": "91"
+      },
+      "postal_code": "91110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-nang-kaeo-05910505001"
+    }
+  }
+]

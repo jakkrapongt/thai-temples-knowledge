@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240514001",
+    "name": {
+      "th": "วัดพิพิธประสาทสุนทร",
+      "en": "Wat Phiphit Prasat Sunthon"
+    },
+    "address": {
+      "en_full": "Moo 2, Lat Khwang, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 2 ลาดขวาง บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "ลาดขวาง",
+        "en": "Lat Khwang",
+        "slug": "lat-khwang"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phiphit-prasat-sunthon-02240514001"
+    }
+  },
+  {
+    "id": "02240514002",
+    "name": {
+      "th": "วัดหัวเนิน",
+      "en": "Wat Hua Noen"
+    },
+    "address": {
+      "en_full": "Moo 3, Lat Khwang, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 3 ลาดขวาง บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "ลาดขวาง",
+        "en": "Lat Khwang",
+        "slug": "lat-khwang"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-noen-02240514002"
+    }
+  }
+]

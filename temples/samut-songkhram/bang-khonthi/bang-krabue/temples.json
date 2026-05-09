@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02750212001",
+    "name": {
+      "th": "วัดตะโหนดราย",
+      "en": "Wat Tanot Rai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Krabue, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 1 บางกระบือ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางกระบือ",
+        "en": "Bang Krabue",
+        "slug": "bang-krabue"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanot-rai-02750212001"
+    }
+  }
+]

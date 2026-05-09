@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05901505001",
+    "name": {
+      "th": "วัดขนุน",
+      "en": "Wat Khanun"
+    },
+    "address": {
+      "en_full": "Moo 1, Wat Khanun, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 1 วัดขนุน สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "วัดขนุน",
+        "en": "Wat Khanun",
+        "slug": "wat-khanun"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khanun-05901505001"
+    }
+  },
+  {
+    "id": "05901505002",
+    "name": {
+      "th": "วัดหนองหอย",
+      "en": "Wat Nong Hoi"
+    },
+    "address": {
+      "en_full": "Moo 3, Wat Khanun, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 3 วัดขนุน สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "วัดขนุน",
+        "en": "Wat Khanun",
+        "slug": "wat-khanun"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hoi-05901505002"
+    }
+  },
+  {
+    "id": "05901505003",
+    "name": {
+      "th": "วัดวาส",
+      "en": "Wat Chon Tarawat"
+    },
+    "address": {
+      "en_full": "Moo 8, Wat Khanun, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 8 วัดขนุน สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "วัดขนุน",
+        "en": "Wat Khanun",
+        "slug": "wat-khanun"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chon-tarawat-05901505003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730212001",
+    "name": {
+      "th": "วัดสว่างชาติประชาบำรุง",
+      "en": "Wat Sawang Chat Pracha Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 4, Kamphaeng Saen, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 4 กำแพงแสน กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-chat-pracha-bamrung-02730212001"
+    }
+  },
+  {
+    "id": "02730212002",
+    "name": {
+      "th": "วัดทุ่งกระพังโหม",
+      "en": "Wat Thung Krabang Hom"
+    },
+    "address": {
+      "en_full": "Moo 8, Kamphaeng Saen, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 8 กำแพงแสน กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-krabang-hom-02730212002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04330101001",
+    "name": {
+      "th": "วัดมหาพุทธาราม",
+      "en": "Wat Maha Phuttharam (Wat Phra To)"
+    },
+    "address": {
+      "en_full": "Mueang Nuea, Mueang Si Sa Ket, Si Sa Ket, 33000",
+      "th_full": "เมืองเหนือ เมืองศรีสะเกษ ศรีสะเกษ 33000",
+      "subdistrict": {
+        "th": "เมืองเหนือ",
+        "en": "Mueang Nuea",
+        "slug": "mueang-nuea"
+      },
+      "district": {
+        "th": "เมืองศรีสะเกษ",
+        "en": "Mueang Si Sa Ket",
+        "slug": "mueang-si-sa-ket"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-phuttharam-wat-phra-to-04330101001"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02700603001",
+    "name": {
+      "th": "วัดหัวโพ",
+      "en": "Wat Huapho"
+    },
+    "address": {
+      "en_full": "Moo 2, Hua Pho, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 2 หัวโพ บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "หัวโพ",
+        "en": "Hua Pho",
+        "slug": "hua-pho"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huapho-02700603001"
+    }
+  },
+  {
+    "id": "02700603002",
+    "name": {
+      "th": "วัดแหลมทอง",
+      "en": "Wat Laem Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Hua Pho, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 3 หัวโพ บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "หัวโพ",
+        "en": "Hua Pho",
+        "slug": "hua-pho"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-thong-02700603002"
+    }
+  },
+  {
+    "id": "02700603003",
+    "name": {
+      "th": "วัดดอนมะขามเทศ",
+      "en": "Wat Don Makham Thet"
+    },
+    "address": {
+      "en_full": "Moo 6, Hua Pho, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 6 หัวโพ บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "หัวโพ",
+        "en": "Hua Pho",
+        "slug": "hua-pho"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-makham-thet-02700603003"
+    }
+  },
+  {
+    "id": "02700603004",
+    "name": {
+      "th": "วัดป่าศรีถาวรราชบุรี",
+      "en": "Wat Pa Si Thawon Ratchaburi"
+    },
+    "address": {
+      "en_full": "Moo 4, Hua Pho, Bang Phae, Ratchaburi, 70160",
+      "th_full": "หมู่ 4 หัวโพ บางแพ ราชบุรี 70160",
+      "subdistrict": {
+        "th": "หัวโพ",
+        "en": "Hua Pho",
+        "slug": "hua-pho"
+      },
+      "district": {
+        "th": "บางแพ",
+        "en": "Bang Phae",
+        "slug": "bang-phae"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-thawon-ratchaburi-02700603004"
+    }
+  }
+]

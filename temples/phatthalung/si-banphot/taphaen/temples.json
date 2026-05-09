@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05930703001",
+    "name": {
+      "th": "วัดตะแพน",
+      "en": "Wat Taphaen"
+    },
+    "address": {
+      "en_full": "Moo 2, Taphaen, Si Banphot, Phatthalung, 93190",
+      "th_full": "หมู่ 2 ตะแพน ศรีบรรพต พัทลุง 93190",
+      "subdistrict": {
+        "th": "ตะแพน",
+        "en": "Taphaen",
+        "slug": "taphaen"
+      },
+      "district": {
+        "th": "ศรีบรรพต",
+        "en": "Si Banphot",
+        "slug": "si-banphot"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-taphaen-05930703001"
+    }
+  },
+  {
+    "id": "05930703002",
+    "name": {
+      "th": "วัดสวนโหนด",
+      "en": "Wat Suan Not"
+    },
+    "address": {
+      "en_full": "Moo 1, Taphaen, Si Banphot, Phatthalung, 93190",
+      "th_full": "หมู่ 1 ตะแพน ศรีบรรพต พัทลุง 93190",
+      "subdistrict": {
+        "th": "ตะแพน",
+        "en": "Taphaen",
+        "slug": "taphaen"
+      },
+      "district": {
+        "th": "ศรีบรรพต",
+        "en": "Si Banphot",
+        "slug": "si-banphot"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-not-05930703002"
+    }
+  },
+  {
+    "id": "05930703003",
+    "name": {
+      "th": "วัดศรีสุคนธาวาส",
+      "en": "Wat Si Sukhonthawat"
+    },
+    "address": {
+      "en_full": "Moo 7, Taphaen, Si Banphot, Phatthalung, 93190",
+      "th_full": "หมู่ 7 ตะแพน ศรีบรรพต พัทลุง 93190",
+      "subdistrict": {
+        "th": "ตะแพน",
+        "en": "Taphaen",
+        "slug": "taphaen"
+      },
+      "district": {
+        "th": "ศรีบรรพต",
+        "en": "Si Banphot",
+        "slug": "si-banphot"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sukhonthawat-05930703003"
+    }
+  }
+]

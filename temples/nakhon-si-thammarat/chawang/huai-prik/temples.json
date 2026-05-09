@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05800409001",
+    "name": {
+      "th": "วัดสุวรรณาราม",
+      "en": "Wat Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Prik, Chawang, Nakhon Si Thammarat, 80260",
+      "th_full": "หมู่ 5 ห้วยปริก ฉวาง นครศรีธรรมราช 80260",
+      "subdistrict": {
+        "th": "ห้วยปริก",
+        "en": "Huai Prik",
+        "slug": "huai-prik"
+      },
+      "district": {
+        "th": "ฉวาง",
+        "en": "Chawang",
+        "slug": "chawang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwannaram-05800409001"
+    }
+  }
+]

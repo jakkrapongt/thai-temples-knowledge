@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02660112002",
+    "name": {
+      "th": "วัดดงป่าคำ",
+      "en": "Wat Dong Pa Kham"
+    },
+    "address": {
+      "en_full": "Moo 8, Dong Klang, Mueang Phichit, Phichit, 66170",
+      "th_full": "หมู่ 8 ดงกลาง เมืองพิจิตร พิจิตร 66170",
+      "subdistrict": {
+        "th": "ดงกลาง",
+        "en": "Dong Klang",
+        "slug": "dong-klang"
+      },
+      "district": {
+        "th": "เมืองพิจิตร",
+        "en": "Mueang Phichit",
+        "slug": "mueang-phichit"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-pa-kham-02660112002"
+    }
+  }
+]

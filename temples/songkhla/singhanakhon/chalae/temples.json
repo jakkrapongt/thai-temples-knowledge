@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901506001",
+    "name": {
+      "th": "วัดชะแล้",
+      "en": "Wat Chalae"
+    },
+    "address": {
+      "en_full": "Moo 4, Chalae, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 4 ชะแล้ สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "ชะแล้",
+        "en": "Chalae",
+        "slug": "chalae"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chalae-05901506001"
+    }
+  },
+  {
+    "id": "05901506002",
+    "name": {
+      "th": "วัดภูตบรรพต",
+      "en": "Wat Phut Banphot"
+    },
+    "address": {
+      "en_full": "Moo 5, Chalae, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 5 ชะแล้ สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "ชะแล้",
+        "en": "Chalae",
+        "slug": "chalae"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phut-banphot-05901506002"
+    }
+  }
+]

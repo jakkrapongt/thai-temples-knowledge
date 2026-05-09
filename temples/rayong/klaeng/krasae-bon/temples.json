@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210307001",
+    "name": {
+      "th": "วัดกระแสร์คูหาสวรรค์",
+      "en": "Wat Krasae Khuha Sawan"
+    },
+    "address": {
+      "en_full": "Moo 1, Krasae Bon, Klaeng, Rayong, 21110",
+      "th_full": "หมู่ 1 กระแสบน แกลง ระยอง 21110",
+      "subdistrict": {
+        "th": "กระแสบน",
+        "en": "Krasae Bon",
+        "slug": "krasae-bon"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krasae-khuha-sawan-02210307001"
+    }
+  },
+  {
+    "id": "02210307002",
+    "name": {
+      "th": "วัดคลองป่าไม้",
+      "en": "Wat Khlong Pa Mai"
+    },
+    "address": {
+      "en_full": "Moo 6, Krasae Bon, Klaeng, Rayong, 21110",
+      "th_full": "หมู่ 6 คลองป่าไม้ กระแสบน แกลง ระยอง 21110",
+      "subdistrict": {
+        "th": "กระแสบน",
+        "en": "Krasae Bon",
+        "slug": "krasae-bon"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-pa-mai-02210307002"
+    }
+  },
+  {
+    "id": "02210307003",
+    "name": {
+      "th": "วัดยางงาม",
+      "en": "Wat Yang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 5, Krasae Bon, Klaeng, Rayong, 21110",
+      "th_full": "หมู่ 5 กระแสบน แกลง ระยอง 21110",
+      "subdistrict": {
+        "th": "กระแสบน",
+        "en": "Krasae Bon",
+        "slug": "krasae-bon"
+      },
+      "district": {
+        "th": "แกลง",
+        "en": "Klaeng",
+        "slug": "klaeng"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-ngam-02210307003"
+    }
+  }
+]

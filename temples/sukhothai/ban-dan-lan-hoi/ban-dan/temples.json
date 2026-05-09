@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03640202001",
+    "name": {
+      "th": "วัดสังฆาราม",
+      "en": "Wat Sangkharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Dan, Ban Dan Lan Hoi, Sukhothai, 64140",
+      "th_full": "หมู่ 2 บ้านด่าน บ้านด่านลานหอย สุโขทัย 64140",
+      "subdistrict": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "district": {
+        "th": "บ้านด่านลานหอย",
+        "en": "Ban Dan Lan Hoi",
+        "slug": "ban-dan-lan-hoi"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sangkharam-03640202001"
+    }
+  },
+  {
+    "id": "03640202002",
+    "name": {
+      "th": "วัดวังแดด",
+      "en": "Wat Wang Daet"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Dan, Ban Dan Lan Hoi, Sukhothai, 64140",
+      "th_full": "หมู่ 5 บ้านด่าน บ้านด่านลานหอย สุโขทัย 64140",
+      "subdistrict": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "district": {
+        "th": "บ้านด่านลานหอย",
+        "en": "Ban Dan Lan Hoi",
+        "slug": "ban-dan-lan-hoi"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-daet-03640202002"
+    }
+  }
+]

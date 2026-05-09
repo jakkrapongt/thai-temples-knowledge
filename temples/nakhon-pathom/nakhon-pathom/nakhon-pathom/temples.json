@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730111001",
+    "name": {
+      "th": "วัดใหม่ปิ่นเกลียว",
+      "en": "Wat Mai Pin Kliao"
+    },
+    "address": {
+      "en_full": "Moo 3, Nakhon Pathom, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 3 นครปฐม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pin-kliao-02730111001"
+    }
+  }
+]

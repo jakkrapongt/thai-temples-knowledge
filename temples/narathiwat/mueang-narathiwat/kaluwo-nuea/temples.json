@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05960106001",
+    "name": {
+      "th": "วัดพิกุลทอง",
+      "en": "Wat Phikun Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Kaluwo Nuea, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 6 กะลุวอเหนือ เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "กะลุวอเหนือ",
+        "en": "Kaluwo Nuea",
+        "slug": "kaluwo-nuea"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-thong-05960106001"
+    }
+  }
+]

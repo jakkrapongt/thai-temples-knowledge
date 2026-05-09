@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140404001",
+    "name": {
+      "th": "วัดสิงห์สุทธาวาส",
+      "en": "Wat Sing Sutthawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Paeng, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 3 บ้านแป้ง บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "บ้านแป้ง",
+        "en": "Ban Paeng",
+        "slug": "ban-paeng"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-sutthawat-02140404001"
+    }
+  }
+]

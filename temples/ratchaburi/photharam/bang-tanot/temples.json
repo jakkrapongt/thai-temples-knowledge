@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700714001",
+    "name": {
+      "th": "วัดสมถะ",
+      "en": "Wat Samatha"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Tanot, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 4 บางโตนด โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "บางโตนด",
+        "en": "Bang Tanot",
+        "slug": "bang-tanot"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samatha-02700714001"
+    }
+  },
+  {
+    "id": "02700714002",
+    "name": {
+      "th": "วัดบางโตนด",
+      "en": "Wat Bang Tanot"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Tanot, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 4 บางโตนด โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "บางโตนด",
+        "en": "Bang Tanot",
+        "slug": "bang-tanot"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-tanot-02700714002"
+    }
+  },
+  {
+    "id": "02700714003",
+    "name": {
+      "th": "วัดศรีประชุมชน",
+      "en": "Wat Si Prachumchon"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Tanot, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 1 บางโตนด โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "บางโตนด",
+        "en": "Bang Tanot",
+        "slug": "bang-tanot"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-prachumchon-02700714003"
+    }
+  }
+]

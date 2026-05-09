@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901507001",
+    "name": {
+      "th": "วัดแหลมจาก",
+      "en": "Wat Laem Chak"
+    },
+    "address": {
+      "en_full": "Moo 5, Pak Ro, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 5 ปากรอ สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "ปากรอ",
+        "en": "Pak Ro",
+        "slug": "pak-ro"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-chak-05901507001"
+    }
+  },
+  {
+    "id": "05901507002",
+    "name": {
+      "th": "วัดบ่อทราย",
+      "en": "Wat Bo Sai Charoentham"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Ro, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 2 ปากรอ สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "ปากรอ",
+        "en": "Pak Ro",
+        "slug": "pak-ro"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-sai-charoentham-05901507002"
+    }
+  }
+]

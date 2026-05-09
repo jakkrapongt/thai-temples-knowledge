@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950301001",
+    "name": {
+      "th": "วัดเนรัญชราวาส",
+      "en": "Wat Neran Charawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Bannang Sata, Bannang Sata, Yala, 95130",
+      "th_full": "หมู่ 2 บันนังสตา บันนังสตา ยะลา 95130",
+      "subdistrict": {
+        "th": "บันนังสตา",
+        "en": "Bannang Sata",
+        "slug": "bannang-sata"
+      },
+      "district": {
+        "th": "บันนังสตา",
+        "en": "Bannang Sata",
+        "slug": "bannang-sata"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-neran-charawat-05950301001"
+    }
+  }
+]

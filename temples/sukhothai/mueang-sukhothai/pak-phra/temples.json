@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640109001",
+    "name": {
+      "th": "วัดคงคามาลัย",
+      "en": "Wat Khongkha Malai"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Phra, Mueang Sukhothai, Sukhothai, 64000",
+      "th_full": "หมู่ 1 ปากพระ เมืองสุโขทัย สุโขทัย 64000",
+      "subdistrict": {
+        "th": "ปากพระ",
+        "en": "Pak Phra",
+        "slug": "pak-phra"
+      },
+      "district": {
+        "th": "เมืองสุโขทัย",
+        "en": "Mueang Sukhothai",
+        "slug": "mueang-sukhothai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-malai-03640109001"
+    }
+  },
+  {
+    "id": "03640109002",
+    "name": {
+      "th": "วัดลัดทรายมูล",
+      "en": "Wat Lat Sai Mun"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Phra, Mueang Sukhothai, Sukhothai, 64000",
+      "th_full": "หมู่ 2 ปากพระ เมืองสุโขทัย สุโขทัย 64000",
+      "subdistrict": {
+        "th": "ปากพระ",
+        "en": "Pak Phra",
+        "slug": "pak-phra"
+      },
+      "district": {
+        "th": "เมืองสุโขทัย",
+        "en": "Mueang Sukhothai",
+        "slug": "mueang-sukhothai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-sai-mun-03640109002"
+    }
+  },
+  {
+    "id": "03640109003",
+    "name": {
+      "th": "วัดจอมสังข์",
+      "en": "Wat Chom Sang"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Phra, Mueang Sukhothai, Sukhothai, 64000",
+      "th_full": "หมู่ 3 ปากพระ เมืองสุโขทัย สุโขทัย 64000",
+      "subdistrict": {
+        "th": "ปากพระ",
+        "en": "Pak Phra",
+        "slug": "pak-phra"
+      },
+      "district": {
+        "th": "เมืองสุโขทัย",
+        "en": "Mueang Sukhothai",
+        "slug": "mueang-sukhothai"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-sang-03640109003"
+    }
+  }
+]

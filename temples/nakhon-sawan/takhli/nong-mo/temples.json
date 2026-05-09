@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600707001",
+    "name": {
+      "th": "วัดหนองหม้อ",
+      "en": "Wat Nong Mo"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Mo, Takhli, Nakhon Sawan, 60140",
+      "th_full": "หมู่ 2 หนองหม้อ ตาคลี นครสวรรค์ 60140",
+      "subdistrict": {
+        "th": "หนองหม้อ",
+        "en": "Nong Mo",
+        "slug": "nong-mo"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-mo-02600707001"
+    }
+  },
+  {
+    "id": "02600707002",
+    "name": {
+      "th": "วัดหนองแอก",
+      "en": "Wat Nong Aek"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Mo, Takhli, Nakhon Sawan, 60140",
+      "th_full": "หมู่ 1 หนองหม้อ ตาคลี นครสวรรค์ 60140",
+      "subdistrict": {
+        "th": "หนองหม้อ",
+        "en": "Nong Mo",
+        "slug": "nong-mo"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-aek-02600707002"
+    }
+  },
+  {
+    "id": "02600707003",
+    "name": {
+      "th": "วัดหนองสีซอ",
+      "en": "Wat Nong Si So"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Mo, Takhli, Nakhon Sawan, 60140",
+      "th_full": "หมู่ 4 หนองหม้อ ตาคลี นครสวรรค์ 60140",
+      "subdistrict": {
+        "th": "หนองหม้อ",
+        "en": "Nong Mo",
+        "slug": "nong-mo"
+      },
+      "district": {
+        "th": "ตาคลี",
+        "en": "Takhli",
+        "slug": "takhli"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-si-so-02600707003"
+    }
+  }
+]

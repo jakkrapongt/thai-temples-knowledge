@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140422001",
+    "name": {
+      "th": "วัดเชียงรากน้อย",
+      "en": "Wat Chiang Rak Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Chiang Rak Noi, Bang Sai, Phra Nakhon Si Ayutthaya, 13290",
+      "th_full": "หมู่ 2 เชียงรากน้อย บางไทร พระนครศรีอยุธยา 13290",
+      "subdistrict": {
+        "th": "เชียงรากน้อย",
+        "en": "Chiang Rak Noi",
+        "slug": "chiang-rak-noi"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chiang-rak-noi-02140422001"
+    }
+  },
+  {
+    "id": "02140422002",
+    "name": {
+      "th": "วัดป่าอารยวังสาราม",
+      "en": "Wat Pa Ariyawangsaram"
+    },
+    "address": {
+      "en_full": "Chiang Rak Noi, Bang Sai, Phra Nakhon Si Ayutthaya, 13290",
+      "th_full": "เชียงรากน้อย บางไทร พระนครศรีอยุธยา 13290",
+      "subdistrict": {
+        "th": "เชียงรากน้อย",
+        "en": "Chiang Rak Noi",
+        "slug": "chiang-rak-noi"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ariyawangsaram-02140422002"
+    }
+  }
+]

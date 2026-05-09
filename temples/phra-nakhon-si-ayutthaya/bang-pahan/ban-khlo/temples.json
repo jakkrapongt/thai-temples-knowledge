@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140717001",
+    "name": {
+      "th": "วัดโขดเขมาราม",
+      "en": "Wat Khot Khemaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Khlo, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 2 บ้านขล้อ บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "บ้านขล้อ",
+        "en": "Ban Khlo",
+        "slug": "ban-khlo"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khot-khemaram-02140717001"
+    }
+  }
+]

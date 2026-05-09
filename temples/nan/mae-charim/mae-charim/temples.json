@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03550206001",
+    "name": {
+      "th": "วัดก้อ",
+      "en": "Wat Ko"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Charim, Mae Charim, Nan, 55170",
+      "th_full": "หมู่ 3 แม่จริม แม่จริม น่าน 55170",
+      "subdistrict": {
+        "th": "แม่จริม",
+        "en": "Mae Charim",
+        "slug": "mae-charim"
+      },
+      "district": {
+        "th": "แม่จริม",
+        "en": "Mae Charim",
+        "slug": "mae-charim"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-03550206001"
+    }
+  },
+  {
+    "id": "03550206002",
+    "name": {
+      "th": "วัดตอง",
+      "en": "Wat Ban Tong"
+    },
+    "address": {
+      "en_full": "Moo 5, Mae Charim, Mae Charim, Nan, 55170",
+      "th_full": "หมู่ 5 แม่จริม แม่จริม น่าน 55170",
+      "subdistrict": {
+        "th": "แม่จริม",
+        "en": "Mae Charim",
+        "slug": "mae-charim"
+      },
+      "district": {
+        "th": "แม่จริม",
+        "en": "Mae Charim",
+        "slug": "mae-charim"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tong-03550206002"
+    }
+  },
+  {
+    "id": "03550206003",
+    "name": {
+      "th": "วัดป่าแม่จริมโสภิตาราม",
+      "en": "Wat Pa Mae Charim Sophitaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Charim, Mae Charim, Nan, 55170",
+      "th_full": "หมู่ 2 แม่จริม แม่จริม น่าน 55170",
+      "subdistrict": {
+        "th": "แม่จริม",
+        "en": "Mae Charim",
+        "slug": "mae-charim"
+      },
+      "district": {
+        "th": "แม่จริม",
+        "en": "Mae Charim",
+        "slug": "mae-charim"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-mae-charim-sophitaram-03550206003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860413001",
+    "name": {
+      "th": "วัดหาดสำราญ",
+      "en": "Wat Hat Samran"
+    },
+    "address": {
+      "en_full": "Moo 4, Hat Yai, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 4 หาดยาย หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "หาดยาย",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-samran-05860413001"
+    }
+  },
+  {
+    "id": "05860413002",
+    "name": {
+      "th": "วัดพรรณราย",
+      "en": "Wat Phrrnray"
+    },
+    "address": {
+      "en_full": "Moo 12, Hat Yai, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 12 หาดยาย หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "หาดยาย",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrrnray-05860413002"
+    }
+  }
+]

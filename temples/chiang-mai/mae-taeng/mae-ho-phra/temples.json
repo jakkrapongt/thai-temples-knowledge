@@ -1,0 +1,446 @@
+[
+  {
+    "id": "03500605001",
+    "name": {
+      "th": "วัดเหล่าก๋อง",
+      "en": "Wat Lao Kong"
+    },
+    "address": {
+      "en_full": "Moo 4, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 4 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-kong-03500605001"
+    }
+  },
+  {
+    "id": "03500605002",
+    "name": {
+      "th": "วัดหัวฝาย",
+      "en": "Wat Hua Fai"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 2 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-fai-03500605002"
+    }
+  },
+  {
+    "id": "03500605003",
+    "name": {
+      "th": "วัดบ้านผึ้ง",
+      "en": "Wat Ban Phueng"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 3 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phueng-03500605003"
+    }
+  },
+  {
+    "id": "03500605004",
+    "name": {
+      "th": "วัดแม่หอพระ",
+      "en": "Wat Mae Ho Phra"
+    },
+    "address": {
+      "en_full": "Moo 5, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 5 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-ho-phra-03500605004"
+    }
+  },
+  {
+    "id": "03500605005",
+    "name": {
+      "th": "วัดสันนาเม็ง",
+      "en": "Wat San Na Meng"
+    },
+    "address": {
+      "en_full": "Moo 7, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 7 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-na-meng-03500605005"
+    }
+  },
+  {
+    "id": "03500605006",
+    "name": {
+      "th": "วัดขันติวนาราม",
+      "en": "Wat Khantiwanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 3 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khantiwanaram-03500605006"
+    }
+  },
+  {
+    "id": "03500605007",
+    "name": {
+      "th": "วัดแม่นาป๊าก",
+      "en": "Wat Mae Na Pak"
+    },
+    "address": {
+      "en_full": "Moo 6, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 6 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-na-pak-03500605007"
+    }
+  },
+  {
+    "id": "03500605008",
+    "name": {
+      "th": "วัดภูดิน",
+      "en": "Wat Phu Din"
+    },
+    "address": {
+      "en_full": "Moo 9, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 9 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-din-03500605008"
+    }
+  },
+  {
+    "id": "03500605014",
+    "name": {
+      "th": "วัดเทพนิมิตนันทาราม",
+      "en": "Wat Thep Nimit Nantharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 6 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-nantharam-03500605014"
+    }
+  },
+  {
+    "id": "03500605015",
+    "name": {
+      "th": "วัดพระธาตุสุนันทา",
+      "en": "Wat Phrathat Sunantha"
+    },
+    "address": {
+      "en_full": "Moo 5, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 5 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathat-sunantha-03500605015"
+    }
+  },
+  {
+    "id": "03500605016",
+    "name": {
+      "th": "วัดป่าเลา",
+      "en": "Wat Pa Lao"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 1 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-lao-03500605016"
+    }
+  },
+  {
+    "id": "03500605017",
+    "name": {
+      "th": "วัดโป่งช้างแก้ว",
+      "en": "Wat Pong Chang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 7, Mae Ho Phra, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 7 แม่หอพระ แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "แม่หอพระ",
+        "en": "Mae Ho Phra",
+        "slug": "mae-ho-phra"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-chang-kaeo-03500605017"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03501703001",
+    "name": {
+      "th": "วัดประถมการาม",
+      "en": "Wat Prathom Karam"
+    },
+    "address": {
+      "en_full": "Moo 2, Muet Ka, Doi Tao, Chiang Mai, 50260",
+      "th_full": "หมู่ 2 มืดกา ดอยเต่า เชียงใหม่ 50260",
+      "subdistrict": {
+        "th": "มืดกา",
+        "en": "Muet Ka",
+        "slug": "muet-ka"
+      },
+      "district": {
+        "th": "ดอยเต่า",
+        "en": "Doi Tao",
+        "slug": "doi-tao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prathom-karam-03501703001"
+    }
+  },
+  {
+    "id": "03501703002",
+    "name": {
+      "th": "วัดฉิมพลีวุฒาราม",
+      "en": "Wat Chim Phi Wuttharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Muet Ka, Doi Tao, Chiang Mai, 50260",
+      "th_full": "หมู่ 3 มืดกา ดอยเต่า เชียงใหม่ 50260",
+      "subdistrict": {
+        "th": "มืดกา",
+        "en": "Muet Ka",
+        "slug": "muet-ka"
+      },
+      "district": {
+        "th": "ดอยเต่า",
+        "en": "Doi Tao",
+        "slug": "doi-tao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chim-phi-wuttharam-03501703002"
+    }
+  },
+  {
+    "id": "03501703003",
+    "name": {
+      "th": "วัดปัจฉิมการาม",
+      "en": "Wat Patchim Karam"
+    },
+    "address": {
+      "en_full": "Moo 1, Muet Ka, Doi Tao, Chiang Mai, 50260",
+      "th_full": "หมู่ 1 มืดกา ดอยเต่า เชียงใหม่ 50260",
+      "subdistrict": {
+        "th": "มืดกา",
+        "en": "Muet Ka",
+        "slug": "muet-ka"
+      },
+      "district": {
+        "th": "ดอยเต่า",
+        "en": "Doi Tao",
+        "slug": "doi-tao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-patchim-karam-03501703003"
+    }
+  }
+]

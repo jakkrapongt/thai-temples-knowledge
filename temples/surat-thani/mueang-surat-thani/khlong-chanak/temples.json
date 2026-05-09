@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05840111001",
+    "name": {
+      "th": "วัดแหลมทอง",
+      "en": "Wat Laem Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Chanak, Mueang Surat Thani, Surat Thani, 84000",
+      "th_full": "หมู่ 3 คลองฉนาก เมืองสุราษฎร์ธานี สุราษฎร์ธานี 84000",
+      "subdistrict": {
+        "th": "คลองฉนาก",
+        "en": "Khlong Chanak",
+        "slug": "khlong-chanak"
+      },
+      "district": {
+        "th": "เมืองสุราษฎร์ธานี",
+        "en": "Mueang Surat Thani",
+        "slug": "mueang-surat-thani"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-thong-05840111001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02150307001",
+    "name": {
+      "th": "วัดเอกราช",
+      "en": "Wat Ekkarat"
+    },
+    "address": {
+      "en_full": "Moo 1, Ekkarat, Pa Mok, Ang Thong, 14130",
+      "th_full": "หมู่ 1 เอกราช ป่าโมก อ่างทอง 14130",
+      "subdistrict": {
+        "th": "เอกราช",
+        "en": "Ekkarat",
+        "slug": "ekkarat"
+      },
+      "district": {
+        "th": "ป่าโมก",
+        "en": "Pa Mok",
+        "slug": "pa-mok"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ekkarat-02150307001"
+    }
+  }
+]

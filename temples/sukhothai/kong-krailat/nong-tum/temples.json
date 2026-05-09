@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03640410001",
+    "name": {
+      "th": "วัดหนองตูม",
+      "en": "Wat Nong Tum"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Tum, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 1 หนองตูม กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "หนองตูม",
+        "en": "Nong Tum",
+        "slug": "nong-tum"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-tum-03640410001"
+    }
+  }
+]

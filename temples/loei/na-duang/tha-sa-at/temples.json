@@ -1,0 +1,261 @@
+[
+  {
+    "id": "04420203001",
+    "name": {
+      "th": "วัดมณีชลขันธ์(มณีชลขันท์)",
+      "en": "Wat Mani Chonlakhan"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Sa-at, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 1 ท่าสะอาด นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสะอาด",
+        "en": "Tha Sa-at",
+        "slug": "tha-sa-at"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-chonlakhan-04420203001"
+    }
+  },
+  {
+    "id": "04420203002",
+    "name": {
+      "th": "วัดวิชัยรวมมิตร",
+      "en": "Wat Wichai Ruammit"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Sa-at, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 1 ท่าสะอาด นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสะอาด",
+        "en": "Tha Sa-at",
+        "slug": "tha-sa-at"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wichai-ruammit-04420203002"
+    }
+  },
+  {
+    "id": "04420203007",
+    "name": {
+      "th": "วัดท่าสะอาด",
+      "en": "Wat Tha Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Sa-at, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 6 ท่าสะอาด นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสะอาด",
+        "en": "Tha Sa-at",
+        "slug": "tha-sa-at"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sa-at-04420203007"
+    }
+  },
+  {
+    "id": "04420203008",
+    "name": {
+      "th": "วัดน้ำสวยภักดี",
+      "en": "Wat Nam Suai Phakdi"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Sa-at, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 3 ท่าสะอาด นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสะอาด",
+        "en": "Tha Sa-at",
+        "slug": "tha-sa-at"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-suai-phakdi-04420203008"
+    }
+  },
+  {
+    "id": "04420203009",
+    "name": {
+      "th": "วัดดอยบูรพาราม",
+      "en": "Wat Doi Burapharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Sa-at, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 6 ท่าสะอาด นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสะอาด",
+        "en": "Tha Sa-at",
+        "slug": "tha-sa-at"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doi-burapharam-04420203009"
+    }
+  },
+  {
+    "id": "63142020001",
+    "name": {
+      "th": "วัดอนันตนิมิตร",
+      "en": "Wat Anan Nimit"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Sa-at, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 2 รักธรรม ท่าสะอาด นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสะอาด",
+        "en": "Tha Sa-at",
+        "slug": "tha-sa-at"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anan-nimit-63142020001"
+    }
+  },
+  {
+    "id": "66242020001",
+    "name": {
+      "th": "วัดศิลาอาสน์",
+      "en": "Wat Sila Asan"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sa-at, Na Duang, Loei, 42210",
+      "th_full": "หมู่ 4 ผาเจริญ ท่าสะอาด นาด้วง เลย 42210",
+      "subdistrict": {
+        "th": "ท่าสะอาด",
+        "en": "Tha Sa-at",
+        "slug": "tha-sa-at"
+      },
+      "district": {
+        "th": "นาด้วง",
+        "en": "Na Duang",
+        "slug": "na-duang"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-asan-66242020001"
+    }
+  }
+]

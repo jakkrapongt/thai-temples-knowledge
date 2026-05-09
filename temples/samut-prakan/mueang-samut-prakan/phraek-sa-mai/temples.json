@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02110117001",
+    "name": {
+      "th": "วัดน้อยสุวรรณาราม",
+      "en": "Wat Noi Suwanram"
+    },
+    "address": {
+      "en_full": "Moo 7, Phraek Sa Mai, Mueang Samut Prakan, Samut Prakan, 10280",
+      "th_full": "หมู่ 7 แพรกษาใหม่ เมืองสมุทรปราการ สมุทรปราการ 10280",
+      "subdistrict": {
+        "th": "แพรกษาใหม่",
+        "en": "Phraek Sa Mai",
+        "slug": "phraek-sa-mai"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noi-suwanram-02110117001"
+    }
+  }
+]

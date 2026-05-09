@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05801503001",
+    "name": {
+      "th": "วัดจันทร์ธาตุทาราม",
+      "en": "Wat ChanThat Tharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Thong Nian, Khanom, Nakhon Si Thammarat, 80210",
+      "th_full": "หมู่ 4 ท้องเนียน ขนอม นครศรีธรรมราช 80210",
+      "subdistrict": {
+        "th": "ท้องเนียน",
+        "en": "Thong Nian",
+        "slug": "thong-nian"
+      },
+      "district": {
+        "th": "ขนอม",
+        "en": "Khanom",
+        "slug": "khanom"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanthat-tharam-05801503001"
+    }
+  }
+]

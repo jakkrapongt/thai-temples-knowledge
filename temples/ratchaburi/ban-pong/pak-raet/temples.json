@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700504001",
+    "name": {
+      "th": "วัดโคกหม้อ",
+      "en": "Wat Khok Mo"
+    },
+    "address": {
+      "en_full": "Moo 9, Pak Raet, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 9 ปากแรต บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "ปากแรต",
+        "en": "Pak Raet",
+        "slug": "pak-raet"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mo-02700504001"
+    }
+  },
+  {
+    "id": "02700504002",
+    "name": {
+      "th": "วัดโพธิรัตนาราม",
+      "en": "Wat Pho Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Raet, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 4 ปากแรต บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "ปากแรต",
+        "en": "Pak Raet",
+        "slug": "pak-raet"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-rattanaram-02700504002"
+    }
+  },
+  {
+    "id": "02700504003",
+    "name": {
+      "th": "วัดหมื่นปีวนาราม",
+      "en": "Wat Muen Pee Wanaram"
+    },
+    "address": {
+      "en_full": "Pak Raet, Ban Pong, Ratchaburi, 70110",
+      "th_full": "ปากแรต บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "ปากแรต",
+        "en": "Pak Raet",
+        "slug": "pak-raet"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muen-pee-wanaram-02700504003"
+    }
+  }
+]

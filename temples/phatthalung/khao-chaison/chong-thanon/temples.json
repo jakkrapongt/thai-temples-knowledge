@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05930305001",
+    "name": {
+      "th": "วัดพระบรมธาตุเจดีย์เขียนบางแก้ว",
+      "en": "Wat Khian Bang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Chong Thanon, Khao Chaison, Phatthalung, 93130",
+      "th_full": "หมู่ 4 จองถนน เขาชัยสน พัทลุง 93130",
+      "subdistrict": {
+        "th": "จองถนน",
+        "en": "Chong Thanon",
+        "slug": "chong-thanon"
+      },
+      "district": {
+        "th": "เขาชัยสน",
+        "en": "Khao Chaison",
+        "slug": "khao-chaison"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khian-bang-kaeo-05930305001"
+    }
+  },
+  {
+    "id": "05930305002",
+    "name": {
+      "th": "วัดแตระ",
+      "en": "Wat Trae Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Chong Thanon, Khao Chaison, Phatthalung, 93130",
+      "th_full": "หมู่ 6 จองถนน เขาชัยสน พัทลุง 93130",
+      "subdistrict": {
+        "th": "จองถนน",
+        "en": "Chong Thanon",
+        "slug": "chong-thanon"
+      },
+      "district": {
+        "th": "เขาชัยสน",
+        "en": "Khao Chaison",
+        "slug": "khao-chaison"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trae-phatthanaram-05930305002"
+    }
+  },
+  {
+    "id": "05930305003",
+    "name": {
+      "th": "วัดแหลมจองถนน",
+      "en": "Wat Laem Chong Thanon"
+    },
+    "address": {
+      "en_full": "Moo 1, Chong Thanon, Khao Chaison, Phatthalung, 93130",
+      "th_full": "หมู่ 1 จองถนน เขาชัยสน พัทลุง 93130",
+      "subdistrict": {
+        "th": "จองถนน",
+        "en": "Chong Thanon",
+        "slug": "chong-thanon"
+      },
+      "district": {
+        "th": "เขาชัยสน",
+        "en": "Khao Chaison",
+        "slug": "khao-chaison"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-chong-thanon-05930305003"
+    }
+  }
+]

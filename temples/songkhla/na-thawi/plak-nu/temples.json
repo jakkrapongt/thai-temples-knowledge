@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900405001",
+    "name": {
+      "th": "วัดปลักหนู",
+      "en": "Wat Plak Nu"
+    },
+    "address": {
+      "en_full": "Moo 1, Plak Nu, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 1 ปลักหนู นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ปลักหนู",
+        "en": "Plak Nu",
+        "slug": "plak-nu"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plak-nu-05900405001"
+    }
+  },
+  {
+    "id": "05900405002",
+    "name": {
+      "th": "วัดปลักหนูใต้",
+      "en": "Wat Plak Nu Tai"
+    },
+    "address": {
+      "en_full": "Moo 3, Plak Nu, Na Thawi, Songkhla, 90160",
+      "th_full": "หมู่ 3 ปลักหนู นาทวี สงขลา 90160",
+      "subdistrict": {
+        "th": "ปลักหนู",
+        "en": "Plak Nu",
+        "slug": "plak-nu"
+      },
+      "district": {
+        "th": "นาทวี",
+        "en": "Na Thawi",
+        "slug": "na-thawi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plak-nu-tai-05900405002"
+    }
+  }
+]

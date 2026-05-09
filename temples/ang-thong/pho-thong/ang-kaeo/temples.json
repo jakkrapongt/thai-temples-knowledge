@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150401001",
+    "name": {
+      "th": "วัดศีลขันธาราม",
+      "en": "wat sila khandharam "
+    },
+    "address": {
+      "en_full": "Moo 6, Ang Kaeo, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 6 อ่างแก้ว โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "อ่างแก้ว",
+        "en": "Ang Kaeo",
+        "slug": "ang-kaeo"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-khandharam-02150401001"
+    }
+  },
+  {
+    "id": "02150401002",
+    "name": {
+      "th": "วัดอ่างแก้วสามัคคีธรรม",
+      "en": "Wat Ang Kaeo Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Ang Kaeo, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 2 อ่างแก้ว โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "อ่างแก้ว",
+        "en": "Ang Kaeo",
+        "slug": "ang-kaeo"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ang-kaeo-samakkhi-tham-02150401002"
+    }
+  }
+]

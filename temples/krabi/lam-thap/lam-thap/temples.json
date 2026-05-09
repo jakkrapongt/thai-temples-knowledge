@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810701001",
+    "name": {
+      "th": "วัดลำทับ",
+      "en": "Wat Lam Thap"
+    },
+    "address": {
+      "en_full": "Moo 5, Lam Thap, Lam Thap, Krabi, 81120",
+      "th_full": "หมู่ 5 ลำทับ ลำทับ กระบี่ 81120",
+      "subdistrict": {
+        "th": "ลำทับ",
+        "en": "Lam Thap",
+        "slug": "lam-thap"
+      },
+      "district": {
+        "th": "ลำทับ",
+        "en": "Lam Thap",
+        "slug": "lam-thap"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-thap-05810701001"
+    }
+  },
+  {
+    "id": "63181070001",
+    "name": {
+      "th": "วัดภูผาธรรมาราม",
+      "en": "Wat Phupha Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Lam Thap, Lam Thap, Krabi, 81120",
+      "th_full": "หมู่ 9 ภูผา ลำทับ ลำทับ กระบี่ 81120",
+      "subdistrict": {
+        "th": "ลำทับ",
+        "en": "Lam Thap",
+        "slug": "lam-thap"
+      },
+      "district": {
+        "th": "ลำทับ",
+        "en": "Lam Thap",
+        "slug": "lam-thap"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phupha-thammaram-63181070001"
+    }
+  }
+]

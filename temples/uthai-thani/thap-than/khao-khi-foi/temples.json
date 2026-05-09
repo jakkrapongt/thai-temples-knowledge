@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02610203001",
+    "name": {
+      "th": "วัดทุ่งนาไทย",
+      "en": "Wat Thung Na Thai"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Khi Foi, Thap Than, Uthai Thani, 61120",
+      "th_full": "หมู่ 3 เขาขี้ฝอย ทัพทัน อุทัยธานี 61120",
+      "subdistrict": {
+        "th": "เขาขี้ฝอย",
+        "en": "Khao Khi Foi",
+        "slug": "khao-khi-foi"
+      },
+      "district": {
+        "th": "ทัพทัน",
+        "en": "Thap Than",
+        "slug": "thap-than"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-na-thai-02610203001"
+    }
+  }
+]

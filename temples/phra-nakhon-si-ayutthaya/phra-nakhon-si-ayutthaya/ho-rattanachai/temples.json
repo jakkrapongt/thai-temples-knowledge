@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140103001",
+    "name": {
+      "th": "วัดประสาท",
+      "en": "Wat Prasat"
+    },
+    "address": {
+      "en_full": "Moo 1, Ho Rattanachai, Phra Nakhon Si Ayutthaya, Phra Nakhon Si Ayutthaya, 13000",
+      "th_full": "หมู่ 1 หอรัตนไชย พระนครศรีอยุธยา พระนครศรีอยุธยา 13000",
+      "subdistrict": {
+        "th": "หอรัตนไชย",
+        "en": "Ho Rattanachai",
+        "slug": "ho-rattanachai"
+      },
+      "district": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-02140103001"
+    }
+  },
+  {
+    "id": "02140103002",
+    "name": {
+      "th": "วัดสุวรรณดาราราม",
+      "en": "Wat Suwan Dararam"
+    },
+    "address": {
+      "en_full": "Moo 2, Ho Rattanachai, Phra Nakhon Si Ayutthaya, Phra Nakhon Si Ayutthaya, 13000",
+      "th_full": "หมู่ 2 หอรัตนไชย พระนครศรีอยุธยา พระนครศรีอยุธยา 13000",
+      "subdistrict": {
+        "th": "หอรัตนไชย",
+        "en": "Ho Rattanachai",
+        "slug": "ho-rattanachai"
+      },
+      "district": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-dararam-02140103002"
+    }
+  },
+  {
+    "id": "02140103003",
+    "name": {
+      "th": "วัดรัตนชัย",
+      "en": "Wat Rattana Chai (Chin)"
+    },
+    "address": {
+      "en_full": "Moo 1, Uthng Road, Ho Rattanachai, Phra Nakhon Si Ayutthaya, Phra Nakhon Si Ayutthaya, 13000",
+      "th_full": "หมู่ 1 ถนนอู่ทอง หอรัตนไชย พระนครศรีอยุธยา พระนครศรีอยุธยา 13000",
+      "subdistrict": {
+        "th": "หอรัตนไชย",
+        "en": "Ho Rattanachai",
+        "slug": "ho-rattanachai"
+      },
+      "district": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rattana-chai-chin-02140103003"
+    }
+  }
+]

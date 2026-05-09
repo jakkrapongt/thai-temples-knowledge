@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05841301001",
+    "name": {
+      "th": "วัดบ้านนา",
+      "en": "Wat Ban Na"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Tai, Ban Na Doem, Surat Thani, 84240",
+      "th_full": "หมู่ 5 นาใต้ บ้านนาเดิม สุราษฎร์ธานี 84240",
+      "subdistrict": {
+        "th": "นาใต้",
+        "en": "Na Tai",
+        "slug": "na-tai"
+      },
+      "district": {
+        "th": "บ้านนาเดิม",
+        "en": "Ban Na Doem",
+        "slug": "ban-na-doem"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-05841301001"
+    }
+  },
+  {
+    "id": "05841304001",
+    "name": {
+      "th": "วัดชโลตมาราม",
+      "en": "Wat Chalo Khot Maram"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Tai, Ban Na Doem, Surat Thani, 84240",
+      "th_full": "หมู่ 3 นาใต้ บ้านนาเดิม สุราษฎร์ธานี 84240",
+      "subdistrict": {
+        "th": "นาใต้",
+        "en": "Na Tai",
+        "slug": "na-tai"
+      },
+      "district": {
+        "th": "บ้านนาเดิม",
+        "en": "Ban Na Doem",
+        "slug": "ban-na-doem"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chalo-khot-maram-05841304001"
+    }
+  }
+]

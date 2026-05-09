@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02120304001",
+    "name": {
+      "th": "วัดอินทร์",
+      "en": "Wat In"
+    },
+    "address": {
+      "en_full": "Moo 2, Sao Thong Hin, Bang Yai, Nonthaburi, 11140",
+      "th_full": "หมู่ 2 เสาธงหิน บางใหญ่ นนทบุรี 11140",
+      "subdistrict": {
+        "th": "เสาธงหิน",
+        "en": "Sao Thong Hin",
+        "slug": "sao-thong-hin"
+      },
+      "district": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-in-02120304001"
+    }
+  },
+  {
+    "id": "02120304002",
+    "name": {
+      "th": "วัดราษฎร์ประคองธรรม",
+      "en": "Wat Rat Sadon Prakhong Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Sao Thong Hin, Bang Yai, Nonthaburi, 11140",
+      "th_full": "หมู่ 1 เสาธงหิน บางใหญ่ นนทบุรี 11140",
+      "subdistrict": {
+        "th": "เสาธงหิน",
+        "en": "Sao Thong Hin",
+        "slug": "sao-thong-hin"
+      },
+      "district": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-sadon-prakhong-tham-02120304002"
+    }
+  },
+  {
+    "id": "02120304003",
+    "name": {
+      "th": "วัดเสาธงหิน",
+      "en": "Wat Sao Thong Hin"
+    },
+    "address": {
+      "en_full": "Moo 1, Sao Thong Hin, Bang Yai, Nonthaburi, 11140",
+      "th_full": "หมู่ 1 เสาธงหิน บางใหญ่ นนทบุรี 11140",
+      "subdistrict": {
+        "th": "เสาธงหิน",
+        "en": "Sao Thong Hin",
+        "slug": "sao-thong-hin"
+      },
+      "district": {
+        "th": "บางใหญ่",
+        "en": "Bang Yai",
+        "slug": "bang-yai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sao-thong-hin-02120304003"
+    }
+  }
+]

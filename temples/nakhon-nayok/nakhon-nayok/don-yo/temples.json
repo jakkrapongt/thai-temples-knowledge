@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02260106001",
+    "name": {
+      "th": "วัดดอนยอ",
+      "en": "Wat Don Yo"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Yo, Nakhon Nayok, Nakhon Nayok, 26000",
+      "th_full": "หมู่ 3 ดอนยอ เมืองนครนายก นครนายก 26000",
+      "subdistrict": {
+        "th": "ดอนยอ",
+        "en": "Don Yo",
+        "slug": "don-yo"
+      },
+      "district": {
+        "th": "เมืองนครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yo-02260106001"
+    }
+  },
+  {
+    "id": "02260106002",
+    "name": {
+      "th": "วัดพรหมมหาจุฬามณี",
+      "en": "Wat Phrom Maha Chulamani"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Yo, Nakhon Nayok, Nakhon Nayok, 26000",
+      "th_full": "หมู่ 5 ดอนยอ เมืองนครนายก นครนายก 26000",
+      "subdistrict": {
+        "th": "ดอนยอ",
+        "en": "Don Yo",
+        "slug": "don-yo"
+      },
+      "district": {
+        "th": "เมืองนครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-maha-chulamani-02260106002"
+    }
+  }
+]

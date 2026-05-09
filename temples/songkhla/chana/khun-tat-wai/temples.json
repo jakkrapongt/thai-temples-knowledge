@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05900308001",
+    "name": {
+      "th": "วัดขุนตัดหวาย",
+      "en": "Wat Khun Tat Wai"
+    },
+    "address": {
+      "en_full": "Moo 3, Khun Tat Wai, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 3 ขุนตัดหวาย จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "ขุนตัดหวาย",
+        "en": "Khun Tat Wai",
+        "slug": "khun-tat-wai"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-tat-wai-05900308001"
+    }
+  }
+]

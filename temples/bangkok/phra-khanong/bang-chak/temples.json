@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01100905001",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Chak, Phra Khanong, Bangkok, 10260",
+      "th_full": "หมู่ 2 แขวง บางจาก เขต พระโขนง กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "เขต พระโขนง",
+        "en": "Phra Khanong",
+        "slug": "phra-khanong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-satthatham-01100905001"
+    }
+  },
+  {
+    "id": "01100905002",
+    "name": {
+      "th": "วัดวชิรธรรมสาธิต",
+      "en": "Wat Wachiratham Sathit"
+    },
+    "address": {
+      "en_full": "Bang Chak, Phra Khanong, Bangkok, 10260",
+      "th_full": "แขวง บางจาก เขต พระโขนง กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "เขต พระโขนง",
+        "en": "Phra Khanong",
+        "slug": "phra-khanong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wachiratham-sathit-01100905002"
+    }
+  },
+  {
+    "id": "01100905003",
+    "name": {
+      "th": "วัดธรรมมงคลเถาบุญนนทวิหาร",
+      "en": "Wat Tham Mongkhon Thao Boonyanonthawihan"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Chak, Phra Khanong, Bangkok, 10260",
+      "th_full": "หมู่ 5 แขวง บางจาก เขต พระโขนง กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "เขต พระโขนง",
+        "en": "Phra Khanong",
+        "slug": "phra-khanong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-mongkhon-thao-boonyanonthawihan-01100905003"
+    }
+  },
+  {
+    "id": "01100905004",
+    "name": {
+      "th": "วัดบุญรอดธรรมาราม",
+      "en": "Wat Bunrot Thammaram"
+    },
+    "address": {
+      "en_full": "Bang Chak, Phra Khanong, Bangkok, 10260",
+      "th_full": "แขวง บางจาก เขต พระโขนง กรุงเทพมหานคร 10260",
+      "subdistrict": {
+        "th": "แขวง บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "เขต พระโขนง",
+        "en": "Phra Khanong",
+        "slug": "phra-khanong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunrot-thammaram-01100905004"
+    }
+  }
+]

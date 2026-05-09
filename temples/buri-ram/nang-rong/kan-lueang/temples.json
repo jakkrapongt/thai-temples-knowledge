@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310415001",
+    "name": {
+      "th": "วัดก้านเหลืองเก่า",
+      "en": "Wat Kan Lueang"
+    },
+    "address": {
+      "en_full": "Moo 10, Kan Lueang, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 10 ก้านเหลือง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ก้านเหลือง",
+        "en": "Kan Lueang",
+        "slug": "kan-lueang"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kan-lueang-04310415001"
+    }
+  },
+  {
+    "id": "04310415002",
+    "name": {
+      "th": "วัดสหมิตรรังสรรค์",
+      "en": "Wat Sahamit Rangsan"
+    },
+    "address": {
+      "en_full": "Moo 4, Kan Lueang, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 4 ก้านเหลือง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ก้านเหลือง",
+        "en": "Kan Lueang",
+        "slug": "kan-lueang"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sahamit-rangsan-04310415002"
+    }
+  },
+  {
+    "id": "04310415003",
+    "name": {
+      "th": "วัดป่าหนองหญ้าวัว",
+      "en": "Wat Pa Nong Ya Wua"
+    },
+    "address": {
+      "en_full": "Moo 7, Kan Lueang, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 7 ก้านเหลือง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ก้านเหลือง",
+        "en": "Kan Lueang",
+        "slug": "kan-lueang"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-ya-wua-04310415003"
+    }
+  }
+]

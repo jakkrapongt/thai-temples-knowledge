@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700104001",
+    "name": {
+      "th": "วัดบางกระ",
+      "en": "Wat Bang Kra"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Klang Na, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 1 หนองกลางนา เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "หนองกลางนา",
+        "en": "Nong Klang Na",
+        "slug": "nong-klang-na"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kra-02700104001"
+    }
+  },
+  {
+    "id": "02700104002",
+    "name": {
+      "th": "วัดประเสริฐราษฏร์รังสรรค์",
+      "en": "Wat Prasoet Rat Rangsan"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Klang Na, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 6 หนองกลางนา เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "หนองกลางนา",
+        "en": "Nong Klang Na",
+        "slug": "nong-klang-na"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasoet-rat-rangsan-02700104002"
+    }
+  }
+]

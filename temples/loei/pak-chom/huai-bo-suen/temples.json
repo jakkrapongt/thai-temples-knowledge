@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04420404001",
+    "name": {
+      "th": "วัดศรีวิชัยประชาราม",
+      "en": "Wat Si Wichai Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Bo Suen, Pak Chom, Loei, 42150",
+      "th_full": "หมู่ 1 ห้วยบ่อซืน ปากชม เลย 42150",
+      "subdistrict": {
+        "th": "ห้วยบ่อซืน",
+        "en": "Huai Bo Suen",
+        "slug": "huai-bo-suen"
+      },
+      "district": {
+        "th": "ปากชม",
+        "en": "Pak Chom",
+        "slug": "pak-chom"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-wichai-pracharam-04420404001"
+    }
+  },
+  {
+    "id": "04420404002",
+    "name": {
+      "th": "วัดประดิษฐาราม",
+      "en": "Wat Pradit Tharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Bo Suen, Pak Chom, Loei, 42150",
+      "th_full": "หมู่ 3 ห้วยบ่อซืน ปากชม เลย 42150",
+      "subdistrict": {
+        "th": "ห้วยบ่อซืน",
+        "en": "Huai Bo Suen",
+        "slug": "huai-bo-suen"
+      },
+      "district": {
+        "th": "ปากชม",
+        "en": "Pak Chom",
+        "slug": "pak-chom"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradit-tharam-04420404002"
+    }
+  }
+]

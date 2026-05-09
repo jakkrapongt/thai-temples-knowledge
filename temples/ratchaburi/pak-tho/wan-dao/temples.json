@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02700811001",
+    "name": {
+      "th": "วัดวันดาว",
+      "en": "Wat Wan Dao"
+    },
+    "address": {
+      "en_full": "Moo 1, Wan Dao, Pak Tho, Ratchaburi, 70140",
+      "th_full": "หมู่ 1 วันดาว ปากท่อ ราชบุรี 70140",
+      "subdistrict": {
+        "th": "วันดาว",
+        "en": "Wan Dao",
+        "slug": "wan-dao"
+      },
+      "district": {
+        "th": "ปากท่อ",
+        "en": "Pak Tho",
+        "slug": "pak-tho"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wan-dao-02700811001"
+    }
+  }
+]

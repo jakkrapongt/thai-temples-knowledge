@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05820803001",
+    "name": {
+      "th": "วัดราชา",
+      "en": "Wat Racha"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Thong, Thai Mueang, Phangnga, 82120",
+      "th_full": "หมู่ 5 บางทอง ท้ายเหมือง พังงา 82120",
+      "subdistrict": {
+        "th": "บางทอง",
+        "en": "Bang Thong",
+        "slug": "bang-thong"
+      },
+      "district": {
+        "th": "ท้ายเหมือง",
+        "en": "Thai Mueang",
+        "slug": "thai-mueang"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-racha-05820803001"
+    }
+  },
+  {
+    "id": "05820803002",
+    "name": {
+      "th": "วัดสุวรรณาวาส",
+      "en": "Wat Suwannawas"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Thong, Thai Mueang, Phangnga, 82120",
+      "th_full": "หมู่ 3 แร่ บางทอง ท้ายเหมือง พังงา 82120",
+      "subdistrict": {
+        "th": "บางทอง",
+        "en": "Bang Thong",
+        "slug": "bang-thong"
+      },
+      "district": {
+        "th": "ท้ายเหมือง",
+        "en": "Thai Mueang",
+        "slug": "thai-mueang"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwannawas-05820803002"
+    }
+  }
+]

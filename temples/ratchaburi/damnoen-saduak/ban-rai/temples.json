@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700408001",
+    "name": {
+      "th": "วัดชาวเหนือ",
+      "en": "Wat Chao Nuea"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Rai, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 7 บ้านไร่ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chao-nuea-02700408001"
+    }
+  },
+  {
+    "id": "02700408002",
+    "name": {
+      "th": "วัดบ้านไร่ (ใหม่เจริญผล)",
+      "en": "Wat Ban Rai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Rai, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 1 บ้านไร่ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rai-02700408002"
+    }
+  }
+]

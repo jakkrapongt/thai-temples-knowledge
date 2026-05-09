@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140604001",
+    "name": {
+      "th": "วัดขนอนเหนือ",
+      "en": "Wat Khanon Nuea"
+    },
+    "address": {
+      "en_full": "Moo 11, Ban Krot, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 11 บ้านกรด บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านกรด",
+        "en": "Ban Krot",
+        "slug": "ban-krot"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khanon-nuea-02140604001"
+    }
+  },
+  {
+    "id": "02140604002",
+    "name": {
+      "th": "วัดขนอนใต้",
+      "en": "Wat Khanon Tai"
+    },
+    "address": {
+      "en_full": "Moo 11, Ban Krot, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 11 กรด บ้านกรด บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านกรด",
+        "en": "Ban Krot",
+        "slug": "ban-krot"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khanon-tai-02140604002"
+    }
+  },
+  {
+    "id": "02140604003",
+    "name": {
+      "th": "วัดสุทธิรุจิราราม",
+      "en": "Wat Sutthi Ruchiraram"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Krot, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 4 บ้านกรด บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บ้านกรด",
+        "en": "Ban Krot",
+        "slug": "ban-krot"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthi-ruchiraram-02140604003"
+    }
+  }
+]

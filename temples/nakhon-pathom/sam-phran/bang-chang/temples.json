@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730607001",
+    "name": {
+      "th": "วัดเชิงเลน",
+      "en": "Wat Choeng Len"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Chang, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 10 บางช้าง สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "บางช้าง",
+        "en": "Bang Chang",
+        "slug": "bang-chang"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-len-02730607001"
+    }
+  },
+  {
+    "id": "02730607002",
+    "name": {
+      "th": "วัดบางช้างใต้",
+      "en": "Wat Bang Chang Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Chang, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 1 บางช้าง สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "บางช้าง",
+        "en": "Bang Chang",
+        "slug": "bang-chang"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-chang-tai-02730607002"
+    }
+  },
+  {
+    "id": "02730607005",
+    "name": {
+      "th": "วัดธรรมปัญญารามบางม่วง",
+      "en": "Thammapunyaram temple"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Chang, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 8 บางช้าง สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "บางช้าง",
+        "en": "Bang Chang",
+        "slug": "bang-chang"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/thammapunyaram-temple-02730607005"
+    }
+  }
+]

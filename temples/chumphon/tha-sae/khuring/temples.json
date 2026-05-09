@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05860202001",
+    "name": {
+      "th": "วัดประชานิคม",
+      "en": "Wat Pracha Nikom"
+    },
+    "address": {
+      "en_full": "Moo 6, Khuring, Tha Sae, Chumphon, 86140",
+      "th_full": "หมู่ 6 คุริง ท่าแซะ ชุมพร 86140",
+      "subdistrict": {
+        "th": "คุริง",
+        "en": "Khuring",
+        "slug": "khuring"
+      },
+      "district": {
+        "th": "ท่าแซะ",
+        "en": "Tha Sae",
+        "slug": "tha-sae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-nikom-05860202001"
+    }
+  }
+]

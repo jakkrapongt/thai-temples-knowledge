@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02250809001",
+    "name": {
+      "th": "วัดธรรมโพธิ์ศรี",
+      "en": "Wat Tham Pho Si"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Yang, Si Maha Phot, Prachin Buri, 25140",
+      "th_full": "หมู่ 2 หาดยาง ศรีมหาโพธิ ปราจีนบุรี 25140",
+      "subdistrict": {
+        "th": "หาดยาง",
+        "en": "Hat Yang",
+        "slug": "hat-yang"
+      },
+      "district": {
+        "th": "ศรีมหาโพธิ",
+        "en": "Si Maha Phot",
+        "slug": "si-maha-phot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-pho-si-02250809001"
+    }
+  },
+  {
+    "id": "02250809002",
+    "name": {
+      "th": "วัดลิรัญดอน(ต้นตาล)",
+      "en": "Wat Liran Don (Ton Tan)"
+    },
+    "address": {
+      "en_full": "Moo 1, Hat Yang, Si Maha Phot, Prachin Buri, 25140",
+      "th_full": "หมู่ 1 หาดยาง ศรีมหาโพธิ ปราจีนบุรี 25140",
+      "subdistrict": {
+        "th": "หาดยาง",
+        "en": "Hat Yang",
+        "slug": "hat-yang"
+      },
+      "district": {
+        "th": "ศรีมหาโพธิ",
+        "en": "Si Maha Phot",
+        "slug": "si-maha-phot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-liran-don-ton-tan-02250809002"
+    }
+  }
+]

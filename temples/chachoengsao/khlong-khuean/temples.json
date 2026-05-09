@@ -1,0 +1,446 @@
+[
+  {
+    "id": "02241101001",
+    "name": {
+      "th": "วัดก้อนแก้ว",
+      "en": "Wat Kon Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Kon Kaeo, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 4 ก้อนแก้ว คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "ก้อนแก้ว",
+        "en": "Kon Kaeo",
+        "slug": "kon-kaeo"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kon-kaeo-02241101001"
+    }
+  },
+  {
+    "id": "02241102001",
+    "name": {
+      "th": "วัดคลองเขื่อน",
+      "en": "Wat Khlong Khuean"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Khuean, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 3 คลองเขื่อน คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khuean-02241102001"
+    }
+  },
+  {
+    "id": "02241102002",
+    "name": {
+      "th": "วัดเทวารุทธาราม",
+      "en": "Wat Thewa Ruttharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Khuean, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 5 คลองเขื่อน คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thewa-ruttharam-02241102002"
+    }
+  },
+  {
+    "id": "02241102003",
+    "name": {
+      "th": "วัดบ้านกล้วย",
+      "en": "Wat Ban Kluai"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Khuean, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 1 คลองเขื่อน คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kluai-02241102003"
+    }
+  },
+  {
+    "id": "02241103001",
+    "name": {
+      "th": "วัดสามร่ม",
+      "en": "Wat Sam Rom"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Lao, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 4 บางเล่า คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางเล่า",
+        "en": "Bang Lao",
+        "slug": "bang-lao"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-rom-02241103001"
+    }
+  },
+  {
+    "id": "02241104001",
+    "name": {
+      "th": "วัดดอนสนาม",
+      "en": "Wat Don Sanam"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Rong, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 3 บางโรง คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางโรง",
+        "en": "Bang Rong",
+        "slug": "bang-rong"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sanam-02241104001"
+    }
+  },
+  {
+    "id": "02241104002",
+    "name": {
+      "th": "วัดบางโรง",
+      "en": "Wat Bang Rong"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Rong, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 1 บางโรง คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางโรง",
+        "en": "Bang Rong",
+        "slug": "bang-rong"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-rong-02241104002"
+    }
+  },
+  {
+    "id": "02241104003",
+    "name": {
+      "th": "วัดวังขอน",
+      "en": "Wat Wong U"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Rong, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 6 บางโรง คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "บางโรง",
+        "en": "Bang Rong",
+        "slug": "bang-rong"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wong-u-02241104003"
+    }
+  },
+  {
+    "id": "02241105001",
+    "name": {
+      "th": "วัดคุ้งกร่าง",
+      "en": "Wat Khung Krang"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Talat, Khlong Khuean, Chachoengsao, 24110",
+      "th_full": "หมู่ 1 บางตลาด คลองเขื่อน ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางตลาด",
+        "en": "Bang Talat",
+        "slug": "bang-talat"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khung-krang-02241105001"
+    }
+  },
+  {
+    "id": "02241105002",
+    "name": {
+      "th": "วัดบางตลาด",
+      "en": "Wat Bang Talat"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Talat, Khlong Khuean, Chachoengsao, 24110",
+      "th_full": "หมู่ 5 บางตลาด คลองเขื่อน ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางตลาด",
+        "en": "Bang Talat",
+        "slug": "bang-talat"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-talat-02241105002"
+    }
+  },
+  {
+    "id": "02241105003",
+    "name": {
+      "th": "วัดพุทธพรหมยาน",
+      "en": "Wat Phutthaphrommayano"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Talat, Khlong Khuean, Chachoengsao, 24110",
+      "th_full": "หมู่ 2 บางตลาด คลองเขื่อน ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางตลาด",
+        "en": "Bang Talat",
+        "slug": "bang-talat"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutthaphrommayano-02241105003"
+    }
+  },
+  {
+    "id": "68124110001",
+    "name": {
+      "th": "วัดสมบูรณ์ธรรม",
+      "en": "Wat Sombun Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Kon Kaeo, Khlong Khuean, Chachoengsao, 24000",
+      "th_full": "หมู่ 3 ลาดน้ำเค็ม ก้อนแก้ว คลองเขื่อน ฉะเชิงเทรา 24000",
+      "subdistrict": {
+        "th": "ก้อนแก้ว",
+        "en": "Kon Kaeo",
+        "slug": "kon-kaeo"
+      },
+      "district": {
+        "th": "คลองเขื่อน",
+        "en": "Khlong Khuean",
+        "slug": "khlong-khuean"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sombun-tham-68124110001"
+    }
+  }
+]

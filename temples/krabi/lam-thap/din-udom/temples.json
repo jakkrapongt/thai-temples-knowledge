@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05810702001",
+    "name": {
+      "th": "วัดเจริญทรวงค์",
+      "en": "Wat Charoen Truang"
+    },
+    "address": {
+      "en_full": "Moo 2, Din Udom, Lam Thap, Krabi, 81120",
+      "th_full": "หมู่ 2 ดินอุดม ลำทับ กระบี่ 81120",
+      "subdistrict": {
+        "th": "ดินอุดม",
+        "en": "Din Udom",
+        "slug": "din-udom"
+      },
+      "district": {
+        "th": "ลำทับ",
+        "en": "Lam Thap",
+        "slug": "lam-thap"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-truang-05810702001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920211001",
+    "name": {
+      "th": "วัดควนตุ้งกู",
+      "en": "Wat Khuan Tung Ku"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Sak, Kantang, Trang, 92110",
+      "th_full": "หมู่ 3 บางสัก กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "บางสัก",
+        "en": "Bang Sak",
+        "slug": "bang-sak"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-tung-ku-05920211001"
+    }
+  },
+  {
+    "id": "05920211002",
+    "name": {
+      "th": "วัดทุ่งโคกหิน",
+      "en": "Wat Thung Khok Hin"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Sak, Kantang, Trang, 92110",
+      "th_full": "หมู่ 2 บางสัก กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "บางสัก",
+        "en": "Bang Sak",
+        "slug": "bang-sak"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-khok-hin-05920211002"
+    }
+  }
+]

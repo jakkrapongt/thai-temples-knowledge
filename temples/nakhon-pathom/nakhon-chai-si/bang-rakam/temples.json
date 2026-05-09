@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730310001",
+    "name": {
+      "th": "วัดบ่อตะกั่วพุทธาราม",
+      "en": "Wat Bo Takua Phuttharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Rakam, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 1 บางระกำ นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "บางระกำ",
+        "en": "Bang Rakam",
+        "slug": "bang-rakam"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-takua-phuttharam-02730310001"
+    }
+  }
+]

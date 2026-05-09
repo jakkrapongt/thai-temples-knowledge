@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141303001",
+    "name": {
+      "th": "วัดบางซ้ายใน",
+      "en": "Wat Bang Sai Nai "
+    },
+    "address": {
+      "en_full": "Moo 4, Tao Lao, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 4 เต่าเล่า บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "เต่าเล่า",
+        "en": "Tao Lao",
+        "slug": "tao-lao"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sai-nai-02141303001"
+    }
+  },
+  {
+    "id": "02141303002",
+    "name": {
+      "th": "วัดบางซ้ายนอก",
+      "en": "Wat Bang  Sai Nok (Luangpurot)"
+    },
+    "address": {
+      "en_full": "Moo 8, Tao Lao, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 8 เต่าเล่า บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "เต่าเล่า",
+        "en": "Tao Lao",
+        "slug": "tao-lao"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sai-nok-luangpurot-02141303002"
+    }
+  },
+  {
+    "id": "02141303003",
+    "name": {
+      "th": "วัดพรหมนิมิต",
+      "en": "Wat Phrom Nimit"
+    },
+    "address": {
+      "en_full": "Moo 10, Tao Lao, Bang Sai, Phra Nakhon Si Ayutthaya, 13270",
+      "th_full": "หมู่ 10 เต่าเล่า บางซ้าย พระนครศรีอยุธยา 13270",
+      "subdistrict": {
+        "th": "เต่าเล่า",
+        "en": "Tao Lao",
+        "slug": "tao-lao"
+      },
+      "district": {
+        "th": "บางซ้าย",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-nimit-02141303003"
+    }
+  }
+]

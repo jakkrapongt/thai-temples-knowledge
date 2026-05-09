@@ -1,0 +1,39 @@
+[
+  {
+    "id": "63281050001",
+    "name": {
+      "th": "วัดป่ารัตนมงคล",
+      "en": "Wat Pa Ratanamongkhon"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Klang, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 2 กลาง บ้านกลาง อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "บ้านกลาง",
+        "en": "Ban Klang",
+        "slug": "ban-klang"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ratanamongkhon-63281050001"
+    }
+  }
+]

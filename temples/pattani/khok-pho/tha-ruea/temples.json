@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940211001",
+    "name": {
+      "th": "วัดโรงวาส",
+      "en": "Wat Rong Wat"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Ruea, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 3 ท่าเรือ โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-wat-05940211001"
+    }
+  },
+  {
+    "id": "05940211002",
+    "name": {
+      "th": "วัดนิคมควนเปล",
+      "en": "Wat Nikhom Khuan Pel"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Ruea, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 2 ท่าเรือ โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-khuan-pel-05940211002"
+    }
+  }
+]

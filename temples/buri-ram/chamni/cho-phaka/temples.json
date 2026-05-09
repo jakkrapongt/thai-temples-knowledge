@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04311804001",
+    "name": {
+      "th": "วัดโคกกระหาด",
+      "en": "Wat Khok Kahat"
+    },
+    "address": {
+      "en_full": "Moo 5, Cho Phaka, Chamni, Buri Ram, 31110",
+      "th_full": "หมู่ 5 ช่อผกา ชำนิ บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ช่อผกา",
+        "en": "Cho Phaka",
+        "slug": "cho-phaka"
+      },
+      "district": {
+        "th": "ชำนิ",
+        "en": "Chamni",
+        "slug": "chamni"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-kahat-04311804001"
+    }
+  },
+  {
+    "id": "04311804002",
+    "name": {
+      "th": "วัดหัวสะพาน",
+      "en": "Wat Ban Hua Sa Pan"
+    },
+    "address": {
+      "en_full": "Moo 4, Cho Phaka, Chamni, Buri Ram, 31110",
+      "th_full": "หมู่ 4 ช่อผกา ชำนิ บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ช่อผกา",
+        "en": "Cho Phaka",
+        "slug": "cho-phaka"
+      },
+      "district": {
+        "th": "ชำนิ",
+        "en": "Chamni",
+        "slug": "chamni"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-hua-sa-pan-04311804002"
+    }
+  },
+  {
+    "id": "63131180001",
+    "name": {
+      "th": "วัดโคกเพชร",
+      "en": "Wat Ban Khok Phet"
+    },
+    "address": {
+      "en_full": "139, Moo 1, Cho Phaka, Chamni, Buri Ram, 31110",
+      "th_full": "139 หมู่ 1 โคกเพชร ช่อผกา ชำนิ บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ช่อผกา",
+        "en": "Cho Phaka",
+        "slug": "cho-phaka"
+      },
+      "district": {
+        "th": "ชำนิ",
+        "en": "Chamni",
+        "slug": "chamni"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-phet-63131180001"
+    }
+  }
+]

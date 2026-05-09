@@ -1,0 +1,483 @@
+[
+  {
+    "id": "02670403001",
+    "name": {
+      "th": "วัดศิลามงคล",
+      "en": "Wat Sila Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 3, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 3 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-mongkhon-02670403001"
+    }
+  },
+  {
+    "id": "02670403002",
+    "name": {
+      "th": "วัดโพธิ์เย็น",
+      "en": "Wat Pho Yen"
+    },
+    "address": {
+      "en_full": "Moo 6, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 6 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-yen-02670403002"
+    }
+  },
+  {
+    "id": "02670403003",
+    "name": {
+      "th": "วัดศรีชมชื่น",
+      "en": "Wat Si Chom Chuen"
+    },
+    "address": {
+      "en_full": "Moo 2, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 2 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chom-chuen-02670403003"
+    }
+  },
+  {
+    "id": "02670403004",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 8, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 8 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-02670403004"
+    }
+  },
+  {
+    "id": "02670403005",
+    "name": {
+      "th": "วัดโพธิ์ไทร",
+      "en": "Wat Pho Sai"
+    },
+    "address": {
+      "en_full": "Moo 9, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 9 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-sai-02670403005"
+    }
+  },
+  {
+    "id": "02670403006",
+    "name": {
+      "th": "วัดบรรพตยอดฟ้าวนาราม",
+      "en": "Wat Banphot Yot Fa Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 7 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-banphot-yot-fa-wanaram-02670403006"
+    }
+  },
+  {
+    "id": "02670403007",
+    "name": {
+      "th": "วัดหินแก้ว",
+      "en": "Wat Hin Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 1 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hin-kaeo-02670403007"
+    }
+  },
+  {
+    "id": "02670403008",
+    "name": {
+      "th": "วัดสีบานเย็น",
+      "en": "Wat Si Ban Yen"
+    },
+    "address": {
+      "en_full": "Moo 5, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 5 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-ban-yen-02670403008"
+    }
+  },
+  {
+    "id": "02670403009",
+    "name": {
+      "th": "วัดดอนไชย",
+      "en": "Wat Don Chai"
+    },
+    "address": {
+      "en_full": "Moo 10, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 10 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-chai-02670403009"
+    }
+  },
+  {
+    "id": "02670403010",
+    "name": {
+      "th": "วัดท่าผู",
+      "en": "Wat Tha Phu"
+    },
+    "address": {
+      "en_full": "Moo 7, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 7 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-phu-02670403010"
+    }
+  },
+  {
+    "id": "02670403012",
+    "name": {
+      "th": "วัดป่าศิลาวดี",
+      "en": "Wat Pa Silawadi"
+    },
+    "address": {
+      "en_full": "Moo 3, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 3 หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-silawadi-02670403012"
+    }
+  },
+  {
+    "id": "63267040001",
+    "name": {
+      "th": "วัดเจริญธรรมบรรพต",
+      "en": "Wat Charoen Tham Banphot"
+    },
+    "address": {
+      "en_full": "Moo 11, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 11 โนนผักเน่า หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-tham-banphot-63267040001"
+    }
+  },
+  {
+    "id": "66267040001",
+    "name": {
+      "th": "วัดป่าศรัทธาวนาราม",
+      "en": "Wat Pa Sattha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 12, Hin Hao, Lom Kao, Phetchabun, 67120",
+      "th_full": "หมู่ 12 วังหว้าวังรู หินฮาว หล่มเก่า เพชรบูรณ์ 67120",
+      "subdistrict": {
+        "th": "หินฮาว",
+        "en": "Hin Hao",
+        "slug": "hin-hao"
+      },
+      "district": {
+        "th": "หล่มเก่า",
+        "en": "Lom Kao",
+        "slug": "lom-kao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sattha-wanaram-66267040001"
+    }
+  }
+]

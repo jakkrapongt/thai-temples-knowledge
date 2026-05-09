@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840801001",
+    "name": {
+      "th": "วัดปราการ",
+      "en": "Wat Prakan"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Khanon, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 2 ท่าขนอน คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ท่าขนอน",
+        "en": "Tha Khanon",
+        "slug": "tha-khanon"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prakan-05840801001"
+    }
+  },
+  {
+    "id": "66184080001",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 15, Tha Khanon, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 15 ไทรงาม ท่าขนอน คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "ท่าขนอน",
+        "en": "Tha Khanon",
+        "slug": "tha-khanon"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-66184080001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02220605001",
+    "name": {
+      "th": "วัดกลาง",
+      "en": "Wat Klang"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Nam Khem, Laem Sing, Chanthaburi, 22190",
+      "th_full": "หมู่ 2 คลองน้ำเค็ม แหลมสิงห์ จันทบุรี 22190",
+      "subdistrict": {
+        "th": "คลองน้ำเค็ม",
+        "en": "Khlong Nam Khem",
+        "slug": "khlong-nam-khem"
+      },
+      "district": {
+        "th": "แหลมสิงห์",
+        "en": "Laem Sing",
+        "slug": "laem-sing"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-02220605001"
+    }
+  },
+  {
+    "id": "02220605002",
+    "name": {
+      "th": "วัดคลองน้ำเค็ม",
+      "en": "Wat Khlong Nam Khem"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Nam Khem, Laem Sing, Chanthaburi, 22190",
+      "th_full": "หมู่ 5 คลองน้ำเค็ม แหลมสิงห์ จันทบุรี 22190",
+      "subdistrict": {
+        "th": "คลองน้ำเค็ม",
+        "en": "Khlong Nam Khem",
+        "slug": "khlong-nam-khem"
+      },
+      "district": {
+        "th": "แหลมสิงห์",
+        "en": "Laem Sing",
+        "slug": "laem-sing"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-nam-khem-02220605002"
+    }
+  }
+]

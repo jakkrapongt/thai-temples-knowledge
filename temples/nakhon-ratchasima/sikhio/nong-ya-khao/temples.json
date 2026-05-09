@@ -1,0 +1,520 @@
+[
+  {
+    "id": "04302005001",
+    "name": {
+      "th": "วัดโศกรวก",
+      "en": "Wat Sok Ruak"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 7 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sok-ruak-04302005001"
+    }
+  },
+  {
+    "id": "04302005002",
+    "name": {
+      "th": "วัดหนองไผ่",
+      "en": "Wat Nong Phai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 1 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phai-04302005002"
+    }
+  },
+  {
+    "id": "04302005003",
+    "name": {
+      "th": "วัดหนองหญ้าขาว",
+      "en": "Wat Nong Ya Khao"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 3 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ya-khao-04302005003"
+    }
+  },
+  {
+    "id": "04302005004",
+    "name": {
+      "th": "วัดทรัพย์สมบูรณ์",
+      "en": "Wat Sap Sombun"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 12 ทรัพย์สมบูรณ์ หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-sombun-04302005004"
+    }
+  },
+  {
+    "id": "04302005005",
+    "name": {
+      "th": "วัดลำบ้านใหม่",
+      "en": "Wat Lam Ban Mai"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 5 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-ban-mai-04302005005"
+    }
+  },
+  {
+    "id": "04302005006",
+    "name": {
+      "th": "วัดหนองไผ่พัฒนา",
+      "en": "Wat Nong Phai Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 11 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phai-phatthana-04302005006"
+    }
+  },
+  {
+    "id": "04302005007",
+    "name": {
+      "th": "วัดบ้านโนนกราด",
+      "en": "Wat Ban Non Krat"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 2 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-krat-04302005007"
+    }
+  },
+  {
+    "id": "04302005009",
+    "name": {
+      "th": "วัดมอดินแดง",
+      "en": "Wat Mo Din Daeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 6 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-din-daeng-04302005009"
+    }
+  },
+  {
+    "id": "04302005010",
+    "name": {
+      "th": "วัดซับชุมพล",
+      "en": "Wat Chai Chumphon"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 9 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-chumphon-04302005010"
+    }
+  },
+  {
+    "id": "04302005011",
+    "name": {
+      "th": "วัดวะยาววนาราม",
+      "en": "Wat Wa Yao Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 4 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wa-yao-wanaram-04302005011"
+    }
+  },
+  {
+    "id": "04302005012",
+    "name": {
+      "th": "วัดถ้ำจำปาคณาราม",
+      "en": "Wat Tham Champa Khunnaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 10 หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-champa-khunnaram-04302005012"
+    }
+  },
+  {
+    "id": "63130200006",
+    "name": {
+      "th": "วัดถ้ำเขาจันทร์แดง",
+      "en": "Wat Tham Khao Chan Daeng"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 10 หนองห่าน หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-khao-chan-daeng-63130200006"
+    }
+  },
+  {
+    "id": "67130200002",
+    "name": {
+      "th": "วัดถ้ำแก้วภาวนา",
+      "en": "Wat Tham Kaeo Phawana"
+    },
+    "address": {
+      "en_full": "Moo 14, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 14 คลองยางพัฒนา หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-kaeo-phawana-67130200002"
+    }
+  },
+  {
+    "id": "68130200001",
+    "name": {
+      "th": "วัดป่าเขาสัมฤทธิ์",
+      "en": "Wat Pa Khao Samrit"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Ya Khao, Sikhio, Nakhon Ratchasima, 30140",
+      "th_full": "หมู่ 11 หนองไผ่พัฒนา หนองหญ้าขาว สีคิ้ว นครราชสีมา 30140",
+      "subdistrict": {
+        "th": "หนองหญ้าขาว",
+        "en": "Nong Ya Khao",
+        "slug": "nong-ya-khao"
+      },
+      "district": {
+        "th": "สีคิ้ว",
+        "en": "Sikhio",
+        "slug": "sikhio"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khao-samrit-68130200001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02190308001",
+    "name": {
+      "th": "วัดหนองแซงใหญ่",
+      "en": "Wat Nong Saeng Yai"
+    },
+    "address": {
+      "en_full": "Moo 2, Phon Thong, Nong Khae, Saraburi, 18250",
+      "th_full": "หมู่ 2 โพนทอง หนองแค สระบุรี 18250",
+      "subdistrict": {
+        "th": "โพนทอง",
+        "en": "Phon Thong",
+        "slug": "phon-thong"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-saeng-yai-02190308001"
+    }
+  },
+  {
+    "id": "02190308002",
+    "name": {
+      "th": "วัดโคกกลาง",
+      "en": "Wat Khok Klang"
+    },
+    "address": {
+      "en_full": "Moo 8, Phon Thong, Nong Khae, Saraburi, 18250",
+      "th_full": "หมู่ 8 โพนทอง หนองแค สระบุรี 18250",
+      "subdistrict": {
+        "th": "โพนทอง",
+        "en": "Phon Thong",
+        "slug": "phon-thong"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-klang-02190308002"
+    }
+  },
+  {
+    "id": "02190308003",
+    "name": {
+      "th": "วัดโพนทอง",
+      "en": "Wat Phon Thong"
+    },
+    "address": {
+      "en_full": "Moo 4, Phon Thong, Nong Khae, Saraburi, 18250",
+      "th_full": "หมู่ 4 โพนทอง หนองแค สระบุรี 18250",
+      "subdistrict": {
+        "th": "โพนทอง",
+        "en": "Phon Thong",
+        "slug": "phon-thong"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-thong-02190308003"
+    }
+  }
+]

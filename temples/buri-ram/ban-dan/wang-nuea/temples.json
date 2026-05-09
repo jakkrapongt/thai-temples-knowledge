@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04312102001",
+    "name": {
+      "th": "วัดปลัดปุ๊ก",
+      "en": "Wat Ban Palat Puk"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Nuea, Ban Dan, Buri Ram, 31000",
+      "th_full": "หมู่ 3 วังเหนือ บ้านด่าน บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "วังเหนือ",
+        "en": "Wang Nuea",
+        "slug": "wang-nuea"
+      },
+      "district": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-palat-puk-04312102001"
+    }
+  },
+  {
+    "id": "04312103001",
+    "name": {
+      "th": "วัดบ้านกระหาด",
+      "en": "Wat Ban Krachai"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Nuea, Ban Dan, Buri Ram, 31000",
+      "th_full": "หมู่ 6 วังเหนือ บ้านด่าน บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "วังเหนือ",
+        "en": "Wang Nuea",
+        "slug": "wang-nuea"
+      },
+      "district": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-krachai-04312103001"
+    }
+  }
+]

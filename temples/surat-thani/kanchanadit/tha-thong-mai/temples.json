@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05840201001",
+    "name": {
+      "th": "วัดท่าไทร",
+      "en": "Wat Tha Sai"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Thong Mai, Kanchanadit, Surat Thani, 84290",
+      "th_full": "หมู่ 2 ท่าทองใหม่ กาญจนดิษฐ์ สุราษฎร์ธานี 84290",
+      "subdistrict": {
+        "th": "ท่าทองใหม่",
+        "en": "Tha Thong Mai",
+        "slug": "tha-thong-mai"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sai-05840201001"
+    }
+  }
+]

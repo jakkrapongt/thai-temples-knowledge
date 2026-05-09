@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04320517001",
+    "name": {
+      "th": "วัดป่าตาปางสำราญจิต",
+      "en": "Wat Pa Ta Pang Samran Chit"
+    },
+    "address": {
+      "en_full": "Moo 6, Samut, Prasat, Surin, 32140",
+      "th_full": "หมู่ 6 สมุด ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "สมุด",
+        "en": "Samut",
+        "slug": "samut"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ta-pang-samran-chit-04320517001"
+    }
+  }
+]

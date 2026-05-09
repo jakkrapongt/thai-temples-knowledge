@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230503001",
+    "name": {
+      "th": "วัดบางปิดบน",
+      "en": "Wat Bang Pit Bon"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Pit, Laem Ngop, Trat, 23120",
+      "th_full": "หมู่ 3 บางปิด แหลมงอบ ตราด 23120",
+      "subdistrict": {
+        "th": "บางปิด",
+        "en": "Bang Pit",
+        "slug": "bang-pit"
+      },
+      "district": {
+        "th": "แหลมงอบ",
+        "en": "Laem Ngop",
+        "slug": "laem-ngop"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-pit-bon-02230503001"
+    }
+  },
+  {
+    "id": "02230503002",
+    "name": {
+      "th": "วัดบางกระดาน",
+      "en": "Wat Bang Kradan"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Pit, Laem Ngop, Trat, 23120",
+      "th_full": "หมู่ 4 บางปิด แหลมงอบ ตราด 23120",
+      "subdistrict": {
+        "th": "บางปิด",
+        "en": "Bang Pit",
+        "slug": "bang-pit"
+      },
+      "district": {
+        "th": "แหลมงอบ",
+        "en": "Laem Ngop",
+        "slug": "laem-ngop"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kradan-02230503002"
+    }
+  },
+  {
+    "id": "02230503003",
+    "name": {
+      "th": "วัดบางปิดล่าง",
+      "en": "Wat Bang Pit Lang"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Pit, Laem Ngop, Trat, 23120",
+      "th_full": "หมู่ 2 บางปิด แหลมงอบ ตราด 23120",
+      "subdistrict": {
+        "th": "บางปิด",
+        "en": "Bang Pit",
+        "slug": "bang-pit"
+      },
+      "district": {
+        "th": "แหลมงอบ",
+        "en": "Laem Ngop",
+        "slug": "laem-ngop"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-pit-lang-02230503003"
+    }
+  }
+]

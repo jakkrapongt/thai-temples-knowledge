@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02250903001",
+    "name": {
+      "th": "วัดคู้ลำพัน",
+      "en": "Wat Khu Lamphan"
+    },
+    "address": {
+      "en_full": "Moo 3, Khu Lam Phan, Si Mahosot, Prachin Buri, 25190",
+      "th_full": "หมู่ 3 คู้ลำพัน ศรีมโหสถ ปราจีนบุรี 25190",
+      "subdistrict": {
+        "th": "คู้ลำพัน",
+        "en": "Khu Lam Phan",
+        "slug": "khu-lam-phan"
+      },
+      "district": {
+        "th": "ศรีมโหสถ",
+        "en": "Si Mahosot",
+        "slug": "si-mahosot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-lamphan-02250903001"
+    }
+  },
+  {
+    "id": "02250903002",
+    "name": {
+      "th": "วัดราษฎร์รังสฤษฎิ์",
+      "en": "Wat Rat Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 2, Khu Lam Phan, Si Mahosot, Prachin Buri, 25190",
+      "th_full": "หมู่ 2 คู้ลำพัน ศรีมโหสถ ปราจีนบุรี 25190",
+      "subdistrict": {
+        "th": "คู้ลำพัน",
+        "en": "Khu Lam Phan",
+        "slug": "khu-lam-phan"
+      },
+      "district": {
+        "th": "ศรีมโหสถ",
+        "en": "Si Mahosot",
+        "slug": "si-mahosot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-rangsarit-02250903002"
+    }
+  }
+]

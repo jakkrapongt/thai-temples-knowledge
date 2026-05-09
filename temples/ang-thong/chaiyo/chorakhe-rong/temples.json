@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150201001",
+    "name": {
+      "th": "วัดไทรย์นิโคธาราม",
+      "en": "Wat Sai Nikhrotharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Chorakhe Rong, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 4 ไทร จรเข้ร้อง ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "จรเข้ร้อง",
+        "en": "Chorakhe Rong",
+        "slug": "chorakhe-rong"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-nikhrotharam-02150201001"
+    }
+  },
+  {
+    "id": "02150201002",
+    "name": {
+      "th": "วัดมะขาม",
+      "en": "Wat Makham"
+    },
+    "address": {
+      "en_full": "Moo 1, Chorakhe Rong, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 1 จรเข้ร้อง ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "จรเข้ร้อง",
+        "en": "Chorakhe Rong",
+        "slug": "chorakhe-rong"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makham-02150201002"
+    }
+  },
+  {
+    "id": "02150201003",
+    "name": {
+      "th": "วัดศรีมณฑป",
+      "en": "Wat Si Mondop"
+    },
+    "address": {
+      "en_full": "Moo 2, Chorakhe Rong, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 2 จรเข้ร้อง ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "จรเข้ร้อง",
+        "en": "Chorakhe Rong",
+        "slug": "chorakhe-rong"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mondop-02150201003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02200203001",
+    "name": {
+      "th": "วัดมาบไผ่",
+      "en": "Wat Map Phai"
+    },
+    "address": {
+      "en_full": "Moo 2, Map Phai, Ban Bueng, Chon Buri, 20170",
+      "th_full": "หมู่ 2 มาบไผ่ บ้านบึง ชลบุรี 20170",
+      "subdistrict": {
+        "th": "มาบไผ่",
+        "en": "Map Phai",
+        "slug": "map-phai"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-phai-02200203001"
+    }
+  },
+  {
+    "id": "02200203002",
+    "name": {
+      "th": "วัดเขาแรต",
+      "en": "Wat Khao Raet"
+    },
+    "address": {
+      "en_full": "Moo 3, Map Phai, Ban Bueng, Chon Buri, 20170",
+      "th_full": "หมู่ 3 มาบไผ่ บ้านบึง ชลบุรี 20170",
+      "subdistrict": {
+        "th": "มาบไผ่",
+        "en": "Map Phai",
+        "slug": "map-phai"
+      },
+      "district": {
+        "th": "บ้านบึง",
+        "en": "Ban Bueng",
+        "slug": "ban-bueng"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-raet-02200203002"
+    }
+  }
+]

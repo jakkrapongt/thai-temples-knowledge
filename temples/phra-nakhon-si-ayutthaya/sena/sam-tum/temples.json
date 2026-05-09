@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141213001",
+    "name": {
+      "th": "วัดสามตุ่ม",
+      "en": "Wat Sam Tum"
+    },
+    "address": {
+      "en_full": "Moo 4, Sam Tum, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 4 สามตุ่ม เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "สามตุ่ม",
+        "en": "Sam Tum",
+        "slug": "sam-tum"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-tum-02141213001"
+    }
+  },
+  {
+    "id": "02141213002",
+    "name": {
+      "th": "วัดโคกจุฬา",
+      "en": "Wat Khok Chula"
+    },
+    "address": {
+      "en_full": "Moo 9, Sam Tum, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 9 สามตุ่ม เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "สามตุ่ม",
+        "en": "Sam Tum",
+        "slug": "sam-tum"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-chula-02141213002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730123001",
+    "name": {
+      "th": "วัดม่วงตารศ",
+      "en": "Wat Muang Trat"
+    },
+    "address": {
+      "en_full": "Moo 8, Thap Luang, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 8 ทัพหลวง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ทัพหลวง",
+        "en": "Thap Luang",
+        "slug": "thap-luang"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-trat-02730123001"
+    }
+  },
+  {
+    "id": "02730123002",
+    "name": {
+      "th": "วัดทุ่งรี",
+      "en": "Wat Thung Ri"
+    },
+    "address": {
+      "en_full": "Moo 2, Thap Luang, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 2 ทัพหลวง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ทัพหลวง",
+        "en": "Thap Luang",
+        "slug": "thap-luang"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-ri-02730123002"
+    }
+  },
+  {
+    "id": "02730123003",
+    "name": {
+      "th": "วัดทัพหลวง",
+      "en": "Wat Thap Luang"
+    },
+    "address": {
+      "en_full": "Moo 4, Thap Luang, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 4 ทัพหลวง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ทัพหลวง",
+        "en": "Thap Luang",
+        "slug": "thap-luang"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-luang-02730123003"
+    }
+  }
+]

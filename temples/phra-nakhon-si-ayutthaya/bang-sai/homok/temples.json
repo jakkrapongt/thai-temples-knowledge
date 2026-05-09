@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140413001",
+    "name": {
+      "th": "วัดสุนทราราม",
+      "en": "Wat Sun Thraram"
+    },
+    "address": {
+      "en_full": "Moo 1, Homok, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 1 ห่อหมก บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ห่อหมก",
+        "en": "Homok",
+        "slug": "homok"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sun-thraram-02140413001"
+    }
+  },
+  {
+    "id": "02140413002",
+    "name": {
+      "th": "วัดขุนจ่าธรรมาราม",
+      "en": "Wat Khun Cha Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Homok, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 4 ห่อหมก บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ห่อหมก",
+        "en": "Homok",
+        "slug": "homok"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-cha-thammaram-02140413002"
+    }
+  }
+]

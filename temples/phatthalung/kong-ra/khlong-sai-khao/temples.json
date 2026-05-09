@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05930204001",
+    "name": {
+      "th": "วัดไร่เหนือ",
+      "en": "Wat Rai Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Sai Khao, Kong Ra, Phatthalung, 93180",
+      "th_full": "หมู่ 4 คลองทรายขาว กงหรา พัทลุง 93180",
+      "subdistrict": {
+        "th": "คลองทรายขาว",
+        "en": "Khlong Sai Khao",
+        "slug": "khlong-sai-khao"
+      },
+      "district": {
+        "th": "กงหรา",
+        "en": "Kong Ra",
+        "slug": "kong-ra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rai-nuea-05930204001"
+    }
+  }
+]

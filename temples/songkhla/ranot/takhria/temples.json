@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900703001",
+    "name": {
+      "th": "วัดวารีปาโมกข์",
+      "en": "Wat Wari Pa Mok"
+    },
+    "address": {
+      "en_full": "Moo 4, Takhria, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 4 ตาเครียะ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "ตาเครียะ",
+        "en": "Takhria",
+        "slug": "takhria"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wari-pa-mok-05900703001"
+    }
+  },
+  {
+    "id": "05900703002",
+    "name": {
+      "th": "วัดเกษตรชลธี",
+      "en": "Wat Kaset Chonlathi"
+    },
+    "address": {
+      "en_full": "Moo 1, Takhria, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 1 ตาเครียะ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "ตาเครียะ",
+        "en": "Takhria",
+        "slug": "takhria"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaset-chonlathi-05900703002"
+    }
+  },
+  {
+    "id": "05900703003",
+    "name": {
+      "th": "วัดแกล้วทรงธรรม",
+      "en": "Wat Kaeo Songtham"
+    },
+    "address": {
+      "en_full": "Moo 2, Takhria, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 2 ตาเครียะ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "ตาเครียะ",
+        "en": "Takhria",
+        "slug": "takhria"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-songtham-05900703003"
+    }
+  }
+]

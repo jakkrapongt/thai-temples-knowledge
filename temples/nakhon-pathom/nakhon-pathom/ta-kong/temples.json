@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730105001",
+    "name": {
+      "th": "วัดตาก้อง",
+      "en": "Wat Ta Kong"
+    },
+    "address": {
+      "en_full": "Moo 7, Ta Kong, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 7 ตาก้อง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ตาก้อง",
+        "en": "Ta Kong",
+        "slug": "ta-kong"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-kong-02730105001"
+    }
+  },
+  {
+    "id": "02730105002",
+    "name": {
+      "th": "วัดแหล่งทองแดงพรหมสราราม",
+      "en": "Wat Laeng Thong Daeng Phromsararam"
+    },
+    "address": {
+      "en_full": "Moo 4, Ta Kong, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 4 ตาก้อง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ตาก้อง",
+        "en": "Ta Kong",
+        "slug": "ta-kong"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laeng-thong-daeng-phromsararam-02730105002"
+    }
+  }
+]

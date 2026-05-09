@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900309001",
+    "name": {
+      "th": "วัดช้างคลอด",
+      "en": "Wat Chang Khlot"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Mo Sai, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 4 ท่าหมอไทร จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "ท่าหมอไทร",
+        "en": "Tha Mo Sai",
+        "slug": "tha-mo-sai"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-khlot-05900309001"
+    }
+  },
+  {
+    "id": "05900309002",
+    "name": {
+      "th": "วัดโพรงงู",
+      "en": " Wat Phrong Ngu"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Mo Sai, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 3 ท่าหมอไทร จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "ท่าหมอไทร",
+        "en": "Tha Mo Sai",
+        "slug": "tha-mo-sai"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrong-ngu-05900309002"
+    }
+  }
+]

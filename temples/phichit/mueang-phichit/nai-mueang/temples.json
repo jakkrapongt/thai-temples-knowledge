@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02660101001",
+    "name": {
+      "th": "วัดท่าหลวง",
+      "en": "Wat Tha Luang"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Phichit, Phichit, 66000",
+      "th_full": "ในเมือง เมืองพิจิตร พิจิตร 66000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิจิตร",
+        "en": "Mueang Phichit",
+        "slug": "mueang-phichit"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-luang-02660101001"
+    }
+  },
+  {
+    "id": "02660105002",
+    "name": {
+      "th": "วัดวิจิตราราม",
+      "en": "Wat Wichit Traram"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Mueang, Mueang Phichit, Phichit, 66000",
+      "th_full": "หมู่ 5 ในเมือง เมืองพิจิตร พิจิตร 66000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองพิจิตร",
+        "en": "Mueang Phichit",
+        "slug": "mueang-phichit"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wichit-traram-02660105002"
+    }
+  }
+]

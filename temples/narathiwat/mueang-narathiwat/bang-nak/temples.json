@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05960101001",
+    "name": {
+      "th": "วัดบางนรา",
+      "en": "Wat Bang Nara"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Nak, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "หมู่ 2 บางนาค เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "บางนาค",
+        "en": "Bang Nak",
+        "slug": "bang-nak"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-nara-05960101001"
+    }
+  },
+  {
+    "id": "05960101002",
+    "name": {
+      "th": "วัดประชาภิรมย์",
+      "en": "Wat Pracha Phirom"
+    },
+    "address": {
+      "en_full": "Bang Nak, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "บางนาค เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "บางนาค",
+        "en": "Bang Nak",
+        "slug": "bang-nak"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-phirom-05960101002"
+    }
+  },
+  {
+    "id": "05960101003",
+    "name": {
+      "th": "วัดพรหมนิวาส",
+      "en": "Wat Phrom Niwat"
+    },
+    "address": {
+      "en_full": "22, Okhkekhiyn Road, Bang Nak, Mueang Narathiwat, Narathiwat, 96000",
+      "th_full": "22 ถนนโคกเคียน บางนาค เมืองนราธิวาส นราธิวาส 96000",
+      "subdistrict": {
+        "th": "บางนาค",
+        "en": "Bang Nak",
+        "slug": "bang-nak"
+      },
+      "district": {
+        "th": "เมืองนราธิวาส",
+        "en": "Mueang Narathiwat",
+        "slug": "mueang-narathiwat"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-niwat-05960101003"
+    }
+  }
+]

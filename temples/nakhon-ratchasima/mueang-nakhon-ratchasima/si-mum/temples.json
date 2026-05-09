@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04300121001",
+    "name": {
+      "th": "วัดป่าพิทักษ์ธรรม",
+      "en": "Wat Pa Phithak Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Si Mum, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 9 สีมุม เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "สีมุม",
+        "en": "Si Mum",
+        "slug": "si-mum"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phithak-tham-04300121001"
+    }
+  },
+  {
+    "id": "04300121002",
+    "name": {
+      "th": "วัดป่าดอนสี่มุม",
+      "en": "Wat Pa Don Si Mum"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Mum, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 1 สีมุม เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "สีมุม",
+        "en": "Si Mum",
+        "slug": "si-mum"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-don-si-mum-04300121002"
+    }
+  }
+]

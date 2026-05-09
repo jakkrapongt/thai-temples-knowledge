@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730108001",
+    "name": {
+      "th": "วัดดอนยายหอม",
+      "en": "Wat Don Yai Hom"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Yai Hom, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 3 ดอนยายหอม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ดอนยายหอม",
+        "en": "Don Yai Hom",
+        "slug": "don-yai-hom"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yai-hom-02730108001"
+    }
+  },
+  {
+    "id": "02730108002",
+    "name": {
+      "th": "วัดดอนขนาก",
+      "en": "Wat Don Khanak"
+    },
+    "address": {
+      "en_full": "Moo 7, Don Yai Hom, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 7 ดอนยายหอม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ดอนยายหอม",
+        "en": "Don Yai Hom",
+        "slug": "don-yai-hom"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khanak-02730108002"
+    }
+  },
+  {
+    "id": "02730108003",
+    "name": {
+      "th": "วัดสะแกราย",
+      "en": "Wat Sakae Rai"
+    },
+    "address": {
+      "en_full": "Moo 9, Don Yai Hom, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 9 ดอนยายหอม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "ดอนยายหอม",
+        "en": "Don Yai Hom",
+        "slug": "don-yai-hom"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sakae-rai-02730108003"
+    }
+  }
+]

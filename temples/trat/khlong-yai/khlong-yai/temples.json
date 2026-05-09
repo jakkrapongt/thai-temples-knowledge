@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230201001",
+    "name": {
+      "th": "วัดคลองใหญ่",
+      "en": "Wat Khlong Yai"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Yai, Khlong Yai, Trat, 23110",
+      "th_full": "หมู่ 2 คลองใหญ่ คลองใหญ่ ตราด 23110",
+      "subdistrict": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "district": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-yai-02230201001"
+    }
+  },
+  {
+    "id": "02230201002",
+    "name": {
+      "th": "วัดคลองจาก",
+      "en": "Wat Khlong Chak"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Yai, Khlong Yai, Trat, 23110",
+      "th_full": "หมู่ 8 คลองใหญ่ คลองใหญ่ ตราด 23110",
+      "subdistrict": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "district": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-chak-02230201002"
+    }
+  },
+  {
+    "id": "02230201004",
+    "name": {
+      "th": "วัดอรุณราษฎร์พัฒนา",
+      "en": "WAT ARUN RAT PHATTHANA"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Yai, Khlong Yai, Trat, 23110",
+      "th_full": "หมู่ 1 คลองใหญ่ คลองใหญ่ ตราด 23110",
+      "subdistrict": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "district": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-arun-rat-phatthana-02230201004"
+    }
+  }
+]

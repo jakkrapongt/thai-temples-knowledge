@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02671106001",
+    "name": {
+      "th": "วัดราชพฤกษ์",
+      "en": "Wat Ratchaphruek"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Mae Na, Thung Samo, Phetchabun, 67270",
+      "th_full": "หมู่ 10 หนองแม่นา เขาค้อ เพชรบูรณ์ 67270",
+      "subdistrict": {
+        "th": "หนองแม่นา",
+        "en": "Nong Mae Na",
+        "slug": "nong-mae-na"
+      },
+      "district": {
+        "th": "เขาค้อ",
+        "en": "Thung Samo",
+        "slug": "thung-samo"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ratchaphruek-02671106001"
+    }
+  },
+  {
+    "id": "02671106002",
+    "name": {
+      "th": "วัดอจลธัมโม",
+      "en": "Wat Achonthammo"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Mae Na, Thung Samo, Phetchabun, 67270",
+      "th_full": "หมู่ 1 หนองแม่นา เขาค้อ เพชรบูรณ์ 67270",
+      "subdistrict": {
+        "th": "หนองแม่นา",
+        "en": "Nong Mae Na",
+        "slug": "nong-mae-na"
+      },
+      "district": {
+        "th": "เขาค้อ",
+        "en": "Thung Samo",
+        "slug": "thung-samo"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-achonthammo-02671106002"
+    }
+  },
+  {
+    "id": "63267110004",
+    "name": {
+      "th": "วัดเขาตะเคียนโง๊ะ",
+      "en": "Wat Khao Takhian Ngo"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Mae Na, Thung Samo, Phetchabun, 67270",
+      "th_full": "หมู่ 1 เสลียงแห้ง 3 หนองแม่นา เขาค้อ เพชรบูรณ์ 67270",
+      "subdistrict": {
+        "th": "หนองแม่นา",
+        "en": "Nong Mae Na",
+        "slug": "nong-mae-na"
+      },
+      "district": {
+        "th": "เขาค้อ",
+        "en": "Thung Samo",
+        "slug": "thung-samo"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-takhian-ngo-63267110004"
+    }
+  }
+]

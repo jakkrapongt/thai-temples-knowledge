@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04370101001",
+    "name": {
+      "th": "วัดจันทิมา",
+      "en": "Wat Chanthima"
+    },
+    "address": {
+      "en_full": "Moo 21, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 21 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanthima-04370101001"
+    }
+  },
+  {
+    "id": "04370101002",
+    "name": {
+      "th": "วัดดอนแดง",
+      "en": "Wat Ban Don Daeng"
+    },
+    "address": {
+      "en_full": "Moo 10, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 10 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-don-daeng-04370101002"
+    }
+  },
+  {
+    "id": "04370101003",
+    "name": {
+      "th": "วัดเทพมงคล",
+      "en": "Wat Thep Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 6, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 6 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-mongkhon-04370101003"
+    }
+  },
+  {
+    "id": "04370101004",
+    "name": {
+      "th": "วัดบ้านหนองแซง(อำนาจเจริญ)",
+      "en": "Wat Ban Nong Yang"
+    },
+    "address": {
+      "en_full": "Moo 9, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 9 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-yang-04370101004"
+    }
+  },
+  {
+    "id": "04370101005",
+    "name": {
+      "th": "วัดพระมงคลมิ่งเมือง",
+      "en": "Wat Phra Mongkhon Ming Mueang"
+    },
+    "address": {
+      "en_full": "Moo 20, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 20 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-mongkhon-ming-mueang-04370101005"
+    }
+  },
+  {
+    "id": "04370101006",
+    "name": {
+      "th": "วัดพันธุเวศน์(พันธุเวสน์)",
+      "en": "Wat Phanthu Wet"
+    },
+    "address": {
+      "en_full": "Moo 4, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 4 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phanthu-wet-04370101006"
+    }
+  },
+  {
+    "id": "04370101007",
+    "name": {
+      "th": "วัดศรีบุญยืน",
+      "en": "Wat Si Bun Yuen"
+    },
+    "address": {
+      "en_full": "Moo 2, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 2 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-yuen-04370101007"
+    }
+  },
+  {
+    "id": "04370101008",
+    "name": {
+      "th": "วัดสระเกษ",
+      "en": "Wat Sa Ket Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 1 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-ket-wanaram-04370101008"
+    }
+  },
+  {
+    "id": "04370101009",
+    "name": {
+      "th": "วัดแสนสวัสดิ์ทัศนาราม",
+      "en": "Wat Saen Sawat Thatsanaram"
+    },
+    "address": {
+      "en_full": "Moo 19, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 19 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saen-sawat-thatsanaram-04370101009"
+    }
+  },
+  {
+    "id": "04370101010",
+    "name": {
+      "th": "วัดสำราญนิเวศ",
+      "en": "Wat Samran Niwet"
+    },
+    "address": {
+      "en_full": "Moo 9, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 9 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samran-niwet-04370101010"
+    }
+  },
+  {
+    "id": "04370101011",
+    "name": {
+      "th": "วัดเทพทวีธรรม",
+      "en": "Wat Thep Thawi Tham"
+    },
+    "address": {
+      "en_full": "Moo 10, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 10 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-thawi-tham-04370101011"
+    }
+  },
+  {
+    "id": "04370101012",
+    "name": {
+      "th": "วัดดอนหวาย",
+      "en": "Wat Don Wai"
+    },
+    "address": {
+      "en_full": "Moo 3, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 3 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-wai-04370101012"
+    }
+  },
+  {
+    "id": "04370101013",
+    "name": {
+      "th": "วัดโพธิ์ทอง",
+      "en": "Wat Pa Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 2 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pho-thong-04370101013"
+    }
+  },
+  {
+    "id": "04370101014",
+    "name": {
+      "th": "วัดถ้ำพระสีห์วนาราม",
+      "en": "Wat Tham Phra Si Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 3 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-phra-si-wanaram-04370101014"
+    }
+  },
+  {
+    "id": "04370101015",
+    "name": {
+      "th": "วัดโนนใจดี",
+      "en": "Wat Non Chai Di"
+    },
+    "address": {
+      "en_full": "Moo 4, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 4 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-chai-di-04370101015"
+    }
+  },
+  {
+    "id": "04370101023",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 15, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 15 บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04370101023"
+    }
+  },
+  {
+    "id": "63137010003",
+    "name": {
+      "th": "วัดลาดคำไชยมงคล",
+      "en": "Wat Lat Kham Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 18, Bung, Mueang Amnat Charoen, Amnat Charoen, 37000",
+      "th_full": "หมู่ 18 ชุมชนไชยมงคล บุ่ง เมืองอำนาจเจริญ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "บุ่ง",
+        "en": "Bung",
+        "slug": "bung"
+      },
+      "district": {
+        "th": "เมืองอำนาจเจริญ",
+        "en": "Mueang Amnat Charoen",
+        "slug": "mueang-amnat-charoen"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-kham-chai-mongkhon-63137010003"
+    }
+  }
+]

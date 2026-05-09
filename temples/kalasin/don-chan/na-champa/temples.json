@@ -1,0 +1,187 @@
+[
+  {
+    "id": "04461704004",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Wan Maharat Nimit Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Na Champa, Don Chan, Kalasin, 46000",
+      "th_full": "นาจำปา ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "นาจำปา",
+        "en": "Na Champa",
+        "slug": "na-champa"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wan-maharat-nimit-chai-mongkhon-04461704004"
+    }
+  },
+  {
+    "id": "04461705001",
+    "name": {
+      "th": "วัดบูรพา",
+      "en": "Wat Yen Sayam Burapharam"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Champa, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 8 นาจำปา ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "นาจำปา",
+        "en": "Na Champa",
+        "slug": "na-champa"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yen-sayam-burapharam-04461705001"
+    }
+  },
+  {
+    "id": "04461705002",
+    "name": {
+      "th": "วัดป่าสวรรค์จันทาราม",
+      "en": "Wat Pa Sawan Chantharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Champa, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 1 นาจำปา ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "นาจำปา",
+        "en": "Na Champa",
+        "slug": "na-champa"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sawan-chantharam-04461705002"
+    }
+  },
+  {
+    "id": "04461705004",
+    "name": {
+      "th": "วัดดอยดงเย็น",
+      "en": "Wat Doi Dong Yen"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Champa, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 4 นาจำปา ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "นาจำปา",
+        "en": "Na Champa",
+        "slug": "na-champa"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doi-dong-yen-04461705004"
+    }
+  },
+  {
+    "id": "63146170001",
+    "name": {
+      "th": "วัดชัยประสิทธิ์",
+      "en": "Wat Chai Prasit"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Champa, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 2 หนองแวงแสน นาจำปา ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "นาจำปา",
+        "en": "Na Champa",
+        "slug": "na-champa"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-prasit-63146170001"
+    }
+  }
+]

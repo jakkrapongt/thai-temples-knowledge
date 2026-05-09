@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700405001",
+    "name": {
+      "th": "วัดสนามไชย",
+      "en": "Wat Sanamchai Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Kruai, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 4 ดอนกรวย ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ดอนกรวย",
+        "en": "Don Kruai",
+        "slug": "don-kruai"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanamchai-rat-satthatham-02700405001"
+    }
+  },
+  {
+    "id": "02700405002",
+    "name": {
+      "th": "วัดโคกบำรุงราษฎร์",
+      "en": "Wat Khok Bamrung Rat"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Kruai, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 5 ดอนกรวย ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ดอนกรวย",
+        "en": "Don Kruai",
+        "slug": "don-kruai"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-bamrung-rat-02700405002"
+    }
+  }
+]

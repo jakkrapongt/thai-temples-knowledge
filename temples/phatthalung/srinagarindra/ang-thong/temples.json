@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930117001",
+    "name": {
+      "th": "วัดขัน",
+      "en": "Wat Ko Khan Thawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Ang Thong, Srinagarindra, Phatthalung, 93000",
+      "th_full": "หมู่ 3 อ่างทอง ศรีนครินทร์ พัทลุง 93000",
+      "subdistrict": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong"
+      },
+      "district": {
+        "th": "ศรีนครินทร์",
+        "en": "Srinagarindra",
+        "slug": "srinagarindra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-khan-thawat-05930117001"
+    }
+  },
+  {
+    "id": "05931103001",
+    "name": {
+      "th": "วัดร่มเมือง",
+      "en": "Wat Rom Mueang"
+    },
+    "address": {
+      "en_full": "Moo 3, Ang Thong, Srinagarindra, Phatthalung, 93000",
+      "th_full": "หมู่ 3 อ่างทอง ศรีนครินทร์ พัทลุง 93000",
+      "subdistrict": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong"
+      },
+      "district": {
+        "th": "ศรีนครินทร์",
+        "en": "Srinagarindra",
+        "slug": "srinagarindra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rom-mueang-05931103001"
+    }
+  }
+]

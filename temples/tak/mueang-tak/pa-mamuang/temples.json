@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03630112001",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 2, Pa Mamuang, Mueang Tak, Tak, 63000",
+      "th_full": "หมู่ 2 ป่ามะม่วง เมืองตาก ตาก 63000",
+      "subdistrict": {
+        "th": "ป่ามะม่วง",
+        "en": "Pa Mamuang",
+        "slug": "pa-mamuang"
+      },
+      "district": {
+        "th": "เมืองตาก",
+        "en": "Mueang Tak",
+        "slug": "mueang-tak"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-03630112001"
+    }
+  },
+  {
+    "id": "03630112002",
+    "name": {
+      "th": "วัดส้มเกลี้ยง",
+      "en": "Wat Som Kliang"
+    },
+    "address": {
+      "en_full": "Moo 3, Pa Mamuang, Mueang Tak, Tak, 63000",
+      "th_full": "หมู่ 3 ป่ามะม่วง เมืองตาก ตาก 63000",
+      "subdistrict": {
+        "th": "ป่ามะม่วง",
+        "en": "Pa Mamuang",
+        "slug": "pa-mamuang"
+      },
+      "district": {
+        "th": "เมืองตาก",
+        "en": "Mueang Tak",
+        "slug": "mueang-tak"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-som-kliang-03630112002"
+    }
+  },
+  {
+    "id": "03630112003",
+    "name": {
+      "th": "วัดโคกเจดีย์",
+      "en": "Wat Khok Chedi"
+    },
+    "address": {
+      "en_full": "Moo 5, Pa Mamuang, Mueang Tak, Tak, 63000",
+      "th_full": "หมู่ 5 ป่ามะม่วง เมืองตาก ตาก 63000",
+      "subdistrict": {
+        "th": "ป่ามะม่วง",
+        "en": "Pa Mamuang",
+        "slug": "pa-mamuang"
+      },
+      "district": {
+        "th": "เมืองตาก",
+        "en": "Mueang Tak",
+        "slug": "mueang-tak"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-chedi-03630112003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940409001",
+    "name": {
+      "th": "วัดศรีสุดาจันทร์",
+      "en": "Wat Si Suda Chan"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Klang, Panare, Pattani, 94130",
+      "th_full": "หมู่ 4 บ้านกลาง ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "บ้านกลาง",
+        "en": "Ban Klang",
+        "slug": "ban-klang"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suda-chan-05940409001"
+    }
+  },
+  {
+    "id": "05940409002",
+    "name": {
+      "th": "วัดเทพนิมิตร (บ้านกลาง)",
+      "en": "Wat Thep Nimit (Ban Klang)"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Klang, Panare, Pattani, 94130",
+      "th_full": "หมู่ 5 บ้านกลาง ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "บ้านกลาง",
+        "en": "Ban Klang",
+        "slug": "ban-klang"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-ban-klang-05940409002"
+    }
+  }
+]

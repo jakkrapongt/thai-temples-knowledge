@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800604001",
+    "name": {
+      "th": "วัดพระหอม",
+      "en": "Wat Phrahom"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Klang, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 1 บ้านกลาง เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "บ้านกลาง",
+        "en": "Ban Klang",
+        "slug": "ban-klang"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrahom-05800604001"
+    }
+  },
+  {
+    "id": "05800604002",
+    "name": {
+      "th": "วัดคลองขยัน",
+      "en": "Wat Khlong Khayan"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Klang, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 1 บ้านกลาง เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "บ้านกลาง",
+        "en": "Ban Klang",
+        "slug": "ban-klang"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khayan-05800604002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05961301001",
+    "name": {
+      "th": "วัดเจาะไอร้อง",
+      "en": "Wat Cho Ai Rong Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Chuap, Cho-airong, Narathiwat, 96130",
+      "th_full": "หมู่ 1 จวบ เจาะไอร้อง นราธิวาส 96130",
+      "subdistrict": {
+        "th": "จวบ",
+        "en": "Chuap",
+        "slug": "chuap"
+      },
+      "district": {
+        "th": "เจาะไอร้อง",
+        "en": "Cho-airong",
+        "slug": "cho-airong"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cho-ai-rong-thammaram-05961301001"
+    }
+  }
+]

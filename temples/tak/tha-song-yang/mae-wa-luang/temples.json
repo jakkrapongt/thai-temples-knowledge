@@ -1,0 +1,39 @@
+[
+  {
+    "id": "63263050001",
+    "name": {
+      "th": "วัดเกร๊ะคี",
+      "en": "Wat Ekrakhi"
+    },
+    "address": {
+      "en_full": "Moo 9, Mae Wa Luang, Tha Song Yang, Tak, 63150",
+      "th_full": "หมู่ 9 เกระโก แม่วะหลวง ท่าสองยาง ตาก 63150",
+      "subdistrict": {
+        "th": "แม่วะหลวง",
+        "en": "Mae Wa Luang",
+        "slug": "mae-wa-luang"
+      },
+      "district": {
+        "th": "ท่าสองยาง",
+        "en": "Tha Song Yang",
+        "slug": "tha-song-yang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ekrakhi-63263050001"
+    }
+  }
+]

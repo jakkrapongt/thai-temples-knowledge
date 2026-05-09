@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02170101001",
+    "name": {
+      "th": "วัดพรหมสาคร",
+      "en": "Wat Phrom Sakhon"
+    },
+    "address": {
+      "en_full": "Bang Phutsa, Mueang Sing Buri, Sing Buri, 16000",
+      "th_full": "บางพุทรา เมืองสิงห์บุรี สิงห์บุรี 16000",
+      "subdistrict": {
+        "th": "บางพุทรา",
+        "en": "Bang Phutsa",
+        "slug": "bang-phutsa"
+      },
+      "district": {
+        "th": "เมืองสิงห์บุรี",
+        "en": "Mueang Sing Buri",
+        "slug": "mueang-sing-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-sakhon-02170101001"
+    }
+  },
+  {
+    "id": "02170101002",
+    "name": {
+      "th": "วัดโพธิ์แก้วนพคุณ",
+      "en": "Wat Pho Kaeo Nopphakhun"
+    },
+    "address": {
+      "en_full": "Bang Phutsa, Mueang Sing Buri, Sing Buri, 16000",
+      "th_full": "บางพุทรา เมืองสิงห์บุรี สิงห์บุรี 16000",
+      "subdistrict": {
+        "th": "บางพุทรา",
+        "en": "Bang Phutsa",
+        "slug": "bang-phutsa"
+      },
+      "district": {
+        "th": "เมืองสิงห์บุรี",
+        "en": "Mueang Sing Buri",
+        "slug": "mueang-sing-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-kaeo-nopphakhun-02170101002"
+    }
+  }
+]

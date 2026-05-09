@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02220409001",
+    "name": {
+      "th": "วัดบึงชนัง",
+      "en": "Wat Bueng Chanang"
+    },
+    "address": {
+      "en_full": "Moo 3, Thep Nimit, Pong Nam Ron, Chanthaburi, 22140",
+      "th_full": "หมู่ 3 เทพนิมิต โป่งน้ำร้อน จันทบุรี 22140",
+      "subdistrict": {
+        "th": "เทพนิมิต",
+        "en": "Thep Nimit",
+        "slug": "thep-nimit"
+      },
+      "district": {
+        "th": "โป่งน้ำร้อน",
+        "en": "Pong Nam Ron",
+        "slug": "pong-nam-ron"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-chanang-02220409001"
+    }
+  },
+  {
+    "id": "02220409002",
+    "name": {
+      "th": "วัดป่าเทพนิมิต",
+      "en": "Wat Pa Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 2, Thep Nimit, Pong Nam Ron, Chanthaburi, 22140",
+      "th_full": "หมู่ 2 เทพนิมิต โป่งน้ำร้อน จันทบุรี 22140",
+      "subdistrict": {
+        "th": "เทพนิมิต",
+        "en": "Thep Nimit",
+        "slug": "thep-nimit"
+      },
+      "district": {
+        "th": "โป่งน้ำร้อน",
+        "en": "Pong Nam Ron",
+        "slug": "pong-nam-ron"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-nimit-02220409002"
+    }
+  },
+  {
+    "id": "02220409004",
+    "name": {
+      "th": "วัดแหลมเทพนิมิต",
+      "en": "Wat Laem Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 4, Thep Nimit, Pong Nam Ron, Chanthaburi, 22140",
+      "th_full": "หมู่ 4 เทพนิมิต โป่งน้ำร้อน จันทบุรี 22140",
+      "subdistrict": {
+        "th": "เทพนิมิต",
+        "en": "Thep Nimit",
+        "slug": "thep-nimit"
+      },
+      "district": {
+        "th": "โป่งน้ำร้อน",
+        "en": "Pong Nam Ron",
+        "slug": "pong-nam-ron"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-thep-nimit-02220409004"
+    }
+  }
+]

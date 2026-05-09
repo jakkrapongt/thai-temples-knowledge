@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02740210001",
+    "name": {
+      "th": "วัดท่าเสา",
+      "en": "Wat Tha Sao"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Sao, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 1 ท่าเสา กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "ท่าเสา",
+        "en": "Tha Sao",
+        "slug": "tha-sao"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sao-02740210001"
+    }
+  }
+]

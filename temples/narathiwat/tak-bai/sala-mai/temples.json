@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05960204001",
+    "name": {
+      "th": "วัดปิบผลิวัน",
+      "en": "Wat Pip Phi Wan (ta Pang)"
+    },
+    "address": {
+      "en_full": "Moo 2, Sala Mai, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 2 ตะปัง ศาลาใหม่ ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ศาลาใหม่",
+        "en": "Sala Mai",
+        "slug": "sala-mai"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pip-phi-wan-ta-pang-05960204001"
+    }
+  },
+  {
+    "id": "05960204002",
+    "name": {
+      "th": "วัดโคกมะเฟือง",
+      "en": "Wat Khok Mafueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Sala Mai, Tak Bai, Narathiwat, 96110",
+      "th_full": "หมู่ 1 ศาลาใหม่ ตากใบ นราธิวาส 96110",
+      "subdistrict": {
+        "th": "ศาลาใหม่",
+        "en": "Sala Mai",
+        "slug": "sala-mai"
+      },
+      "district": {
+        "th": "ตากใบ",
+        "en": "Tak Bai",
+        "slug": "tak-bai"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mafueang-05960204002"
+    }
+  }
+]

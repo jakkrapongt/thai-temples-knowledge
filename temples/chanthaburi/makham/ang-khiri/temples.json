@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02220508001",
+    "name": {
+      "th": "วัดบ้านอ่าง",
+      "en": "Wat Ban Ang"
+    },
+    "address": {
+      "en_full": "Moo 3, Ang Khiri, Makham, Chanthaburi, 22150",
+      "th_full": "หมู่ 3 อ่างคีรี มะขาม จันทบุรี 22150",
+      "subdistrict": {
+        "th": "อ่างคีรี",
+        "en": "Ang Khiri",
+        "slug": "ang-khiri"
+      },
+      "district": {
+        "th": "มะขาม",
+        "en": "Makham",
+        "slug": "makham"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ang-02220508001"
+    }
+  },
+  {
+    "id": "02220508002",
+    "name": {
+      "th": "วัดวังดาบ",
+      "en": "Wat Wang Dap"
+    },
+    "address": {
+      "en_full": "Moo 4, Ang Khiri, Makham, Chanthaburi, 22150",
+      "th_full": "หมู่ 4 อ่างคีรี มะขาม จันทบุรี 22150",
+      "subdistrict": {
+        "th": "อ่างคีรี",
+        "en": "Ang Khiri",
+        "slug": "ang-khiri"
+      },
+      "district": {
+        "th": "มะขาม",
+        "en": "Makham",
+        "slug": "makham"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-dap-02220508002"
+    }
+  },
+  {
+    "id": "02220508003",
+    "name": {
+      "th": "วัดพรหมคุณวนาราม",
+      "en": "Wat Phrom Khunanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Ang Khiri, Makham, Chanthaburi, 22150",
+      "th_full": "หมู่ 7 อ่างคีรี มะขาม จันทบุรี 22150",
+      "subdistrict": {
+        "th": "อ่างคีรี",
+        "en": "Ang Khiri",
+        "slug": "ang-khiri"
+      },
+      "district": {
+        "th": "มะขาม",
+        "en": "Makham",
+        "slug": "makham"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-khunanaram-02220508003"
+    }
+  }
+]

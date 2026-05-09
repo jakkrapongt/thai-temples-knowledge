@@ -1,0 +1,76 @@
+[
+  {
+    "id": "63155070001",
+    "name": {
+      "th": "วัดปางสา",
+      "en": "Wat Pang Hai"
+    },
+    "address": {
+      "en_full": "Moo 3, Chom Chan, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 3 ปางสา จอมจันทร์ เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "จอมจันทร์",
+        "en": "Chom Chan",
+        "slug": "chom-chan"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pang-hai-63155070001"
+    }
+  },
+  {
+    "id": "63255070002",
+    "name": {
+      "th": "วัดป่าปัญญาภิรมย์",
+      "en": "Wat Pa Panya Phirom"
+    },
+    "address": {
+      "en_full": "Moo 6, Chom Chan, Wiang Sa, Nan, 55110",
+      "th_full": "หมู่ 6 หลับมืนพรวน จอมจันทร์ เวียงสา น่าน 55110",
+      "subdistrict": {
+        "th": "จอมจันทร์",
+        "en": "Chom Chan",
+        "slug": "chom-chan"
+      },
+      "district": {
+        "th": "เวียงสา",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-panya-phirom-63255070002"
+    }
+  }
+]

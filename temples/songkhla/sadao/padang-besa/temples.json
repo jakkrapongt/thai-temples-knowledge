@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05901007001",
+    "name": {
+      "th": "วัดปาดัง",
+      "en": "Wat Padang Pesar"
+    },
+    "address": {
+      "en_full": "Padang Besa, Sadao, Songkhla, 90240",
+      "th_full": "ปาดังเบซาร์ สะเดา สงขลา 90240",
+      "subdistrict": {
+        "th": "ปาดังเบซาร์",
+        "en": "Padang Besa",
+        "slug": "padang-besa"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-padang-pesar-05901007001"
+    }
+  },
+  {
+    "id": "05901007002",
+    "name": {
+      "th": "วัดต้นพยอม",
+      "en": "Wat Ton Phayom"
+    },
+    "address": {
+      "en_full": "Moo 1, Padang Besa, Sadao, Songkhla, 90240",
+      "th_full": "หมู่ 1 ปาดังเบซาร์ สะเดา สงขลา 90240",
+      "subdistrict": {
+        "th": "ปาดังเบซาร์",
+        "en": "Padang Besa",
+        "slug": "padang-besa"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-phayom-05901007002"
+    }
+  },
+  {
+    "id": "05901007003",
+    "name": {
+      "th": "วัดเขารูปช้าง",
+      "en": "Wat Khao Rup Chang"
+    },
+    "address": {
+      "en_full": "Moo 6, Padang Besa, Sadao, Songkhla, 90240",
+      "th_full": "หมู่ 6 ปาดังเบซาร์ สะเดา สงขลา 90240",
+      "subdistrict": {
+        "th": "ปาดังเบซาร์",
+        "en": "Padang Besa",
+        "slug": "padang-besa"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-rup-chang-05901007003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930105001",
+    "name": {
+      "th": "วัดธาราสถิตย์",
+      "en": "Wat Thara Sathit"
+    },
+    "address": {
+      "en_full": "100, Moo 8, Khok Cha-ngai, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "100 หมู่ 8 ควน โคกชะงาย เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "โคกชะงาย",
+        "en": "Khok Cha-ngai",
+        "slug": "khok-cha-ngai"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thara-sathit-05930105001"
+    }
+  },
+  {
+    "id": "05930105002",
+    "name": {
+      "th": "วัดโคกมะม่วง",
+      "en": "Wat Khok Mamuang"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Cha-ngai, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 3 โคกชะงาย เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "โคกชะงาย",
+        "en": "Khok Cha-ngai",
+        "slug": "khok-cha-ngai"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mamuang-05930105002"
+    }
+  }
+]

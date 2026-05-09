@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04320409001",
+    "name": {
+      "th": "วัดแจ้งบูรพา",
+      "en": "Wat Chaeng Burana"
+    },
+    "address": {
+      "en_full": "Moo 2, Pen Suk, Chom Phra, Surin, 32180",
+      "th_full": "หมู่ 2 เป็นสุข จอมพระ สุรินทร์ 32180",
+      "subdistrict": {
+        "th": "เป็นสุข",
+        "en": "Pen Suk",
+        "slug": "pen-suk"
+      },
+      "district": {
+        "th": "จอมพระ",
+        "en": "Chom Phra",
+        "slug": "chom-phra"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-burana-04320409001"
+    }
+  },
+  {
+    "id": "04320409002",
+    "name": {
+      "th": "วัดบ้านระวี",
+      "en": "Wat Ban Rawi"
+    },
+    "address": {
+      "en_full": "Moo 8, Pen Suk, Chom Phra, Surin, 32180",
+      "th_full": "หมู่ 8 เป็นสุข จอมพระ สุรินทร์ 32180",
+      "subdistrict": {
+        "th": "เป็นสุข",
+        "en": "Pen Suk",
+        "slug": "pen-suk"
+      },
+      "district": {
+        "th": "จอมพระ",
+        "en": "Chom Phra",
+        "slug": "chom-phra"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rawi-04320409002"
+    }
+  },
+  {
+    "id": "04320409004",
+    "name": {
+      "th": "วัดป่าโคกยาง",
+      "en": "Wat Pa Khok Lao"
+    },
+    "address": {
+      "en_full": "Moo 2, Pen Suk, Chom Phra, Surin, 32180",
+      "th_full": "หมู่ 2 เป็นสุข จอมพระ สุรินทร์ 32180",
+      "subdistrict": {
+        "th": "เป็นสุข",
+        "en": "Pen Suk",
+        "slug": "pen-suk"
+      },
+      "district": {
+        "th": "จอมพระ",
+        "en": "Chom Phra",
+        "slug": "chom-phra"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khok-lao-04320409004"
+    }
+  }
+]

@@ -1,0 +1,742 @@
+[
+  {
+    "id": "03502401001",
+    "name": {
+      "th": "วัดฟ้าหลั่ง",
+      "en": "Wat Fa Lang"
+    },
+    "address": {
+      "en_full": "Moo 1, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 1 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-fa-lang-03502401001"
+    }
+  },
+  {
+    "id": "03502401002",
+    "name": {
+      "th": "วัดดอนชื่น",
+      "en": "Wat Don Chuen"
+    },
+    "address": {
+      "en_full": "Moo 2, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 2 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-chuen-03502401002"
+    }
+  },
+  {
+    "id": "03502401003",
+    "name": {
+      "th": "วัดวังขามป้อม",
+      "en": "Wat Wang Kham Pom"
+    },
+    "address": {
+      "en_full": "Moo 7, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 7 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-kham-pom-03502401003"
+    }
+  },
+  {
+    "id": "03502401004",
+    "name": {
+      "th": "วัดพระธาตุดอยหล่อ",
+      "en": "Wat Phrathat Doi Lo"
+    },
+    "address": {
+      "en_full": "Moo 6, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 6 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathat-doi-lo-03502401004"
+    }
+  },
+  {
+    "id": "03502401005",
+    "name": {
+      "th": "วัดสันคะยอม",
+      "en": "Wat San Khayom"
+    },
+    "address": {
+      "en_full": "Moo 12, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 12 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-khayom-03502401005"
+    }
+  },
+  {
+    "id": "03502401006",
+    "name": {
+      "th": "วัดเหล่าเป้า",
+      "en": "Wat Lao Pao"
+    },
+    "address": {
+      "en_full": "Moo 14, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 14 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-pao-03502401006"
+    }
+  },
+  {
+    "id": "03502401007",
+    "name": {
+      "th": "วัดอรัญญวาส",
+      "en": "Wat Aranyawat"
+    },
+    "address": {
+      "en_full": "Moo 8, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 8 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyawat-03502401007"
+    }
+  },
+  {
+    "id": "03502401008",
+    "name": {
+      "th": "วัดปากทางสามัคคี",
+      "en": "Wat Pak Thang Samakhi"
+    },
+    "address": {
+      "en_full": "Moo 9, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 9 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-thang-samakhi-03502401008"
+    }
+  },
+  {
+    "id": "03502401009",
+    "name": {
+      "th": "วัดหลอด",
+      "en": "Wat Lot"
+    },
+    "address": {
+      "en_full": "Moo 4, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 4 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lot-03502401009"
+    }
+  },
+  {
+    "id": "03502401010",
+    "name": {
+      "th": "วัดพระธาตุดอยน้อย",
+      "en": "Wat Phrathat Doi Noi"
+    },
+    "address": {
+      "en_full": "Moo 11, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 11 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathat-doi-noi-03502401010"
+    }
+  },
+  {
+    "id": "03502401011",
+    "name": {
+      "th": "วัดม่อนห้วยแก้ว",
+      "en": "Wat Mon Huai Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 14, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 14 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mon-huai-kaeo-03502401011"
+    }
+  },
+  {
+    "id": "03502401012",
+    "name": {
+      "th": "วัดหนองหงอก",
+      "en": "Wat Nong Kok"
+    },
+    "address": {
+      "en_full": "Moo 12, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 12 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kok-03502401012"
+    }
+  },
+  {
+    "id": "03502401013",
+    "name": {
+      "th": "วัดสิริมังคลาจารย์",
+      "en": "Wat Siri Mangkhalachan"
+    },
+    "address": {
+      "en_full": "Moo 13, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 13 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-mangkhalachan-03502401013"
+    }
+  },
+  {
+    "id": "03502401014",
+    "name": {
+      "th": "วัดดอยหล่อ",
+      "en": "Wat Doi Lo"
+    },
+    "address": {
+      "en_full": "Moo 6, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 6 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doi-lo-03502401014"
+    }
+  },
+  {
+    "id": "03502401043",
+    "name": {
+      "th": "วัดป่าอัมพวัน",
+      "en": "Wat Pa Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 18, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 18 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-amphawan-03502401043"
+    }
+  },
+  {
+    "id": "03502401044",
+    "name": {
+      "th": "วัดพระป่า",
+      "en": "Wat Phra Pa"
+    },
+    "address": {
+      "en_full": "Moo 24, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 24 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-pa-03502401044"
+    }
+  },
+  {
+    "id": "03502401045",
+    "name": {
+      "th": "วัดไร่พัฒนาราม",
+      "en": "Wat Rai Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 16, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 16 ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rai-phatthanaram-03502401045"
+    }
+  },
+  {
+    "id": "62250240001",
+    "name": {
+      "th": "วัดห้วยบง",
+      "en": "Wat Huai Bong"
+    },
+    "address": {
+      "en_full": "Moo 5, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 5 ห้วยโจ้ ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-bong-62250240001"
+    }
+  },
+  {
+    "id": "63150240001",
+    "name": {
+      "th": "วัดพรหมมงคลท่าล้อ",
+      "en": "Wat Phrommongkhon Tha Lo"
+    },
+    "address": {
+      "en_full": "Moo 19, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 19 ท่าล้อ ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrommongkhon-tha-lo-63150240001"
+    }
+  },
+  {
+    "id": "68150240001",
+    "name": {
+      "th": "วัดเหล่ามณฑาทิพย์",
+      "en": "Wat Lao Monthatip"
+    },
+    "address": {
+      "en_full": "Moo 3, Doi Lo, Doi Lo, Chiang Mai, 50160",
+      "th_full": "หมู่ 3 เหล่าเป้า ดอยหล่อ ดอยหล่อ เชียงใหม่ 50160",
+      "subdistrict": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "district": {
+        "th": "ดอยหล่อ",
+        "en": "Doi Lo",
+        "slug": "doi-lo"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-monthatip-68150240001"
+    }
+  }
+]

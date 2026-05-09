@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230403001",
+    "name": {
+      "th": "วัดใหม่โพธาราม",
+      "en": "Wat Mai Pho Tharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Dan Chumphon, Bo Rai, Trat, 23140",
+      "th_full": "หมู่ 1 ด่านชุมพล บ่อไร่ ตราด 23140",
+      "subdistrict": {
+        "th": "ด่านชุมพล",
+        "en": "Dan Chumphon",
+        "slug": "dan-chumphon"
+      },
+      "district": {
+        "th": "บ่อไร่",
+        "en": "Bo Rai",
+        "slug": "bo-rai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pho-tharam-02230403001"
+    }
+  },
+  {
+    "id": "02230403003",
+    "name": {
+      "th": "วัดปะเดา",
+      "en": "Wat Pa Dao"
+    },
+    "address": {
+      "en_full": "Moo 6, Dan Chumphon, Bo Rai, Trat, 23140",
+      "th_full": "หมู่ 6 ด่านชุมพล บ่อไร่ ตราด 23140",
+      "subdistrict": {
+        "th": "ด่านชุมพล",
+        "en": "Dan Chumphon",
+        "slug": "dan-chumphon"
+      },
+      "district": {
+        "th": "บ่อไร่",
+        "en": "Bo Rai",
+        "slug": "bo-rai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-dao-02230403003"
+    }
+  },
+  {
+    "id": "02230403004",
+    "name": {
+      "th": "วัดทับทิมสยาม",
+      "en": "Wat Thap Thim Siam"
+    },
+    "address": {
+      "en_full": "Moo 7, Dan Chumphon, Bo Rai, Trat, 23140",
+      "th_full": "หมู่ 7 ด่านชุมพล บ่อไร่ ตราด 23140",
+      "subdistrict": {
+        "th": "ด่านชุมพล",
+        "en": "Dan Chumphon",
+        "slug": "dan-chumphon"
+      },
+      "district": {
+        "th": "บ่อไร่",
+        "en": "Bo Rai",
+        "slug": "bo-rai"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-thim-siam-02230403004"
+    }
+  }
+]

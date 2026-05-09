@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900607001",
+    "name": {
+      "th": "วัดถ้ำตลอด",
+      "en": "Wat Ban Tham Talot"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao Daeng, Saba Yoi, Songkhla, 90210",
+      "th_full": "หมู่ 6 เขาแดง สะบ้าย้อย สงขลา 90210",
+      "subdistrict": {
+        "th": "เขาแดง",
+        "en": "Khao Daeng",
+        "slug": "khao-daeng"
+      },
+      "district": {
+        "th": "สะบ้าย้อย",
+        "en": "Saba Yoi",
+        "slug": "saba-yoi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tham-talot-05900607001"
+    }
+  },
+  {
+    "id": "05900607002",
+    "name": {
+      "th": "วัดทุ่งไพล",
+      "en": "Wat Thung Phlai"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Daeng, Saba Yoi, Songkhla, 90210",
+      "th_full": "หมู่ 1 เขาแดง สะบ้าย้อย สงขลา 90210",
+      "subdistrict": {
+        "th": "เขาแดง",
+        "en": "Khao Daeng",
+        "slug": "khao-daeng"
+      },
+      "district": {
+        "th": "สะบ้าย้อย",
+        "en": "Saba Yoi",
+        "slug": "saba-yoi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-phlai-05900607002"
+    }
+  }
+]

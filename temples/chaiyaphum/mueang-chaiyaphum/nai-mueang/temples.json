@@ -1,0 +1,594 @@
+[
+  {
+    "id": "04360101001",
+    "name": {
+      "th": "วัดไพรีพินาศ",
+      "en": "Wat Phairi Pinat"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 2 เมืองเก่า ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phairi-pinat-04360101001"
+    }
+  },
+  {
+    "id": "04360101002",
+    "name": {
+      "th": "วัดปรางค์กู่",
+      "en": "Wat Prang Ku"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 2 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prang-ku-04360101002"
+    }
+  },
+  {
+    "id": "04360101003",
+    "name": {
+      "th": "วัดชัยประสิทธิ์",
+      "en": "Wat Chai Prasit"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 1 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-prasit-04360101003"
+    }
+  },
+  {
+    "id": "04360101004",
+    "name": {
+      "th": "วัดทรงศิลา",
+      "en": "Wat Song Sila"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 1 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-sila-04360101004"
+    }
+  },
+  {
+    "id": "04360101005",
+    "name": {
+      "th": "วัดชัยภูมิวนาราม",
+      "en": "Wat Chaiyaphum Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 5 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaiyaphum-wanaram-04360101005"
+    }
+  },
+  {
+    "id": "04360101006",
+    "name": {
+      "th": "วัดแสงทองปิยาราม",
+      "en": "Wat Saeng Thong Piyararam"
+    },
+    "address": {
+      "en_full": "Moo 8, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 8 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-thong-piyararam-04360101006"
+    }
+  },
+  {
+    "id": "04360101007",
+    "name": {
+      "th": "วัดคลองลี่",
+      "en": "Wat Khlong Li"
+    },
+    "address": {
+      "en_full": "Moo 12, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 12 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-li-04360101007"
+    }
+  },
+  {
+    "id": "04360101008",
+    "name": {
+      "th": "วัดโคกน้อยมอดินแดง",
+      "en": "Wat Khok Noi Mo Din Daeng"
+    },
+    "address": {
+      "en_full": "Moo 11, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 11 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-noi-mo-din-daeng-04360101008"
+    }
+  },
+  {
+    "id": "04360101009",
+    "name": {
+      "th": "วัดกลางเมืองเก่า",
+      "en": "Wat Klang Mueang Kao"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-mueang-kao-04360101009"
+    }
+  },
+  {
+    "id": "04360102003",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 4, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 4 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04360102003"
+    }
+  },
+  {
+    "id": "04360103004",
+    "name": {
+      "th": "วัดประชาสามัคคี",
+      "en": "Wat Pracha Samakkhi"
+    },
+    "address": {
+      "en_full": "1, Moo 15, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "1 หมู่ 15 ชุมชนใหม่พัฒนา ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-samakkhi-04360103004"
+    }
+  },
+  {
+    "id": "04360119001",
+    "name": {
+      "th": "วัดบึงแวง",
+      "en": "Wat Bueng Waeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 1 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-waeng-04360119001"
+    }
+  },
+  {
+    "id": "04360119002",
+    "name": {
+      "th": "วัดบริบูรณ์",
+      "en": "Wat Boribun"
+    },
+    "address": {
+      "en_full": "Moo 9, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 9 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-boribun-04360119002"
+    }
+  },
+  {
+    "id": "04360119003",
+    "name": {
+      "th": "วัดสามัคคีอุทิศ",
+      "en": "Wat Samakkhi Uthit"
+    },
+    "address": {
+      "en_full": "Moo 14, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 14 ขี้เหล็กน้อย ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-uthit-04360119003"
+    }
+  },
+  {
+    "id": "04360128001",
+    "name": {
+      "th": "วัดหนองสังข์",
+      "en": "Wat Nong Sang"
+    },
+    "address": {
+      "en_full": "Moo 6, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 6 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sang-04360128001"
+    }
+  },
+  {
+    "id": "04360128002",
+    "name": {
+      "th": "วัดหนองหลอด",
+      "en": "Wat Nong Lot"
+    },
+    "address": {
+      "en_full": "Moo 25, Nai Mueang, Mueang Chaiyaphum, Chaiyaphum, 36000",
+      "th_full": "หมู่ 25 ในเมือง เมืองชัยภูมิ ชัยภูมิ 36000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองชัยภูมิ",
+        "en": "Mueang Chaiyaphum",
+        "slug": "mueang-chaiyaphum"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-lot-04360128002"
+    }
+  }
+]

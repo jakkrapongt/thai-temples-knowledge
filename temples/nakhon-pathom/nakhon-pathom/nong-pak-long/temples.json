@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730113001",
+    "name": {
+      "th": "วัดทัพยายท้าว",
+      "en": "Wat Thap Yai Thao"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Pak Long, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 9 หนองปากโลง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "หนองปากโลง",
+        "en": "Nong Pak Long",
+        "slug": "nong-pak-long"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-yai-thao-02730113001"
+    }
+  },
+  {
+    "id": "02730113002",
+    "name": {
+      "th": "วัดป่าปฐมชัย",
+      "en": "Watpa Pathomchai"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Pak Long, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 3 หนองปากโลง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "หนองปากโลง",
+        "en": "Nong Pak Long",
+        "slug": "nong-pak-long"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/watpa-pathomchai-02730113002"
+    }
+  }
+]

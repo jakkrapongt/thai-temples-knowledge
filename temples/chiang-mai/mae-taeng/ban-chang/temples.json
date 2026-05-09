@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03500611001",
+    "name": {
+      "th": "วัดบ้านช้าง",
+      "en": "Wat Ban Chang"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Chang, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 2 บ้านช้าง แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "บ้านช้าง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chang-03500611001"
+    }
+  },
+  {
+    "id": "03500611002",
+    "name": {
+      "th": "วัดปางไม้แดง",
+      "en": "Wat Pang Mai Daeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Chang, Mae Taeng, Chiang Mai, 50150",
+      "th_full": "หมู่ 3 บ้านช้าง แม่แตง เชียงใหม่ 50150",
+      "subdistrict": {
+        "th": "บ้านช้าง",
+        "en": "Ban Chang",
+        "slug": "ban-chang"
+      },
+      "district": {
+        "th": "แม่แตง",
+        "en": "Mae Taeng",
+        "slug": "mae-taeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pang-mai-daeng-03500611002"
+    }
+  }
+]

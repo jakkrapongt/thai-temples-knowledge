@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920412001",
+    "name": {
+      "th": "วัดท่าพญา",
+      "en": "Wat Tha Phaya"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Phaya, Palian, Trang, 92140",
+      "th_full": "หมู่ 4 ท่าพญา ปะเหลียน ตรัง 92140",
+      "subdistrict": {
+        "th": "ท่าพญา",
+        "en": "Tha Phaya",
+        "slug": "tha-phaya"
+      },
+      "district": {
+        "th": "ปะเหลียน",
+        "en": "Palian",
+        "slug": "palian"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-phaya-05920412001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05800114001",
+    "name": {
+      "th": "วัดราษฎร์ประดิษฐ์ (มะม่วงสองต้น)",
+      "en": "Wat Rat Pradit"
+    },
+    "address": {
+      "en_full": "Moo 1, Mamuang Song Ton, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80000",
+      "th_full": "หมู่ 1 มะม่วงสองต้น เมืองนครศรีธรรมราช นครศรีธรรมราช 80000",
+      "subdistrict": {
+        "th": "มะม่วงสองต้น",
+        "en": "Mamuang Song Ton",
+        "slug": "mamuang-song-ton"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-pradit-05800114001"
+    }
+  },
+  {
+    "id": "05800114002",
+    "name": {
+      "th": "วัดเตาปูน",
+      "en": "Wat Tao Pun"
+    },
+    "address": {
+      "en_full": "Moo 5, Mamuang Song Ton, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80000",
+      "th_full": "หมู่ 5 มะม่วงสองต้น เมืองนครศรีธรรมราช นครศรีธรรมราช 80000",
+      "subdistrict": {
+        "th": "มะม่วงสองต้น",
+        "en": "Mamuang Song Ton",
+        "slug": "mamuang-song-ton"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tao-pun-05800114002"
+    }
+  },
+  {
+    "id": "63180010001",
+    "name": {
+      "th": "วัดสนธิ์",
+      "en": "Wat Son"
+    },
+    "address": {
+      "en_full": "Moo 5, Mamuang Song Ton, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80000",
+      "th_full": "หมู่ 5 สามดอน มะม่วงสองต้น เมืองนครศรีธรรมราช นครศรีธรรมราช 80000",
+      "subdistrict": {
+        "th": "มะม่วงสองต้น",
+        "en": "Mamuang Song Ton",
+        "slug": "mamuang-song-ton"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-son-63180010001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02160608001",
+    "name": {
+      "th": "วัดคุ้งท่าเลา",
+      "en": "Wat Kung Tha Lao"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Phueng, Ban Mi, Loburi, 15110",
+      "th_full": "หมู่ 6 บางพึ่ง บ้านหมี่ ลพบุรี 15110",
+      "subdistrict": {
+        "th": "บางพึ่ง",
+        "en": "Bang Phueng",
+        "slug": "bang-phueng"
+      },
+      "district": {
+        "th": "บ้านหมี่",
+        "en": "Ban Mi",
+        "slug": "ban-mi"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kung-tha-lao-02160608001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920701001",
+    "name": {
+      "th": "วัดเขาพระวิเศษ",
+      "en": "Wat Khao Phra Wiset"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Wiset, Wang Wiset, Trang, 92220",
+      "th_full": "หมู่ 4 เขาวิเศษ วังวิเศษ ตรัง 92220",
+      "subdistrict": {
+        "th": "เขาวิเศษ",
+        "en": "Khao Wiset",
+        "slug": "khao-wiset"
+      },
+      "district": {
+        "th": "วังวิเศษ",
+        "en": "Wang Wiset",
+        "slug": "wang-wiset"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-phra-wiset-05920701001"
+    }
+  },
+  {
+    "id": "05920701002",
+    "name": {
+      "th": "วัดหนองคล้า",
+      "en": "Wat Nong Khla"
+    },
+    "address": {
+      "en_full": "Moo 13, Khao Wiset, Wang Wiset, Trang, 92220",
+      "th_full": "หมู่ 13 เขาวิเศษ วังวิเศษ ตรัง 92220",
+      "subdistrict": {
+        "th": "เขาวิเศษ",
+        "en": "Khao Wiset",
+        "slug": "khao-wiset"
+      },
+      "district": {
+        "th": "วังวิเศษ",
+        "en": "Wang Wiset",
+        "slug": "wang-wiset"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khla-05920701002"
+    }
+  }
+]

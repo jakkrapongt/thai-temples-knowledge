@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01101902001",
+    "name": {
+      "th": "วัดชัยพฤกษมาลา",
+      "en": "Wat Chaiyaphruek Mala"
+    },
+    "address": {
+      "en_full": "Moo 4, Taling Chan, Taling Chan, Bangkok, 10170",
+      "th_full": "หมู่ 4 แขวง ตลิ่งชัน เขต ตลิ่งชัน กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "district": {
+        "th": "เขต ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaiyaphruek-mala-01101902001"
+    }
+  },
+  {
+    "id": "01101902002",
+    "name": {
+      "th": "วัดน้อยใน",
+      "en": "Wat Noi Nai"
+    },
+    "address": {
+      "en_full": "Moo 4, Taling Chan, Taling Chan, Bangkok, 10170",
+      "th_full": "หมู่ 4 แขวง ตลิ่งชัน เขต ตลิ่งชัน กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "district": {
+        "th": "เขต ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noi-nai-01101902002"
+    }
+  },
+  {
+    "id": "01101902004",
+    "name": {
+      "th": "วัดนครป่าหมาก",
+      "en": "Wat Nakhon Pa Mak"
+    },
+    "address": {
+      "en_full": "Moo 2, Taling Chan, Taling Chan, Bangkok, 10170",
+      "th_full": "หมู่ 2 แขวง ตลิ่งชัน เขต ตลิ่งชัน กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "district": {
+        "th": "เขต ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nakhon-pa-mak-01101902004"
+    }
+  }
+]

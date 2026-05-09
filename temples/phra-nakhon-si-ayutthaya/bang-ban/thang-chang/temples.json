@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140510001",
+    "name": {
+      "th": "วัดอินทาราม",
+      "en": "Wat Intharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Thang Chang, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 3 ทางช้าง บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "ทางช้าง",
+        "en": "Thang Chang",
+        "slug": "thang-chang"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-intharam-02140510001"
+    }
+  }
+]

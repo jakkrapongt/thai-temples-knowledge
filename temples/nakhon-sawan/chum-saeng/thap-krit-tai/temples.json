@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02600312001",
+    "name": {
+      "th": "วัดทับกฤชใต้",
+      "en": "Wat Thap Krit Tai"
+    },
+    "address": {
+      "en_full": "Moo 7, Thap Krit Tai, Chum Saeng, Nakhon Sawan, 60250",
+      "th_full": "หมู่ 7 ทับกฤชใต้ ชุมแสง นครสวรรค์ 60250",
+      "subdistrict": {
+        "th": "ทับกฤชใต้",
+        "en": "Thap Krit Tai",
+        "slug": "thap-krit-tai"
+      },
+      "district": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-krit-tai-02600312001"
+    }
+  },
+  {
+    "id": "02600312002",
+    "name": {
+      "th": "วัดดอนสนวน",
+      "en": "Wat Don Sanuan"
+    },
+    "address": {
+      "en_full": "Moo 6, Thap Krit Tai, Chum Saeng, Nakhon Sawan, 60250",
+      "th_full": "หมู่ 6 ทับกฤชใต้ ชุมแสง นครสวรรค์ 60250",
+      "subdistrict": {
+        "th": "ทับกฤชใต้",
+        "en": "Thap Krit Tai",
+        "slug": "thap-krit-tai"
+      },
+      "district": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sanuan-02600312002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710912001",
+    "name": {
+      "th": "วัดบ่อหว้า",
+      "en": "Wat Bo Wa"
+    },
+    "address": {
+      "en_full": "Moo 9, Don Ta Phet, Phanom Thuan, Kanchanaburi, 71140",
+      "th_full": "หมู่ 9 ดอนตาเพชร พนมทวน กาญจนบุรี 71140",
+      "subdistrict": {
+        "th": "ดอนตาเพชร",
+        "en": "Don Ta Phet",
+        "slug": "don-ta-phet"
+      },
+      "district": {
+        "th": "พนมทวน",
+        "en": "Phanom Thuan",
+        "slug": "phanom-thuan"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-wa-02710912001"
+    }
+  },
+  {
+    "id": "02710912002",
+    "name": {
+      "th": "วัดนเรศธรรมาราม",
+      "en": "Wat Naret Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Don Ta Phet, Phanom Thuan, Kanchanaburi, 71140",
+      "th_full": "หมู่ 10 ดอนตาเพชร พนมทวน กาญจนบุรี 71140",
+      "subdistrict": {
+        "th": "ดอนตาเพชร",
+        "en": "Don Ta Phet",
+        "slug": "don-ta-phet"
+      },
+      "district": {
+        "th": "พนมทวน",
+        "en": "Phanom Thuan",
+        "slug": "phanom-thuan"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-naret-thammaram-02710912002"
+    }
+  }
+]

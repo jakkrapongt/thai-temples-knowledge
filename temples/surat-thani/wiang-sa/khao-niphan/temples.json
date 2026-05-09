@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841505001",
+    "name": {
+      "th": "วัดเขานิพันธ์",
+      "en": "Wat Ban Khao Niphan"
+    },
+    "address": {
+      "en_full": "Moo 1, *Khao Niphan, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 1 เขานิพันธ์ เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "เขานิพันธ์",
+        "en": "*Khao Niphan",
+        "slug": "khao-niphan"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khao-niphan-05841505001"
+    }
+  },
+  {
+    "id": "05841505002",
+    "name": {
+      "th": "วัดเกษตรสามัคคี",
+      "en": "Wat Kaset Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 4, *Khao Niphan, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 4 เขานิพันธ์ เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "เขานิพันธ์",
+        "en": "*Khao Niphan",
+        "slug": "khao-niphan"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaset-samakkhi-05841505002"
+    }
+  },
+  {
+    "id": "63184150001",
+    "name": {
+      "th": "วัดคีรีราษฎร์พัฒนา",
+      "en": "Wat Khiri Rat Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 8, *Khao Niphan, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 8 คีรีราษฎร์พัฒนา เขานิพันธ์ เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "เขานิพันธ์",
+        "en": "*Khao Niphan",
+        "slug": "khao-niphan"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-rat-phatthana-63184150001"
+    }
+  }
+]

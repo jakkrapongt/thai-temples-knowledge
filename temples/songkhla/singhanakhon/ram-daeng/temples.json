@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901504001",
+    "name": {
+      "th": "วัดป่าขวาง",
+      "en": "Wat Pa Khwang"
+    },
+    "address": {
+      "en_full": "Moo 7, Ram Daeng, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 7 รำแดง สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "รำแดง",
+        "en": "Ram Daeng",
+        "slug": "ram-daeng"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khwang-05901504001"
+    }
+  },
+  {
+    "id": "05901504002",
+    "name": {
+      "th": "วัดห้วยพุด",
+      "en": "Wat Huai Phut"
+    },
+    "address": {
+      "en_full": "Moo 2, Ram Daeng, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 2 รำแดง สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "รำแดง",
+        "en": "Ram Daeng",
+        "slug": "ram-daeng"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-phut-05901504002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02670303008",
+    "name": {
+      "th": "วัดศรีจันทราราม",
+      "en": "Wat Si Chanthraram"
+    },
+    "address": {
+      "en_full": "46, Moo 6, Pak Duk, Lom Sak, Phetchabun, 67110",
+      "th_full": "46 หมู่ 6 ปากดุกพัฒนา ปากดุก หล่มสัก เพชรบูรณ์ 67110",
+      "subdistrict": {
+        "th": "ปากดุก",
+        "en": "Pak Duk",
+        "slug": "pak-duk"
+      },
+      "district": {
+        "th": "หล่มสัก",
+        "en": "Lom Sak",
+        "slug": "lom-sak"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chanthraram-02670303008"
+    }
+  }
+]

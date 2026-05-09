@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760408001",
+    "name": {
+      "th": "วัดช้างแทงกระจาด",
+      "en": "Wat Chang Thaeng Krachat"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Phraya, Cha-am, Phetchaburi, 76120",
+      "th_full": "หมู่ 2 สามพระยา ชะอำ เพชรบุรี 76120",
+      "subdistrict": {
+        "th": "สามพระยา",
+        "en": "Sam Phraya",
+        "slug": "sam-phraya"
+      },
+      "district": {
+        "th": "ชะอำ",
+        "en": "Cha-am",
+        "slug": "cha-am"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-thaeng-krachat-02760408001"
+    }
+  },
+  {
+    "id": "02760408002",
+    "name": {
+      "th": "วัดอ่างหิน",
+      "en": "Wat Ang Hin"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Phraya, Cha-am, Phetchaburi, 76120",
+      "th_full": "หมู่ 6 สามพระยา ชะอำ เพชรบุรี 76120",
+      "subdistrict": {
+        "th": "สามพระยา",
+        "en": "Sam Phraya",
+        "slug": "sam-phraya"
+      },
+      "district": {
+        "th": "ชะอำ",
+        "en": "Cha-am",
+        "slug": "cha-am"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ang-hin-02760408002"
+    }
+  }
+]

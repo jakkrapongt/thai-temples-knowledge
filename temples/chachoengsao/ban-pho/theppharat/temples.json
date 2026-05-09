@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240507001",
+    "name": {
+      "th": "วัดเทพราชปวราราม(เทพราช)",
+      "en": "Wat Theppharat"
+    },
+    "address": {
+      "en_full": "Moo 2, Theppharat, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 2 เทพราช บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "เทพราช",
+        "en": "Theppharat",
+        "slug": "theppharat"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-theppharat-02240507001"
+    }
+  },
+  {
+    "id": "02240507002",
+    "name": {
+      "th": "วัดกลางราษฎร์บำรุง",
+      "en": "Wat Klang Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 3, Theppharat, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 3 เทพราช บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "เทพราช",
+        "en": "Theppharat",
+        "slug": "theppharat"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-rat-bamrung-02240507002"
+    }
+  }
+]

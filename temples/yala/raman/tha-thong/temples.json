@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950608001",
+    "name": {
+      "th": "วัดรังสิตาวาส",
+      "en": "Wat Rang Sitawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Thong, Raman, Yala, 95140",
+      "th_full": "หมู่ 4 ท่าธง รามัน ยะลา 95140",
+      "subdistrict": {
+        "th": "ท่าธง",
+        "en": "Tha Thong",
+        "slug": "tha-thong"
+      },
+      "district": {
+        "th": "รามัน",
+        "en": "Raman",
+        "slug": "raman"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rang-sitawat-05950608001"
+    }
+  }
+]

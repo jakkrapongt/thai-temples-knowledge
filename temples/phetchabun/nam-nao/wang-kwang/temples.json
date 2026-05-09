@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02670903001",
+    "name": {
+      "th": "วัดศรีสมพร",
+      "en": "Wat Si Somphon"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Kwang, Nam Nao, Phetchabun, 67260",
+      "th_full": "หมู่ 2 วังกวาง น้ำหนาว เพชรบูรณ์ 67260",
+      "subdistrict": {
+        "th": "วังกวาง",
+        "en": "Wang Kwang",
+        "slug": "wang-kwang"
+      },
+      "district": {
+        "th": "น้ำหนาว",
+        "en": "Nam Nao",
+        "slug": "nam-nao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-somphon-02670903001"
+    }
+  },
+  {
+    "id": "02670903002",
+    "name": {
+      "th": "วัดซำม่วง",
+      "en": "Wat Ban Sam Muang"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Kwang, Nam Nao, Phetchabun, 67260",
+      "th_full": "หมู่ 5 วังกวาง น้ำหนาว เพชรบูรณ์ 67260",
+      "subdistrict": {
+        "th": "วังกวาง",
+        "en": "Wang Kwang",
+        "slug": "wang-kwang"
+      },
+      "district": {
+        "th": "น้ำหนาว",
+        "en": "Nam Nao",
+        "slug": "nam-nao"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sam-muang-02670903002"
+    }
+  }
+]

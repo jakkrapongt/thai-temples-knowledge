@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05830304001",
+    "name": {
+      "th": "วัดโสภณวนาราม",
+      "en": "Wat Sophon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Pa Khlok, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 2 ป่าคลอก ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "ป่าคลอก",
+        "en": "Pa Khlok",
+        "slug": "pa-khlok"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sophon-wanaram-05830304001"
+    }
+  },
+  {
+    "id": "05830304003",
+    "name": {
+      "th": "วัดท่าศักดิ์",
+      "en": "Wat Tha Sak"
+    },
+    "address": {
+      "en_full": "Moo 4, Pa Khlok, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 4 ป่าคลอก ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "ป่าคลอก",
+        "en": "Pa Khlok",
+        "slug": "pa-khlok"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sak-05830304003"
+    }
+  }
+]

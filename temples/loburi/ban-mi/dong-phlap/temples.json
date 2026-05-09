@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02160604001",
+    "name": {
+      "th": "วัดดงน้อย",
+      "en": "Wat Dong Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Dong Phlap, Ban Mi, Loburi, 15110",
+      "th_full": "หมู่ 4 ดงพลับ บ้านหมี่ ลพบุรี 15110",
+      "subdistrict": {
+        "th": "ดงพลับ",
+        "en": "Dong Phlap",
+        "slug": "dong-phlap"
+      },
+      "district": {
+        "th": "บ้านหมี่",
+        "en": "Ban Mi",
+        "slug": "ban-mi"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-noi-02160604001"
+    }
+  },
+  {
+    "id": "02160604002",
+    "name": {
+      "th": "วัดดงพลับ",
+      "en": "Wat Dong Phlap"
+    },
+    "address": {
+      "en_full": "Moo 1, Dong Phlap, Ban Mi, Loburi, 15110",
+      "th_full": "หมู่ 1 ดงพลับ บ้านหมี่ ลพบุรี 15110",
+      "subdistrict": {
+        "th": "ดงพลับ",
+        "en": "Dong Phlap",
+        "slug": "dong-phlap"
+      },
+      "district": {
+        "th": "บ้านหมี่",
+        "en": "Ban Mi",
+        "slug": "ban-mi"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-phlap-02160604002"
+    }
+  },
+  {
+    "id": "02160604003",
+    "name": {
+      "th": "วัดแคสูง",
+      "en": "Wat Khae Sung"
+    },
+    "address": {
+      "en_full": "Moo 3, Dong Phlap, Ban Mi, Loburi, 15110",
+      "th_full": "หมู่ 3 ดงพลับ บ้านหมี่ ลพบุรี 15110",
+      "subdistrict": {
+        "th": "ดงพลับ",
+        "en": "Dong Phlap",
+        "slug": "dong-phlap"
+      },
+      "district": {
+        "th": "บ้านหมี่",
+        "en": "Ban Mi",
+        "slug": "ban-mi"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khae-sung-02160604003"
+    }
+  }
+]

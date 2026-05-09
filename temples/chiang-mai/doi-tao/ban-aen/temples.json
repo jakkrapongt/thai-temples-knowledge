@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03501704001",
+    "name": {
+      "th": "วัดพิงคาราม",
+      "en": "Wat Khong Kharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Aen, Doi Tao, Chiang Mai, 50260",
+      "th_full": "หมู่ 1 บ้านแอ่น ดอยเต่า เชียงใหม่ 50260",
+      "subdistrict": {
+        "th": "บ้านแอ่น",
+        "en": "Ban Aen",
+        "slug": "ban-aen"
+      },
+      "district": {
+        "th": "ดอยเต่า",
+        "en": "Doi Tao",
+        "slug": "doi-tao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khong-kharam-03501704001"
+    }
+  },
+  {
+    "id": "03501704002",
+    "name": {
+      "th": "วัดบ้านแอ่น",
+      "en": "Wat Ban Aen"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Aen, Doi Tao, Chiang Mai, 50260",
+      "th_full": "หมู่ 2 บ้านแอ่น ดอยเต่า เชียงใหม่ 50260",
+      "subdistrict": {
+        "th": "บ้านแอ่น",
+        "en": "Ban Aen",
+        "slug": "ban-aen"
+      },
+      "district": {
+        "th": "ดอยเต่า",
+        "en": "Doi Tao",
+        "slug": "doi-tao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-aen-03501704002"
+    }
+  },
+  {
+    "id": "03501704004",
+    "name": {
+      "th": "วัดศรีพิงค์ชัย",
+      "en": "Wat Si Phing Chai"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Aen, Doi Tao, Chiang Mai, 50260",
+      "th_full": "หมู่ 3 บ้านแอ่น ดอยเต่า เชียงใหม่ 50260",
+      "subdistrict": {
+        "th": "บ้านแอ่น",
+        "en": "Ban Aen",
+        "slug": "ban-aen"
+      },
+      "district": {
+        "th": "ดอยเต่า",
+        "en": "Doi Tao",
+        "slug": "doi-tao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phing-chai-03501704004"
+    }
+  }
+]

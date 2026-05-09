@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05800108001",
+    "name": {
+      "th": "วัดหญ้า",
+      "en": "Wat Ya"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Sai, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80280",
+      "th_full": "หมู่ 2 นาทราย เมืองนครศรีธรรมราช นครศรีธรรมราช 80280",
+      "subdistrict": {
+        "th": "นาทราย",
+        "en": "Na Sai",
+        "slug": "na-sai"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ya-05800108001"
+    }
+  },
+  {
+    "id": "05800108002",
+    "name": {
+      "th": "วัดดอนยาง",
+      "en": "Wat Don Yang"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Sai, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80280",
+      "th_full": "หมู่ 5 นาทราย เมืองนครศรีธรรมราช นครศรีธรรมราช 80280",
+      "subdistrict": {
+        "th": "นาทราย",
+        "en": "Na Sai",
+        "slug": "na-sai"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yang-05800108002"
+    }
+  },
+  {
+    "id": "05800108003",
+    "name": {
+      "th": "วัดน้ำสรง",
+      "en": "Wat Nam Song Thararam"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Sai, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat, 80280",
+      "th_full": "หมู่ 3 นาทราย เมืองนครศรีธรรมราช นครศรีธรรมราช 80280",
+      "subdistrict": {
+        "th": "นาทราย",
+        "en": "Na Sai",
+        "slug": "na-sai"
+      },
+      "district": {
+        "th": "เมืองนครศรีธรรมราช",
+        "en": "Mueang Nakhon Si Thammarat",
+        "slug": "mueang-nakhon-si-thammarat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-song-thararam-05800108003"
+    }
+  }
+]

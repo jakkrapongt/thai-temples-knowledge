@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05802304001",
+    "name": {
+      "th": "วัดสหธรรมิการาม",
+      "en": "Wat Saha Thammikaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Thang Phun, Chaloem Phra Kiat, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 2 ทางพูน เฉลิมพระเกียรติ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "ทางพูน",
+        "en": "Thang Phun",
+        "slug": "thang-phun"
+      },
+      "district": {
+        "th": "เฉลิมพระเกียรติ",
+        "en": "Chaloem Phra Kiat",
+        "slug": "chaloem-phra-kiat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saha-thammikaram-05802304001"
+    }
+  },
+  {
+    "id": "63180230001",
+    "name": {
+      "th": "วัดปากช่องนคราวาส",
+      "en": "Wat Pak Chong Nakharawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Thang Phun, Chaloem Phra Kiat, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 3 ปากช่อง ทางพูน เฉลิมพระเกียรติ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "ทางพูน",
+        "en": "Thang Phun",
+        "slug": "thang-phun"
+      },
+      "district": {
+        "th": "เฉลิมพระเกียรติ",
+        "en": "Chaloem Phra Kiat",
+        "slug": "chaloem-phra-kiat"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-chong-nakharawat-63180230001"
+    }
+  }
+]

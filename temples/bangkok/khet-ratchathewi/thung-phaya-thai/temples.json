@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01103701001",
+    "name": {
+      "th": "วัดอภัยทายาราม",
+      "en": "Wat Aphai Thayaram (Wat Makok)"
+    },
+    "address": {
+      "en_full": "Thung Phaya Thai, Khet Ratchathewi, Bangkok, 10400",
+      "th_full": "แขวง ทุ่งพญาไท เขต ราชเทวี กรุงเทพมหานคร 10400",
+      "subdistrict": {
+        "th": "แขวง ทุ่งพญาไท",
+        "en": "Thung Phaya Thai",
+        "slug": "thung-phaya-thai"
+      },
+      "district": {
+        "th": "เขต ราชเทวี",
+        "en": "Khet Ratchathewi",
+        "slug": "khet-ratchathewi"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10400"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aphai-thayaram-wat-makok-01103701001"
+    }
+  }
+]

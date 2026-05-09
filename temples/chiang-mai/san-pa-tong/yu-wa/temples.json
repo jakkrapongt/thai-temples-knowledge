@@ -1,0 +1,557 @@
+[
+  {
+    "id": "03501201001",
+    "name": {
+      "th": "วัดบ้านกลาง",
+      "en": "Wat Ban Klang"
+    },
+    "address": {
+      "en_full": "Moo 2, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 2 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-klang-03501201001"
+    }
+  },
+  {
+    "id": "03501201002",
+    "name": {
+      "th": "วัดสันป่าตอง",
+      "en": "Buddhist Temple"
+    },
+    "address": {
+      "en_full": "Moo 1, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 1 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/buddhist-temple-03501201002"
+    }
+  },
+  {
+    "id": "03501201003",
+    "name": {
+      "th": "วัดมะกับตอง",
+      "en": "Wat Makap Tong"
+    },
+    "address": {
+      "en_full": "Moo 11, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 11 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makap-tong-03501201003"
+    }
+  },
+  {
+    "id": "03501201004",
+    "name": {
+      "th": "วัดร้องส้าน(ร้องสร้าน)",
+      "en": "Wat Rong San"
+    },
+    "address": {
+      "en_full": "Moo 10, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 10 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-san-03501201004"
+    }
+  },
+  {
+    "id": "03501201005",
+    "name": {
+      "th": "วัดต้นผึ้ง",
+      "en": "Wat Ton Phueng "
+    },
+    "address": {
+      "en_full": "Moo 9, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 9 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-phueng-03501201005"
+    }
+  },
+  {
+    "id": "03501201006",
+    "name": {
+      "th": "วัดกู่คำ",
+      "en": "Wat Ku Kham"
+    },
+    "address": {
+      "en_full": "Moo 12, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 12 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ku-kham-03501201006"
+    }
+  },
+  {
+    "id": "03501201007",
+    "name": {
+      "th": "วัดอุเม็ง",
+      "en": "Wat U-Meng"
+    },
+    "address": {
+      "en_full": "Moo 5, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 5 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-u-meng-03501201007"
+    }
+  },
+  {
+    "id": "03501201008",
+    "name": {
+      "th": "วัดศรีเกิด",
+      "en": "Wat Si Koet"
+    },
+    "address": {
+      "en_full": "Moo 8, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 8 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-koet-03501201008"
+    }
+  },
+  {
+    "id": "03501201009",
+    "name": {
+      "th": "วัดหนองปึ๋ง",
+      "en": "Wat Nong Pueng"
+    },
+    "address": {
+      "en_full": "Moo 6, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 6 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pueng-03501201009"
+    }
+  },
+  {
+    "id": "03501201010",
+    "name": {
+      "th": "วัดต้นโชค",
+      "en": "Wat Ton Chok"
+    },
+    "address": {
+      "en_full": "Moo 8, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 8 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-chok-03501201010"
+    }
+  },
+  {
+    "id": "03501201011",
+    "name": {
+      "th": "วัดกิ่วแลหลวง",
+      "en": "Wat Kio Lae Luang"
+    },
+    "address": {
+      "en_full": "Moo 4, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 4 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kio-lae-luang-03501201011"
+    }
+  },
+  {
+    "id": "03501201012",
+    "name": {
+      "th": "วัดหนองพันเงิน",
+      "en": "Wat Nong Phan Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 6, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 6 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phan-ngoen-03501201012"
+    }
+  },
+  {
+    "id": "03501201013",
+    "name": {
+      "th": "วัดป่าเจริญธรรม",
+      "en": "Wat Pa Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 9 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-charoen-tham-03501201013"
+    }
+  },
+  {
+    "id": "03501201014",
+    "name": {
+      "th": "วัดศรีปันเงิน",
+      "en": "Wat Sri Pan Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 11, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 11 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sri-pan-ngoen-03501201014"
+    }
+  },
+  {
+    "id": "03501201017",
+    "name": {
+      "th": "วัดป่าพรหมปัญโญ",
+      "en": "Wat Pa Phrommapanyo"
+    },
+    "address": {
+      "en_full": "Moo 6, Yu Wa, San Pa Tong, Chiang Mai, 50120",
+      "th_full": "หมู่ 6 ยุหว่า สันป่าตอง เชียงใหม่ 50120",
+      "subdistrict": {
+        "th": "ยุหว่า",
+        "en": "Yu Wa",
+        "slug": "yu-wa"
+      },
+      "district": {
+        "th": "สันป่าตอง",
+        "en": "San Pa Tong",
+        "slug": "san-pa-tong"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phrommapanyo-03501201017"
+    }
+  }
+]

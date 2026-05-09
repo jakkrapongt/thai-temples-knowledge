@@ -1,0 +1,224 @@
+[
+  {
+    "id": "01103201001",
+    "name": {
+      "th": "วัดกระทุ่มเสือปลา",
+      "en": "Wat Krathum Suea Pla"
+    },
+    "address": {
+      "en_full": "Moo 3, Prawet, Prawet, Bangkok, 10250",
+      "th_full": "หมู่ 3 แขวง ประเวศ เขต ประเวศ กรุงเทพมหานคร 10250",
+      "subdistrict": {
+        "th": "แขวง ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "district": {
+        "th": "เขต ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krathum-suea-pla-01103201001"
+    }
+  },
+  {
+    "id": "01103201002",
+    "name": {
+      "th": "วัดแก้วพิทักษ์เจริญธรรม",
+      "en": "Wat Kaeo Phithak Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 15, Prawet, Prawet, Bangkok, 10250",
+      "th_full": "หมู่ 15 แขวง ประเวศ เขต ประเวศ กรุงเทพมหานคร 10250",
+      "subdistrict": {
+        "th": "แขวง ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "district": {
+        "th": "เขต ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-phithak-charoen-tham-01103201002"
+    }
+  },
+  {
+    "id": "01103201003",
+    "name": {
+      "th": "วัดคุณแม่จันทร์",
+      "en": "Wat Khunmae Chan"
+    },
+    "address": {
+      "en_full": "910, Metrewy Road, Prawet, Prawet, Bangkok, 10250",
+      "th_full": "910 ถนนมอเตอร์เวย์ แขวง ประเวศ เขต ประเวศ กรุงเทพมหานคร 10250",
+      "subdistrict": {
+        "th": "แขวง ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "district": {
+        "th": "เขต ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khunmae-chan-01103201003"
+    }
+  },
+  {
+    "id": "01103202001",
+    "name": {
+      "th": "วัดตะกล่ำ",
+      "en": "Wat Ta Klam"
+    },
+    "address": {
+      "en_full": "Nong Bon, Prawet, Bangkok, 10250",
+      "th_full": "แขวง หนองบอน เขต ประเวศ กรุงเทพมหานคร 10250",
+      "subdistrict": {
+        "th": "แขวง หนองบอน",
+        "en": "Nong Bon",
+        "slug": "nong-bon"
+      },
+      "district": {
+        "th": "เขต ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-klam-01103202001"
+    }
+  },
+  {
+    "id": "01103203001",
+    "name": {
+      "th": "วัดทุ่งลานนา(ชมทองผินถวิลอุปถัมภ์)",
+      "en": "Thung Lanna Temple"
+    },
+    "address": {
+      "en_full": "Dokmai, Prawet, Bangkok, 10250",
+      "th_full": "แขวง ดอกไม้ เขต ประเวศ กรุงเทพมหานคร 10250",
+      "subdistrict": {
+        "th": "แขวง ดอกไม้",
+        "en": "Dokmai",
+        "slug": "dokmai"
+      },
+      "district": {
+        "th": "เขต ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/thung-lanna-temple-01103203001"
+    }
+  },
+  {
+    "id": "01103203002",
+    "name": {
+      "th": "วัดทุ่งเศรษฐี",
+      "en": "Wat Thung Setthi"
+    },
+    "address": {
+      "en_full": "Moo 8, Dokmai, Prawet, Bangkok, 10250",
+      "th_full": "หมู่ 8 แขวง ดอกไม้ เขต ประเวศ กรุงเทพมหานคร 10250",
+      "subdistrict": {
+        "th": "แขวง ดอกไม้",
+        "en": "Dokmai",
+        "slug": "dokmai"
+      },
+      "district": {
+        "th": "เขต ประเวศ",
+        "en": "Prawet",
+        "slug": "prawet"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-setthi-01103203002"
+    }
+  }
+]

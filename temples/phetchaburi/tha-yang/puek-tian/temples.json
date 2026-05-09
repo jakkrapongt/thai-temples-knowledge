@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760512001",
+    "name": {
+      "th": "วัดดอนเตาอิฐ",
+      "en": "Wat Don Tao It"
+    },
+    "address": {
+      "en_full": "Moo 3, Puek Tian, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 3 ปึกเตียน ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "ปึกเตียน",
+        "en": "Puek Tian",
+        "slug": "puek-tian"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tao-it-02760512001"
+    }
+  },
+  {
+    "id": "02760512002",
+    "name": {
+      "th": "วัดปึกเตียน",
+      "en": "Wat Puek Tian"
+    },
+    "address": {
+      "en_full": "Moo 3, Puek Tian, Tha Yang, Phetchaburi, 76130",
+      "th_full": "หมู่ 3 ปึกเตียน ท่ายาง เพชรบุรี 76130",
+      "subdistrict": {
+        "th": "ปึกเตียน",
+        "en": "Puek Tian",
+        "slug": "puek-tian"
+      },
+      "district": {
+        "th": "ท่ายาง",
+        "en": "Tha Yang",
+        "slug": "tha-yang"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-puek-tian-02760512002"
+    }
+  }
+]

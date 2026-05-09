@@ -1,0 +1,47 @@
+# นาบินหลา (Na Bin La) — Buddhist Temples
+
+[Home](../../../../) > [Trang](../../) > [Mueang Trang](../) > **Na Bin La**
+
+List of **1 Buddhist temples** in นาบินหลา (Na Bin La), เมืองตรัง (Mueang Trang), ตรัง (Trang), Thailand. Complete postal addresses in Thai and English for each temple.
+
+---
+
+### 1. วัดทุ่งหินผุด (Wat Thung Hin Phut)
+
+**ที่อยู่ภาษาอังกฤษ / English Address:**
+
+```
+Moo 1, Na Bin La, Mueang Trang, Trang, 92000
+```
+
+**ที่อยู่ภาษาไทย / Thai Address:**
+
+```
+หมู่ 1 นาบินหลา เมืองตรัง ตรัง 92000
+```
+
+| Field | Value |
+|-------|-------|
+| ประเภท / Type | วัดราษฎร์ (common_temple) |
+| นิกาย / Denomination | มหานิกาย (maha_nikaya) |
+| รหัสไปรษณีย์ / Postal Code | 92000 |
+| ID | 05920106001 |
+
+---
+
+
+## Summary / สรุป
+
+Na Bin La in Mueang Trang, Trang contains 1 Buddhist temples.
+By denomination: 1 Maha Nikaya (มหานิกาย).
+
+Temple names in this subdistrict: วัดทุ่งหินผุด (Wat Thung Hin Phut).
+
+## Data Files / ไฟล์ข้อมูล
+
+- [temples.json](temples.json) — All temples in Na Bin La (JSON)
+- [temples.csv](temples.csv) — CSV format
+
+---
+
+← Back to [เมืองตรัง (Mueang Trang)](../)

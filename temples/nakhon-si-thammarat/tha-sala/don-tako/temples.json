@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05800810001",
+    "name": {
+      "th": "วัดหญ้าปล้อง",
+      "en": "Wat Ya Plong"
+    },
+    "address": {
+      "en_full": "Moo 5, Don tako, Tha Sala, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 5 ดอนตะโก ท่าศาลา นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "ดอนตะโก",
+        "en": "Don tako",
+        "slug": "don-tako"
+      },
+      "district": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ya-plong-05800810001"
+    }
+  },
+  {
+    "id": "05800810002",
+    "name": {
+      "th": "วัดจันพอ",
+      "en": "Wat Chan Pho"
+    },
+    "address": {
+      "en_full": "Moo 3, Don tako, Tha Sala, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 3 ดอนตะโก ท่าศาลา นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "ดอนตะโก",
+        "en": "Don tako",
+        "slug": "don-tako"
+      },
+      "district": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-pho-05800810002"
+    }
+  },
+  {
+    "id": "05800810003",
+    "name": {
+      "th": "วัดไทรขาม",
+      "en": "Wat Sai Kham"
+    },
+    "address": {
+      "en_full": "Moo 3, Don tako, Tha Sala, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 3 ดอนตะโก ท่าศาลา นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "ดอนตะโก",
+        "en": "Don tako",
+        "slug": "don-tako"
+      },
+      "district": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-kham-05800810003"
+    }
+  }
+]

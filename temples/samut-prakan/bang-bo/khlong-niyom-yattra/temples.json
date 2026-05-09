@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02110208001",
+    "name": {
+      "th": "วัดนิยมยาตรา",
+      "en": "Wat Niyom Yatra"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Niyom Yattra, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 3 คลองนิยมยาตรา บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "คลองนิยมยาตรา",
+        "en": "Khlong Niyom Yattra",
+        "slug": "khlong-niyom-yattra"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-niyom-yatra-02110208001"
+    }
+  }
+]

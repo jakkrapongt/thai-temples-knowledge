@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02220205001",
+    "name": {
+      "th": "วัดเกาะจิก",
+      "en": "Wat Ko Chik"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Chan, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 1 บางชัน ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "บางชัน",
+        "en": "Bang Chan",
+        "slug": "bang-chan"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-chik-02220205001"
+    }
+  },
+  {
+    "id": "02220205002",
+    "name": {
+      "th": "วัดเทพขาหย่าง",
+      "en": "Wat Thep Kha Yang"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Chan, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 4 บางชัน ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "บางชัน",
+        "en": "Bang Chan",
+        "slug": "bang-chan"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-kha-yang-02220205002"
+    }
+  },
+  {
+    "id": "02220205003",
+    "name": {
+      "th": "วัดบางชัน(อรัญสมุทธาราม)",
+      "en": "Wat Bang Chan"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Chan, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 2 บางชัน ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "บางชัน",
+        "en": "Bang Chan",
+        "slug": "bang-chan"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-chan-02220205003"
+    }
+  }
+]

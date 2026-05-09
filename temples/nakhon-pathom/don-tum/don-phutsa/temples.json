@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730404001",
+    "name": {
+      "th": "วัดดอนพุทรา",
+      "en": "Wat Don Phutsa"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Phutsa, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 3 ดอนพุทรา ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ดอนพุทรา",
+        "en": "Don Phutsa",
+        "slug": "don-phutsa"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phutsa-02730404001"
+    }
+  },
+  {
+    "id": "02730404002",
+    "name": {
+      "th": "วัดหัวถนน",
+      "en": "Wat Hua Thanon"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Phutsa, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 1 ดอนพุทรา ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ดอนพุทรา",
+        "en": "Don Phutsa",
+        "slug": "don-phutsa"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-thanon-02730404002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04301012001",
+    "name": {
+      "th": "วัดด่านคนคบ",
+      "en": "Wat Dan Khon Khop"
+    },
+    "address": {
+      "en_full": "Moo 1, Dan Khla, Non Sung, Nakhon Ratchasima, 30160",
+      "th_full": "หมู่ 1 ด่านคล้า โนนสูง นครราชสีมา 30160",
+      "subdistrict": {
+        "th": "ด่านคล้า",
+        "en": "Dan Khla",
+        "slug": "dan-khla"
+      },
+      "district": {
+        "th": "โนนสูง",
+        "en": "Non Sung",
+        "slug": "non-sung"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dan-khon-khop-04301012001"
+    }
+  },
+  {
+    "id": "04301012002",
+    "name": {
+      "th": "วัดคอนน้อย",
+      "en": "Wat Khon Noi"
+    },
+    "address": {
+      "en_full": "Moo 9, Dan Khla, Non Sung, Nakhon Ratchasima, 30160",
+      "th_full": "หมู่ 9 ด่านคล้า โนนสูง นครราชสีมา 30160",
+      "subdistrict": {
+        "th": "ด่านคล้า",
+        "en": "Dan Khla",
+        "slug": "dan-khla"
+      },
+      "district": {
+        "th": "โนนสูง",
+        "en": "Non Sung",
+        "slug": "non-sung"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khon-noi-04301012002"
+    }
+  },
+  {
+    "id": "04301012003",
+    "name": {
+      "th": "วัดหนองหว้า",
+      "en": "Wat Nong Wa"
+    },
+    "address": {
+      "en_full": "Moo 6, Dan Khla, Non Sung, Nakhon Ratchasima, 30160",
+      "th_full": "หมู่ 6 ด่านคล้า โนนสูง นครราชสีมา 30160",
+      "subdistrict": {
+        "th": "ด่านคล้า",
+        "en": "Dan Khla",
+        "slug": "dan-khla"
+      },
+      "district": {
+        "th": "โนนสูง",
+        "en": "Non Sung",
+        "slug": "non-sung"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-wa-04301012003"
+    }
+  }
+]

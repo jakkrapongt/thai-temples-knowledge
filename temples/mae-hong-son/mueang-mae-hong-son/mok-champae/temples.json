@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03580105001",
+    "name": {
+      "th": "วัดแม่สะงา",
+      "en": "Wat Mae Sanga"
+    },
+    "address": {
+      "en_full": "Moo 2, Mok Champae, Mueang Mae Hong Son, Mae Hong Son, 58000",
+      "th_full": "หมู่ 2 หมอกจำแป่ เมืองแม่ฮ่องสอน แม่ฮ่องสอน 58000",
+      "subdistrict": {
+        "th": "หมอกจำแป่",
+        "en": "Mok Champae",
+        "slug": "mok-champae"
+      },
+      "district": {
+        "th": "เมืองแม่ฮ่องสอน",
+        "en": "Mueang Mae Hong Son",
+        "slug": "mueang-mae-hong-son"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-sanga-03580105001"
+    }
+  },
+  {
+    "id": "03580105002",
+    "name": {
+      "th": "วัดห้วยขาน",
+      "en": "Wat Huai Pha"
+    },
+    "address": {
+      "en_full": "Moo 3, Mok Champae, Mueang Mae Hong Son, Mae Hong Son, 58000",
+      "th_full": "หมู่ 3 หมอกจำแป่ เมืองแม่ฮ่องสอน แม่ฮ่องสอน 58000",
+      "subdistrict": {
+        "th": "หมอกจำแป่",
+        "en": "Mok Champae",
+        "slug": "mok-champae"
+      },
+      "district": {
+        "th": "เมืองแม่ฮ่องสอน",
+        "en": "Mueang Mae Hong Son",
+        "slug": "mueang-mae-hong-son"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-pha-03580105002"
+    }
+  },
+  {
+    "id": "03580105003",
+    "name": {
+      "th": "วัดหมอกจำแป่",
+      "en": "Wat Mok Cham Pae"
+    },
+    "address": {
+      "en_full": "Moo 1, Mok Champae, Mueang Mae Hong Son, Mae Hong Son, 58000",
+      "th_full": "หมู่ 1 หมอกจำแป่ เมืองแม่ฮ่องสอน แม่ฮ่องสอน 58000",
+      "subdistrict": {
+        "th": "หมอกจำแป่",
+        "en": "Mok Champae",
+        "slug": "mok-champae"
+      },
+      "district": {
+        "th": "เมืองแม่ฮ่องสอน",
+        "en": "Mueang Mae Hong Son",
+        "slug": "mueang-mae-hong-son"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mok-cham-pae-03580105003"
+    }
+  }
+]

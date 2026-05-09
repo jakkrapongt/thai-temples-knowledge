@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03540309001",
+    "name": {
+      "th": "วัดแม่ปาน",
+      "en": "Wat Mae Pan"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Pan, Long, Phrae, 54150",
+      "th_full": "หมู่ 2 แม่ปาน ลอง แพร่ 54150",
+      "subdistrict": {
+        "th": "แม่ปาน",
+        "en": "Mae Pan",
+        "slug": "mae-pan"
+      },
+      "district": {
+        "th": "ลอง",
+        "en": "Long",
+        "slug": "long"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-pan-03540309001"
+    }
+  },
+  {
+    "id": "03540309002",
+    "name": {
+      "th": "วัดแก่งหลวง",
+      "en": "Wat Kaeng Luang"
+    },
+    "address": {
+      "en_full": "Moo 5, Mae Pan, Long, Phrae, 54150",
+      "th_full": "หมู่ 5 แม่ปาน ลอง แพร่ 54150",
+      "subdistrict": {
+        "th": "แม่ปาน",
+        "en": "Mae Pan",
+        "slug": "mae-pan"
+      },
+      "district": {
+        "th": "ลอง",
+        "en": "Long",
+        "slug": "long"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeng-luang-03540309002"
+    }
+  },
+  {
+    "id": "03540309003",
+    "name": {
+      "th": "วัดพรหมสวรรค์",
+      "en": "Wat Phra Ha Sawan"
+    },
+    "address": {
+      "en_full": "Moo 6, Mae Pan, Long, Phrae, 54150",
+      "th_full": "หมู่ 6 แม่ปาน ลอง แพร่ 54150",
+      "subdistrict": {
+        "th": "แม่ปาน",
+        "en": "Mae Pan",
+        "slug": "mae-pan"
+      },
+      "district": {
+        "th": "ลอง",
+        "en": "Long",
+        "slug": "long"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-ha-sawan-03540309003"
+    }
+  }
+]

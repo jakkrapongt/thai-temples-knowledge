@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04401204001",
+    "name": {
+      "th": "วัดสระแก้ว",
+      "en": "Wat Sa Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Kao Ngio, Mueang Phon, Khon Kaen, 40120",
+      "th_full": "หมู่ 1 เก่างิ้ว พล ขอนแก่น 40120",
+      "subdistrict": {
+        "th": "เก่างิ้ว",
+        "en": "Kao Ngio",
+        "slug": "kao-ngio"
+      },
+      "district": {
+        "th": "พล",
+        "en": "Mueang Phon",
+        "slug": "mueang-phon"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-04401204001"
+    }
+  },
+  {
+    "id": "04401204002",
+    "name": {
+      "th": "วัดศรีสุธรรม",
+      "en": "Wat Si Sutham"
+    },
+    "address": {
+      "en_full": "Moo 2, Kao Ngio, Mueang Phon, Khon Kaen, 40120",
+      "th_full": "หมู่ 2 เก่างิ้ว พล ขอนแก่น 40120",
+      "subdistrict": {
+        "th": "เก่างิ้ว",
+        "en": "Kao Ngio",
+        "slug": "kao-ngio"
+      },
+      "district": {
+        "th": "พล",
+        "en": "Mueang Phon",
+        "slug": "mueang-phon"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sutham-04401204002"
+    }
+  },
+  {
+    "id": "63140120003",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 3, Kao Ngio, Mueang Phon, Khon Kaen, 40120",
+      "th_full": "หมู่ 3 หนองม่วงใหญ่ เก่างิ้ว พล ขอนแก่น 40120",
+      "subdistrict": {
+        "th": "เก่างิ้ว",
+        "en": "Kao Ngio",
+        "slug": "kao-ngio"
+      },
+      "district": {
+        "th": "พล",
+        "en": "Mueang Phon",
+        "slug": "mueang-phon"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-63140120003"
+    }
+  },
+  {
+    "id": "63240120001",
+    "name": {
+      "th": "วัดป่ามัชฌิมาวาส",
+      "en": "Wat Pa Matchimawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Kao Ngio, Mueang Phon, Khon Kaen, 40120",
+      "th_full": "หมู่ 4 คึมชาด เก่างิ้ว พล ขอนแก่น 40120",
+      "subdistrict": {
+        "th": "เก่างิ้ว",
+        "en": "Kao Ngio",
+        "slug": "kao-ngio"
+      },
+      "district": {
+        "th": "พล",
+        "en": "Mueang Phon",
+        "slug": "mueang-phon"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-matchimawat-63240120001"
+    }
+  }
+]

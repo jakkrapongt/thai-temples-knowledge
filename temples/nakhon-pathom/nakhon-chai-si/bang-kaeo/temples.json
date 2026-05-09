@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730305001",
+    "name": {
+      "th": "วัดบางแก้ว",
+      "en": "Wat Bang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Kaeo, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 1 บางแก้ว นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kaeo-02730305001"
+    }
+  },
+  {
+    "id": "02730305002",
+    "name": {
+      "th": "วัดสิงห์",
+      "en": "Wat Sing"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Kaeo, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 3 บางแก้ว นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-02730305002"
+    }
+  },
+  {
+    "id": "02730305003",
+    "name": {
+      "th": "วัดแก้วเจริญยศ",
+      "en": "Wat Kaeo Charoen Yot"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Kaeo, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 3 บางแก้ว นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-charoen-yot-02730305003"
+    }
+  }
+]

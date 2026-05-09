@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05840609001",
+    "name": {
+      "th": "วัดวิโรจนาราม",
+      "en": "Wat Wirotchanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Mak, Chaiya, Surat Thani, 84110",
+      "th_full": "หมู่ 2 ปากหมาก ไชยา สุราษฎร์ธานี 84110",
+      "subdistrict": {
+        "th": "ปากหมาก",
+        "en": "Pak Mak",
+        "slug": "pak-mak"
+      },
+      "district": {
+        "th": "ไชยา",
+        "en": "Chaiya",
+        "slug": "chaiya"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wirotchanaram-05840609001"
+    }
+  },
+  {
+    "id": "05840609002",
+    "name": {
+      "th": "วัดห้วยตาหมิง",
+      "en": "Wat Hwytahming"
+    },
+    "address": {
+      "en_full": "Moo 6, Pak Mak, Chaiya, Surat Thani, 84110",
+      "th_full": "หมู่ 6 ปากหมาก ไชยา สุราษฎร์ธานี 84110",
+      "subdistrict": {
+        "th": "ปากหมาก",
+        "en": "Pak Mak",
+        "slug": "pak-mak"
+      },
+      "district": {
+        "th": "ไชยา",
+        "en": "Chaiya",
+        "slug": "chaiya"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hwytahming-05840609002"
+    }
+  },
+  {
+    "id": "67184060001",
+    "name": {
+      "th": "วัดนาลุ่มแร่",
+      "en": "Wat Na Lum Rae"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Mak, Chaiya, Surat Thani, 84110",
+      "th_full": "หมู่ 1 ลุ่มแร่ ปากหมาก ไชยา สุราษฎร์ธานี 84110",
+      "subdistrict": {
+        "th": "ปากหมาก",
+        "en": "Pak Mak",
+        "slug": "pak-mak"
+      },
+      "district": {
+        "th": "ไชยา",
+        "en": "Chaiya",
+        "slug": "chaiya"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-lum-rae-67184060001"
+    }
+  }
+]

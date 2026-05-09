@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04321209001",
+    "name": {
+      "th": "วัดน้ำท่วม",
+      "en": "Wat Pho Si Ban Nam Thuam"
+    },
+    "address": {
+      "en_full": "Moo 2, Sano, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 2 สะโน สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "สะโน",
+        "en": "Sano",
+        "slug": "sano"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-ban-nam-thuam-04321209001"
+    }
+  },
+  {
+    "id": "04321209002",
+    "name": {
+      "th": "วัดบูรณ์สะโน",
+      "en": "Wat Bun Sano"
+    },
+    "address": {
+      "en_full": "Moo 1, Sano, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 1 สะโน สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "สะโน",
+        "en": "Sano",
+        "slug": "sano"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-sano-04321209002"
+    }
+  },
+  {
+    "id": "04321209003",
+    "name": {
+      "th": "วัดแสงธรรม",
+      "en": "Wat Saeng Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Sano, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 7 นายาว สะโน สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "สะโน",
+        "en": "Sano",
+        "slug": "sano"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-tham-04321209003"
+    }
+  },
+  {
+    "id": "04321209004",
+    "name": {
+      "th": "วัดป่าบ้านสะโน",
+      "en": "Wat Pa Ban Sano"
+    },
+    "address": {
+      "en_full": "Moo 1, Sano, Samrong Thap, Surin, 32170",
+      "th_full": "หมู่ 1 สะโน สำโรงทาบ สุรินทร์ 32170",
+      "subdistrict": {
+        "th": "สะโน",
+        "en": "Sano",
+        "slug": "sano"
+      },
+      "district": {
+        "th": "สำโรงทาบ",
+        "en": "Samrong Thap",
+        "slug": "samrong-thap"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ban-sano-04321209004"
+    }
+  }
+]

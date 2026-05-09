@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860409001",
+    "name": {
+      "th": "วัดสว่างมนัส",
+      "en": "Wat Sawang manat"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Nam, Lang Suan, Chumphon, 86150",
+      "th_full": "หมู่ 1 ปากน้ำ หลังสวน ชุมพร 86150",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-manat-05860409001"
+    }
+  },
+  {
+    "id": "05860409002",
+    "name": {
+      "th": "วัดแหลมสน",
+      "en": "Wat Laem Son"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Nam, Lang Suan, Chumphon, 86150",
+      "th_full": "หมู่ 3 ปากน้ำ หลังสวน ชุมพร 86150",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-son-05860409002"
+    }
+  }
+]

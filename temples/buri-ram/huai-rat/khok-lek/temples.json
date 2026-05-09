@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04311602003",
+    "name": {
+      "th": "วัดบ้านถนน-กระสัง",
+      "en": "Wat Ban Thanon-Krasang"
+    },
+    "address": {
+      "en_full": "169, Moo 4, Khok Lek, Huai Rat, Buri Ram, 31000",
+      "th_full": "169 หมู่ 4 ถนน โคกเหล็ก ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "โคกเหล็ก",
+        "en": "Khok Lek",
+        "slug": "khok-lek"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thanon-krasang-04311602003"
+    }
+  },
+  {
+    "id": "65131160001",
+    "name": {
+      "th": "วัดโคกขมิ้นมังคลาราม",
+      "en": "Wat Khok Khamin Mangkalaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Khok Lek, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 8 โคกขมิ้น โคกเหล็ก ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "โคกเหล็ก",
+        "en": "Khok Lek",
+        "slug": "khok-lek"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-khamin-mangkalaram-65131160001"
+    }
+  }
+]

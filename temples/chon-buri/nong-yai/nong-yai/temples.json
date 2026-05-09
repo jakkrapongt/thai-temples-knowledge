@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02200301001",
+    "name": {
+      "th": "วัดหนองใหญ่ศิริธรรม",
+      "en": "Wat Nong Yai Siritham"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Yai, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 1 หนองใหญ่ หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yai-siritham-02200301001"
+    }
+  },
+  {
+    "id": "66120030001",
+    "name": {
+      "th": "วัดหนองผักหนามราษฎร์บำรุง",
+      "en": "Wat Nong Phak Nam"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Yai, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 3 หนองผักหนาม หนองใหญ่ หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phak-nam-66120030001"
+    }
+  }
+]

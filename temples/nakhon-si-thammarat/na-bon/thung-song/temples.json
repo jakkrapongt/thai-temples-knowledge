@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801002001",
+    "name": {
+      "th": "วัดหนองดี",
+      "en": "Wat Nong Di"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Song, Na Bon, Nakhon Si Thammarat, 80220",
+      "th_full": "หมู่ 1 ทุ่งสง นาบอน นครศรีธรรมราช 80220",
+      "subdistrict": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "district": {
+        "th": "นาบอน",
+        "en": "Na Bon",
+        "slug": "na-bon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-di-05801002001"
+    }
+  },
+  {
+    "id": "05801002002",
+    "name": {
+      "th": "วัดทุ่งยวน",
+      "en": "Wat Thung Yuan"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Song, Na Bon, Nakhon Si Thammarat, 80220",
+      "th_full": "หมู่ 3 ทุ่งยวน ทุ่งสง นาบอน นครศรีธรรมราช 80220",
+      "subdistrict": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "district": {
+        "th": "นาบอน",
+        "en": "Na Bon",
+        "slug": "na-bon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-yuan-05801002002"
+    }
+  },
+  {
+    "id": "05801002003",
+    "name": {
+      "th": "วัดสุวรรณคีรีวงศาราม",
+      "en": "Wat Suwan Khiri Wongsa Ram"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Song, Na Bon, Nakhon Si Thammarat, 80220",
+      "th_full": "หมู่ 6 ทุ่งสง นาบอน นครศรีธรรมราช 80220",
+      "subdistrict": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "district": {
+        "th": "นาบอน",
+        "en": "Na Bon",
+        "slug": "na-bon"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khiri-wongsa-ram-05801002003"
+    }
+  }
+]

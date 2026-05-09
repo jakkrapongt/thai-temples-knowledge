@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03650110001",
+    "name": {
+      "th": "วัดแสงดาว",
+      "en": "Wat Saeng Dao"
+    },
+    "address": {
+      "en_full": "Moo 6, Pak Thok, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 6 ปากโทก เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ปากโทก",
+        "en": "Pak Thok",
+        "slug": "pak-thok"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-dao-03650110001"
+    }
+  },
+  {
+    "id": "03650110003",
+    "name": {
+      "th": "วัดไผ่ค่อมรัตนาราม",
+      "en": "Wat Phai Khom Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Thok, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 1 ปากโทก เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ปากโทก",
+        "en": "Pak Thok",
+        "slug": "pak-thok"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-khom-watthanaram-03650110003"
+    }
+  },
+  {
+    "id": "03650110004",
+    "name": {
+      "th": "วัดป่าสัก",
+      "en": "Wat Pa Sak"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Thok, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 2 ปากโทก เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ปากโทก",
+        "en": "Pak Thok",
+        "slug": "pak-thok"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sak-03650110004"
+    }
+  }
+]

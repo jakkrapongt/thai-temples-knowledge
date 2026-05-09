@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02250103001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 4, Wat Bot, Mueang Prachin Buri, Prachin Buri, 25000",
+      "th_full": "หมู่ 4 วัดโบสถ์ เมืองปราจีนบุรี ปราจีนบุรี 25000",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "เมืองปราจีนบุรี",
+        "en": "Mueang Prachin Buri",
+        "slug": "mueang-prachin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-02250103001"
+    }
+  },
+  {
+    "id": "02250103002",
+    "name": {
+      "th": "วัดสันทรีย์",
+      "en": "Wat San Si"
+    },
+    "address": {
+      "en_full": "Moo 9, Wat Bot, Mueang Prachin Buri, Prachin Buri, 25000",
+      "th_full": "หมู่ 9 วัดโบสถ์ เมืองปราจีนบุรี ปราจีนบุรี 25000",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "เมืองปราจีนบุรี",
+        "en": "Mueang Prachin Buri",
+        "slug": "mueang-prachin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-si-02250103002"
+    }
+  },
+  {
+    "id": "02250103003",
+    "name": {
+      "th": "วัดต้นสะตือ",
+      "en": "Wat Ton Satue"
+    },
+    "address": {
+      "en_full": "Moo 6, Wat Bot, Mueang Prachin Buri, Prachin Buri, 25000",
+      "th_full": "หมู่ 6 วัดโบสถ์ เมืองปราจีนบุรี ปราจีนบุรี 25000",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "เมืองปราจีนบุรี",
+        "en": "Mueang Prachin Buri",
+        "slug": "mueang-prachin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-satue-02250103003"
+    }
+  },
+  {
+    "id": "02250103004",
+    "name": {
+      "th": "วัดนาบุญเฉลิมราษฎร์",
+      "en": "Wat Na Bun Chaloem Rat"
+    },
+    "address": {
+      "en_full": "Moo 8, Wat Bot, Mueang Prachin Buri, Prachin Buri, 25000",
+      "th_full": "หมู่ 8 วัดโบสถ์ เมืองปราจีนบุรี ปราจีนบุรี 25000",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "เมืองปราจีนบุรี",
+        "en": "Mueang Prachin Buri",
+        "slug": "mueang-prachin-buri"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-bun-chaloem-rat-02250103004"
+    }
+  }
+]

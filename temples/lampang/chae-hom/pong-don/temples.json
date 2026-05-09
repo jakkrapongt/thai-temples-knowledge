@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03520603001",
+    "name": {
+      "th": "วัดแม่ตาหลวง",
+      "en": "Wat Mae Ta Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Pong Don, Chae Hom, Lampang, 52120",
+      "th_full": "หมู่ 1 ปงดอน แจ้ห่ม ลำปาง 52120",
+      "subdistrict": {
+        "th": "ปงดอน",
+        "en": "Pong Don",
+        "slug": "pong-don"
+      },
+      "district": {
+        "th": "แจ้ห่ม",
+        "en": "Chae Hom",
+        "slug": "chae-hom"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-ta-luang-03520603001"
+    }
+  },
+  {
+    "id": "03520603002",
+    "name": {
+      "th": "วัดแม่ตาใน",
+      "en": "Wat Mae Ta Nai"
+    },
+    "address": {
+      "en_full": "Moo 6, Pong Don, Chae Hom, Lampang, 52120",
+      "th_full": "หมู่ 6 ปงดอน แจ้ห่ม ลำปาง 52120",
+      "subdistrict": {
+        "th": "ปงดอน",
+        "en": "Pong Don",
+        "slug": "pong-don"
+      },
+      "district": {
+        "th": "แจ้ห่ม",
+        "en": "Chae Hom",
+        "slug": "chae-hom"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-ta-nai-03520603002"
+    }
+  },
+  {
+    "id": "03520603003",
+    "name": {
+      "th": "วัดบ้านไฮ",
+      "en": "Wat Ban Hai"
+    },
+    "address": {
+      "en_full": "Moo 3, Pong Don, Chae Hom, Lampang, 52120",
+      "th_full": "หมู่ 3 ปงดอน แจ้ห่ม ลำปาง 52120",
+      "subdistrict": {
+        "th": "ปงดอน",
+        "en": "Pong Don",
+        "slug": "pong-don"
+      },
+      "district": {
+        "th": "แจ้ห่ม",
+        "en": "Chae Hom",
+        "slug": "chae-hom"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-hai-03520603003"
+    }
+  },
+  {
+    "id": "03520603004",
+    "name": {
+      "th": "วัดม่อนเจริญธรรม",
+      "en": "Wat Mon Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Pong Don, Chae Hom, Lampang, 52120",
+      "th_full": "หมู่ 2 ปงดอน แจ้ห่ม ลำปาง 52120",
+      "subdistrict": {
+        "th": "ปงดอน",
+        "en": "Pong Don",
+        "slug": "pong-don"
+      },
+      "district": {
+        "th": "แจ้ห่ม",
+        "en": "Chae Hom",
+        "slug": "chae-hom"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mon-charoen-tham-03520603004"
+    }
+  }
+]

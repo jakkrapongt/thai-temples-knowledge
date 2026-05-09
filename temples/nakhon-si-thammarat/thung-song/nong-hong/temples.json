@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800903001",
+    "name": {
+      "th": "วัดคงคาเจริญ",
+      "en": "Wat Khongkha Charoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Hong, Thung Song, Nakhon Si Thammarat, 80110",
+      "th_full": "หมู่ 2 หนองหงส์ ทุ่งสง นครศรีธรรมราช 80110",
+      "subdistrict": {
+        "th": "หนองหงส์",
+        "en": "Nong Hong",
+        "slug": "nong-hong"
+      },
+      "district": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-charoen-05800903001"
+    }
+  },
+  {
+    "id": "63180090001",
+    "name": {
+      "th": "วัดควนไม้แดง",
+      "en": "Wat Khuan Mai Daeng"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Hong, Thung Song, Nakhon Si Thammarat, 80110",
+      "th_full": "หมู่ 8 ควนไม้แดง หนองหงส์ ทุ่งสง นครศรีธรรมราช 80110",
+      "subdistrict": {
+        "th": "หนองหงส์",
+        "en": "Nong Hong",
+        "slug": "nong-hong"
+      },
+      "district": {
+        "th": "ทุ่งสง",
+        "en": "Thung Song",
+        "slug": "thung-song"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-mai-daeng-63180090001"
+    }
+  }
+]

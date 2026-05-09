@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141404001",
+    "name": {
+      "th": "วัดนางชี",
+      "en": "Wat Nang Chi"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Hip, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 9 บ้านหีบ อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "บ้านหีบ",
+        "en": "Ban Hip",
+        "slug": "ban-hip"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-chi-02141404001"
+    }
+  },
+  {
+    "id": "02141404002",
+    "name": {
+      "th": "วัดบ้านหีบ",
+      "en": "Wat Ban Hip"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Hip, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 1 บ้านหีบ อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "บ้านหีบ",
+        "en": "Ban Hip",
+        "slug": "ban-hip"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-hip-02141404002"
+    }
+  },
+  {
+    "id": "02141404003",
+    "name": {
+      "th": "วัดเสนานิมิต",
+      "en": "Wat Sena Nimit"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Hip, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 6 บ้านหีบ อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "บ้านหีบ",
+        "en": "Ban Hip",
+        "slug": "ban-hip"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sena-nimit-02141404003"
+    }
+  }
+]

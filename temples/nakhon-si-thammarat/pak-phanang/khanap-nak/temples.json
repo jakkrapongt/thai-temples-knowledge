@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801218001",
+    "name": {
+      "th": "วัดขนาบนาก",
+      "en": "Wat Khanap Nak"
+    },
+    "address": {
+      "en_full": "Moo 1, Khanap Nak, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 1 ขนาบนาก ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "ขนาบนาก",
+        "en": "Khanap Nak",
+        "slug": "khanap-nak"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khanap-nak-05801218001"
+    }
+  },
+  {
+    "id": "05801218002",
+    "name": {
+      "th": "วัดบางอุดม",
+      "en": "Wat Bang Udom"
+    },
+    "address": {
+      "en_full": "Moo 6, Khanap Nak, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 6 ขนาบนาก ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "ขนาบนาก",
+        "en": "Khanap Nak",
+        "slug": "khanap-nak"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-udom-05801218002"
+    }
+  },
+  {
+    "id": "05801218003",
+    "name": {
+      "th": "วัดโคกมะม่วง",
+      "en": "Wat Khok Mamuang"
+    },
+    "address": {
+      "en_full": "Moo 7, Khanap Nak, Pak Phanang, Nakhon Si Thammarat, 80140",
+      "th_full": "หมู่ 7 ขนาบนาก ปากพนัง นครศรีธรรมราช 80140",
+      "subdistrict": {
+        "th": "ขนาบนาก",
+        "en": "Khanap Nak",
+        "slug": "khanap-nak"
+      },
+      "district": {
+        "th": "ปากพนัง",
+        "en": "Pak Phanang",
+        "slug": "pak-phanang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-mamuang-05801218003"
+    }
+  }
+]

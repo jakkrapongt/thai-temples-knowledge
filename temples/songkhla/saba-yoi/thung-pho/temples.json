@@ -1,0 +1,39 @@
+[
+  {
+    "id": "67190060001",
+    "name": {
+      "th": "วัดตะเคียนทอง",
+      "en": "Wat Takhian Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Thung Pho, Saba Yoi, Songkhla, 90210",
+      "th_full": "หมู่ 7 ซาว ทุ่งพอ สะบ้าย้อย สงขลา 90210",
+      "subdistrict": {
+        "th": "ทุ่งพอ",
+        "en": "Thung Pho",
+        "slug": "thung-pho"
+      },
+      "district": {
+        "th": "สะบ้าย้อย",
+        "en": "Saba Yoi",
+        "slug": "saba-yoi"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takhian-thong-67190060001"
+    }
+  }
+]

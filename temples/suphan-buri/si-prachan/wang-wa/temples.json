@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02720507001",
+    "name": {
+      "th": "วัดเกาะ",
+      "en": "Wat Ko Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Wa, Si Prachan, Suphan Buri, 72140",
+      "th_full": "หมู่ 5 วังหว้า ศรีประจันต์ สุพรรณบุรี 72140",
+      "subdistrict": {
+        "th": "วังหว้า",
+        "en": "Wang Wa",
+        "slug": "wang-wa"
+      },
+      "district": {
+        "th": "ศรีประจันต์",
+        "en": "Si Prachan",
+        "slug": "si-prachan"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-pho-thong-02720507001"
+    }
+  },
+  {
+    "id": "02720507002",
+    "name": {
+      "th": "วัดดงขี้เหล็ก",
+      "en": "Wat Dong Khilek"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Wa, Si Prachan, Suphan Buri, 72140",
+      "th_full": "หมู่ 3 วังหว้า ศรีประจันต์ สุพรรณบุรี 72140",
+      "subdistrict": {
+        "th": "วังหว้า",
+        "en": "Wang Wa",
+        "slug": "wang-wa"
+      },
+      "district": {
+        "th": "ศรีประจันต์",
+        "en": "Si Prachan",
+        "slug": "si-prachan"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-khilek-02720507002"
+    }
+  },
+  {
+    "id": "02720507003",
+    "name": {
+      "th": "วัดคลองชะโด",
+      "en": "Wat Khlong Chato"
+    },
+    "address": {
+      "en_full": "Moo 7, Wang Wa, Si Prachan, Suphan Buri, 72140",
+      "th_full": "หมู่ 7 วังหว้า ศรีประจันต์ สุพรรณบุรี 72140",
+      "subdistrict": {
+        "th": "วังหว้า",
+        "en": "Wang Wa",
+        "slug": "wang-wa"
+      },
+      "district": {
+        "th": "ศรีประจันต์",
+        "en": "Si Prachan",
+        "slug": "si-prachan"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-chato-02720507003"
+    }
+  }
+]

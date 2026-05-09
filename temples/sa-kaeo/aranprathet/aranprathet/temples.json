@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04270601001",
+    "name": {
+      "th": "วัดหลวงอรัญญ์",
+      "en": "Wat Luang Aran"
+    },
+    "address": {
+      "en_full": "Aranprathet, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "อรัญประเทศ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-aran-04270601001"
+    }
+  },
+  {
+    "id": "04270601002",
+    "name": {
+      "th": "วัดวังปลาตอง",
+      "en": "Wat Wang Pla Tong"
+    },
+    "address": {
+      "en_full": "Aranprathet, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "อรัญประเทศ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-pla-tong-04270601002"
+    }
+  }
+]

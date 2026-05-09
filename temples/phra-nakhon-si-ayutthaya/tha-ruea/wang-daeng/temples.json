@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140206001",
+    "name": {
+      "th": "วัดวังแดงใต้",
+      "en": "Wat Wang Daeng Tai"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Daeng, Tha Ruea, Phra Nakhon Si Ayutthaya, 13130",
+      "th_full": "หมู่ 3 วังแดง ท่าเรือ พระนครศรีอยุธยา 13130",
+      "subdistrict": {
+        "th": "วังแดง",
+        "en": "Wang Daeng",
+        "slug": "wang-daeng"
+      },
+      "district": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-daeng-tai-02140206001"
+    }
+  },
+  {
+    "id": "02140206002",
+    "name": {
+      "th": "วัดบึง",
+      "en": "Wat Bueng"
+    },
+    "address": {
+      "en_full": "Moo 8, Wang Daeng, Tha Ruea, Phra Nakhon Si Ayutthaya, 13130",
+      "th_full": "หมู่ 8 วังแดง ท่าเรือ พระนครศรีอยุธยา 13130",
+      "subdistrict": {
+        "th": "วังแดง",
+        "en": "Wang Daeng",
+        "slug": "wang-daeng"
+      },
+      "district": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-02140206002"
+    }
+  },
+  {
+    "id": "02140206003",
+    "name": {
+      "th": "วัดวังแดงเหนือ",
+      "en": "Wat Wang Daeng Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Daeng, Tha Ruea, Phra Nakhon Si Ayutthaya, 13130",
+      "th_full": "หมู่ 2 วังแดง ท่าเรือ พระนครศรีอยุธยา 13130",
+      "subdistrict": {
+        "th": "วังแดง",
+        "en": "Wang Daeng",
+        "slug": "wang-daeng"
+      },
+      "district": {
+        "th": "ท่าเรือ",
+        "en": "Tha Ruea",
+        "slug": "tha-ruea"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-daeng-nuea-02140206003"
+    }
+  }
+]

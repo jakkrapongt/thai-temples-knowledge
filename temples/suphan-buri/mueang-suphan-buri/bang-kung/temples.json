@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720115001",
+    "name": {
+      "th": "วัดอัมพวนาราม",
+      "en": "Wat Ampha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Kung, Mueang Suphan Buri, Suphan Buri, 72210",
+      "th_full": "หมู่ 1 บางกุ้ง เมืองสุพรรณบุรี สุพรรณบุรี 72210",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ampha-wanaram-02720115001"
+    }
+  },
+  {
+    "id": "02720115002",
+    "name": {
+      "th": "วัดบางกุ้ง",
+      "en": "Wat Bang Kung"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kung, Mueang Suphan Buri, Suphan Buri, 72210",
+      "th_full": "หมู่ 4 บางกุ้ง เมืองสุพรรณบุรี สุพรรณบุรี 72210",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kung-02720115002"
+    }
+  }
+]

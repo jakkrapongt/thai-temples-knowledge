@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05801903001",
+    "name": {
+      "th": "วัดสมควร",
+      "en": "Wat Somkhuan"
+    },
+    "address": {
+      "en_full": "Moo 6, Khuan Nong Khwa, Chulabhorn, Nakhon Si Thammarat, 80130",
+      "th_full": "หมู่ 6 ควนหนองคว้า จุฬาภรณ์ นครศรีธรรมราช 80130",
+      "subdistrict": {
+        "th": "ควนหนองคว้า",
+        "en": "Khuan Nong Khwa",
+        "slug": "khuan-nong-khwa"
+      },
+      "district": {
+        "th": "จุฬาภรณ์",
+        "en": "Chulabhorn",
+        "slug": "chulabhorn"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-somkhuan-05801903001"
+    }
+  }
+]

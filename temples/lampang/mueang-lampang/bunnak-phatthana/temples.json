@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03520109010",
+    "name": {
+      "th": "วัดพุทธสันติวิเวก",
+      "en": "Wat Phuttha Santiwek"
+    },
+    "address": {
+      "en_full": "Moo 12, Bunnak Phatthana, Mueang Lampang, Lampang, 52000",
+      "th_full": "หมู่ 12 บุญนาคพัฒนา เมืองลำปาง ลำปาง 52000",
+      "subdistrict": {
+        "th": "บุญนาคพัฒนา",
+        "en": "Bunnak Phatthana",
+        "slug": "bunnak-phatthana"
+      },
+      "district": {
+        "th": "เมืองลำปาง",
+        "en": "Mueang Lampang",
+        "slug": "mueang-lampang"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-santiwek-03520109010"
+    }
+  },
+  {
+    "id": "03520119001",
+    "name": {
+      "th": "วัดป่าธรรมรังสี",
+      "en": "Wat Pa Thamma Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 9, Bunnak Phatthana, Mueang Lampang, Lampang, 52000",
+      "th_full": "หมู่ 9 บุญนาคพัฒนา เมืองลำปาง ลำปาง 52000",
+      "subdistrict": {
+        "th": "บุญนาคพัฒนา",
+        "en": "Bunnak Phatthana",
+        "slug": "bunnak-phatthana"
+      },
+      "district": {
+        "th": "เมืองลำปาง",
+        "en": "Mueang Lampang",
+        "slug": "mueang-lampang"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thamma-rangsi-03520119001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140416001",
+    "name": {
+      "th": "วัดท่าซุงทักษิณาราม",
+      "en": "Wat Tha Sung Thaksinaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Mai Tra, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 6 ไม้ตรา บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ไม้ตรา",
+        "en": "Mai Tra",
+        "slug": "mai-tra"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sung-thaksinaram-02140416001"
+    }
+  },
+  {
+    "id": "02140416002",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 11, Mai Tra, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 11 ไม้ตรา บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ไม้ตรา",
+        "en": "Mai Tra",
+        "slug": "mai-tra"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-satthatham-02140416002"
+    }
+  },
+  {
+    "id": "02140416003",
+    "name": {
+      "th": "วัดไม้ตราสมาชิการาม",
+      "en": "Wat Mai Tra Samachikaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Mai Tra, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 7 ไม้ตรา บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ไม้ตรา",
+        "en": "Mai Tra",
+        "slug": "mai-tra"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-tra-samachikaram-02140416003"
+    }
+  }
+]

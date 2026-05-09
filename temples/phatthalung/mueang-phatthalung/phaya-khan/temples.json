@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930115001",
+    "name": {
+      "th": "วัดควนถบ",
+      "en": "Wat Khuan Thop"
+    },
+    "address": {
+      "en_full": "Moo 4, Phaya Khan, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 4 พญาขัน เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "พญาขัน",
+        "en": "Phaya Khan",
+        "slug": "phaya-khan"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-thop-05930115001"
+    }
+  },
+  {
+    "id": "05930115003",
+    "name": {
+      "th": "วัดเขาแดงตะวันออก",
+      "en": "Wat Khao Daeng Tawan Tok"
+    },
+    "address": {
+      "en_full": "Moo 5, Phaya Khan, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 5 พญาขัน เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "พญาขัน",
+        "en": "Phaya Khan",
+        "slug": "phaya-khan"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-daeng-tawan-tok-05930115003"
+    }
+  }
+]

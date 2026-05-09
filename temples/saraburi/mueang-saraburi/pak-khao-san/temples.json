@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02190110001",
+    "name": {
+      "th": "วัดปากข้าวสารเหนือ",
+      "en": "Wat Pak Khao San Nuea"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Khao San, Mueang Saraburi, Saraburi, 18000",
+      "th_full": "หมู่ 1 ปากข้าวสาร เมืองสระบุรี สระบุรี 18000",
+      "subdistrict": {
+        "th": "ปากข้าวสาร",
+        "en": "Pak Khao San",
+        "slug": "pak-khao-san"
+      },
+      "district": {
+        "th": "เมืองสระบุรี",
+        "en": "Mueang Saraburi",
+        "slug": "mueang-saraburi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khao-san-nuea-02190110001"
+    }
+  },
+  {
+    "id": "02190110002",
+    "name": {
+      "th": "วัดปากข้าวสารใต้",
+      "en": "Wat Pak Khao San Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Khao San, Mueang Saraburi, Saraburi, 18000",
+      "th_full": "หมู่ 1 ปากข้าวสาร เมืองสระบุรี สระบุรี 18000",
+      "subdistrict": {
+        "th": "ปากข้าวสาร",
+        "en": "Pak Khao San",
+        "slug": "pak-khao-san"
+      },
+      "district": {
+        "th": "เมืองสระบุรี",
+        "en": "Mueang Saraburi",
+        "slug": "mueang-saraburi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khao-san-tai-02190110002"
+    }
+  },
+  {
+    "id": "02190110003",
+    "name": {
+      "th": "วัดสุวรรณคีรี",
+      "en": "Wat Suwan Khiri"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Khao San, Mueang Saraburi, Saraburi, 18000",
+      "th_full": "หมู่ 4 ปากข้าวสาร เมืองสระบุรี สระบุรี 18000",
+      "subdistrict": {
+        "th": "ปากข้าวสาร",
+        "en": "Pak Khao San",
+        "slug": "pak-khao-san"
+      },
+      "district": {
+        "th": "เมืองสระบุรี",
+        "en": "Mueang Saraburi",
+        "slug": "mueang-saraburi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khiri-02190110003"
+    }
+  }
+]

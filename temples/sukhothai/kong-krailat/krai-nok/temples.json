@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640403001",
+    "name": {
+      "th": "วัดคุ้งยาง",
+      "en": "Wat Khung Yang"
+    },
+    "address": {
+      "en_full": "Moo 4, Krai Nok, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 4 ไกรนอก กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "ไกรนอก",
+        "en": "Krai Nok",
+        "slug": "krai-nok"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khung-yang-03640403001"
+    }
+  },
+  {
+    "id": "03640403002",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 1, Krai Nok, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 1 ไกรนอก กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "ไกรนอก",
+        "en": "Krai Nok",
+        "slug": "krai-nok"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-03640403002"
+    }
+  },
+  {
+    "id": "03640403003",
+    "name": {
+      "th": "วัดดอนแค",
+      "en": "Wat Don Khae"
+    },
+    "address": {
+      "en_full": "Moo 7, Krai Nok, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 7 ไกรนอก กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "ไกรนอก",
+        "en": "Krai Nok",
+        "slug": "krai-nok"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khae-03640403003"
+    }
+  }
+]

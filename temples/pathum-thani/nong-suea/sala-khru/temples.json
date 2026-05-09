@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130406001",
+    "name": {
+      "th": "วัดปทุมนายก",
+      "en": "Wat Tathum Nayok"
+    },
+    "address": {
+      "en_full": "Moo 12, Sala Khru, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 12 ศาลาครุ หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "ศาลาครุ",
+        "en": "Sala Khru",
+        "slug": "sala-khru"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tathum-nayok-02130406001"
+    }
+  },
+  {
+    "id": "63113040001",
+    "name": {
+      "th": "วัดธรรมธุราราม",
+      "en": "Wat Thammathuraram"
+    },
+    "address": {
+      "en_full": "Moo 10, Sala Khru, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 10 แสนจำหน่าย ศาลาครุ หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "ศาลาครุ",
+        "en": "Sala Khru",
+        "slug": "sala-khru"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammathuraram-63113040001"
+    }
+  }
+]

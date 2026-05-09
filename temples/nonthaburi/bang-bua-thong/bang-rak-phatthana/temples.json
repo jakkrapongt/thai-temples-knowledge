@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02120408001",
+    "name": {
+      "th": "วัดบางไผ่",
+      "en": "bangpai temple"
+    },
+    "address": {
+      "en_full": "Moo 15, Bang Rak Phatthana, Bang Bua Thong, Nonthaburi, 11110",
+      "th_full": "หมู่ 15 บางรักพัฒนา บางบัวทอง นนทบุรี 11110",
+      "subdistrict": {
+        "th": "บางรักพัฒนา",
+        "en": "Bang Rak Phatthana",
+        "slug": "bang-rak-phatthana"
+      },
+      "district": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11110"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/bangpai-temple-02120408001"
+    }
+  },
+  {
+    "id": "02120408002",
+    "name": {
+      "th": "วัดไผ่เหลือง",
+      "en": "Wat Phai Lueang"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Rak Phatthana, Bang Bua Thong, Nonthaburi, 11110",
+      "th_full": "หมู่ 2 บางรักพัฒนา บางบัวทอง นนทบุรี 11110",
+      "subdistrict": {
+        "th": "บางรักพัฒนา",
+        "en": "Bang Rak Phatthana",
+        "slug": "bang-rak-phatthana"
+      },
+      "district": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lueang-02120408002"
+    }
+  }
+]

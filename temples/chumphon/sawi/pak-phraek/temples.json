@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860705001",
+    "name": {
+      "th": "วัดดอนสะท้อน",
+      "en": "Wat Don Sa Thaon"
+    },
+    "address": {
+      "en_full": "Moo 6, Pak Phraek, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 6 ปากแพรก สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "ปากแพรก",
+        "en": "Pak Phraek",
+        "slug": "pak-phraek"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sa-thaon-05860705001"
+    }
+  },
+  {
+    "id": "05860705002",
+    "name": {
+      "th": "วัดเชิงคีรี",
+      "en": "Wat Choeng Khiri"
+    },
+    "address": {
+      "en_full": "Moo 5, Pak Phraek, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 5 ปากแพรก สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "ปากแพรก",
+        "en": "Pak Phraek",
+        "slug": "pak-phraek"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-khiri-05860705002"
+    }
+  },
+  {
+    "id": "05860705003",
+    "name": {
+      "th": "วัดบ้านไร่ล่าง",
+      "en": "Wat Ban Rai Lang"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Phraek, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 1 ปากแพรก สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "ปากแพรก",
+        "en": "Pak Phraek",
+        "slug": "pak-phraek"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rai-lang-05860705003"
+    }
+  }
+]

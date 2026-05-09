@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02200114001",
+    "name": {
+      "th": "วัดใหม่เกตุงาม",
+      "en": "Wat Mai Ket Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Puek, Mueang Chon Buri, Chon Buri, 20130",
+      "th_full": "หมู่ 2 บ้านปึก เมืองชลบุรี ชลบุรี 20130",
+      "subdistrict": {
+        "th": "บ้านปึก",
+        "en": "Ban Puek",
+        "slug": "ban-puek"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-ket-ngam-02200114001"
+    }
+  }
+]

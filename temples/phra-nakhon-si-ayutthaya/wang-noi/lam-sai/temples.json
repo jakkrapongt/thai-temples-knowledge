@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141104001",
+    "name": {
+      "th": "วัดกุฎีประสิทธิ์",
+      "en": "Wat Kuti Prasit"
+    },
+    "address": {
+      "en_full": "Moo 1, Lam Sai, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 1 ลำไทร วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "ลำไทร",
+        "en": "Lam Sai",
+        "slug": "lam-sai"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kuti-prasit-02141104001"
+    }
+  },
+  {
+    "id": "02141104002",
+    "name": {
+      "th": "วัดลาดทราย",
+      "en": "Wat Lat Sai"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Sai, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "หมู่ 4 ลำไทร วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "ลำไทร",
+        "en": "Lam Sai",
+        "slug": "lam-sai"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-sai-02141104002"
+    }
+  },
+  {
+    "id": "63114110001",
+    "name": {
+      "th": "วัดมหาจุฬาลงกรณราชูทิศ",
+      "en": "Wat Maha Chulalongkorn Rachuthit"
+    },
+    "address": {
+      "en_full": "79, Moo 1, Phhloythin Road, Lam Sai, Wang Noi, Phra Nakhon Si Ayutthaya, 13170",
+      "th_full": "79 หมู่ 1 ถนนพหลโยธิน ลำไทร วังน้อย พระนครศรีอยุธยา 13170",
+      "subdistrict": {
+        "th": "ลำไทร",
+        "en": "Lam Sai",
+        "slug": "lam-sai"
+      },
+      "district": {
+        "th": "วังน้อย",
+        "en": "Wang Noi",
+        "slug": "wang-noi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-chulalongkorn-rachuthit-63114110001"
+    }
+  }
+]

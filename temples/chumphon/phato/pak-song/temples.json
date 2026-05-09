@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05860602001",
+    "name": {
+      "th": "วัดหทัยนเรศวร์",
+      "en": "Wat Hthaynerswr"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Song, Phato, Chumphon, 86180",
+      "th_full": "หมู่ 3 ปากทรง พะโต๊ะ ชุมพร 86180",
+      "subdistrict": {
+        "th": "ปากทรง",
+        "en": "Pak Song",
+        "slug": "pak-song"
+      },
+      "district": {
+        "th": "พะโต๊ะ",
+        "en": "Phato",
+        "slug": "phato"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hthaynerswr-05860602001"
+    }
+  }
+]

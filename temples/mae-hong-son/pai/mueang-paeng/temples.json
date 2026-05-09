@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03580306001",
+    "name": {
+      "th": "วัดศรีวิชัย",
+      "en": "Wat Si Wichai"
+    },
+    "address": {
+      "en_full": "Moo 1, Mueang Paeng, Pai, Mae Hong Son, 58130",
+      "th_full": "หมู่ 1 เมืองแปง ปาย แม่ฮ่องสอน 58130",
+      "subdistrict": {
+        "th": "เมืองแปง",
+        "en": "Mueang Paeng",
+        "slug": "mueang-paeng"
+      },
+      "district": {
+        "th": "ปาย",
+        "en": "Pai",
+        "slug": "pai"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-wichai-03580306001"
+    }
+  },
+  {
+    "id": "03580306002",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Chai Mongkhon (Sop Sa)"
+    },
+    "address": {
+      "en_full": "Moo 4, Mueang Paeng, Pai, Mae Hong Son, 58130",
+      "th_full": "หมู่ 4 เมืองแปง ปาย แม่ฮ่องสอน 58130",
+      "subdistrict": {
+        "th": "เมืองแปง",
+        "en": "Mueang Paeng",
+        "slug": "mueang-paeng"
+      },
+      "district": {
+        "th": "ปาย",
+        "en": "Pai",
+        "slug": "pai"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-sop-sa-03580306002"
+    }
+  },
+  {
+    "id": "03580306003",
+    "name": {
+      "th": "วัดใหม่เมืองแปง",
+      "en": "Wat Mai Mueang Paeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Mueang Paeng, Pai, Mae Hong Son, 58130",
+      "th_full": "หมู่ 2 เมืองแปง ปาย แม่ฮ่องสอน 58130",
+      "subdistrict": {
+        "th": "เมืองแปง",
+        "en": "Mueang Paeng",
+        "slug": "mueang-paeng"
+      },
+      "district": {
+        "th": "ปาย",
+        "en": "Pai",
+        "slug": "pai"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-mueang-paeng-03580306003"
+    }
+  }
+]

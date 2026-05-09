@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841004001",
+    "name": {
+      "th": "วัดธัญญาราม",
+      "en": "Wat tanyaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Phlu Thuean, Phanom, Surat Thani, 84250",
+      "th_full": "หมู่ 4 พลูเถื่อน พนม สุราษฎร์ธานี 84250",
+      "subdistrict": {
+        "th": "พลูเถื่อน",
+        "en": "Phlu Thuean",
+        "slug": "phlu-thuean"
+      },
+      "district": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanyaram-05841004001"
+    }
+  }
+]

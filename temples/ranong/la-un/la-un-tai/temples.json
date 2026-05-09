@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850201001",
+    "name": {
+      "th": "วัดโพธาราม",
+      "en": "Wat Photharam"
+    },
+    "address": {
+      "en_full": "Moo 3, La-un Tai, La-un, Ranong, 85130",
+      "th_full": "หมู่ 3 ละอุ่นใต้ ละอุ่น ระนอง 85130",
+      "subdistrict": {
+        "th": "ละอุ่นใต้",
+        "en": "La-un Tai",
+        "slug": "la-un-tai"
+      },
+      "district": {
+        "th": "ละอุ่น",
+        "en": "La-un",
+        "slug": "la-un"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-photharam-05850201001"
+    }
+  }
+]

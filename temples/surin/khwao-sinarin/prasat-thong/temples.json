@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04321603002",
+    "name": {
+      "th": "วัดฉันเพล",
+      "en": "Wat Chan Phen"
+    },
+    "address": {
+      "en_full": "Moo 1, Prasat Thong, Khwao Sinarin, Surin, 32000",
+      "th_full": "หมู่ 1 ปราสาททอง เขวาสินรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "ปราสาททอง",
+        "en": "Prasat Thong",
+        "slug": "prasat-thong"
+      },
+      "district": {
+        "th": "เขวาสินรินทร์",
+        "en": "Khwao Sinarin",
+        "slug": "khwao-sinarin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-phen-04321603002"
+    }
+  },
+  {
+    "id": "04321604001",
+    "name": {
+      "th": "วัดสามโค",
+      "en": "Wat Sam Kho"
+    },
+    "address": {
+      "en_full": "Moo 6, Prasat Thong, Khwao Sinarin, Surin, 32000",
+      "th_full": "หมู่ 6 ปราสาททอง เขวาสินรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "ปราสาททอง",
+        "en": "Prasat Thong",
+        "slug": "prasat-thong"
+      },
+      "district": {
+        "th": "เขวาสินรินทร์",
+        "en": "Khwao Sinarin",
+        "slug": "khwao-sinarin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-kho-04321604001"
+    }
+  },
+  {
+    "id": "63132160001",
+    "name": {
+      "th": "วัดพะเนารัตนาราม",
+      "en": "Wat Phanao Rattana Ram"
+    },
+    "address": {
+      "en_full": "Moo 3, Prasat Thong, Khwao Sinarin, Surin, 32000",
+      "th_full": "หมู่ 3 พะเนา ปราสาททอง เขวาสินรินทร์ สุรินทร์ 32000",
+      "subdistrict": {
+        "th": "ปราสาททอง",
+        "en": "Prasat Thong",
+        "slug": "prasat-thong"
+      },
+      "district": {
+        "th": "เขวาสินรินทร์",
+        "en": "Khwao Sinarin",
+        "slug": "khwao-sinarin"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phanao-rattana-ram-63132160001"
+    }
+  }
+]

@@ -1,0 +1,927 @@
+[
+  {
+    "id": "02750201001",
+    "name": {
+      "th": "วัดไทร",
+      "en": "Wat Sai"
+    },
+    "address": {
+      "en_full": "Moo 9, Kradangnga, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 9 กระดังงา บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "กระดังงา",
+        "en": "Kradangnga",
+        "slug": "kradangnga"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-02750201001"
+    }
+  },
+  {
+    "id": "02750201002",
+    "name": {
+      "th": "วัดเกาะใหญ่",
+      "en": "Wat Ko Yai"
+    },
+    "address": {
+      "en_full": "Moo 6, Kradangnga, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 6 กระดังงา บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "กระดังงา",
+        "en": "Kradangnga",
+        "slug": "kradangnga"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-yai-02750201002"
+    }
+  },
+  {
+    "id": "02750201003",
+    "name": {
+      "th": "วัดเกาะแก้ว",
+      "en": "Wat Ko Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 8, Kradangnga, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 8 กระดังงา บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "กระดังงา",
+        "en": "Kradangnga",
+        "slug": "kradangnga"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-kaeo-02750201003"
+    }
+  },
+  {
+    "id": "02750201004",
+    "name": {
+      "th": "วัดปากง่าม",
+      "en": "Wat Pak Ngam"
+    },
+    "address": {
+      "en_full": "Moo 11, Kradangnga, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 11 กระดังงา บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "กระดังงา",
+        "en": "Kradangnga",
+        "slug": "kradangnga"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-ngam-02750201004"
+    }
+  },
+  {
+    "id": "02750201005",
+    "name": {
+      "th": "วัดบางใหญ่",
+      "en": "Wat Bang Yai"
+    },
+    "address": {
+      "en_full": "Moo 13, Kradangnga, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 13 กระดังงา บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "กระดังงา",
+        "en": "Kradangnga",
+        "slug": "kradangnga"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-yai-02750201005"
+    }
+  },
+  {
+    "id": "02750201006",
+    "name": {
+      "th": "วัดบางคณฑีนอก",
+      "en": "Wat Bang Khonthi Nok"
+    },
+    "address": {
+      "en_full": "Moo 6, Kradangnga, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 6 กระดังงา บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "กระดังงา",
+        "en": "Kradangnga",
+        "slug": "kradangnga"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khonthi-nok-02750201006"
+    }
+  },
+  {
+    "id": "02750202001",
+    "name": {
+      "th": "วัดบางสะแก",
+      "en": "Wat Bang Sakae"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Sakae, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 6 บางสะแก บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางสะแก",
+        "en": "Bang Sakae",
+        "slug": "bang-sakae"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sakae-02750202001"
+    }
+  },
+  {
+    "id": "02750204001",
+    "name": {
+      "th": "วัดบางกล้วย",
+      "en": "Wat Bang Kluai"
+    },
+    "address": {
+      "en_full": "Moo 4, Rong Hip, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 4 โรงหีบ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "โรงหีบ",
+        "en": "Rong Hip",
+        "slug": "rong-hip"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kluai-02750204001"
+    }
+  },
+  {
+    "id": "02750204002",
+    "name": {
+      "th": "วัดปรกราษฎร์รังสฤษฎ์",
+      "en": "Wat Prok Rat Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 2, Rong Hip, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 2 โรงหีบ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "โรงหีบ",
+        "en": "Rong Hip",
+        "slug": "rong-hip"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prok-rat-rangsarit-02750204002"
+    }
+  },
+  {
+    "id": "02750204003",
+    "name": {
+      "th": "วัดเกตการาม",
+      "en": "Wat Ket Karam"
+    },
+    "address": {
+      "en_full": "Moo 3, Rong Hip, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 3 โรงหีบ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "โรงหีบ",
+        "en": "Rong Hip",
+        "slug": "rong-hip"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ket-karam-02750204003"
+    }
+  },
+  {
+    "id": "02750205001",
+    "name": {
+      "th": "วัดบางคณฑีใน",
+      "en": "Wat Bang Khonthi Nai"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Khonthi, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 8 บางคนที บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khonthi-nai-02750205001"
+    }
+  },
+  {
+    "id": "02750205002",
+    "name": {
+      "th": "วัดสินวิเศษศรัทธาราม",
+      "en": "Wat San Wiset Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Khonthi, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 7 บางคนที บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-wiset-sattharam-02750205002"
+    }
+  },
+  {
+    "id": "02750206001",
+    "name": {
+      "th": "วัดดอนมะโนรา",
+      "en": "Wat Don Manora"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Manora, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 5 ดอนมะโนรา บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "ดอนมะโนรา",
+        "en": "Don Manora",
+        "slug": "don-manora"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-manora-02750206001"
+    }
+  },
+  {
+    "id": "02750207001",
+    "name": {
+      "th": "วัดบางพลับ",
+      "en": "Wat Bang Phap"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phrom, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 4 บางพรม บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางพรม",
+        "en": "Bang Phrom",
+        "slug": "bang-phrom"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phap-02750207001"
+    }
+  },
+  {
+    "id": "02750207002",
+    "name": {
+      "th": "วัดแก่นจันทน์เจริญ",
+      "en": "Wat Kaen Chan Charoen"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phrom, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 4 บางพรม บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางพรม",
+        "en": "Bang Phrom",
+        "slug": "bang-phrom"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaen-chan-charoen-02750207002"
+    }
+  },
+  {
+    "id": "02750208001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Kung, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 5 บางกุ้ง บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-02750208001"
+    }
+  },
+  {
+    "id": "02750208002",
+    "name": {
+      "th": "วัดกลางเหนือ",
+      "en": "Wat Klang Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Kung, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 2 บางกุ้ง บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-nuea-02750208002"
+    }
+  },
+  {
+    "id": "02750208003",
+    "name": {
+      "th": "วัดบางกุ้ง",
+      "en": "Wat Bang Kung"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kung, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 4 บางกุ้ง บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kung-02750208003"
+    }
+  },
+  {
+    "id": "02750208004",
+    "name": {
+      "th": "วัดตรีจินดาวัฒนาราม",
+      "en": "Wat Trichinda Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kung, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 4 บางกุ้ง บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trichinda-watthanaram-02750208004"
+    }
+  },
+  {
+    "id": "02750208005",
+    "name": {
+      "th": "วัดอมรเทพ",
+      "en": "Wat Amon Thep"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Kung, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 5 บางกุ้ง บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amon-thep-02750208005"
+    }
+  },
+  {
+    "id": "02750209001",
+    "name": {
+      "th": "วัดบางน้อย",
+      "en": "Wat Bang Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Chom Pluak, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 4 จอมปลวก บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "จอมปลวก",
+        "en": "Chom Pluak",
+        "slug": "chom-pluak"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-noi-02750209001"
+    }
+  },
+  {
+    "id": "02750210001",
+    "name": {
+      "th": "วัดโพธิ์งาม",
+      "en": "Wat Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Nok Khwaek, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 2 บางนกแขวก บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางนกแขวก",
+        "en": "Bang Nok Khwaek",
+        "slug": "bang-nok-khwaek"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-ngam-02750210001"
+    }
+  },
+  {
+    "id": "02750210002",
+    "name": {
+      "th": "วัดเจริญสุขาราม",
+      "en": "Wat Charoen Sukharam Worawihan"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Nok Khwaek, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 5 บางนกแขวก บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางนกแขวก",
+        "en": "Bang Nok Khwaek",
+        "slug": "bang-nok-khwaek"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-sukharam-worawihan-02750210002"
+    }
+  },
+  {
+    "id": "02750212001",
+    "name": {
+      "th": "วัดตะโหนดราย",
+      "en": "Wat Tanot Rai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Krabue, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 1 บางกระบือ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางกระบือ",
+        "en": "Bang Krabue",
+        "slug": "bang-krabue"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanot-rai-02750212001"
+    }
+  },
+  {
+    "id": "02750213001",
+    "name": {
+      "th": "วัดปราโมทย์",
+      "en": "Wat Pramote"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Pramot, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 2 บ้านปราโมทย์ บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บ้านปราโมทย์",
+        "en": "Ban Pramot",
+        "slug": "ban-pramot"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pramote-02750213001"
+    }
+  }
+]

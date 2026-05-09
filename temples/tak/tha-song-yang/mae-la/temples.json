@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03630504001",
+    "name": {
+      "th": "วัดแม่หละ",
+      "en": "Wat Mae La"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae La, Tha Song Yang, Tak, 63150",
+      "th_full": "หมู่ 1 แม่หละ ท่าสองยาง ตาก 63150",
+      "subdistrict": {
+        "th": "แม่หละ",
+        "en": "Mae La",
+        "slug": "mae-la"
+      },
+      "district": {
+        "th": "ท่าสองยาง",
+        "en": "Tha Song Yang",
+        "slug": "tha-song-yang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-la-03630504001"
+    }
+  },
+  {
+    "id": "03630504002",
+    "name": {
+      "th": "วัดศรีดอนชัย",
+      "en": "Wat Si Don Chai"
+    },
+    "address": {
+      "en_full": "Moo 10, Mae La, Tha Song Yang, Tak, 63150",
+      "th_full": "หมู่ 10 แม่หละ ท่าสองยาง ตาก 63150",
+      "subdistrict": {
+        "th": "แม่หละ",
+        "en": "Mae La",
+        "slug": "mae-la"
+      },
+      "district": {
+        "th": "ท่าสองยาง",
+        "en": "Tha Song Yang",
+        "slug": "tha-song-yang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-don-chai-03630504002"
+    }
+  }
+]

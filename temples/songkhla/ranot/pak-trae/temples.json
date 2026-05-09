@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900707001",
+    "name": {
+      "th": "วัดปากแตระ",
+      "en": "Wat Pak Trae"
+    },
+    "address": {
+      "en_full": "Moo 3, Pak Trae, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 3 ปากแตระ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "ปากแตระ",
+        "en": "Pak Trae",
+        "slug": "pak-trae"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-trae-05900707001"
+    }
+  },
+  {
+    "id": "05900707002",
+    "name": {
+      "th": "วัดตะพังหม้อ",
+      "en": "Wat Taphangmo"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Trae, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 1 ปากแตระ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "ปากแตระ",
+        "en": "Pak Trae",
+        "slug": "pak-trae"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-taphangmo-05900707002"
+    }
+  },
+  {
+    "id": "67190070001",
+    "name": {
+      "th": "วัดหัวเกาะช้าง",
+      "en": "Wat Hua Ko Chang"
+    },
+    "address": {
+      "en_full": "Moo 5, Pak Trae, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 5 หัวเกาะ ปากแตระ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "ปากแตระ",
+        "en": "Pak Trae",
+        "slug": "pak-trae"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-ko-chang-67190070001"
+    }
+  }
+]

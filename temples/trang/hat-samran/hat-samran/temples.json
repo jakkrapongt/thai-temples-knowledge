@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05921001001",
+    "name": {
+      "th": "วัดหนองสมาน",
+      "en": "Wat Nong Saman"
+    },
+    "address": {
+      "en_full": "Moo 3, Hat Samran, Hat Samran, Trang, 92120",
+      "th_full": "หมู่ 3 หาดสำราญ หาดสำราญ ตรัง 92120",
+      "subdistrict": {
+        "th": "หาดสำราญ",
+        "en": "Hat Samran",
+        "slug": "hat-samran"
+      },
+      "district": {
+        "th": "หาดสำราญ",
+        "en": "Hat Samran",
+        "slug": "hat-samran"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-saman-05921001001"
+    }
+  },
+  {
+    "id": "05921001002",
+    "name": {
+      "th": "วัดปากปรน",
+      "en": "Wat Pak Pron"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Samran, Hat Samran, Trang, 92120",
+      "th_full": "หมู่ 2 หาดสำราญ หาดสำราญ ตรัง 92120",
+      "subdistrict": {
+        "th": "หาดสำราญ",
+        "en": "Hat Samran",
+        "slug": "hat-samran"
+      },
+      "district": {
+        "th": "หาดสำราญ",
+        "en": "Hat Samran",
+        "slug": "hat-samran"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-pron-05921001002"
+    }
+  }
+]

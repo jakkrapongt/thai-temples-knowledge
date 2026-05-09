@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930701001",
+    "name": {
+      "th": "วัดโพรงงู",
+      "en": "Wat Phrong Ngu"
+    },
+    "address": {
+      "en_full": "Moo 7, Khao Ya, Si Banphot, Phatthalung, 93190",
+      "th_full": "หมู่ 7 เขาย่า ศรีบรรพต พัทลุง 93190",
+      "subdistrict": {
+        "th": "เขาย่า",
+        "en": "Khao Ya",
+        "slug": "khao-ya"
+      },
+      "district": {
+        "th": "ศรีบรรพต",
+        "en": "Si Banphot",
+        "slug": "si-banphot"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrong-ngu-05930701001"
+    }
+  },
+  {
+    "id": "05930701002",
+    "name": {
+      "th": "วัดเขาย่า",
+      "en": "Wat Khao Ya"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao Ya, Si Banphot, Phatthalung, 93190",
+      "th_full": "หมู่ 6 เขาย่า ศรีบรรพต พัทลุง 93190",
+      "subdistrict": {
+        "th": "เขาย่า",
+        "en": "Khao Ya",
+        "slug": "khao-ya"
+      },
+      "district": {
+        "th": "ศรีบรรพต",
+        "en": "Si Banphot",
+        "slug": "si-banphot"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-ya-05930701002"
+    }
+  }
+]

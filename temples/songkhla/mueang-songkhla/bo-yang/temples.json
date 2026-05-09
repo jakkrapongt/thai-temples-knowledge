@@ -1,0 +1,668 @@
+[
+  {
+    "id": "05900101001",
+    "name": {
+      "th": "วัดโพธิ์ปฐมาวาส",
+      "en": "Wat Pho Pathomwat"
+    },
+    "address": {
+      "en_full": "Moo 12, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 12 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-pathomwat-05900101001"
+    }
+  },
+  {
+    "id": "05900101002",
+    "name": {
+      "th": "วัดดอนแย้",
+      "en": "Wat Don Yae"
+    },
+    "address": {
+      "en_full": "Moo 7, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 7 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yae-05900101002"
+    }
+  },
+  {
+    "id": "05900101003",
+    "name": {
+      "th": "วัดศาลาหัวยาง",
+      "en": "Wat Sala Huai Yang"
+    },
+    "address": {
+      "en_full": "Moo 15, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 15 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-huai-yang-05900101003"
+    }
+  },
+  {
+    "id": "05900101004",
+    "name": {
+      "th": "วัดหัวป้อมใน",
+      "en": "Wat Hua Pom Nai"
+    },
+    "address": {
+      "en_full": "Moo 14, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 14 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-pom-nai-05900101004"
+    }
+  },
+  {
+    "id": "05900101005",
+    "name": {
+      "th": "วัดแจ้ง",
+      "en": "Wat Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 3 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-05900101005"
+    }
+  },
+  {
+    "id": "05900101006",
+    "name": {
+      "th": "วัดโรงวาส",
+      "en": "Wat Rong Wat"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 5 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-wat-05900101006"
+    }
+  },
+  {
+    "id": "05900101007",
+    "name": {
+      "th": "วัดตีนเมรุศรีสุดาราม",
+      "en": "Wat Tinmain Si Sudaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 1 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tinmain-si-sudaram-05900101007"
+    }
+  },
+  {
+    "id": "05900101008",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 5 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-mongkhon-05900101008"
+    }
+  },
+  {
+    "id": "05900101009",
+    "name": {
+      "th": "วัดเลียบ",
+      "en": "Wat Liap"
+    },
+    "address": {
+      "en_full": "Moo 7, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 7 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-liap-05900101009"
+    }
+  },
+  {
+    "id": "05900101010",
+    "name": {
+      "th": "วัดเพชรมงคล",
+      "en": "Wat Phet Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 5 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phet-mongkhon-05900101010"
+    }
+  },
+  {
+    "id": "05900101011",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 3 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-05900101011"
+    }
+  },
+  {
+    "id": "05900101012",
+    "name": {
+      "th": "วัดมัชฌิมาวาส",
+      "en": "Wat Matchimawat"
+    },
+    "address": {
+      "en_full": "Moo 11, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 11 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-matchimawat-05900101012"
+    }
+  },
+  {
+    "id": "05900101013",
+    "name": {
+      "th": "วัดหัวป้อมนอก",
+      "en": "Wat Hua Pom Nok Songkhla"
+    },
+    "address": {
+      "en_full": "Moo 14, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 14 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-pom-nok-songkhla-05900101013"
+    }
+  },
+  {
+    "id": "05900101014",
+    "name": {
+      "th": "วัดสระเกษ",
+      "en": "Wat Sa Ket"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 5 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-ket-05900101014"
+    }
+  },
+  {
+    "id": "05900101015",
+    "name": {
+      "th": "วัดแหลมทราย",
+      "en": "Wat Laem Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 1 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-sai-05900101015"
+    }
+  },
+  {
+    "id": "05900101016",
+    "name": {
+      "th": "วัดยางทอง",
+      "en": "Wat Yang Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 7 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-thong-05900101016"
+    }
+  },
+  {
+    "id": "05900101017",
+    "name": {
+      "th": "วัดอุทัย",
+      "en": "Wat Uthai Tharam"
+    },
+    "address": {
+      "en_full": "Moo 14, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 14 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthai-tharam-05900101017"
+    }
+  },
+  {
+    "id": "05900101018",
+    "name": {
+      "th": "วัดดอนรัก",
+      "en": "Wat Don Rak"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Yang, Mueang Songkhla, Songkhla, 90000",
+      "th_full": "หมู่ 4 บ่อยาง เมืองสงขลา สงขลา 90000",
+      "subdistrict": {
+        "th": "บ่อยาง",
+        "en": "Bo Yang",
+        "slug": "bo-yang"
+      },
+      "district": {
+        "th": "เมืองสงขลา",
+        "en": "Mueang Songkhla",
+        "slug": "mueang-songkhla"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-rak-05900101018"
+    }
+  }
+]

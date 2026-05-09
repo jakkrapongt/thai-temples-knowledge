@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02710702001",
+    "name": {
+      "th": "วัดเหมืองแร่ปิล็อก",
+      "en": "Wat Mueang Rae Pilok"
+    },
+    "address": {
+      "en_full": "Moo 6, Pilok, Pha Phum, Kanchanaburi, 71180",
+      "th_full": "หมู่ 6 ปิล๊อก ทองผาภูมิ กาญจนบุรี 71180",
+      "subdistrict": {
+        "th": "ปิล๊อก",
+        "en": "Pilok",
+        "slug": "pilok"
+      },
+      "district": {
+        "th": "ทองผาภูมิ",
+        "en": "Pha Phum",
+        "slug": "pha-phum"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-rae-pilok-02710702001"
+    }
+  }
+]

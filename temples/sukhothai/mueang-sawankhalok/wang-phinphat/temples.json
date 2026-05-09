@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03640704001",
+    "name": {
+      "th": "วัดอัมพวนาราม",
+      "en": "Wat Ampha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Phinphat, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "หมู่ 3 วังพิณพาทย์ สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "วังพิณพาทย์",
+        "en": "Wang Phinphat",
+        "slug": "wang-phinphat"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ampha-wanaram-03640704001"
+    }
+  },
+  {
+    "id": "03640704002",
+    "name": {
+      "th": "วัดหนองวังวน",
+      "en": "Wat Nong Wangwon"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Phinphat, Mueang Sawankhalok, Sukhothai, 64110",
+      "th_full": "หมู่ 1 วังพิณพาทย์ สวรรคโลก สุโขทัย 64110",
+      "subdistrict": {
+        "th": "วังพิณพาทย์",
+        "en": "Wang Phinphat",
+        "slug": "wang-phinphat"
+      },
+      "district": {
+        "th": "สวรรคโลก",
+        "en": "Mueang Sawankhalok",
+        "slug": "mueang-sawankhalok"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-wangwon-03640704002"
+    }
+  }
+]

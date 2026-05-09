@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800405001",
+    "name": {
+      "th": "วัดหาดสูง",
+      "en": "Wat Hat Sung"
+    },
+    "address": {
+      "en_full": "Moo 3, Mai Riang, Chawang, Nakhon Si Thammarat, 80150",
+      "th_full": "หมู่ 3 ไม้เรียง ฉวาง นครศรีธรรมราช 80150",
+      "subdistrict": {
+        "th": "ไม้เรียง",
+        "en": "Mai Riang",
+        "slug": "mai-riang"
+      },
+      "district": {
+        "th": "ฉวาง",
+        "en": "Chawang",
+        "slug": "chawang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-sung-05800405001"
+    }
+  },
+  {
+    "id": "05800405002",
+    "name": {
+      "th": "วัดไม้เรียง",
+      "en": "Wat Mai Riang"
+    },
+    "address": {
+      "en_full": "Moo 1, Mai Riang, Chawang, Nakhon Si Thammarat, 80150",
+      "th_full": "หมู่ 1 ไม้เรียง ฉวาง นครศรีธรรมราช 80150",
+      "subdistrict": {
+        "th": "ไม้เรียง",
+        "en": "Mai Riang",
+        "slug": "mai-riang"
+      },
+      "district": {
+        "th": "ฉวาง",
+        "en": "Chawang",
+        "slug": "chawang"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-riang-05800405002"
+    }
+  }
+]

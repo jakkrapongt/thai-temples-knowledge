@@ -1,0 +1,557 @@
+[
+  {
+    "id": "04380602001",
+    "name": {
+      "th": "วัดโพธิ์หมากแข้ง",
+      "en": "Wat Pho Mak Khaeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 1 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-mak-khaeng-04380602001"
+    }
+  },
+  {
+    "id": "04380602002",
+    "name": {
+      "th": "วัดแสงอุทัยรัตนาราม",
+      "en": "Wat Saeng Uthai Rattana Ram"
+    },
+    "address": {
+      "en_full": "Moo 10, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 10 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-uthai-rattana-ram-04380602002"
+    }
+  },
+  {
+    "id": "04380602003",
+    "name": {
+      "th": "วัดป่าหนองบัวงาม",
+      "en": "Wat Pa Nong Bua Ngam"
+    },
+    "address": {
+      "en_full": "Moo 15, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 15 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-bua-ngam-04380602003"
+    }
+  },
+  {
+    "id": "04380602004",
+    "name": {
+      "th": "วัดศรีทรงธรรม",
+      "en": "Wat Si Song Tham"
+    },
+    "address": {
+      "en_full": "Moo 13, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 13 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-song-tham-04380602004"
+    }
+  },
+  {
+    "id": "04380602005",
+    "name": {
+      "th": "วัดโนนจำปาทอง",
+      "en": "Wat Non Champa Thong"
+    },
+    "address": {
+      "en_full": "Moo 10, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 10 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-champa-thong-04380602005"
+    }
+  },
+  {
+    "id": "04431102001",
+    "name": {
+      "th": "วัดสโมธานนิคม",
+      "en": "Wat Samothan Nikhom"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 1 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samothan-nikhom-04431102001"
+    }
+  },
+  {
+    "id": "04431102002",
+    "name": {
+      "th": "วัดราษฎร์บูรณะ",
+      "en": "Wat Rat Burana"
+    },
+    "address": {
+      "en_full": "Moo 8, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 8 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-burana-04431102002"
+    }
+  },
+  {
+    "id": "04431102003",
+    "name": {
+      "th": "วัดศรีสะอาดบัวบาน",
+      "en": "Wat Si Sa-at Bua Ban"
+    },
+    "address": {
+      "en_full": "Moo 4, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 4 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sa-at-bua-ban-04431102003"
+    }
+  },
+  {
+    "id": "04431102004",
+    "name": {
+      "th": "วัดอรัญวาสี",
+      "en": "Wat Aranyawasi"
+    },
+    "address": {
+      "en_full": "Moo 2, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 2 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyawasi-04431102004"
+    }
+  },
+  {
+    "id": "04431102018",
+    "name": {
+      "th": "วัดถ้ำฆ้อง",
+      "en": "Wat Tham Thong"
+    },
+    "address": {
+      "en_full": "Moo 11, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 11 โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-thong-04431102018"
+    }
+  },
+  {
+    "id": "63138060001",
+    "name": {
+      "th": "วัดศรีสว่างบูรพาราม",
+      "en": "Wat Si Sawang Burapharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 6 ดงสว่าง โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawang-burapharam-63138060001"
+    }
+  },
+  {
+    "id": "64138060001",
+    "name": {
+      "th": "วัดดงชมภูเลิศมงคล",
+      "en": "Wat Dong Chomphu Loet Mongkhon"
+    },
+    "address": {
+      "en_full": "226, Moo 7, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "226 หมู่ 7 ดงชมภู โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-chomphu-loet-mongkhon-64138060001"
+    }
+  },
+  {
+    "id": "65138060005",
+    "name": {
+      "th": "วัดป่ามหาเรืองบุญเขต",
+      "en": "Wat Pa Maha Rueang Bun Khet"
+    },
+    "address": {
+      "en_full": "Moo 9, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 9 หนองสิม โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-maha-rueang-bun-khet-65138060005"
+    }
+  },
+  {
+    "id": "66238060001",
+    "name": {
+      "th": "วัดป่าวิมุตติธรรม",
+      "en": "Wat Pa Wimuttitham"
+    },
+    "address": {
+      "en_full": "Moo 6, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 6 ดงสว่าง โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wimuttitham-66238060001"
+    }
+  },
+  {
+    "id": "67138060002",
+    "name": {
+      "th": "วัดถ้ำพวง",
+      "en": "Wat Tham Phuang"
+    },
+    "address": {
+      "en_full": "Moo 13, Pho Mak Khaeng, Bueng Khong Long, Buogkan, 38220",
+      "th_full": "หมู่ 13 โนนชมภู โพธิ์หมากแข้ง บึงโขงหลง บึงกาฬ 38220",
+      "subdistrict": {
+        "th": "โพธิ์หมากแข้ง",
+        "en": "Pho Mak Khaeng",
+        "slug": "pho-mak-khaeng"
+      },
+      "district": {
+        "th": "บึงโขงหลง",
+        "en": "Bueng Khong Long",
+        "slug": "bueng-khong-long"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-phuang-67138060002"
+    }
+  }
+]

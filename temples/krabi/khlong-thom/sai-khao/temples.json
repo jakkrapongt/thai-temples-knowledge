@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05810404001",
+    "name": {
+      "th": "วัดทรายขาว",
+      "en": "Wat Sai Khao"
+    },
+    "address": {
+      "en_full": "Moo 2, Sai Khao, Khlong Thom, Krabi, 81170",
+      "th_full": "หมู่ 2 ทรายขาว คลองท่อม กระบี่ 81170",
+      "subdistrict": {
+        "th": "ทรายขาว",
+        "en": "Sai Khao",
+        "slug": "sai-khao"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-khao-05810404001"
+    }
+  }
+]

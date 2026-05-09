@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02740206001",
+    "name": {
+      "th": "วัดราษฎร์บำรุง",
+      "en": "Wat Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Maduea, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 2 คลองมะเดื่อ กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "คลองมะเดื่อ",
+        "en": "Khlong Maduea",
+        "slug": "khlong-maduea"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-bamrung-02740206001"
+    }
+  },
+  {
+    "id": "02740206002",
+    "name": {
+      "th": "วัดคลองมะเดื่อ",
+      "en": "Wat Khlong Maduea"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Maduea, Krathum Baen, Samut Sakhon, 74110",
+      "th_full": "หมู่ 6 คลองมะเดื่อ กระทุ่มแบน สมุทรสาคร 74110",
+      "subdistrict": {
+        "th": "คลองมะเดื่อ",
+        "en": "Khlong Maduea",
+        "slug": "khlong-maduea"
+      },
+      "district": {
+        "th": "กระทุ่มแบน",
+        "en": "Krathum Baen",
+        "slug": "krathum-baen"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-maduea-02740206002"
+    }
+  }
+]

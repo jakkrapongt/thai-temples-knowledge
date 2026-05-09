@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03501108001",
+    "name": {
+      "th": "วัดสหกรณ์แปลงสอง",
+      "en": "Wat Sahakon Plaeng Song"
+    },
+    "address": {
+      "en_full": "Moo 6, Khuean Phak, Phrao, Chiang Mai, 50190",
+      "th_full": "หมู่ 6 เขื่อนผาก พร้าว เชียงใหม่ 50190",
+      "subdistrict": {
+        "th": "เขื่อนผาก",
+        "en": "Khuean Phak",
+        "slug": "khuean-phak"
+      },
+      "district": {
+        "th": "พร้าว",
+        "en": "Phrao",
+        "slug": "phrao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sahakon-plaeng-song-03501108001"
+    }
+  },
+  {
+    "id": "03501108002",
+    "name": {
+      "th": "วัดเขื่อนผาก",
+      "en": "Wat Khuean Phak"
+    },
+    "address": {
+      "en_full": "Moo 1, Khuean Phak, Phrao, Chiang Mai, 50190",
+      "th_full": "หมู่ 1 เขื่อนผาก พร้าว เชียงใหม่ 50190",
+      "subdistrict": {
+        "th": "เขื่อนผาก",
+        "en": "Khuean Phak",
+        "slug": "khuean-phak"
+      },
+      "district": {
+        "th": "พร้าว",
+        "en": "Phrao",
+        "slug": "phrao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuean-phak-03501108002"
+    }
+  },
+  {
+    "id": "03501108003",
+    "name": {
+      "th": "วัดห้วยบง",
+      "en": "Wat Huai Bong"
+    },
+    "address": {
+      "en_full": "Moo 3, Khuean Phak, Phrao, Chiang Mai, 50190",
+      "th_full": "หมู่ 3 เขื่อนผาก พร้าว เชียงใหม่ 50190",
+      "subdistrict": {
+        "th": "เขื่อนผาก",
+        "en": "Khuean Phak",
+        "slug": "khuean-phak"
+      },
+      "district": {
+        "th": "พร้าว",
+        "en": "Phrao",
+        "slug": "phrao"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-bong-03501108003"
+    }
+  }
+]

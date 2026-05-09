@@ -1,0 +1,520 @@
+[
+  {
+    "id": "04400708001",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 14, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 14 เพี้ยฟาน บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04400708001"
+    }
+  },
+  {
+    "id": "04400708002",
+    "name": {
+      "th": "วัดโพนทอง",
+      "en": "Wat Nong Phon Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 5 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phon-thong-04400708002"
+    }
+  },
+  {
+    "id": "04400708003",
+    "name": {
+      "th": "วัดสิลาอาสน์",
+      "en": "Wat Sila Asan"
+    },
+    "address": {
+      "en_full": "Moo 6, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 6 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-asan-04400708003"
+    }
+  },
+  {
+    "id": "04400708004",
+    "name": {
+      "th": "วัดโนนกลาง",
+      "en": "Wat Non Klang"
+    },
+    "address": {
+      "en_full": "Moo 3, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 3 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-klang-04400708004"
+    }
+  },
+  {
+    "id": "04400708005",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 2, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 2 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04400708005"
+    }
+  },
+  {
+    "id": "04400708006",
+    "name": {
+      "th": "วัดโพธิ์ศรี",
+      "en": "Wat Pho Si"
+    },
+    "address": {
+      "en_full": "Moo 4, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 4 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-04400708006"
+    }
+  },
+  {
+    "id": "04400708007",
+    "name": {
+      "th": "วัดใหม่สามัคคีธรรม",
+      "en": "Wat Mai Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 7 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-samakkhi-tham-04400708007"
+    }
+  },
+  {
+    "id": "04400708008",
+    "name": {
+      "th": "วัดศรีสุมังค์วนาราม",
+      "en": "Wat Si Sumang Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 10, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 10 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sumang-wanaram-04400708008"
+    }
+  },
+  {
+    "id": "04400708009",
+    "name": {
+      "th": "วัดนวการาม",
+      "en": "Wat Nawakaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 9 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nawakaram-04400708009"
+    }
+  },
+  {
+    "id": "04400708010",
+    "name": {
+      "th": "วัดศรีสุวรรณพรหมวราราม",
+      "en": "Wat Si Suwannaphrom Wararam"
+    },
+    "address": {
+      "en_full": "Moo 11, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 11 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suwannaphrom-wararam-04400708010"
+    }
+  },
+  {
+    "id": "04400708011",
+    "name": {
+      "th": "วัดซำขามถ้ำยาว",
+      "en": "Wat Sam Kham Tham Yao"
+    },
+    "address": {
+      "en_full": "Moo 11, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 11 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-kham-tham-yao-04400708011"
+    }
+  },
+  {
+    "id": "04400708012",
+    "name": {
+      "th": "วัดป่าคำบอน",
+      "en": "Wat Pa Kham Bon"
+    },
+    "address": {
+      "en_full": "Moo 8, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 8 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kham-bon-04400708012"
+    }
+  },
+  {
+    "id": "04400708014",
+    "name": {
+      "th": "วัดคำจันทราราม",
+      "en": "Wat Kham Chanthraram"
+    },
+    "address": {
+      "en_full": "Moo 8, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 8 บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-chanthraram-04400708014"
+    }
+  },
+  {
+    "id": "68240070001",
+    "name": {
+      "th": "วัดถ้ำผาแดงนิมิต",
+      "en": "Wat Tham Pha Daeng Pha Nimit"
+    },
+    "address": {
+      "en_full": "Moo 11, Bua Ngoen, Nam Phong, Khon Kaen, 40140",
+      "th_full": "หมู่ 11 ดงเย็น บัวเงิน น้ำพอง ขอนแก่น 40140",
+      "subdistrict": {
+        "th": "บัวเงิน",
+        "en": "Bua Ngoen",
+        "slug": "bua-ngoen"
+      },
+      "district": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong",
+        "slug": "nam-phong"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-pha-daeng-pha-nimit-68240070001"
+    }
+  }
+]

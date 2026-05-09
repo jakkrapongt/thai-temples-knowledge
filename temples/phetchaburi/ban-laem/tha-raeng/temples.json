@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760709001",
+    "name": {
+      "th": "วัดกุฎิ",
+      "en": "Wat Kuti"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Raeng, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 5 ท่าแร้ง บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "ท่าแร้ง",
+        "en": "Tha Raeng",
+        "slug": "tha-raeng"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kuti-02760709001"
+    }
+  }
+]

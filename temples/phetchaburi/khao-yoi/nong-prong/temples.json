@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760206001",
+    "name": {
+      "th": "วัดหนองปรง",
+      "en": "Wat Nong Prong"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Prong, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 4 หนองปรง เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "หนองปรง",
+        "en": "Nong Prong",
+        "slug": "nong-prong"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-prong-02760206001"
+    }
+  }
+]

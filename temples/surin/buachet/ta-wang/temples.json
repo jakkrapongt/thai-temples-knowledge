@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04321304002",
+    "name": {
+      "th": "วัดกะเพอโร",
+      "en": "Wat Kaphoe Ro"
+    },
+    "address": {
+      "en_full": "Moo 3, Ta Wang, Buachet, Surin, 32230",
+      "th_full": "หมู่ 3 ตาวัง บัวเชด สุรินทร์ 32230",
+      "subdistrict": {
+        "th": "ตาวัง",
+        "en": "Ta Wang",
+        "slug": "ta-wang"
+      },
+      "district": {
+        "th": "บัวเชด",
+        "en": "Buachet",
+        "slug": "buachet"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaphoe-ro-04321304002"
+    }
+  },
+  {
+    "id": "04321304003",
+    "name": {
+      "th": "วัดหนองโจงโลง",
+      "en": "Wat Ban Nong Chong Long"
+    },
+    "address": {
+      "en_full": "Moo 6, Ta Wang, Buachet, Surin, 32230",
+      "th_full": "หมู่ 6 ตาวัง บัวเชด สุรินทร์ 32230",
+      "subdistrict": {
+        "th": "ตาวัง",
+        "en": "Ta Wang",
+        "slug": "ta-wang"
+      },
+      "district": {
+        "th": "บัวเชด",
+        "en": "Buachet",
+        "slug": "buachet"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-chong-long-04321304003"
+    }
+  },
+  {
+    "id": "63132130001",
+    "name": {
+      "th": "วัดแสนสำราญ",
+      "en": "Wat Saen Samran"
+    },
+    "address": {
+      "en_full": "Moo 5, Ta Wang, Buachet, Surin, 32230",
+      "th_full": "หมู่ 5 แสนสำราญ ตาวัง บัวเชด สุรินทร์ 32230",
+      "subdistrict": {
+        "th": "ตาวัง",
+        "en": "Ta Wang",
+        "slug": "ta-wang"
+      },
+      "district": {
+        "th": "บัวเชด",
+        "en": "Buachet",
+        "slug": "buachet"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saen-samran-63132130001"
+    }
+  }
+]

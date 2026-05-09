@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05830303001",
+    "name": {
+      "th": "วัดอนามัยเกษม",
+      "en": "Wat Anamai Kasem"
+    },
+    "address": {
+      "en_full": "Moo 3, Choeng Thale, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 3 เชิงทะเล ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "เชิงทะเล",
+        "en": "Choeng Thale",
+        "slug": "choeng-thale"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anamai-kasem-05830303001"
+    }
+  },
+  {
+    "id": "05830303002",
+    "name": {
+      "th": "วัดเชิงทะเล",
+      "en": "Wat Choeng Thale"
+    },
+    "address": {
+      "en_full": "Moo 1, Choeng Thale, Thalang, Phuket, 83110",
+      "th_full": "หมู่ 1 เชิงทะเล ถลาง ภูเก็ต 83110",
+      "subdistrict": {
+        "th": "เชิงทะเล",
+        "en": "Choeng Thale",
+        "slug": "choeng-thale"
+      },
+      "district": {
+        "th": "ถลาง",
+        "en": "Thalang",
+        "slug": "thalang"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-thale-05830303002"
+    }
+  }
+]

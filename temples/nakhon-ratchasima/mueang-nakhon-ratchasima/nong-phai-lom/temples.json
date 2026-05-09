@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04300110001",
+    "name": {
+      "th": "วัดวิสุทธิศรีสุมังคลาราม",
+      "en": "Wat Wisut Si Sumangkhlaram"
+    },
+    "address": {
+      "en_full": "Nong Phai Lom, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หนองไผ่ล้อม เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "หนองไผ่ล้อม",
+        "en": "Nong Phai Lom",
+        "slug": "nong-phai-lom"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wisut-si-sumangkhlaram-04300110001"
+    }
+  }
+]

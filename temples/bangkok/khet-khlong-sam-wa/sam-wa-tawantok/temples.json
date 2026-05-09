@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01104601001",
+    "name": {
+      "th": "วัดแป้นทองโสภาราม",
+      "en": "Wat Paen Thong Sopharam"
+    },
+    "address": {
+      "en_full": "Moo 14, Sam Wa Tawantok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 14 แขวง สามวาตะวันตก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันตก",
+        "en": "Sam Wa Tawantok",
+        "slug": "sam-wa-tawantok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-paen-thong-sopharam-01104601001"
+    }
+  },
+  {
+    "id": "01104601002",
+    "name": {
+      "th": "วัดพระยาสุเรนทร์",
+      "en": "Wat Phraya Suren"
+    },
+    "address": {
+      "en_full": "Moo 8, Sam Wa Tawantok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 8 แขวง สามวาตะวันตก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันตก",
+        "en": "Sam Wa Tawantok",
+        "slug": "sam-wa-tawantok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraya-suren-01104601002"
+    }
+  }
+]

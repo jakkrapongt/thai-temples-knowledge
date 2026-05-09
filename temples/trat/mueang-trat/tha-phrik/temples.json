@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02230110001",
+    "name": {
+      "th": "วัดท่าพริก",
+      "en": "Wat Na Phrik"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Phrik, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 2 ท่าพริก เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "ท่าพริก",
+        "en": "Tha Phrik",
+        "slug": "tha-phrik"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-phrik-02230110001"
+    }
+  }
+]

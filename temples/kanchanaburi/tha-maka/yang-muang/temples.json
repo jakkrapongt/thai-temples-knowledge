@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710502001",
+    "name": {
+      "th": "วัดห้วยตะเคียน",
+      "en": "Wat Huai Takhian"
+    },
+    "address": {
+      "en_full": "Moo 3, Yang Muang, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 3 ยางม่วง ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ยางม่วง",
+        "en": "Yang Muang",
+        "slug": "yang-muang"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-takhian-02710502001"
+    }
+  },
+  {
+    "id": "02710502002",
+    "name": {
+      "th": "วัดหนองโรง",
+      "en": "Wat Nong Rong"
+    },
+    "address": {
+      "en_full": "Moo 6, Yang Muang, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 6 ยางม่วง ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ยางม่วง",
+        "en": "Yang Muang",
+        "slug": "yang-muang"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-rong-02710502002"
+    }
+  }
+]

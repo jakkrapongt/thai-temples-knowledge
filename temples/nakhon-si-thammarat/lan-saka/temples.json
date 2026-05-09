@@ -1,0 +1,890 @@
+[
+  {
+    "id": "05800301001",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Kaeo, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 เขาแก้ว ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-05800301001"
+    }
+  },
+  {
+    "id": "05800301002",
+    "name": {
+      "th": "วัดคีรีกันทราวาส (คีรีกันทร์)",
+      "en": "Wat Khiri Kantharawat (Khiri Kan)"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Kaeo, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 3 เขาแก้ว ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-kantharawat-khiri-kan-05800301002"
+    }
+  },
+  {
+    "id": "05800301003",
+    "name": {
+      "th": "วัดเชิงผาวนาราม (ชายเขา)",
+      "en": "Wat Choeng Pha Wanaram (Chai Khao)"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Kaeo, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 เขาแก้ว ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-pha-wanaram-chai-khao-05800301003"
+    }
+  },
+  {
+    "id": "05800302001",
+    "name": {
+      "th": "วัดวังหงส์ (หงษ์)",
+      "en": "Wat Wang Hong"
+    },
+    "address": {
+      "en_full": "Moo 4, Lan Saka, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 4 ลานสกา ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-hong-05800302001"
+    }
+  },
+  {
+    "id": "05800302002",
+    "name": {
+      "th": "วัดเจดีย์",
+      "en": "Wat Chedi"
+    },
+    "address": {
+      "en_full": "Moo 1, Lan Saka, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 ลานสกา ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chedi-05800302002"
+    }
+  },
+  {
+    "id": "05800302003",
+    "name": {
+      "th": "วัดในปุดกาญจนาคีรี",
+      "en": "Wat Nai Put Kanchanakhiri"
+    },
+    "address": {
+      "en_full": "Moo 1, Lan Saka, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 ลานสกา ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nai-put-kanchanakhiri-05800302003"
+    }
+  },
+  {
+    "id": "05800302004",
+    "name": {
+      "th": "วัดลานสกา",
+      "en": "Wat Lan Saka Nai"
+    },
+    "address": {
+      "en_full": "Moo 3, Lan Saka, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 3 ลานสกา ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lan-saka-nai-05800302004"
+    }
+  },
+  {
+    "id": "05800302008",
+    "name": {
+      "th": "วัดน้ำรอบ",
+      "en": "Wat Nam Rop"
+    },
+    "address": {
+      "en_full": "Moo 3, Lan Saka, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 3 ลานสกา ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-rop-05800302008"
+    }
+  },
+  {
+    "id": "05800303001",
+    "name": {
+      "th": "วัดมะขาม",
+      "en": "Wat Makham"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Di, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 5 ท่าดี ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ท่าดี",
+        "en": "Tha Di",
+        "slug": "tha-di"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makham-05800303001"
+    }
+  },
+  {
+    "id": "05800303002",
+    "name": {
+      "th": "วัดปะ (ปะธรรมาราม)",
+      "en": "Wat Pa (Pa Thammaram)"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Di, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 ท่าดี ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ท่าดี",
+        "en": "Tha Di",
+        "slug": "tha-di"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pa-thammaram-05800303002"
+    }
+  },
+  {
+    "id": "05800303003",
+    "name": {
+      "th": "วัดพัทธสีมา",
+      "en": "Wat Phatthasema"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Di, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 6 ท่าดี ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ท่าดี",
+        "en": "Tha Di",
+        "slug": "tha-di"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phatthasema-05800303003"
+    }
+  },
+  {
+    "id": "05800303004",
+    "name": {
+      "th": "วัดดินดอน",
+      "en": "Wat Din Don"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Di, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 3 ท่าดี ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ท่าดี",
+        "en": "Tha Di",
+        "slug": "tha-di"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-din-don-05800303004"
+    }
+  },
+  {
+    "id": "05800303006",
+    "name": {
+      "th": "วัดมะม่วงทองเมธาราม",
+      "en": "Wat Mamuang Thong Metharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Di, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 4 ท่าดี ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ท่าดี",
+        "en": "Tha Di",
+        "slug": "tha-di"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mamuang-thong-metharam-05800303006"
+    }
+  },
+  {
+    "id": "05800304001",
+    "name": {
+      "th": "วัดคีรีวง",
+      "en": "Wat Khiri Wong"
+    },
+    "address": {
+      "en_full": "Moo 5, Kamlon, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 5 กำโลน ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "กำโลน",
+        "en": "Kamlon",
+        "slug": "kamlon"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-wong-05800304001"
+    }
+  },
+  {
+    "id": "05800304002",
+    "name": {
+      "th": "วัดวังไทร",
+      "en": "Wat Wang Sai"
+    },
+    "address": {
+      "en_full": "Moo 7, Kamlon, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 7 กำโลน ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "กำโลน",
+        "en": "Kamlon",
+        "slug": "kamlon"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-sai-05800304002"
+    }
+  },
+  {
+    "id": "05800304003",
+    "name": {
+      "th": "วัดโคกโพธิ์สถิตย์ (โคก)",
+      "en": "Ban Khok Pho Sathit"
+    },
+    "address": {
+      "en_full": "Moo 2, Kamlon, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 2 กำโลน ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "กำโลน",
+        "en": "Kamlon",
+        "slug": "kamlon"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/ban-khok-pho-sathit-05800304003"
+    }
+  },
+  {
+    "id": "05800304004",
+    "name": {
+      "th": "วัดสมอ",
+      "en": "Wat Samo"
+    },
+    "address": {
+      "en_full": "Moo 4, Kamlon, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 4 กำโลน ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "กำโลน",
+        "en": "Kamlon",
+        "slug": "kamlon"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samo-05800304004"
+    }
+  },
+  {
+    "id": "05800304006",
+    "name": {
+      "th": "วัดจันทร์",
+      "en": "Wat Chan"
+    },
+    "address": {
+      "en_full": "Moo 1, Kamlon, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 กำโลน ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "กำโลน",
+        "en": "Kamlon",
+        "slug": "kamlon"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-05800304006"
+    }
+  },
+  {
+    "id": "05800305001",
+    "name": {
+      "th": "วัดสรรเสริญ (สอ)",
+      "en": "Wat San Soen"
+    },
+    "address": {
+      "en_full": "Moo 3, Khun Thale, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 3 ขุนทะเล ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ขุนทะเล",
+        "en": "Khun Thale",
+        "slug": "khun-thale"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-soen-05800305001"
+    }
+  },
+  {
+    "id": "05800305002",
+    "name": {
+      "th": "วัดใหม่ทอน",
+      "en": "Wat Mai Thon"
+    },
+    "address": {
+      "en_full": "Moo 4, Khun Thale, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 4 ขุนทะเล ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ขุนทะเล",
+        "en": "Khun Thale",
+        "slug": "khun-thale"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-thon-05800305002"
+    }
+  },
+  {
+    "id": "05800305003",
+    "name": {
+      "th": "วัดตาหมอ",
+      "en": "Wat Ta Mo"
+    },
+    "address": {
+      "en_full": "Moo 6, Khun Thale, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 6 ขุนทะเล ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ขุนทะเล",
+        "en": "Khun Thale",
+        "slug": "khun-thale"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-mo-05800305003"
+    }
+  },
+  {
+    "id": "05800305004",
+    "name": {
+      "th": "วัดเกาะนางแก้วพัฒนาราม",
+      "en": "Wat Ko Nang Kaeo Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Khun Thale, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 บ่อน้ำซับ ขุนทะเล ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ขุนทะเล",
+        "en": "Khun Thale",
+        "slug": "khun-thale"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-nang-kaeo-phatthanaram-05800305004"
+    }
+  },
+  {
+    "id": "05800305006",
+    "name": {
+      "th": "วัดสำนักใหม่",
+      "en": "Wat Samnak Mai"
+    },
+    "address": {
+      "en_full": "Khun Thale, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "ขุนทะเล ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ขุนทะเล",
+        "en": "Khun Thale",
+        "slug": "khun-thale"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samnak-mai-05800305006"
+    }
+  },
+  {
+    "id": "63180030001",
+    "name": {
+      "th": "วัดโฆสธรรมาราม",
+      "en": "Wat Khosatharamaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Di, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 4 ทุ่งควน ท่าดี ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "ท่าดี",
+        "en": "Tha Di",
+        "slug": "tha-di"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khosatharamaram-63180030001"
+    }
+  }
+]

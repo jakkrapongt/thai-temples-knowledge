@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841502001",
+    "name": {
+      "th": "วัดบ้านส้อง",
+      "en": "Wat Ban Song"
+    },
+    "address": {
+      "en_full": "Moo 15, Ban Song, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 15 บ้านส้อง เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "บ้านส้อง",
+        "en": "Ban Song",
+        "slug": "ban-song"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-song-05841502001"
+    }
+  },
+  {
+    "id": "05841502002",
+    "name": {
+      "th": "วัดวิกรมประชาราม",
+      "en": "Wat Wikrom Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 12, Ban Song, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 12 บ้านส้อง เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "บ้านส้อง",
+        "en": "Ban Song",
+        "slug": "ban-song"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wikrom-pracharam-05841502002"
+    }
+  },
+  {
+    "id": "05841502003",
+    "name": {
+      "th": "วัดวิภาวดีรังสิต",
+      "en": "Wat Wiphawadi Rangsit"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Song, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 7 บ้านส้อง เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "บ้านส้อง",
+        "en": "Ban Song",
+        "slug": "ban-song"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiphawadi-rangsit-05841502003"
+    }
+  }
+]

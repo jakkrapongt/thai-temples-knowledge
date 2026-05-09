@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920502001",
+    "name": {
+      "th": "วัดเขาไม้แก้ว",
+      "en": "Wat Khao Mai Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Mai Kaeo, Sikao, Trang, 92150",
+      "th_full": "หมู่ 1 เขาไม้แก้ว สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "เขาไม้แก้ว",
+        "en": "Khao Mai Kaeo",
+        "slug": "khao-mai-kaeo"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-mai-kaeo-05920502001"
+    }
+  },
+  {
+    "id": "68292050001",
+    "name": {
+      "th": "วัดป่าเทพรังสฤษฎิ์",
+      "en": "Wat Pa Thep Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Mai Kaeo, Sikao, Trang, 92150",
+      "th_full": "หมู่ 1 เขาไม้แก้ว เขาไม้แก้ว สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "เขาไม้แก้ว",
+        "en": "Khao Mai Kaeo",
+        "slug": "khao-mai-kaeo"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-rangsarit-68292050001"
+    }
+  }
+]

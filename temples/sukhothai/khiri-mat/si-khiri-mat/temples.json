@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03640305001",
+    "name": {
+      "th": "วัดศรีคีรีสุวรรณาราม",
+      "en": "Wat Si Khiri Suwan Naram"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Khiri Mat, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 2 ศรีคีรีมาศ คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "ศรีคีรีมาศ",
+        "en": "Si Khiri Mat",
+        "slug": "si-khiri-mat"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-khiri-suwan-naram-03640305001"
+    }
+  },
+  {
+    "id": "03640305002",
+    "name": {
+      "th": "วัดเขาลานพระวนาราม",
+      "en": "Wat Khao Lan Phra Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Khiri Mat, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 7 ศรีคีรีมาศ คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "ศรีคีรีมาศ",
+        "en": "Si Khiri Mat",
+        "slug": "si-khiri-mat"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-lan-phra-wanaram-03640305002"
+    }
+  }
+]

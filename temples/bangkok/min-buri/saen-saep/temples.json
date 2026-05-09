@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01101002001",
+    "name": {
+      "th": "วัดใหม่ลำนกแขวก",
+      "en": "Wat Mai Lam Nok Khwaek"
+    },
+    "address": {
+      "en_full": "Moo 10, Saen Saep, Min Buri, Bangkok, 10510",
+      "th_full": "หมู่ 10 แขวง แสนแสบ เขต มีนบุรี กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง แสนแสบ",
+        "en": "Saen Saep",
+        "slug": "saen-saep"
+      },
+      "district": {
+        "th": "เขต มีนบุรี",
+        "en": "Min Buri",
+        "slug": "min-buri"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-lam-nok-khwaek-01101002001"
+    }
+  },
+  {
+    "id": "01101002002",
+    "name": {
+      "th": "วัดทองสัมฤทธิ์",
+      "en": "Wat Thong Samrit"
+    },
+    "address": {
+      "en_full": "Moo 18, Saen Saep, Min Buri, Bangkok, 10510",
+      "th_full": "หมู่ 18 แขวง แสนแสบ เขต มีนบุรี กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง แสนแสบ",
+        "en": "Saen Saep",
+        "slug": "saen-saep"
+      },
+      "district": {
+        "th": "เขต มีนบุรี",
+        "en": "Min Buri",
+        "slug": "min-buri"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-samrit-01101002002"
+    }
+  },
+  {
+    "id": "01101002003",
+    "name": {
+      "th": "วัดศรีกุเรชา",
+      "en": "Wat Si Kuraocha"
+    },
+    "address": {
+      "en_full": "Moo 1, Saen Saep, Min Buri, Bangkok, 10510",
+      "th_full": "หมู่ 1 แขวง แสนแสบ เขต มีนบุรี กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง แสนแสบ",
+        "en": "Saen Saep",
+        "slug": "saen-saep"
+      },
+      "district": {
+        "th": "เขต มีนบุรี",
+        "en": "Min Buri",
+        "slug": "min-buri"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-kuraocha-01101002003"
+    }
+  }
+]

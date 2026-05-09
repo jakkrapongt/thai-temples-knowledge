@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760616001",
+    "name": {
+      "th": "วัดโพธิ์กรุ",
+      "en": "Wat Pho Kru"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Chang, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 3 ท่าช้าง บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-kru-02760616001"
+    }
+  }
+]

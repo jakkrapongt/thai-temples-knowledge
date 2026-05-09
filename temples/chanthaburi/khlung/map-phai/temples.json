@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02220208001",
+    "name": {
+      "th": "วัดมาบไผ่โภชนาราม",
+      "en": "Wat Map Phai Phochanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Map Phai, Khlung, Chanthaburi, 22110",
+      "th_full": "หมู่ 2 มาบไพ ขลุง จันทบุรี 22110",
+      "subdistrict": {
+        "th": "มาบไพ",
+        "en": "Map Phai",
+        "slug": "map-phai"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-phai-phochanaram-02220208001"
+    }
+  }
+]

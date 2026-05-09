@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240412001",
+    "name": {
+      "th": "วัดเขาดิน",
+      "en": "Wat Khao Din"
+    },
+    "address": {
+      "en_full": "Moo 7, Khao Din, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 7 เขาดิน บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "เขาดิน",
+        "en": "Khao Din",
+        "slug": "khao-din"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-din-02240412001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02120401001",
+    "name": {
+      "th": "วัดละหาร",
+      "en": "Wat Lahan"
+    },
+    "address": {
+      "en_full": "Moo 2, Sano Loi, Bang Bua Thong, Nonthaburi, 11110",
+      "th_full": "หมู่ 2 โสนลอย บางบัวทอง นนทบุรี 11110",
+      "subdistrict": {
+        "th": "โสนลอย",
+        "en": "Sano Loi",
+        "slug": "sano-loi"
+      },
+      "district": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lahan-02120401001"
+    }
+  },
+  {
+    "id": "02120401002",
+    "name": {
+      "th": "วัดบรมราชากาญจนาภิเษกอนุสรณ์",
+      "en": "Wat Borom Racha Kanchanapisek Anusorn(Nuei Yee Branch 2)"
+    },
+    "address": {
+      "en_full": "Moo 4, Sano Loi, Bang Bua Thong, Nonthaburi, 11110",
+      "th_full": "หมู่ 4 โสนลอย บางบัวทอง นนทบุรี 11110",
+      "subdistrict": {
+        "th": "โสนลอย",
+        "en": "Sano Loi",
+        "slug": "sano-loi"
+      },
+      "district": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "จีนนิกาย",
+      "denomination_en": "chinese_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-borom-racha-kanchanapisek-anusornnuei-yee-branch-2-02120401002"
+    }
+  }
+]

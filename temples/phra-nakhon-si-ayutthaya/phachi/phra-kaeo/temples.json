@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140908001",
+    "name": {
+      "th": "วัดดอนกลาง",
+      "en": "Wat Don Klang"
+    },
+    "address": {
+      "en_full": "Moo 7, Phra Kaeo, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 7 พระแก้ว ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "พระแก้ว",
+        "en": "Phra Kaeo",
+        "slug": "phra-kaeo"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-klang-02140908001"
+    }
+  },
+  {
+    "id": "02140908002",
+    "name": {
+      "th": "วัดซึก",
+      "en": "Wat Suek"
+    },
+    "address": {
+      "en_full": "Moo 1, Phra Kaeo, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 1 พระแก้ว ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "พระแก้ว",
+        "en": "Phra Kaeo",
+        "slug": "phra-kaeo"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suek-02140908002"
+    }
+  },
+  {
+    "id": "02140908003",
+    "name": {
+      "th": "วัดหนองบัว",
+      "en": "Wat Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 13, Phra Kaeo, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 13 พระแก้ว ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "พระแก้ว",
+        "en": "Phra Kaeo",
+        "slug": "phra-kaeo"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-02140908003"
+    }
+  }
+]

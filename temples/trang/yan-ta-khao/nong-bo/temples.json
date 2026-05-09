@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920302001",
+    "name": {
+      "th": "วัดประชาบำรุง",
+      "en": "Wat Pracha Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Bo, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 2 หนองบ่อ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "หนองบ่อ",
+        "en": "Nong Bo",
+        "slug": "nong-bo"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-bamrung-05920302001"
+    }
+  },
+  {
+    "id": "05920302002",
+    "name": {
+      "th": "วัดชลวาปีวิหาร",
+      "en": "Wat Chonlawami Wihan"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Bo, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 3 หนองบ่อ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "หนองบ่อ",
+        "en": "Nong Bo",
+        "slug": "nong-bo"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chonlawami-wihan-05920302002"
+    }
+  },
+  {
+    "id": "05920302003",
+    "name": {
+      "th": "วัดโหละหาร",
+      "en": "Lohan"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Bo, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 1 หนองบ่อ ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "หนองบ่อ",
+        "en": "Nong Bo",
+        "slug": "nong-bo"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/lohan-05920302003"
+    }
+  }
+]

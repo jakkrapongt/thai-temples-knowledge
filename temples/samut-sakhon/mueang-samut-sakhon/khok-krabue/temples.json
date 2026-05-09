@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02740111001",
+    "name": {
+      "th": "วัดราษฎร์รังสรรค์ (คอกกระบือ)",
+      "en": "Wat Rat Rangsan"
+    },
+    "address": {
+      "en_full": "Moo 2, Khok Krabue, Mueang Samut Sakhon, Samut Sakhon, 74000",
+      "th_full": "หมู่ 2 คอกกระบือ เมืองสมุทรสาคร สมุทรสาคร 74000",
+      "subdistrict": {
+        "th": "คอกกระบือ",
+        "en": "Khok Krabue",
+        "slug": "khok-krabue"
+      },
+      "district": {
+        "th": "เมืองสมุทรสาคร",
+        "en": "Mueang Samut Sakhon",
+        "slug": "mueang-samut-sakhon"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-rangsan-02740111001"
+    }
+  }
+]

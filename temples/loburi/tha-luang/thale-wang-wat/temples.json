@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02160705001",
+    "name": {
+      "th": "วัดทะเลวังวัด",
+      "en": "Wat Thale Wang Wat"
+    },
+    "address": {
+      "en_full": "Moo 1, Thale Wang Wat, Tha Luang, Loburi, 15230",
+      "th_full": "หมู่ 1 ทะเลวังวัด ท่าหลวง ลพบุรี 15230",
+      "subdistrict": {
+        "th": "ทะเลวังวัด",
+        "en": "Thale Wang Wat",
+        "slug": "thale-wang-wat"
+      },
+      "district": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thale-wang-wat-02160705001"
+    }
+  }
+]

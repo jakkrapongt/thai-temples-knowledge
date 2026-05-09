@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02660404002",
+    "name": {
+      "th": "วัดไผ่หลวง",
+      "en": "Wat Phai Luang"
+    },
+    "address": {
+      "en_full": "Moo 2, Phai Luang, Taphan Hin, Phichit, 66110",
+      "th_full": "หมู่ 2 ไผ่หลวง ตะพานหิน พิจิตร 66110",
+      "subdistrict": {
+        "th": "ไผ่หลวง",
+        "en": "Phai Luang",
+        "slug": "phai-luang"
+      },
+      "district": {
+        "th": "ตะพานหิน",
+        "en": "Taphan Hin",
+        "slug": "taphan-hin"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-luang-02660404002"
+    }
+  }
+]

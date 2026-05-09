@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04330515002",
+    "name": {
+      "th": "วัดกวางขาว",
+      "en": "Wat Ban Kwang Khao"
+    },
+    "address": {
+      "en_full": "Moo 7, Nikhom Phatthana, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 7 นิคมพัฒนา ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "นิคมพัฒนา",
+        "en": "Nikhom Phatthana",
+        "slug": "nikhom-phatthana"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kwang-khao-04330515002"
+    }
+  },
+  {
+    "id": "04330515003",
+    "name": {
+      "th": "วัดค่ายนิคม",
+      "en": "Wat Khai Nikhom"
+    },
+    "address": {
+      "en_full": "Moo 3, Nikhom Phatthana, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 3 นิคมพัฒนา ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "นิคมพัฒนา",
+        "en": "Nikhom Phatthana",
+        "slug": "nikhom-phatthana"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khai-nikhom-04330515003"
+    }
+  }
+]

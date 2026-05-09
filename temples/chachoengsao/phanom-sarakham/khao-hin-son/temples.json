@@ -1,0 +1,557 @@
+[
+  {
+    "id": "02240608001",
+    "name": {
+      "th": "วัดท่าไม้แดง",
+      "en": "Wat Tha Mai Daeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 3 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-mai-daeng-02240608001"
+    }
+  },
+  {
+    "id": "02240608002",
+    "name": {
+      "th": "วัดหนองปรือ",
+      "en": "Wat Nong Prue"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 6 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-prue-02240608002"
+    }
+  },
+  {
+    "id": "02240608003",
+    "name": {
+      "th": "วัดลำมหาชัย",
+      "en": "Wat Lam Mahachat"
+    },
+    "address": {
+      "en_full": "Moo 7, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 7 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-mahachat-02240608003"
+    }
+  },
+  {
+    "id": "02240608004",
+    "name": {
+      "th": "วัดเขาหินซ้อนนันทวัฒนาราม",
+      "en": "Wat Khao Hin Son"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 2 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-hin-son-02240608004"
+    }
+  },
+  {
+    "id": "02240608005",
+    "name": {
+      "th": "วัดบรรยงสุวรรณาราม",
+      "en": "Wat Ban Yong Suwannaram (Wat Muang Phrong)"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 1 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-yong-suwannaram-wat-muang-phrong-02240608005"
+    }
+  },
+  {
+    "id": "02240608006",
+    "name": {
+      "th": "วัดหนองแสง",
+      "en": "Wat Nong Saeng Plaeng Manao"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 6 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-saeng-plaeng-manao-02240608006"
+    }
+  },
+  {
+    "id": "02240608007",
+    "name": {
+      "th": "วัดเขาเจริญสุข",
+      "en": "Wat Khao Charoen Suk"
+    },
+    "address": {
+      "en_full": "Moo 10, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 10 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-charoen-suk-02240608007"
+    }
+  },
+  {
+    "id": "02240608008",
+    "name": {
+      "th": "วัดหนองว่านเหลือง",
+      "en": "Wat Nong Wan Lueang"
+    },
+    "address": {
+      "en_full": "Moo 5, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 5 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-wan-lueang-02240608008"
+    }
+  },
+  {
+    "id": "02240608009",
+    "name": {
+      "th": "วัดหนองบอน",
+      "en": "Wat Nong Bon Phepthara Pracha Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 4 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bon-phepthara-pracha-bamrung-02240608009"
+    }
+  },
+  {
+    "id": "02240608010",
+    "name": {
+      "th": "วัดชำขวาง",
+      "en": "Wat Cham Khwang"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 1 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cham-khwang-02240608010"
+    }
+  },
+  {
+    "id": "02240608011",
+    "name": {
+      "th": "วัดหนองเหียง",
+      "en": "Wat Nong Hiang"
+    },
+    "address": {
+      "en_full": "Moo 13, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 13 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hiang-02240608011"
+    }
+  },
+  {
+    "id": "02240608012",
+    "name": {
+      "th": "วัดคชวรรณวนาราม",
+      "en": "Wat Khotchawannawanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 1 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khotchawannawanaram-02240608012"
+    }
+  },
+  {
+    "id": "02240608014",
+    "name": {
+      "th": "วัดบุญญาราม",
+      "en": "Wat Bunyaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 9 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunyaram-02240608014"
+    }
+  },
+  {
+    "id": "02240608015",
+    "name": {
+      "th": "วัดบึงตาจันทร์",
+      "en": "Wat Bueng Ta Chan"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 1 เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-ta-chan-02240608015"
+    }
+  },
+  {
+    "id": "64124060001",
+    "name": {
+      "th": "วัดป่าวัฒนาราม",
+      "en": "Wat Pa Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Hin Son, Phanom Sarakham, Chachoengsao, 24120",
+      "th_full": "หมู่ 1 บึงตาจัน เขาหินซ้อน พนมสารคาม ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "เขาหินซ้อน",
+        "en": "Khao Hin Son",
+        "slug": "khao-hin-son"
+      },
+      "district": {
+        "th": "พนมสารคาม",
+        "en": "Phanom Sarakham",
+        "slug": "phanom-sarakham"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-watthanaram-64124060001"
+    }
+  }
+]

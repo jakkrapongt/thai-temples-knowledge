@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03540601001",
+    "name": {
+      "th": "วัดทุ่งน้าว",
+      "en": "Wat Thung Nao"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Nao, Song, Phrae, 54120",
+      "th_full": "หมู่ 1 ทุ่งน้าว สอง แพร่ 54120",
+      "subdistrict": {
+        "th": "ทุ่งน้าว",
+        "en": "Thung Nao",
+        "slug": "thung-nao"
+      },
+      "district": {
+        "th": "สอง",
+        "en": "Song",
+        "slug": "song"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-nao-03540601001"
+    }
+  },
+  {
+    "id": "03540608002",
+    "name": {
+      "th": "วัดร่องเย็น",
+      "en": "Wat Rong Yen"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Nao, Song, Phrae, 54120",
+      "th_full": "หมู่ 5 ทุ่งน้าว สอง แพร่ 54120",
+      "subdistrict": {
+        "th": "ทุ่งน้าว",
+        "en": "Thung Nao",
+        "slug": "thung-nao"
+      },
+      "district": {
+        "th": "สอง",
+        "en": "Song",
+        "slug": "song"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-yen-03540608002"
+    }
+  },
+  {
+    "id": "63254060001",
+    "name": {
+      "th": "วัดสองธรรมาราม",
+      "en": "Wat Song Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Thung Nao, Song, Phrae, 54120",
+      "th_full": "หมู่ 4 เด่นนางฟ้อน ทุ่งน้าว สอง แพร่ 54120",
+      "subdistrict": {
+        "th": "ทุ่งน้าว",
+        "en": "Thung Nao",
+        "slug": "thung-nao"
+      },
+      "district": {
+        "th": "สอง",
+        "en": "Song",
+        "slug": "song"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-thammaram-63254060001"
+    }
+  }
+]

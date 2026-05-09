@@ -1,0 +1,39 @@
+[
+  {
+    "id": "67194110001",
+    "name": {
+      "th": "วัดกะพ้อวนาราม",
+      "en": "Wat Kapho Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Karubi, Kapho, Pattani, 94230",
+      "th_full": "หมู่ 2 เจาะกะพ้อ กะรุบี กะพ้อ ปัตตานี 94230",
+      "subdistrict": {
+        "th": "กะรุบี",
+        "en": "Karubi",
+        "slug": "karubi"
+      },
+      "district": {
+        "th": "กะพ้อ",
+        "en": "Kapho",
+        "slug": "kapho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kapho-wanaram-67194110001"
+    }
+  }
+]

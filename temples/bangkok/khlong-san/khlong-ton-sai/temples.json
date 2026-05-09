@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01101804001",
+    "name": {
+      "th": "วัดสุวรรณ",
+      "en": "Wat Suwan Naram"
+    },
+    "address": {
+      "en_full": "Khlong Ton Sai, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง คลองต้นไทร เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง คลองต้นไทร",
+        "en": "Khlong Ton Sai",
+        "slug": "khlong-ton-sai"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-naram-01101804001"
+    }
+  },
+  {
+    "id": "01101804002",
+    "name": {
+      "th": "วัดทองเพลง",
+      "en": "Wat Thong Phleng"
+    },
+    "address": {
+      "en_full": "Khlong Ton Sai, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง คลองต้นไทร เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง คลองต้นไทร",
+        "en": "Khlong Ton Sai",
+        "slug": "khlong-ton-sai"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-phleng-01101804002"
+    }
+  }
+]

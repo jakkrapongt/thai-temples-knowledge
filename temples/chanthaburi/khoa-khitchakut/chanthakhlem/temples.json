@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02221005001",
+    "name": {
+      "th": "วัดจันทเขลม",
+      "en": "Wat Chanthakhlem"
+    },
+    "address": {
+      "en_full": "Moo 8, Chanthakhlem, Khoa Khitchakut, Chanthaburi, 22210",
+      "th_full": "หมู่ 8 จันทเขลม เขาคิชฌกูฏ จันทบุรี 22210",
+      "subdistrict": {
+        "th": "จันทเขลม",
+        "en": "Chanthakhlem",
+        "slug": "chanthakhlem"
+      },
+      "district": {
+        "th": "เขาคิชฌกูฏ",
+        "en": "Khoa Khitchakut",
+        "slug": "khoa-khitchakut"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanthakhlem-02221005001"
+    }
+  },
+  {
+    "id": "02221005002",
+    "name": {
+      "th": "วัดเทพประสิทธาราม",
+      "en": "Wat Thep Prasittharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Chanthakhlem, Khoa Khitchakut, Chanthaburi, 22210",
+      "th_full": "หมู่ 3 จันทเขลม เขาคิชฌกูฏ จันทบุรี 22210",
+      "subdistrict": {
+        "th": "จันทเขลม",
+        "en": "Chanthakhlem",
+        "slug": "chanthakhlem"
+      },
+      "district": {
+        "th": "เขาคิชฌกูฏ",
+        "en": "Khoa Khitchakut",
+        "slug": "khoa-khitchakut"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-prasittharam-02221005002"
+    }
+  }
+]

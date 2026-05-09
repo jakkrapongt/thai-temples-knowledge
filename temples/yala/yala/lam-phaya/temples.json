@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05950111001",
+    "name": {
+      "th": "วัดสิริปุณณาราม",
+      "en": "Wat Siri Punnaram (Lam Phaya)"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Phaya, Yala, Yala, 95160",
+      "th_full": "หมู่ 4 ลำพะยา เมืองยะลา ยะลา 95160",
+      "subdistrict": {
+        "th": "ลำพะยา",
+        "en": "Lam Phaya",
+        "slug": "lam-phaya"
+      },
+      "district": {
+        "th": "เมืองยะลา",
+        "en": "Yala",
+        "slug": "yala"
+      },
+      "province": {
+        "th": "ยะลา",
+        "en": "Yala",
+        "slug": "yala",
+        "code": "95"
+      },
+      "postal_code": "95160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-punnaram-lam-phaya-05950111001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01101907001",
+    "name": {
+      "th": "วัดพิกุล",
+      "en": "Wat Phikun"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Chueak Nang, Taling Chan, Bangkok, 10170",
+      "th_full": "หมู่ 6 แขวง บางเชือกหนัง เขต ตลิ่งชัน กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง บางเชือกหนัง",
+        "en": "Bang Chueak Nang",
+        "slug": "bang-chueak-nang"
+      },
+      "district": {
+        "th": "เขต ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-01101907001"
+    }
+  },
+  {
+    "id": "01101907002",
+    "name": {
+      "th": "วัดทอง",
+      "en": "Wat Thong Thammachat Wirawiharn"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Chueak Nang, Taling Chan, Bangkok, 10170",
+      "th_full": "หมู่ 8 แขวง บางเชือกหนัง เขต ตลิ่งชัน กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง บางเชือกหนัง",
+        "en": "Bang Chueak Nang",
+        "slug": "bang-chueak-nang"
+      },
+      "district": {
+        "th": "เขต ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-thammachat-wirawiharn-01101907002"
+    }
+  },
+  {
+    "id": "01101907004",
+    "name": {
+      "th": "วัดเกาะ",
+      "en": "Wat Ko"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Chueak Nang, Taling Chan, Bangkok, 10170",
+      "th_full": "หมู่ 10 แขวง บางเชือกหนัง เขต ตลิ่งชัน กรุงเทพมหานคร 10170",
+      "subdistrict": {
+        "th": "แขวง บางเชือกหนัง",
+        "en": "Bang Chueak Nang",
+        "slug": "bang-chueak-nang"
+      },
+      "district": {
+        "th": "เขต ตลิ่งชัน",
+        "en": "Taling Chan",
+        "slug": "taling-chan"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-01101907004"
+    }
+  }
+]

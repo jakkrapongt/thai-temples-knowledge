@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02110308001",
+    "name": {
+      "th": "วัดกิ่งแก้ว",
+      "en": "Wat King Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 13, Racha Thewa, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 13 ราชาเทวะ บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "ราชาเทวะ",
+        "en": "Racha Thewa",
+        "slug": "racha-thewa"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-king-kaeo-02110308001"
+    }
+  }
+]

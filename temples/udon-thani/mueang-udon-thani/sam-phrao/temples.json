@@ -1,0 +1,705 @@
+[
+  {
+    "id": "04410114001",
+    "name": {
+      "th": "วัดศรีอินทร์แปลง",
+      "en": "Wat Si Inthra Plaeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 4 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-inthra-plaeng-04410114001"
+    }
+  },
+  {
+    "id": "04410114002",
+    "name": {
+      "th": "วัดบูรพาวนาราม(สะอาดนาขาม)",
+      "en": "Wat Burapha Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 5 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burapha-wanaram-04410114002"
+    }
+  },
+  {
+    "id": "04410114003",
+    "name": {
+      "th": "วัดโนนสะอาด",
+      "en": "Wat Non Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 4, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 4 ดอนหาด สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sa-at-04410114003"
+    }
+  },
+  {
+    "id": "04410114004",
+    "name": {
+      "th": "วัดสว่างสามัคคี",
+      "en": "Wat Sawang Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 2 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-samakkhi-04410114004"
+    }
+  },
+  {
+    "id": "04410114005",
+    "name": {
+      "th": "วัดหนองบุ",
+      "en": "Wat Nong Bu"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 3 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bu-04410114005"
+    }
+  },
+  {
+    "id": "04410114006",
+    "name": {
+      "th": "วัดสามพร้าว",
+      "en": "Wat Sam Phrao"
+    },
+    "address": {
+      "en_full": "Moo 1, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 1 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-phrao-04410114006"
+    }
+  },
+  {
+    "id": "04410114007",
+    "name": {
+      "th": "วัดอรัญญเขต",
+      "en": "Wat Aranyakhet"
+    },
+    "address": {
+      "en_full": "Moo 7, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 7 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyakhet-04410114007"
+    }
+  },
+  {
+    "id": "04410114008",
+    "name": {
+      "th": "วัดป่าดงบ้านเลา",
+      "en": "Wat Pa Dong Ban Lao"
+    },
+    "address": {
+      "en_full": "Moo 11, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 11 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-dong-ban-lao-04410114008"
+    }
+  },
+  {
+    "id": "04410114009",
+    "name": {
+      "th": "วัดป่าบ้านมืด",
+      "en": "Wat Pa Ban Muet"
+    },
+    "address": {
+      "en_full": "Moo 9, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 9 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ban-muet-04410114009"
+    }
+  },
+  {
+    "id": "04410114011",
+    "name": {
+      "th": "วัดบ้านหนองคอนแสน",
+      "en": "Wat Ban Nong Khon Saen"
+    },
+    "address": {
+      "en_full": "Moo 8, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 8 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-khon-saen-04410114011"
+    }
+  },
+  {
+    "id": "04410114012",
+    "name": {
+      "th": "วัดสันติวนาราม",
+      "en": "Wat Santi Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 6 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santi-wanaram-04410114012"
+    }
+  },
+  {
+    "id": "04410114013",
+    "name": {
+      "th": "วัดสุริยวงศ์ศาวาส",
+      "en": "Wat Suriyawong Sawas"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 3 สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suriyawong-sawas-04410114013"
+    }
+  },
+  {
+    "id": "63141010005",
+    "name": {
+      "th": "วัดเทพประทานพร",
+      "en": "Wat Thep Prathanphon"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 2 สามพร้าว สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-prathanphon-63141010005"
+    }
+  },
+  {
+    "id": "63141010006",
+    "name": {
+      "th": "วัดดอนโพธิ์ทักษิณวราราม",
+      "en": "Wat Don Pho Thaksin Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 9 แมด สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-pho-thaksin-wanaram-63141010006"
+    }
+  },
+  {
+    "id": "63141010007",
+    "name": {
+      "th": "วัดดงกกผึ้ง",
+      "en": "Wat Dong Kok Phueng"
+    },
+    "address": {
+      "en_full": "Moo 12, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 12 สามพร้าว สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-kok-phueng-63141010007"
+    }
+  },
+  {
+    "id": "63141010008",
+    "name": {
+      "th": "วัดป่าทุ่งมะไฟ",
+      "en": "Wat Pa Thung Mafai"
+    },
+    "address": {
+      "en_full": "Moo 10, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 10 สามพร้าว สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thung-mafai-63141010008"
+    }
+  },
+  {
+    "id": "63241010003",
+    "name": {
+      "th": "วัดปัญญาปทีโป",
+      "en": "Wat Panya Patipo"
+    },
+    "address": {
+      "en_full": "Moo 15, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 15 สามพร้าว สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-panya-patipo-63241010003"
+    }
+  },
+  {
+    "id": "65141010003",
+    "name": {
+      "th": "วัดหนองเจ้าปลาน้อย",
+      "en": "Wat Nong Chao Pla Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 2 สามพร้าว สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-chao-pla-noi-65141010003"
+    }
+  },
+  {
+    "id": "67241010001",
+    "name": {
+      "th": "วัดป่าศรัทธาธรรม",
+      "en": "Wat Pa Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Phrao, Mueang Udon Thani, Udon Thani, 41000",
+      "th_full": "หมู่ 3 หนองบุ สามพร้าว เมืองอุดรธานี อุดรธานี 41000",
+      "subdistrict": {
+        "th": "สามพร้าว",
+        "en": "Sam Phrao",
+        "slug": "sam-phrao"
+      },
+      "district": {
+        "th": "เมืองอุดรธานี",
+        "en": "Mueang Udon Thani",
+        "slug": "mueang-udon-thani"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sattha-tham-67241010001"
+    }
+  }
+]

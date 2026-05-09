@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02191010001",
+    "name": {
+      "th": "วัดบัวงาม",
+      "en": "Wat Bua Ngam"
+    },
+    "address": {
+      "en_full": "Moo 5, Roeng Rang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 5 เริงราง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เริงราง",
+        "en": "Roeng Rang",
+        "slug": "roeng-rang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-ngam-02191010001"
+    }
+  },
+  {
+    "id": "02191010002",
+    "name": {
+      "th": "วัดบ้านซุ้ง",
+      "en": "Wat Ban Chung"
+    },
+    "address": {
+      "en_full": "Moo 4, Roeng Rang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 4 เริงราง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เริงราง",
+        "en": "Roeng Rang",
+        "slug": "roeng-rang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chung-02191010002"
+    }
+  },
+  {
+    "id": "02191010003",
+    "name": {
+      "th": "วัดเชิงราก",
+      "en": "Wat Choeng Rak"
+    },
+    "address": {
+      "en_full": "Moo 3, Roeng Rang, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 3 เริงราง เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เริงราง",
+        "en": "Roeng Rang",
+        "slug": "roeng-rang"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-rak-02191010003"
+    }
+  }
+]

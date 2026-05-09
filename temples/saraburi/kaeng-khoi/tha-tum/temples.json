@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02190209001",
+    "name": {
+      "th": "วัดท่าศรีโพธิ์ใต้",
+      "en": "Wat Tha Si Pho Tai"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Tum, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "หมู่ 3 ท่าตูม แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "ท่าตูม",
+        "en": "Tha Tum",
+        "slug": "tha-tum"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-si-pho-tai-02190209001"
+    }
+  },
+  {
+    "id": "02190209002",
+    "name": {
+      "th": "วัดท่าศรีโพธิ์เหนือ",
+      "en": "Wat Tha Si Pho Nuea"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Tum, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "หมู่ 3 ท่าตูม แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "ท่าตูม",
+        "en": "Tha Tum",
+        "slug": "tha-tum"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-si-pho-nuea-02190209002"
+    }
+  },
+  {
+    "id": "63119020001",
+    "name": {
+      "th": "วัดเขาขุยมาลาราม",
+      "en": "Wat Khao Khui Malaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Tum, Kaeng Khoi, Saraburi, 18110",
+      "th_full": "หมู่ 4 โป่งค่าป่าไม้แดง ท่าตูม แก่งคอย สระบุรี 18110",
+      "subdistrict": {
+        "th": "ท่าตูม",
+        "en": "Tha Tum",
+        "slug": "tha-tum"
+      },
+      "district": {
+        "th": "แก่งคอย",
+        "en": "Kaeng Khoi",
+        "slug": "kaeng-khoi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-khui-malaram-63119020001"
+    }
+  }
+]

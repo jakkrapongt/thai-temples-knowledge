@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110404001",
+    "name": {
+      "th": "วัดครุนอก",
+      "en": "Wat Khru Nok"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Khru, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 7 บางครุ พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางครุ",
+        "en": "Bang Khru",
+        "slug": "bang-khru"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khru-nok-02110404001"
+    }
+  },
+  {
+    "id": "02110404002",
+    "name": {
+      "th": "วัดครุใน",
+      "en": "Wat Kharu Nai"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Khru, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 11 บางครุ พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางครุ",
+        "en": "Bang Khru",
+        "slug": "bang-khru"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kharu-nai-02110404002"
+    }
+  }
+]

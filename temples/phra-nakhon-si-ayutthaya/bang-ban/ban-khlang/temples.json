@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140507001",
+    "name": {
+      "th": "วัดธรรมโชติการาม",
+      "en": "Wat Thamma Chotikaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Khlang, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 5 บ้านคลัง บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "บ้านคลัง",
+        "en": "Ban Khlang",
+        "slug": "ban-khlang"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamma-chotikaram-02140507001"
+    }
+  }
+]

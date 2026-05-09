@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720906001",
+    "name": {
+      "th": "วัดดอนมะเกลือ",
+      "en": "Wat Don Makluea"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Makluea, U Thong, Suphan Buri, 72220",
+      "th_full": "หมู่ 2 ดอนมะเกลือ อู่ทอง สุพรรณบุรี 72220",
+      "subdistrict": {
+        "th": "ดอนมะเกลือ",
+        "en": "Don Makluea",
+        "slug": "don-makluea"
+      },
+      "district": {
+        "th": "อู่ทอง",
+        "en": "U Thong",
+        "slug": "u-thong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-makluea-02720906001"
+    }
+  },
+  {
+    "id": "02720906002",
+    "name": {
+      "th": "วัดทุ่งกระเจ็ด",
+      "en": "Wat Thung Krachet"
+    },
+    "address": {
+      "en_full": "Moo 6, Don Makluea, U Thong, Suphan Buri, 72220",
+      "th_full": "หมู่ 6 ดอนมะเกลือ อู่ทอง สุพรรณบุรี 72220",
+      "subdistrict": {
+        "th": "ดอนมะเกลือ",
+        "en": "Don Makluea",
+        "slug": "don-makluea"
+      },
+      "district": {
+        "th": "อู่ทอง",
+        "en": "U Thong",
+        "slug": "u-thong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-krachet-02720906002"
+    }
+  }
+]

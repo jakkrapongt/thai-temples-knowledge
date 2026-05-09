@@ -1,0 +1,557 @@
+[
+  {
+    "id": "04440104001",
+    "name": {
+      "th": "วัดดอนบม",
+      "en": "Wat Amphawan Don Bom"
+    },
+    "address": {
+      "en_full": "Moo 6, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 6 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-don-bom-04440104001"
+    }
+  },
+  {
+    "id": "04440104002",
+    "name": {
+      "th": "วัดเหนือดงน้อย",
+      "en": "Wat Nuea Dong Noi"
+    },
+    "address": {
+      "en_full": "Moo 9, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 9 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nuea-dong-noi-04440104002"
+    }
+  },
+  {
+    "id": "04440104003",
+    "name": {
+      "th": "วัดใต้ดงน้อย",
+      "en": "Wat Tai Dong Noi"
+    },
+    "address": {
+      "en_full": "Moo 14, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 14 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tai-dong-noi-04440104003"
+    }
+  },
+  {
+    "id": "04440104004",
+    "name": {
+      "th": "วัดใต้แวงน่าง",
+      "en": "Wat Tai Waeng Nang"
+    },
+    "address": {
+      "en_full": "Moo 1, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 1 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tai-waeng-nang-04440104004"
+    }
+  },
+  {
+    "id": "04440104005",
+    "name": {
+      "th": "วัดเหนือแวงน่าง",
+      "en": "Wat Nuea Waeng Nang"
+    },
+    "address": {
+      "en_full": "Moo 8, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 8 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nuea-waeng-nang-04440104005"
+    }
+  },
+  {
+    "id": "04440104006",
+    "name": {
+      "th": "วัดป่าศิลาขันธุ์วิเวก",
+      "en": "Wat Pa Silakhan Wiwek"
+    },
+    "address": {
+      "en_full": "Moo 7, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 7 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-silakhan-wiwek-04440104006"
+    }
+  },
+  {
+    "id": "04440104007",
+    "name": {
+      "th": "วัดสว่าง(สว่างโนนเพ็ก)",
+      "en": "Wat Sawang Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 14, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 14 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-nong-bua-04440104007"
+    }
+  },
+  {
+    "id": "04440104008",
+    "name": {
+      "th": "วัดเก่าน้อย",
+      "en": "Wat Kao Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 3 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kao-noi-04440104008"
+    }
+  },
+  {
+    "id": "04440104009",
+    "name": {
+      "th": "วัดเนรัญชรา",
+      "en": "Wat Neranchara"
+    },
+    "address": {
+      "en_full": "Moo 15, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 15 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-neranchara-04440104009"
+    }
+  },
+  {
+    "id": "04440104011",
+    "name": {
+      "th": "วัดโนนเดื่อ",
+      "en": "Wat Non Duea"
+    },
+    "address": {
+      "en_full": "Moo 10, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 10 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-duea-04440104011"
+    }
+  },
+  {
+    "id": "04440104012",
+    "name": {
+      "th": "วัดป่าร่วมใจ",
+      "en": "Wat Pa Ruam Chai"
+    },
+    "address": {
+      "en_full": "Moo 13, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 13 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-ruam-chai-04440104012"
+    }
+  },
+  {
+    "id": "04440104013",
+    "name": {
+      "th": "วัดหนองโพด",
+      "en": "Wat Nong Phot"
+    },
+    "address": {
+      "en_full": "Moo 10, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 10 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phot-04440104013"
+    }
+  },
+  {
+    "id": "04440104015",
+    "name": {
+      "th": "วัดอุทกวราราม",
+      "en": "Wat Uthok Wararam Nong Seng"
+    },
+    "address": {
+      "en_full": "Moo 9, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 9 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthok-wararam-nong-seng-04440104015"
+    }
+  },
+  {
+    "id": "04440104016",
+    "name": {
+      "th": "วัดป่าเชตวันสันติศิริธรรม",
+      "en": "Wat Pa Chet Wan Santisiritham"
+    },
+    "address": {
+      "en_full": "Moo 6, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 6 แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chet-wan-santisiritham-04440104016"
+    }
+  },
+  {
+    "id": "66144010001",
+    "name": {
+      "th": "วัดป่าโชคดี",
+      "en": "Wat Pa Chokdi"
+    },
+    "address": {
+      "en_full": "Moo 12, Waeng Nang, Mueang Maha Sarakham, Maha Sarakham, 44000",
+      "th_full": "หมู่ 12 โนนสำราญ แวงน่าง เมืองมหาสารคาม มหาสารคาม 44000",
+      "subdistrict": {
+        "th": "แวงน่าง",
+        "en": "Waeng Nang",
+        "slug": "waeng-nang"
+      },
+      "district": {
+        "th": "เมืองมหาสารคาม",
+        "en": "Mueang Maha Sarakham",
+        "slug": "mueang-maha-sarakham"
+      },
+      "province": {
+        "th": "มหาสารคาม",
+        "en": "Maha Sarakham",
+        "slug": "maha-sarakham",
+        "code": "44"
+      },
+      "postal_code": "44000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chokdi-66144010001"
+    }
+  }
+]

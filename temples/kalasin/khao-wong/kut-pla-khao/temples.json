@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04460611002",
+    "name": {
+      "th": "วัดกุดปลาค้าว",
+      "en": "Wat Kut Pla Khao"
+    },
+    "address": {
+      "en_full": "Moo 5, Kut Pla Khao, Khao Wong, Kalasin, 46160",
+      "th_full": "หมู่ 5 กุดปลาค้าว เขาวง กาฬสินธุ์ 46160",
+      "subdistrict": {
+        "th": "กุดปลาค้าว",
+        "en": "Kut Pla Khao",
+        "slug": "kut-pla-khao"
+      },
+      "district": {
+        "th": "เขาวง",
+        "en": "Khao Wong",
+        "slug": "khao-wong"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-pla-khao-04460611002"
+    }
+  },
+  {
+    "id": "04460611003",
+    "name": {
+      "th": "วัดทรงศิลา",
+      "en": "Wat Throng Sila"
+    },
+    "address": {
+      "en_full": "Moo 4, Kut Pla Khao, Khao Wong, Kalasin, 46160",
+      "th_full": "หมู่ 4 กุดปลาค้าว เขาวง กาฬสินธุ์ 46160",
+      "subdistrict": {
+        "th": "กุดปลาค้าว",
+        "en": "Kut Pla Khao",
+        "slug": "kut-pla-khao"
+      },
+      "district": {
+        "th": "เขาวง",
+        "en": "Khao Wong",
+        "slug": "khao-wong"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-throng-sila-04460611003"
+    }
+  },
+  {
+    "id": "66246060001",
+    "name": {
+      "th": "วัดพระธาตุหมื่นหิน",
+      "en": "Wat Phra That Muen Hin"
+    },
+    "address": {
+      "en_full": "Moo 5, Kut Pla Khao, Khao Wong, Kalasin, 46160",
+      "th_full": "หมู่ 5 ทุ่งกระเดา กุดปลาค้าว เขาวง กาฬสินธุ์ 46160",
+      "subdistrict": {
+        "th": "กุดปลาค้าว",
+        "en": "Kut Pla Khao",
+        "slug": "kut-pla-khao"
+      },
+      "district": {
+        "th": "เขาวง",
+        "en": "Khao Wong",
+        "slug": "khao-wong"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-muen-hin-66246060001"
+    }
+  }
+]

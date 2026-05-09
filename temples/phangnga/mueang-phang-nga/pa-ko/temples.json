@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820109001",
+    "name": {
+      "th": "วัดมงคลสถิต",
+      "en": "Wat Mong Khon Sathit"
+    },
+    "address": {
+      "en_full": "Moo 3, Pa Ko, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 3 ป่ากอ เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "ป่ากอ",
+        "en": "Pa Ko",
+        "slug": "pa-ko"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mong-khon-sathit-05820109001"
+    }
+  }
+]

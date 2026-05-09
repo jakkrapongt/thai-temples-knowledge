@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210403001",
+    "name": {
+      "th": "วัดป่ายุบ",
+      "en": "Wat Pa Yup"
+    },
+    "address": {
+      "en_full": "Moo 5, Pa Yup Nai, Wang Chan, Rayong, 21210",
+      "th_full": "หมู่ 5 ป่ายุบใน วังจันทร์ ระยอง 21210",
+      "subdistrict": {
+        "th": "ป่ายุบใน",
+        "en": "Pa Yup Nai",
+        "slug": "pa-yup-nai"
+      },
+      "district": {
+        "th": "วังจันทร์",
+        "en": "Wang Chan",
+        "slug": "wang-chan"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-yup-02210403001"
+    }
+  },
+  {
+    "id": "02210403002",
+    "name": {
+      "th": "วัดบึงตากาด",
+      "en": "Wat Bueng Ta Kat"
+    },
+    "address": {
+      "en_full": "Moo 4, Pa Yup Nai, Wang Chan, Rayong, 21210",
+      "th_full": "หมู่ 4 ป่ายุบใน วังจันทร์ ระยอง 21210",
+      "subdistrict": {
+        "th": "ป่ายุบใน",
+        "en": "Pa Yup Nai",
+        "slug": "pa-yup-nai"
+      },
+      "district": {
+        "th": "วังจันทร์",
+        "en": "Wang Chan",
+        "slug": "wang-chan"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-ta-kat-02210403002"
+    }
+  },
+  {
+    "id": "02210403003",
+    "name": {
+      "th": "วัดคลองเขต",
+      "en": "Wat Khlong Khet"
+    },
+    "address": {
+      "en_full": "Moo 6, Pa Yup Nai, Wang Chan, Rayong, 21210",
+      "th_full": "หมู่ 6 ป่ายุบใน วังจันทร์ ระยอง 21210",
+      "subdistrict": {
+        "th": "ป่ายุบใน",
+        "en": "Pa Yup Nai",
+        "slug": "pa-yup-nai"
+      },
+      "district": {
+        "th": "วังจันทร์",
+        "en": "Wang Chan",
+        "slug": "wang-chan"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khet-02210403003"
+    }
+  }
+]

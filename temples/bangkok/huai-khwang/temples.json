@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01101702001",
+    "name": {
+      "th": "วัดอุทัยธาราม",
+      "en": "Wat Uthai Tharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Kapi, Huai Khwang, Bangkok, 10310",
+      "th_full": "หมู่ 5 แขวง บางกะปิ เขต ห้วยขวาง กรุงเทพมหานคร 10310",
+      "subdistrict": {
+        "th": "แขวง บางกะปิ",
+        "en": "Bang Kapi",
+        "slug": "bang-kapi"
+      },
+      "district": {
+        "th": "เขต ห้วยขวาง",
+        "en": "Huai Khwang",
+        "slug": "huai-khwang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthai-tharam-01101702001"
+    }
+  },
+  {
+    "id": "01101702002",
+    "name": {
+      "th": "วัดใหม่ช่องลม",
+      "en": "Wat Mai Chong Lom"
+    },
+    "address": {
+      "en_full": "Bang Kapi, Huai Khwang, Bangkok, 10310",
+      "th_full": "แขวง บางกะปิ เขต ห้วยขวาง กรุงเทพมหานคร 10310",
+      "subdistrict": {
+        "th": "แขวง บางกะปิ",
+        "en": "Bang Kapi",
+        "slug": "bang-kapi"
+      },
+      "district": {
+        "th": "เขต ห้วยขวาง",
+        "en": "Huai Khwang",
+        "slug": "huai-khwang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-chong-lom-01101702002"
+    }
+  },
+  {
+    "id": "01101702003",
+    "name": {
+      "th": "วัดพระราม 9 กาญจนาภิเษก",
+      "en": "Wat Phraram 9 Kanchanaphisek"
+    },
+    "address": {
+      "en_full": "999, Soi 19, Phraram 9 Road, Bang Kapi, Huai Khwang, Bangkok, 10310",
+      "th_full": "999 ซอย19 ถนนพระราม 9 แขวง บางกะปิ เขต ห้วยขวาง กรุงเทพมหานคร 10310",
+      "subdistrict": {
+        "th": "แขวง บางกะปิ",
+        "en": "Bang Kapi",
+        "slug": "bang-kapi"
+      },
+      "district": {
+        "th": "เขต ห้วยขวาง",
+        "en": "Huai Khwang",
+        "slug": "huai-khwang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10310"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraram-9-kanchanaphisek-01101702003"
+    }
+  }
+]

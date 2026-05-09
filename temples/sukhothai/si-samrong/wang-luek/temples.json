@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640602001",
+    "name": {
+      "th": "วัดหนองรั้งใต้",
+      "en": "Wat Nong Rang Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Luek, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 1 วังลึก ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "วังลึก",
+        "en": "Wang Luek",
+        "slug": "wang-luek"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-rang-tai-03640602001"
+    }
+  },
+  {
+    "id": "03640602002",
+    "name": {
+      "th": "วัดวังลึก",
+      "en": "Wat Wang Luek"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Luek, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 2 วังลึก ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "วังลึก",
+        "en": "Wang Luek",
+        "slug": "wang-luek"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-luek-03640602002"
+    }
+  },
+  {
+    "id": "03640602003",
+    "name": {
+      "th": "วัดเกาะไม้แดง",
+      "en": "Wat Ko Mai Daeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Luek, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 6 วังลึก ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "วังลึก",
+        "en": "Wang Luek",
+        "slug": "wang-luek"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-mai-daeng-03640602003"
+    }
+  }
+]

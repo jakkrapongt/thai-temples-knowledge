@@ -1,0 +1,816 @@
+[
+  {
+    "id": "02150501001",
+    "name": {
+      "th": "วัดบ้านเพชร",
+      "en": "Wat Ban Phet"
+    },
+    "address": {
+      "en_full": "Moo 7, Sawaeng Ha, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 7 แสวงหา แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phet-02150501001"
+    }
+  },
+  {
+    "id": "02150501002",
+    "name": {
+      "th": "วัดแสวงหา",
+      "en": "Wat Sawaeng Ha"
+    },
+    "address": {
+      "en_full": "Moo 5, Sawaeng Ha, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 5 แสวงหา แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawaeng-ha-02150501002"
+    }
+  },
+  {
+    "id": "02150501003",
+    "name": {
+      "th": "วัดทองเลื่อน",
+      "en": "Wat Thong Luean"
+    },
+    "address": {
+      "en_full": "Moo 11, Sawaeng Ha, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 11 แสวงหา แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-luean-02150501003"
+    }
+  },
+  {
+    "id": "02150501004",
+    "name": {
+      "th": "วัดพวงทอง",
+      "en": "Wat Phuang Thong"
+    },
+    "address": {
+      "en_full": "5, Moo 9, Sawaeng Ha, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "5 หมู่ 9 ทุ่งแห้ว แสวงหา แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuang-thong-02150501004"
+    }
+  },
+  {
+    "id": "02150502001",
+    "name": {
+      "th": "วัดบ้านพราน",
+      "en": "Wat Ban Phran"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Phran, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 1 ศรีพราน แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ศรีพราน",
+        "en": "Si Phran",
+        "slug": "si-phran"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phran-02150502001"
+    }
+  },
+  {
+    "id": "02150502002",
+    "name": {
+      "th": "วัดบ้านแก",
+      "en": "Wat Ban Kae"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Phran, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 6 ศรีพราน แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ศรีพราน",
+        "en": "Si Phran",
+        "slug": "si-phran"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kae-02150502002"
+    }
+  },
+  {
+    "id": "02150503001",
+    "name": {
+      "th": "วัดริ้วหว้า",
+      "en": "Wat Rio Wa"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Phran, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 2 บ้านพราน แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "บ้านพราน",
+        "en": "Ban Phran",
+        "slug": "ban-phran"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rio-wa-02150503001"
+    }
+  },
+  {
+    "id": "02150503002",
+    "name": {
+      "th": "วัดพัฒนา",
+      "en": "Wat Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Phran, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 9 บ้านพราน แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "บ้านพราน",
+        "en": "Ban Phran",
+        "slug": "ban-phran"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phatthana-02150503002"
+    }
+  },
+  {
+    "id": "02150504001",
+    "name": {
+      "th": "วัดหมื่นเกลา",
+      "en": "Wat Muen Klao"
+    },
+    "address": {
+      "en_full": "Moo 4, Wang Nam Yen, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 4 วังน้ำเย็น แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muen-klao-02150504001"
+    }
+  },
+  {
+    "id": "02150504002",
+    "name": {
+      "th": "วัดหนองยาง",
+      "en": "Wat Nong Yang"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Nam Yen, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 6 วังน้ำเย็น แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yang-02150504002"
+    }
+  },
+  {
+    "id": "02150504003",
+    "name": {
+      "th": "วัดวังน้ำเย็น",
+      "en": "Wat Wang Nam Yen"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Nam Yen, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 1 วังน้ำเย็น แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-nam-yen-02150504003"
+    }
+  },
+  {
+    "id": "02150504004",
+    "name": {
+      "th": "วัดรางฉนวน",
+      "en": "Wat Rang Chanuan"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Nam Yen, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 6 วังน้ำเย็น แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rang-chanuan-02150504004"
+    }
+  },
+  {
+    "id": "02150504005",
+    "name": {
+      "th": "วัดจันทร์มณี",
+      "en": "Wat Chan Mani"
+    },
+    "address": {
+      "en_full": "Moo  2, Wang Nam Yen, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่  2 วังน้ำเย็น แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "วังน้ำเย็น",
+        "en": "Wang Nam Yen",
+        "slug": "wang-nam-yen"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-mani-02150504005"
+    }
+  },
+  {
+    "id": "02150505001",
+    "name": {
+      "th": "วัดสีบัวทอง",
+      "en": "Wat Si Bua Thong"
+    },
+    "address": {
+      "en_full": "110, Moo 2, Si Bua Thong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "110 หมู่ 2 สีบัวทอง สีบัวทอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "สีบัวทอง",
+        "en": "Si Bua Thong",
+        "slug": "si-bua-thong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bua-thong-02150505001"
+    }
+  },
+  {
+    "id": "02150505002",
+    "name": {
+      "th": "วัดแก้วกระจ่าง",
+      "en": "Wat Kaeo Krachang"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Bua Thong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 7 สีบัวทอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "สีบัวทอง",
+        "en": "Si Bua Thong",
+        "slug": "si-bua-thong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-krachang-02150505002"
+    }
+  },
+  {
+    "id": "02150505003",
+    "name": {
+      "th": "วัดเรไร",
+      "en": "Wat Rerai"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Bua Thong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 2 สีบัวทอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "สีบัวทอง",
+        "en": "Si Bua Thong",
+        "slug": "si-bua-thong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rerai-02150505003"
+    }
+  },
+  {
+    "id": "02150506001",
+    "name": {
+      "th": "วัดเขาบวช",
+      "en": "Wat Khao Buat"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Phai, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 2 ห้วยไผ่ แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ห้วยไผ่",
+        "en": "Huai Phai",
+        "slug": "huai-phai"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-buat-02150506001"
+    }
+  },
+  {
+    "id": "02150506002",
+    "name": {
+      "th": "วัดยาง",
+      "en": "Wat Yang (Sawaeng Ha)"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Phai, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 4 ห้วยไผ่ แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ห้วยไผ่",
+        "en": "Huai Phai",
+        "slug": "huai-phai"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-sawaeng-ha-02150506002"
+    }
+  },
+  {
+    "id": "02150506003",
+    "name": {
+      "th": "วัดหลวงวัง",
+      "en": "Wat Luang Wang"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Phai, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 4 ห้วยไผ่ แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "ห้วยไผ่",
+        "en": "Huai Phai",
+        "slug": "huai-phai"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-wang-02150506003"
+    }
+  },
+  {
+    "id": "02150507001",
+    "name": {
+      "th": "วัดหัวสะแกออก",
+      "en": "Wat Hua Sakae Ok"
+    },
+    "address": {
+      "en_full": "Moo 3, Chamlong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 3 จำลอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "จำลอง",
+        "en": "Chamlong",
+        "slug": "chamlong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-sakae-ok-02150507001"
+    }
+  },
+  {
+    "id": "02150507002",
+    "name": {
+      "th": "วัดหัวสะแกตก",
+      "en": "Wat Hua Sakae Tok"
+    },
+    "address": {
+      "en_full": "Moo 4, Chamlong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 4 จำลอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "จำลอง",
+        "en": "Chamlong",
+        "slug": "chamlong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-sakae-tok-02150507002"
+    }
+  },
+  {
+    "id": "02150507003",
+    "name": {
+      "th": "วัดรัตนาราม",
+      "en": "Wat Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Chamlong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 2 จำลอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "จำลอง",
+        "en": "Chamlong",
+        "slug": "chamlong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rattanaram-02150507003"
+    }
+  }
+]

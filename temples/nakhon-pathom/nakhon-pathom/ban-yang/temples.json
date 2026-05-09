@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730125001",
+    "name": {
+      "th": "วัดบ้านยาง",
+      "en": "Wat Ban Yang"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Yang, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 3 บ้านยาง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-yang-02730125001"
+    }
+  },
+  {
+    "id": "02730125002",
+    "name": {
+      "th": "วัดหนองกระโดน",
+      "en": "Wat Nong Kradon"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Yang, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 8 บ้านยาง เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kradon-02730125002"
+    }
+  }
+]

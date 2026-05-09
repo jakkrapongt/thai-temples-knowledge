@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01104603003",
+    "name": {
+      "th": "วัดคู้บอน",
+      "en": "Wat Khu Bon"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Chan, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 7 แขวง บางชัน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง บางชัน",
+        "en": "Bang Chan",
+        "slug": "bang-chan"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-bon-01104603003"
+    }
+  },
+  {
+    "id": "01104603005",
+    "name": {
+      "th": "วัดสัมมาชัญญาวาส",
+      "en": "Wat Samma Chanyawat (Wat Mai )"
+    },
+    "address": {
+      "en_full": "1090, Moo 8, Phrayasuernthr Road, Bang Chan, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "1090 หมู่ 8 ถนนพระยาสุเรนทร์ แขวง บางชัน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง บางชัน",
+        "en": "Bang Chan",
+        "slug": "bang-chan"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samma-chanyawat-wat-mai-01104603005"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930506001",
+    "name": {
+      "th": "วัดทุ่งเตง",
+      "en": "Wat Thung Teng"
+    },
+    "address": {
+      "en_full": "Moo 4, Laem Tanot, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 4 แหลมโตนด ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "แหลมโตนด",
+        "en": "Laem Tanot",
+        "slug": "laem-tanot"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-teng-05930506001"
+    }
+  },
+  {
+    "id": "05930506002",
+    "name": {
+      "th": "วัดแหลมโตนด",
+      "en": "Wat Laem Tanot"
+    },
+    "address": {
+      "en_full": "Moo 2, Laem Tanot, Khuan Khanun, Phatthalung, 93110",
+      "th_full": "หมู่ 2 แหลมโตนด ควนขนุน พัทลุง 93110",
+      "subdistrict": {
+        "th": "แหลมโตนด",
+        "en": "Laem Tanot",
+        "slug": "laem-tanot"
+      },
+      "district": {
+        "th": "ควนขนุน",
+        "en": "Khuan Khanun",
+        "slug": "khuan-khanun"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-tanot-05930506002"
+    }
+  }
+]

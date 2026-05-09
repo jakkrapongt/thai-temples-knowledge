@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02210115001",
+    "name": {
+      "th": "วัดธรรมสถิต",
+      "en": "Wat Thamma Sathit"
+    },
+    "address": {
+      "en_full": "Moo 7, Samnak Thong, Mueang Rayong, Rayong, 21100",
+      "th_full": "หมู่ 7 สำนักทอง เมืองระยอง ระยอง 21100",
+      "subdistrict": {
+        "th": "สำนักทอง",
+        "en": "Samnak Thong",
+        "slug": "samnak-thong"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamma-sathit-02210115001"
+    }
+  },
+  {
+    "id": "02210115002",
+    "name": {
+      "th": "วัดโอภาสี",
+      "en": "Wat O Phasi"
+    },
+    "address": {
+      "en_full": "Moo 1, Samnak Thong, Mueang Rayong, Rayong, 21100",
+      "th_full": "หมู่ 1 สำนักทอง เมืองระยอง ระยอง 21100",
+      "subdistrict": {
+        "th": "สำนักทอง",
+        "en": "Samnak Thong",
+        "slug": "samnak-thong"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-o-phasi-02210115002"
+    }
+  },
+  {
+    "id": "02210115003",
+    "name": {
+      "th": "วัดสำนักทอง",
+      "en": "Wat Samnak Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Samnak Thong, Mueang Rayong, Rayong, 21100",
+      "th_full": "หมู่ 1 สำนักทอง เมืองระยอง ระยอง 21100",
+      "subdistrict": {
+        "th": "สำนักทอง",
+        "en": "Samnak Thong",
+        "slug": "samnak-thong"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samnak-thong-02210115003"
+    }
+  },
+  {
+    "id": "02210115004",
+    "name": {
+      "th": "วัดยายจั่น",
+      "en": "Wat Yai Chan"
+    },
+    "address": {
+      "en_full": "Moo 2, Samnak Thong, Mueang Rayong, Rayong, 21100",
+      "th_full": "หมู่ 2 สำนักทอง เมืองระยอง ระยอง 21100",
+      "subdistrict": {
+        "th": "สำนักทอง",
+        "en": "Samnak Thong",
+        "slug": "samnak-thong"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-chan-02210115004"
+    }
+  }
+]

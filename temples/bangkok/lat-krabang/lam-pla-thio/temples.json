@@ -1,0 +1,113 @@
+[
+  {
+    "id": "01101104001",
+    "name": {
+      "th": "วัดทิพพาวาส",
+      "en": "Wat Thip Phawat"
+    },
+    "address": {
+      "en_full": "Moo 7, Lam Pla Thio, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 7 แขวง ลำปลาทิว เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ลำปลาทิว",
+        "en": "Lam Pla Thio",
+        "slug": "lam-pla-thio"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thip-phawat-01101104001"
+    }
+  },
+  {
+    "id": "01101104002",
+    "name": {
+      "th": "วัดบึงบัว",
+      "en": "Wat Bueng Bue"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Pla Thio, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 4 แขวง ลำปลาทิว เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ลำปลาทิว",
+        "en": "Lam Pla Thio",
+        "slug": "lam-pla-thio"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-bue-01101104002"
+    }
+  },
+  {
+    "id": "01101104003",
+    "name": {
+      "th": "วัดอุทัยธรรมาราม",
+      "en": "Wat Uthai Tharam"
+    },
+    "address": {
+      "en_full": "Moo 11, Lam Pla Thio, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 11 แขวง ลำปลาทิว เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ลำปลาทิว",
+        "en": "Lam Pla Thio",
+        "slug": "lam-pla-thio"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthai-tharam-01101104003"
+    }
+  }
+]

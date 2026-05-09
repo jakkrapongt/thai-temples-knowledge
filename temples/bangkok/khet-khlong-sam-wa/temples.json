@@ -1,0 +1,446 @@
+[
+  {
+    "id": "01104347001",
+    "name": {
+      "th": "วัดจินดิตวิหาร",
+      "en": "Wat Chindit Wihan"
+    },
+    "address": {
+      "en_full": "Moo 8, Sai Kong Din, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 8 แขวง ทรายกองดิน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง ทรายกองดิน",
+        "en": "Sai Kong Din",
+        "slug": "sai-kong-din"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chindit-wihan-01104347001"
+    }
+  },
+  {
+    "id": "01104601001",
+    "name": {
+      "th": "วัดแป้นทองโสภาราม",
+      "en": "Wat Paen Thong Sopharam"
+    },
+    "address": {
+      "en_full": "Moo 14, Sam Wa Tawantok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 14 แขวง สามวาตะวันตก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันตก",
+        "en": "Sam Wa Tawantok",
+        "slug": "sam-wa-tawantok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-paen-thong-sopharam-01104601001"
+    }
+  },
+  {
+    "id": "01104601002",
+    "name": {
+      "th": "วัดพระยาสุเรนทร์",
+      "en": "Wat Phraya Suren"
+    },
+    "address": {
+      "en_full": "Moo 8, Sam Wa Tawantok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 8 แขวง สามวาตะวันตก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันตก",
+        "en": "Sam Wa Tawantok",
+        "slug": "sam-wa-tawantok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraya-suren-01104601002"
+    }
+  },
+  {
+    "id": "01104602001",
+    "name": {
+      "th": "วัดศรีสุขสถาพรราษฎรศรัทธาธรรม",
+      "en": "Wat Sisuk Sathaphon"
+    },
+    "address": {
+      "en_full": "Moo 8, Sam Wa Tawan-ok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 8 แขวง สามวาตะวันออก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันออก",
+        "en": "Sam Wa Tawan-ok",
+        "slug": "sam-wa-tawan-ok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sisuk-sathaphon-01104602001"
+    }
+  },
+  {
+    "id": "01104602002",
+    "name": {
+      "th": "วัดลำกะดาน",
+      "en": "Wat Lam Kradan"
+    },
+    "address": {
+      "en_full": "Moo 10, Sam Wa Tawan-ok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 10 แขวง สามวาตะวันออก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันออก",
+        "en": "Sam Wa Tawan-ok",
+        "slug": "sam-wa-tawan-ok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-kradan-01104602002"
+    }
+  },
+  {
+    "id": "01104602003",
+    "name": {
+      "th": "วัดสุทธิสะอาด",
+      "en": "Wat Sutthi Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 4, Sam Wa Tawan-ok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 4 แขวง สามวาตะวันออก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันออก",
+        "en": "Sam Wa Tawan-ok",
+        "slug": "sam-wa-tawan-ok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthi-sa-at-01104602003"
+    }
+  },
+  {
+    "id": "01104602004",
+    "name": {
+      "th": "วัดสุขใจ",
+      "en": "Wat Sukchai"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Wa Tawan-ok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 6 แขวง สามวาตะวันออก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันออก",
+        "en": "Sam Wa Tawan-ok",
+        "slug": "sam-wa-tawan-ok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukchai-01104602004"
+    }
+  },
+  {
+    "id": "01104602005",
+    "name": {
+      "th": "วัดบ้านกลาง",
+      "en": "Wat Ban Klang Wipatsana"
+    },
+    "address": {
+      "en_full": "Moo 21, Sam Wa Tawan-ok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 21 แขวง สามวาตะวันออก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันออก",
+        "en": "Sam Wa Tawan-ok",
+        "slug": "sam-wa-tawan-ok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-klang-wipatsana-01104602005"
+    }
+  },
+  {
+    "id": "01104603003",
+    "name": {
+      "th": "วัดคู้บอน",
+      "en": "Wat Khu Bon"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Chan, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 7 แขวง บางชัน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง บางชัน",
+        "en": "Bang Chan",
+        "slug": "bang-chan"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khu-bon-01104603003"
+    }
+  },
+  {
+    "id": "01104603005",
+    "name": {
+      "th": "วัดสัมมาชัญญาวาส",
+      "en": "Wat Samma Chanyawat (Wat Mai )"
+    },
+    "address": {
+      "en_full": "1090, Moo 8, Phrayasuernthr Road, Bang Chan, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "1090 หมู่ 8 ถนนพระยาสุเรนทร์ แขวง บางชัน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง บางชัน",
+        "en": "Bang Chan",
+        "slug": "bang-chan"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samma-chanyawat-wat-mai-01104603005"
+    }
+  },
+  {
+    "id": "01104604001",
+    "name": {
+      "th": "วัดบัวแก้วศรัทธาธรรม",
+      "en": "Wat Bua Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Sai Kong Din, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "หมู่ 2 แขวง ทรายกองดิน เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง ทรายกองดิน",
+        "en": "Sai Kong Din",
+        "slug": "sai-kong-din"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-kaeo-01104604001"
+    }
+  },
+  {
+    "id": "68110460001",
+    "name": {
+      "th": "วัดพระยาเสนานนท์",
+      "en": "Wat Senanon"
+    },
+    "address": {
+      "en_full": "Sam Wa Tawan-ok, Khet Khlong Sam Wa, Bangkok, 10510",
+      "th_full": "ชุมชนคลองลำมะเขือขื่น แขวง สามวาตะวันออก เขต คลองสามวา กรุงเทพมหานคร 10510",
+      "subdistrict": {
+        "th": "แขวง สามวาตะวันออก",
+        "en": "Sam Wa Tawan-ok",
+        "slug": "sam-wa-tawan-ok"
+      },
+      "district": {
+        "th": "เขต คลองสามวา",
+        "en": "Khet Khlong Sam Wa",
+        "slug": "khet-khlong-sam-wa"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10510"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-senanon-68110460001"
+    }
+  }
+]

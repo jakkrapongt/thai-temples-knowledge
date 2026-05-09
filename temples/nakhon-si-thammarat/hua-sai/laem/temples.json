@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801604001",
+    "name": {
+      "th": "วัดแหลม",
+      "en": "Wat Laem"
+    },
+    "address": {
+      "en_full": "Moo 2, Laem, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 2 แหลม หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "แหลม",
+        "en": "Laem",
+        "slug": "laem"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-05801604001"
+    }
+  },
+  {
+    "id": "05801604002",
+    "name": {
+      "th": "วัดโคกสูง",
+      "en": "Wat Khok Sung"
+    },
+    "address": {
+      "en_full": "Moo 6, Laem, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 6 แหลม หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "แหลม",
+        "en": "Laem",
+        "slug": "laem"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sung-05801604002"
+    }
+  },
+  {
+    "id": "05801604003",
+    "name": {
+      "th": "วัดศิลาล้อน",
+      "en": "Wat Sila Lon"
+    },
+    "address": {
+      "en_full": "Moo 9, Laem, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 9 แหลม หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "แหลม",
+        "en": "Laem",
+        "slug": "laem"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-lon-05801604003"
+    }
+  }
+]

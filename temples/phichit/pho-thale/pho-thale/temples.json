@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02660601001",
+    "name": {
+      "th": "วัดบ้านตาล",
+      "en": "Wat Ban Dan"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Thale, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 1 โพทะเล โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dan-02660601001"
+    }
+  },
+  {
+    "id": "02660601002",
+    "name": {
+      "th": "วัดโพทะเล",
+      "en": "Wat Pho Thale"
+    },
+    "address": {
+      "en_full": "Moo 9, Pho Thale, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 9 โพทะเล โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thale-02660601002"
+    }
+  },
+  {
+    "id": "02660601003",
+    "name": {
+      "th": "วัดปากน้ำ",
+      "en": "Wat Pak Nam"
+    },
+    "address": {
+      "en_full": "Moo 4, Pho Thale, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 4 โพทะเล โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-nam-02660601003"
+    }
+  }
+]

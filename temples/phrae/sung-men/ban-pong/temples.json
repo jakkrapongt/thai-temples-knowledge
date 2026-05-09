@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540407001",
+    "name": {
+      "th": "วัดปงท่าข้าม",
+      "en": "Wat Pong Tha Kham"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Pong, Sung Men, Phrae, 54130",
+      "th_full": "หมู่ 2 บ้านปง สูงเม่น แพร่ 54130",
+      "subdistrict": {
+        "th": "บ้านปง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "district": {
+        "th": "สูงเม่น",
+        "en": "Sung Men",
+        "slug": "sung-men"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-tha-kham-03540407001"
+    }
+  },
+  {
+    "id": "03540407002",
+    "name": {
+      "th": "วัดพงหัวหาด",
+      "en": "Wat Pong Hua Hat"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Pong, Sung Men, Phrae, 54130",
+      "th_full": "หมู่ 3 บ้านปง สูงเม่น แพร่ 54130",
+      "subdistrict": {
+        "th": "บ้านปง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "district": {
+        "th": "สูงเม่น",
+        "en": "Sung Men",
+        "slug": "sung-men"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-hua-hat-03540407002"
+    }
+  }
+]

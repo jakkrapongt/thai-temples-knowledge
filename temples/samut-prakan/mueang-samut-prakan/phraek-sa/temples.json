@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02110110001",
+    "name": {
+      "th": "วัดแพรกษา",
+      "en": "Wat Phraek Sa"
+    },
+    "address": {
+      "en_full": "Moo 3, Phraek Sa, Mueang Samut Prakan, Samut Prakan, 10280",
+      "th_full": "หมู่ 3 แพรกษา เมืองสมุทรปราการ สมุทรปราการ 10280",
+      "subdistrict": {
+        "th": "แพรกษา",
+        "en": "Phraek Sa",
+        "slug": "phraek-sa"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraek-sa-02110110001"
+    }
+  }
+]

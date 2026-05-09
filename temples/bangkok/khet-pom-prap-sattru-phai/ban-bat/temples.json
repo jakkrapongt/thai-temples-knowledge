@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01100804001",
+    "name": {
+      "th": "วัดพระพิเรนทร์",
+      "en": "Wat Phra Phiren"
+    },
+    "address": {
+      "en_full": "Ban Bat, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง บ้านบาตร เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง บ้านบาตร",
+        "en": "Ban Bat",
+        "slug": "ban-bat"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-phiren-01100804001"
+    }
+  },
+  {
+    "id": "01100804002",
+    "name": {
+      "th": "วัดสระเกศ",
+      "en": "Wat Sa Ket Ratchawora Maha Wihan (Phu Khao Thong)"
+    },
+    "address": {
+      "en_full": "Ban Bat, Khet Pom Prap Sattru Phai, Bangkok, 10100",
+      "th_full": "แขวง บ้านบาตร เขต ป้อมปราบศัตรูพ่าย กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง บ้านบาตร",
+        "en": "Ban Bat",
+        "slug": "ban-bat"
+      },
+      "district": {
+        "th": "เขต ป้อมปราบศัตรูพ่าย",
+        "en": "Khet Pom Prap Sattru Phai",
+        "slug": "khet-pom-prap-sattru-phai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-ket-ratchawora-maha-wihan-phu-khao-thong-01100804002"
+    }
+  }
+]

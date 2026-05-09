@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02220314001",
+    "name": {
+      "th": "วัดคลองขุด",
+      "en": "Wat Khlong Khut"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Khut, Tha Mai, Chanthaburi, 22120",
+      "th_full": "หมู่ 1 คลองขุด ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "คลองขุด",
+        "en": "Khlong Khut",
+        "slug": "khlong-khut"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khut-02220314001"
+    }
+  },
+  {
+    "id": "02220314002",
+    "name": {
+      "th": "วัดหมูดุด",
+      "en": "Wat Mu Khut"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Khut, Tha Mai, Chanthaburi, 22120",
+      "th_full": "หมู่ 4 คลองขุด ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "คลองขุด",
+        "en": "Khlong Khut",
+        "slug": "khlong-khut"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mu-khut-02220314002"
+    }
+  },
+  {
+    "id": "02220314003",
+    "name": {
+      "th": "วัดเจ้าหลาว",
+      "en": "Wat chaolao"
+    },
+    "address": {
+      "en_full": "88/1, Moo 6, Khlong Khut, Tha Mai, Chanthaburi, 22120",
+      "th_full": "88/1 หมู่ 6 เจ้าหลาวหัวแหลม คลองขุด ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "คลองขุด",
+        "en": "Khlong Khut",
+        "slug": "khlong-khut"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaolao-02220314003"
+    }
+  },
+  {
+    "id": "02220314004",
+    "name": {
+      "th": "วัดแหลมเสด็จ",
+      "en": "Wat Laem Sadet"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Khut, Tha Mai, Chanthaburi, 22120",
+      "th_full": "หมู่ 7 คลองขุด ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "คลองขุด",
+        "en": "Khlong Khut",
+        "slug": "khlong-khut"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-sadet-02220314004"
+    }
+  }
+]

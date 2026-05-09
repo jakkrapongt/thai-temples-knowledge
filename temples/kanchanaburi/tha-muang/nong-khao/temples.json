@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02710605001",
+    "name": {
+      "th": "วัดอินทาราม",
+      "en": "Wat Inthraram"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Khao, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 1 หนองขาว ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "หนองขาว",
+        "en": "Nong Khao",
+        "slug": "nong-khao"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-inthraram-02710605001"
+    }
+  },
+  {
+    "id": "02710605002",
+    "name": {
+      "th": "วัดใหญ่ดงรัง",
+      "en": "Wat Yai Dong Rang (Som Yai)"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Khao, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 4 หนองขาว ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "หนองขาว",
+        "en": "Nong Khao",
+        "slug": "nong-khao"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-dong-rang-som-yai-02710605002"
+    }
+  },
+  {
+    "id": "02710605003",
+    "name": {
+      "th": "วัดโมกมันขันธาราม",
+      "en": "Wat Mok Man Khantharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Khao, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 7 หนองขาว ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "หนองขาว",
+        "en": "Nong Khao",
+        "slug": "nong-khao"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mok-man-khantharam-02710605003"
+    }
+  },
+  {
+    "id": "02710605004",
+    "name": {
+      "th": "วัดหนองขาว",
+      "en": "Wat Nong Khao"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Khao, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 2 หนองขาว ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "หนองขาว",
+        "en": "Nong Khao",
+        "slug": "nong-khao"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khao-02710605004"
+    }
+  }
+]

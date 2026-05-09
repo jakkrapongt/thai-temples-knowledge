@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02190902001",
+    "name": {
+      "th": "วัดพระพุทธบาท",
+      "en": "Wat Phra Buddhabat"
+    },
+    "address": {
+      "en_full": "Moo 8, Khun Khlon, Phra Phutthabat, Saraburi, 18120",
+      "th_full": "หมู่ 8 ขุนโขลน พระพุทธบาท สระบุรี 18120",
+      "subdistrict": {
+        "th": "ขุนโขลน",
+        "en": "Khun Khlon",
+        "slug": "khun-khlon"
+      },
+      "district": {
+        "th": "พระพุทธบาท",
+        "en": "Phra Phutthabat",
+        "slug": "phra-phutthabat"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-buddhabat-02190902001"
+    }
+  },
+  {
+    "id": "02190902004",
+    "name": {
+      "th": "วัดถ้ำกระบอก",
+      "en": "Wat Tham Krabok"
+    },
+    "address": {
+      "en_full": "Moo 11, Khun Khlon, Phra Phutthabat, Saraburi, 18120",
+      "th_full": "หมู่ 11 ขุนโขลน พระพุทธบาท สระบุรี 18120",
+      "subdistrict": {
+        "th": "ขุนโขลน",
+        "en": "Khun Khlon",
+        "slug": "khun-khlon"
+      },
+      "district": {
+        "th": "พระพุทธบาท",
+        "en": "Phra Phutthabat",
+        "slug": "phra-phutthabat"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-krabok-02190902004"
+    }
+  },
+  {
+    "id": "02190905001",
+    "name": {
+      "th": "วัดนิคมวาสี",
+      "en": "Wat Nikhom Wasi"
+    },
+    "address": {
+      "en_full": "Moo 10, Khun Khlon, Phra Phutthabat, Saraburi, 18120",
+      "th_full": "หมู่ 10 ขุนโขลน พระพุทธบาท สระบุรี 18120",
+      "subdistrict": {
+        "th": "ขุนโขลน",
+        "en": "Khun Khlon",
+        "slug": "khun-khlon"
+      },
+      "district": {
+        "th": "พระพุทธบาท",
+        "en": "Phra Phutthabat",
+        "slug": "phra-phutthabat"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-wasi-02190905001"
+    }
+  }
+]

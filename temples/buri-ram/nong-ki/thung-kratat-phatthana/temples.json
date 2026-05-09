@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04310506001",
+    "name": {
+      "th": "วัดเสือชะเง้อ",
+      "en": "Wat Suea Cha Ngoe"
+    },
+    "address": {
+      "en_full": "Moo 5, Thung Kratat Phatthana, Nong Ki, Buri Ram, 31210",
+      "th_full": "หมู่ 5 ทุ่งกระตาดพัฒนา หนองกี่ บุรีรัมย์ 31210",
+      "subdistrict": {
+        "th": "ทุ่งกระตาดพัฒนา",
+        "en": "Thung Kratat Phatthana",
+        "slug": "thung-kratat-phatthana"
+      },
+      "district": {
+        "th": "หนองกี่",
+        "en": "Nong Ki",
+        "slug": "nong-ki"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suea-cha-ngoe-04310506001"
+    }
+  },
+  {
+    "id": "04310506003",
+    "name": {
+      "th": "วัดโนนทอง",
+      "en": "Wat Ban Non Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Kratat Phatthana, Nong Ki, Buri Ram, 31210",
+      "th_full": "หมู่ 3 ทุ่งกระตาดพัฒนา หนองกี่ บุรีรัมย์ 31210",
+      "subdistrict": {
+        "th": "ทุ่งกระตาดพัฒนา",
+        "en": "Thung Kratat Phatthana",
+        "slug": "thung-kratat-phatthana"
+      },
+      "district": {
+        "th": "หนองกี่",
+        "en": "Nong Ki",
+        "slug": "nong-ki"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-thong-04310506003"
+    }
+  }
+]

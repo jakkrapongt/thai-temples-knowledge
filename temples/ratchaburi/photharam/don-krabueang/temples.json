@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02700702001",
+    "name": {
+      "th": "วัดดอนกระเบื้อง",
+      "en": "Wat Don Krabueang"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Krabueang, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 4 ดอนกระเบื้อง โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "ดอนกระเบื้อง",
+        "en": "Don Krabueang",
+        "slug": "don-krabueang"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-krabueang-02700702001"
+    }
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "04460703004",
+    "name": {
+      "th": "วัดหนองขาม",
+      "en": "Wat Nong Kham"
+    },
+    "address": {
+      "en_full": "Moo 15, Don Sombun, Yang Talat, Kalasin, 46120",
+      "th_full": "หมู่ 15 ดอนสมบูรณ์ ยางตลาด กาฬสินธุ์ 46120",
+      "subdistrict": {
+        "th": "ดอนสมบูรณ์",
+        "en": "Don Sombun",
+        "slug": "don-sombun"
+      },
+      "district": {
+        "th": "ยางตลาด",
+        "en": "Yang Talat",
+        "slug": "yang-talat"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kham-04460703004"
+    }
+  },
+  {
+    "id": "04460709001",
+    "name": {
+      "th": "วัดดอนยานาง",
+      "en": "wat_suanpa"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Sombun, Yang Talat, Kalasin, 46120",
+      "th_full": "หมู่ 5 ดอนสมบูรณ์ ยางตลาด กาฬสินธุ์ 46120",
+      "subdistrict": {
+        "th": "ดอนสมบูรณ์",
+        "en": "Don Sombun",
+        "slug": "don-sombun"
+      },
+      "district": {
+        "th": "ยางตลาด",
+        "en": "Yang Talat",
+        "slug": "yang-talat"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/watsuanpa-04460709001"
+    }
+  },
+  {
+    "id": "04460709002",
+    "name": {
+      "th": "วัดป่าแดง",
+      "en": "Wat Sai Pa Daeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Sombun, Yang Talat, Kalasin, 46120",
+      "th_full": "หมู่ 2 ดอนสมบูรณ์ ยางตลาด กาฬสินธุ์ 46120",
+      "subdistrict": {
+        "th": "ดอนสมบูรณ์",
+        "en": "Don Sombun",
+        "slug": "don-sombun"
+      },
+      "district": {
+        "th": "ยางตลาด",
+        "en": "Yang Talat",
+        "slug": "yang-talat"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-pa-daeng-04460709002"
+    }
+  },
+  {
+    "id": "04460709003",
+    "name": {
+      "th": "วัดดงเค็ง",
+      "en": "Wat Dong Kheng"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Sombun, Yang Talat, Kalasin, 46120",
+      "th_full": "หมู่ 4 ดอนสมบูรณ์ ยางตลาด กาฬสินธุ์ 46120",
+      "subdistrict": {
+        "th": "ดอนสมบูรณ์",
+        "en": "Don Sombun",
+        "slug": "don-sombun"
+      },
+      "district": {
+        "th": "ยางตลาด",
+        "en": "Yang Talat",
+        "slug": "yang-talat"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-kheng-04460709003"
+    }
+  },
+  {
+    "id": "04460709004",
+    "name": {
+      "th": "วัดสว่างโพธิ์ทอง(ดอนยานาง)",
+      "en": "Wat Sawang Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Sombun, Yang Talat, Kalasin, 46120",
+      "th_full": "หมู่ 1 ดอนสมบูรณ์ ยางตลาด กาฬสินธุ์ 46120",
+      "subdistrict": {
+        "th": "ดอนสมบูรณ์",
+        "en": "Don Sombun",
+        "slug": "don-sombun"
+      },
+      "district": {
+        "th": "ยางตลาด",
+        "en": "Yang Talat",
+        "slug": "yang-talat"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-pho-thong-04460709004"
+    }
+  },
+  {
+    "id": "04460709005",
+    "name": {
+      "th": "วัดสวนป่า",
+      "en": "Wat Suan Pa"
+    },
+    "address": {
+      "en_full": "Moo 8, Don Sombun, Yang Talat, Kalasin, 46120",
+      "th_full": "หมู่ 8 ดอนสมบูรณ์ ยางตลาด กาฬสินธุ์ 46120",
+      "subdistrict": {
+        "th": "ดอนสมบูรณ์",
+        "en": "Don Sombun",
+        "slug": "don-sombun"
+      },
+      "district": {
+        "th": "ยางตลาด",
+        "en": "Yang Talat",
+        "slug": "yang-talat"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-pa-04460709005"
+    }
+  }
+]

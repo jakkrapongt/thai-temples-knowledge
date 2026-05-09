@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730606001",
+    "name": {
+      "th": "วัดดงเกตุ",
+      "en": "Wat Dong Ket"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Phran, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 6 สามพราน สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-ket-02730606001"
+    }
+  },
+  {
+    "id": "02730606002",
+    "name": {
+      "th": "วัดสามพราน",
+      "en": "Wat Sam Phran"
+    },
+    "address": {
+      "en_full": "Moo 7, Sam Phran, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 7 สามพราน สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-phran-02730606002"
+    }
+  }
+]

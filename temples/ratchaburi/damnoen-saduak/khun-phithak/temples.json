@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700412001",
+    "name": {
+      "th": "วัดสอนประดิษฐ์ (เม็ง)",
+      "en": "Wat Son Pradit (Meng)"
+    },
+    "address": {
+      "en_full": "Moo 3, Khun Phithak, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 3 ขุนพิทักษ์ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ขุนพิทักษ์",
+        "en": "Khun Phithak",
+        "slug": "khun-phithak"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-son-pradit-meng-02700412001"
+    }
+  },
+  {
+    "id": "02700412002",
+    "name": {
+      "th": "วัดพิทักษ์เทพาวาส",
+      "en": "Wat Phithak Thephawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Khun Phithak, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 4 ขุนพิทักษ์ ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ขุนพิทักษ์",
+        "en": "Khun Phithak",
+        "slug": "khun-phithak"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phithak-thephawat-02700412002"
+    }
+  }
+]

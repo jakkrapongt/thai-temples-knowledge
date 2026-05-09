@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920601001",
+    "name": {
+      "th": "วัดห้วยยอด",
+      "en": "Wat Huai Yot"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Yot, Huai Yot, Trang, 92130",
+      "th_full": "หมู่ 4 ห้วยยอด ห้วยยอด ตรัง 92130",
+      "subdistrict": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "district": {
+        "th": "ห้วยยอด",
+        "en": "Huai Yot",
+        "slug": "huai-yot"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-yot-05920601001"
+    }
+  }
+]

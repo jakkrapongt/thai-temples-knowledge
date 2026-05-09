@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05800610001",
+    "name": {
+      "th": "วัดสระโพธิ์",
+      "en": "Wat Sa Pho"
+    },
+    "address": {
+      "en_full": "Moo 4, Suea Hueng, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 4 เสือหึง เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "เสือหึง",
+        "en": "Suea Hueng",
+        "slug": "suea-hueng"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-pho-05800610001"
+    }
+  }
+]

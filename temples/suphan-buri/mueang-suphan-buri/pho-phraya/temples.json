@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02720119001",
+    "name": {
+      "th": "วัดพร้าว",
+      "en": "Wat Phrao"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Phraya, Mueang Suphan Buri, Suphan Buri, 72000",
+      "th_full": "หมู่ 1 โพธิ์พระยา เมืองสุพรรณบุรี สุพรรณบุรี 72000",
+      "subdistrict": {
+        "th": "โพธิ์พระยา",
+        "en": "Pho Phraya",
+        "slug": "pho-phraya"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrao-02720119001"
+    }
+  },
+  {
+    "id": "02720119002",
+    "name": {
+      "th": "วัดวรจันทร์",
+      "en": "Wat Warachan"
+    },
+    "address": {
+      "en_full": "Moo 3, Pho Phraya, Mueang Suphan Buri, Suphan Buri, 72000",
+      "th_full": "หมู่ 3 โพธิ์พระยา เมืองสุพรรณบุรี สุพรรณบุรี 72000",
+      "subdistrict": {
+        "th": "โพธิ์พระยา",
+        "en": "Pho Phraya",
+        "slug": "pho-phraya"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-warachan-02720119002"
+    }
+  },
+  {
+    "id": "02720119003",
+    "name": {
+      "th": "วัดนิเวศน์ปวราราม",
+      "en": "Wat Niwet Pawararam"
+    },
+    "address": {
+      "en_full": "Moo 4, Pho Phraya, Mueang Suphan Buri, Suphan Buri, 72000",
+      "th_full": "หมู่ 4 โพธิ์พระยา เมืองสุพรรณบุรี สุพรรณบุรี 72000",
+      "subdistrict": {
+        "th": "โพธิ์พระยา",
+        "en": "Pho Phraya",
+        "slug": "pho-phraya"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-niwet-pawararam-02720119003"
+    }
+  }
+]

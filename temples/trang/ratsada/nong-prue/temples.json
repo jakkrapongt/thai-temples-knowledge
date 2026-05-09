@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920904001",
+    "name": {
+      "th": "วัดคลองมวน",
+      "en": "Wat Khlong Muan"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Prue, Ratsada, Trang, 92130",
+      "th_full": "หมู่ 1 หนองปรือ รัษฎา ตรัง 92130",
+      "subdistrict": {
+        "th": "หนองปรือ",
+        "en": "Nong Prue",
+        "slug": "nong-prue"
+      },
+      "district": {
+        "th": "รัษฎา",
+        "en": "Ratsada",
+        "slug": "ratsada"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-muan-05920904001"
+    }
+  },
+  {
+    "id": "05920904002",
+    "name": {
+      "th": "วัดคลองเขาจันทร์",
+      "en": "Wat Khlong Khao Chan"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Prue, Ratsada, Trang, 92130",
+      "th_full": "หมู่ 3 หนองปรือ รัษฎา ตรัง 92130",
+      "subdistrict": {
+        "th": "หนองปรือ",
+        "en": "Nong Prue",
+        "slug": "nong-prue"
+      },
+      "district": {
+        "th": "รัษฎา",
+        "en": "Ratsada",
+        "slug": "ratsada"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khao-chan-05920904002"
+    }
+  },
+  {
+    "id": "05920904003",
+    "name": {
+      "th": "วัดเขาเทียมป่า",
+      "en": "Wat Khao Thiam Pa"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Prue, Ratsada, Trang, 92130",
+      "th_full": "หมู่ 8 หนองปรือ รัษฎา ตรัง 92130",
+      "subdistrict": {
+        "th": "หนองปรือ",
+        "en": "Nong Prue",
+        "slug": "nong-prue"
+      },
+      "district": {
+        "th": "รัษฎา",
+        "en": "Ratsada",
+        "slug": "ratsada"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-thiam-pa-05920904003"
+    }
+  }
+]

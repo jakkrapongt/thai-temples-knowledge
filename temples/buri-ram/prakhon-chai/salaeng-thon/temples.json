@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04310702001",
+    "name": {
+      "th": "วัดแสลงโทน",
+      "en": "Wat Salaeng Thon"
+    },
+    "address": {
+      "en_full": "Moo 1, Salaeng Thon, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 1 แสลงโทน ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "แสลงโทน",
+        "en": "Salaeng Thon",
+        "slug": "salaeng-thon"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-salaeng-thon-04310702001"
+    }
+  },
+  {
+    "id": "04310702002",
+    "name": {
+      "th": "วัดป่าธรรมาวาส",
+      "en": "Wat Pa Thammawat"
+    },
+    "address": {
+      "en_full": "Moo 5, Salaeng Thon, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 5 แสลงโทน ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "แสลงโทน",
+        "en": "Salaeng Thon",
+        "slug": "salaeng-thon"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thammawat-04310702002"
+    }
+  }
+]

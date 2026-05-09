@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03550402001",
+    "name": {
+      "th": "วัดเชียงของ",
+      "en": "Wat Chiang Khong"
+    },
+    "address": {
+      "en_full": "Moo 1, Chiang Khong, Na Noi, Nan, 55150",
+      "th_full": "หมู่ 1 เชียงของ นาน้อย น่าน 55150",
+      "subdistrict": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "district": {
+        "th": "นาน้อย",
+        "en": "Na Noi",
+        "slug": "na-noi"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chiang-khong-03550402001"
+    }
+  },
+  {
+    "id": "03550402002",
+    "name": {
+      "th": "วัดนาเกลือ",
+      "en": "Wat Na Kluea"
+    },
+    "address": {
+      "en_full": "Moo 4, Chiang Khong, Na Noi, Nan, 55150",
+      "th_full": "หมู่ 4 เชียงของ นาน้อย น่าน 55150",
+      "subdistrict": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "district": {
+        "th": "นาน้อย",
+        "en": "Na Noi",
+        "slug": "na-noi"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-kluea-03550402002"
+    }
+  },
+  {
+    "id": "03550402003",
+    "name": {
+      "th": "วัดน้ำหิน",
+      "en": "Wat Nam Hin"
+    },
+    "address": {
+      "en_full": "Moo 5, Chiang Khong, Na Noi, Nan, 55150",
+      "th_full": "หมู่ 5 เชียงของ นาน้อย น่าน 55150",
+      "subdistrict": {
+        "th": "เชียงของ",
+        "en": "Chiang Khong",
+        "slug": "chiang-khong"
+      },
+      "district": {
+        "th": "นาน้อย",
+        "en": "Na Noi",
+        "slug": "na-noi"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-hin-03550402003"
+    }
+  }
+]

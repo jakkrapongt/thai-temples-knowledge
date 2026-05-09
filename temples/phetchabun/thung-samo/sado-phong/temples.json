@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02671105001",
+    "name": {
+      "th": "วัดป่าไชยชุมพล",
+      "en": "Wat Pa Chai Chumphon"
+    },
+    "address": {
+      "en_full": "Moo 3, Sado Phong, Thung Samo, Phetchabun, 67270",
+      "th_full": "หมู่ 3 สะเดาะพง เขาค้อ เพชรบูรณ์ 67270",
+      "subdistrict": {
+        "th": "สะเดาะพง",
+        "en": "Sado Phong",
+        "slug": "sado-phong"
+      },
+      "district": {
+        "th": "เขาค้อ",
+        "en": "Thung Samo",
+        "slug": "thung-samo"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chai-chumphon-02671105001"
+    }
+  }
+]

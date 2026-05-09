@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700514001",
+    "name": {
+      "th": "วัดบางพัง",
+      "en": "Wat Bang Phang"
+    },
+    "address": {
+      "en_full": "Moo 8, Boek Phrai, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 8 เบิกไพร บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "เบิกไพร",
+        "en": "Boek Phrai",
+        "slug": "boek-phrai"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phang-02700514001"
+    }
+  },
+  {
+    "id": "02700514002",
+    "name": {
+      "th": "วัดหุบกระทิง",
+      "en": "Wat Hup Krathing"
+    },
+    "address": {
+      "en_full": "Moo 10, Boek Phrai, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 10 เบิกไพร บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "เบิกไพร",
+        "en": "Boek Phrai",
+        "slug": "boek-phrai"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hup-krathing-02700514002"
+    }
+  },
+  {
+    "id": "02700514003",
+    "name": {
+      "th": "วัดปลักแรต",
+      "en": "Wat Plak Raet"
+    },
+    "address": {
+      "en_full": "Moo 4, Boek Phrai, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 4 เบิกไพร บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "เบิกไพร",
+        "en": "Boek Phrai",
+        "slug": "boek-phrai"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plak-raet-02700514003"
+    }
+  }
+]

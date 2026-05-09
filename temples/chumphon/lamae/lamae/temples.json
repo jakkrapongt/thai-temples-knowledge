@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860501001",
+    "name": {
+      "th": "วัดปากน้ำละแม",
+      "en": "Wat Parknumlamae"
+    },
+    "address": {
+      "en_full": "Moo 1, Lamae, Lamae, Chumphon, 86170",
+      "th_full": "หมู่ 1 ละแม ละแม ชุมพร 86170",
+      "subdistrict": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "district": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-parknumlamae-05860501001"
+    }
+  },
+  {
+    "id": "05860501002",
+    "name": {
+      "th": "วัดทุ่งสวรรค์",
+      "en": "Wat Thungswrrkh"
+    },
+    "address": {
+      "en_full": "Moo 12, Lamae, Lamae, Chumphon, 86170",
+      "th_full": "หมู่ 12 ละแม ละแม ชุมพร 86170",
+      "subdistrict": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "district": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thungswrrkh-05860501002"
+    }
+  },
+  {
+    "id": "67186050001",
+    "name": {
+      "th": "วัดปิยะวัฒนาราม",
+      "en": "Wat Piya Watthana Ram"
+    },
+    "address": {
+      "en_full": "Moo 9, Lamae, Lamae, Chumphon, 86170",
+      "th_full": "หมู่ 9 ลุ่มพวา (ฝั่งซ้าย) ละแม ละแม ชุมพร 86170",
+      "subdistrict": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "district": {
+        "th": "ละแม",
+        "en": "Lamae",
+        "slug": "lamae"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-piya-watthana-ram-67186050001"
+    }
+  }
+]

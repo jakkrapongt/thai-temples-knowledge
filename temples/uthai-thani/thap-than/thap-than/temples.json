@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02610201001",
+    "name": {
+      "th": "วัดทัพทันวัฒนาราม",
+      "en": "Wat Thap Than Wattanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Thap Than, Thap Than, Uthai Thani, 61120",
+      "th_full": "หมู่ 1 ทัพทัน ทัพทัน อุทัยธานี 61120",
+      "subdistrict": {
+        "th": "ทัพทัน",
+        "en": "Thap Than",
+        "slug": "thap-than"
+      },
+      "district": {
+        "th": "ทัพทัน",
+        "en": "Thap Than",
+        "slug": "thap-than"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-than-wattanaram-02610201001"
+    }
+  },
+  {
+    "id": "02610201002",
+    "name": {
+      "th": "วัดหนองหญ้าไทร",
+      "en": "Wat Nong Yasai"
+    },
+    "address": {
+      "en_full": "Moo 2, Thap Than, Thap Than, Uthai Thani, 61120",
+      "th_full": "หมู่ 2 ทัพทัน ทัพทัน อุทัยธานี 61120",
+      "subdistrict": {
+        "th": "ทัพทัน",
+        "en": "Thap Than",
+        "slug": "thap-than"
+      },
+      "district": {
+        "th": "ทัพทัน",
+        "en": "Thap Than",
+        "slug": "thap-than"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yasai-02610201002"
+    }
+  }
+]

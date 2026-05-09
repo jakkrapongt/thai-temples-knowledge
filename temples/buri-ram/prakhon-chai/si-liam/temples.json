@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310721001",
+    "name": {
+      "th": "วัดบ้านสี่เหลี่ยม",
+      "en": "Wat Ban Si Liam"
+    },
+    "address": {
+      "en_full": "Moo 4, Si Liam, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 4 สี่เหลี่ยม ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "สี่เหลี่ยม",
+        "en": "Si Liam",
+        "slug": "si-liam"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-si-liam-04310721001"
+    }
+  },
+  {
+    "id": "04310721002",
+    "name": {
+      "th": "วัดสารภี",
+      "en": "Wat Pa Saraphi"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Liam, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 6 สี่เหลี่ยม ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "สี่เหลี่ยม",
+        "en": "Si Liam",
+        "slug": "si-liam"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-saraphi-04310721002"
+    }
+  },
+  {
+    "id": "04310721003",
+    "name": {
+      "th": "วัดทุ่งสว่างวนาราม",
+      "en": "Wat Thung Sawang Wanaram"
+    },
+    "address": {
+      "en_full": "112, Moo 7, Si Liam, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "112 หมู่ 7 ทุ่งสว่าง สี่เหลี่ยม ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "สี่เหลี่ยม",
+        "en": "Si Liam",
+        "slug": "si-liam"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-wanaram-04310721003"
+    }
+  }
+]

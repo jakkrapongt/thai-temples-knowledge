@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05901118001",
+    "name": {
+      "th": "วัดควนเนียง",
+      "en": "Wat Khuan Niang"
+    },
+    "address": {
+      "en_full": "Moo 3, Phatong, Hat Yai, Songkhla, 90230",
+      "th_full": "หมู่ 3 พะตง หาดใหญ่ สงขลา 90230",
+      "subdistrict": {
+        "th": "พะตง",
+        "en": "Phatong",
+        "slug": "phatong"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-niang-05901118001"
+    }
+  },
+  {
+    "id": "05901118002",
+    "name": {
+      "th": "วัดทุ่งลุง",
+      "en": "Wat Thung Lung"
+    },
+    "address": {
+      "en_full": "Moo 1, Phatong, Hat Yai, Songkhla, 90230",
+      "th_full": "หมู่ 1 พะตง หาดใหญ่ สงขลา 90230",
+      "subdistrict": {
+        "th": "พะตง",
+        "en": "Phatong",
+        "slug": "phatong"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-lung-05901118002"
+    }
+  },
+  {
+    "id": "05901118003",
+    "name": {
+      "th": "วัดทุ่งปรือ",
+      "en": "Wat Thung Prue"
+    },
+    "address": {
+      "en_full": "Moo 7, Phatong, Hat Yai, Songkhla, 90230",
+      "th_full": "หมู่ 7 พะตง หาดใหญ่ สงขลา 90230",
+      "subdistrict": {
+        "th": "พะตง",
+        "en": "Phatong",
+        "slug": "phatong"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-prue-05901118003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02760119001",
+    "name": {
+      "th": "วัดหนองควง",
+      "en": "Wat Nong Khuang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ton Maphrao, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 1 ต้นมะพร้าว เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "ต้นมะพร้าว",
+        "en": "Ton Maphrao",
+        "slug": "ton-maphrao"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khuang-02760119001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "64180180001",
+    "name": {
+      "th": "วัดพุทธธรรมคลองเส",
+      "en": "Wat Phuttha Tham Khlong Se"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Se, Tham Phannara, Nakhon Si Thammarat, 80260",
+      "th_full": "หมู่ 4 ปลายเส คลองเส ถ้ำพรรณรา นครศรีธรรมราช 80260",
+      "subdistrict": {
+        "th": "คลองเส",
+        "en": "Khlong Se",
+        "slug": "khlong-se"
+      },
+      "district": {
+        "th": "ถ้ำพรรณรา",
+        "en": "Tham Phannara",
+        "slug": "tham-phannara"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80260"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-tham-khlong-se-64180180001"
+    }
+  }
+]

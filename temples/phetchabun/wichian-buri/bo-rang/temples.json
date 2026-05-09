@@ -1,0 +1,631 @@
+[
+  {
+    "id": "02670506001",
+    "name": {
+      "th": "วัดโคกสว่าง",
+      "en": "Wat Khok Sawang"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 4 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sawang-02670506001"
+    }
+  },
+  {
+    "id": "02670506002",
+    "name": {
+      "th": "วัดโพธิ์ทอง",
+      "en": "Wat Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 2 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thong-02670506002"
+    }
+  },
+  {
+    "id": "02670506003",
+    "name": {
+      "th": "วัดหนองไม้สอ",
+      "en": "Wat Nong Mai So"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 5 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-mai-so-02670506003"
+    }
+  },
+  {
+    "id": "02670506004",
+    "name": {
+      "th": "วัดหนองโปร่ง",
+      "en": "Wat Nong Pong"
+    },
+    "address": {
+      "en_full": "Moo 8, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 8 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pong-02670506004"
+    }
+  },
+  {
+    "id": "02670506005",
+    "name": {
+      "th": "วัดวังไผ่",
+      "en": "Wat Wang Phai"
+    },
+    "address": {
+      "en_full": "Moo 6, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 6 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-phai-02670506005"
+    }
+  },
+  {
+    "id": "02670506006",
+    "name": {
+      "th": "วัดบ้านใหม่",
+      "en": "Wat Ban Mai Wilaiwan"
+    },
+    "address": {
+      "en_full": "Moo 7, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 7 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mai-wilaiwan-02670506006"
+    }
+  },
+  {
+    "id": "02670506007",
+    "name": {
+      "th": "วัดป่าแสงทอง",
+      "en": "Wat Pa Saeng Thong"
+    },
+    "address": {
+      "en_full": "Moo 16, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 16 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-saeng-thong-02670506007"
+    }
+  },
+  {
+    "id": "02670506009",
+    "name": {
+      "th": "วัดภูศรีสวรรค์",
+      "en": "Wat Phu Si Sawan"
+    },
+    "address": {
+      "en_full": "Moo 2, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 2 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-si-sawan-02670506009"
+    }
+  },
+  {
+    "id": "02670506010",
+    "name": {
+      "th": "วัดใหม่วิไลวัลย์",
+      "en": "Wat Mai Wilaiwan"
+    },
+    "address": {
+      "en_full": "Moo 10, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 10 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-wilaiwan-02670506010"
+    }
+  },
+  {
+    "id": "02670506011",
+    "name": {
+      "th": "วัดป่าหนองบง",
+      "en": "Wat Pa Nong Bong"
+    },
+    "address": {
+      "en_full": "Moo 19, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 19 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-bong-02670506011"
+    }
+  },
+  {
+    "id": "02670506012",
+    "name": {
+      "th": "วัดป่าด่านแก้ว",
+      "en": "Wat Pa Dan Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 11, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 11 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-dan-kaeo-02670506012"
+    }
+  },
+  {
+    "id": "02670506013",
+    "name": {
+      "th": "วัดป่าบ่อรัง",
+      "en": "Wat Pa Bo Rang"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 1 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bo-rang-02670506013"
+    }
+  },
+  {
+    "id": "02670506014",
+    "name": {
+      "th": "วัดกุดตาบ้องศรัทธาธรรม",
+      "en": "Wat Kut Ta Bong Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 13, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 13 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-ta-bong-sattha-tham-02670506014"
+    }
+  },
+  {
+    "id": "02670506015",
+    "name": {
+      "th": "วัดเทพเนรมิต",
+      "en": "Wat Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 17, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 17 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-02670506015"
+    }
+  },
+  {
+    "id": "02670506016",
+    "name": {
+      "th": "วัดหนองบัวทอง",
+      "en": "Wat Nong Bua Thong"
+    },
+    "address": {
+      "en_full": "Moo 11, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 11 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-thong-02670506016"
+    }
+  },
+  {
+    "id": "02670506017",
+    "name": {
+      "th": "วัดหนองสะแกสามัคคีธรรม",
+      "en": "Wat Nong Sakae Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 9 บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sakae-samakkhi-tham-02670506017"
+    }
+  },
+  {
+    "id": "63167050002",
+    "name": {
+      "th": "วัดดงตะเคียน",
+      "en": "Wat Dong Takhian"
+    },
+    "address": {
+      "en_full": "Moo 12, Bo Rang, Wichian Buri, Phetchabun, 67130",
+      "th_full": "หมู่ 12 ดงตะเคียน บ่อรัง วิเชียรบุรี เพชรบูรณ์ 67130",
+      "subdistrict": {
+        "th": "บ่อรัง",
+        "en": "Bo Rang",
+        "slug": "bo-rang"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-takhian-63167050002"
+    }
+  }
+]

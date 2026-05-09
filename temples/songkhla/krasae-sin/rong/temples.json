@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900802001",
+    "name": {
+      "th": "วัดกาหรำ",
+      "en": "Wat Karam"
+    },
+    "address": {
+      "en_full": "Moo 2, Rong, Krasae Sin, Songkhla, 90270",
+      "th_full": "หมู่ 2 โรง กระแสสินธุ์ สงขลา 90270",
+      "subdistrict": {
+        "th": "โรง",
+        "en": "Rong",
+        "slug": "rong"
+      },
+      "district": {
+        "th": "กระแสสินธุ์",
+        "en": "Krasae Sin",
+        "slug": "krasae-sin"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-karam-05900802001"
+    }
+  },
+  {
+    "id": "05900802002",
+    "name": {
+      "th": "วัดโรง",
+      "en": "Wat Rong"
+    },
+    "address": {
+      "en_full": "Moo 5, Rong, Krasae Sin, Songkhla, 90270",
+      "th_full": "หมู่ 5 โรง กระแสสินธุ์ สงขลา 90270",
+      "subdistrict": {
+        "th": "โรง",
+        "en": "Rong",
+        "slug": "rong"
+      },
+      "district": {
+        "th": "กระแสสินธุ์",
+        "en": "Krasae Sin",
+        "slug": "krasae-sin"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-05900802002"
+    }
+  }
+]

@@ -1,0 +1,964 @@
+[
+  {
+    "id": "02241002001",
+    "name": {
+      "th": "วัดหนองคอก",
+      "en": "Wat Nong Khok"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 2 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khok-02241002001"
+    }
+  },
+  {
+    "id": "02241002002",
+    "name": {
+      "th": "วัดกรอกสะแก",
+      "en": "Wat Krok Sakae"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 1 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krok-sakae-02241002002"
+    }
+  },
+  {
+    "id": "02241002003",
+    "name": {
+      "th": "วัดเทพพนาราม",
+      "en": "Wat Thep Phanaram"
+    },
+    "address": {
+      "en_full": "Moo 17, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 17 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-phanaram-02241002003"
+    }
+  },
+  {
+    "id": "02241002004",
+    "name": {
+      "th": "วัดเขาถ้ำแรต",
+      "en": "Wat Khao Tham Raet"
+    },
+    "address": {
+      "en_full": "Moo 9, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 9 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-tham-raet-02241002004"
+    }
+  },
+  {
+    "id": "02241002005",
+    "name": {
+      "th": "วัดท่ามะนาว",
+      "en": "Wat Tha Manao Khongkharam"
+    },
+    "address": {
+      "en_full": "Moo 23, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 23 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-manao-khongkharam-02241002005"
+    }
+  },
+  {
+    "id": "02241002006",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 11, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 11 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-02241002006"
+    }
+  },
+  {
+    "id": "02241002007",
+    "name": {
+      "th": "วัดแปลงราษฎร์สามัคคี",
+      "en": "Wat Plaeng Rat Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 4 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plaeng-rat-samakkhi-02241002007"
+    }
+  },
+  {
+    "id": "02241002009",
+    "name": {
+      "th": "วัดร่มโพธิ์ทอง",
+      "en": "Wat Rom Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 7 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rom-pho-thong-02241002009"
+    }
+  },
+  {
+    "id": "02241002010",
+    "name": {
+      "th": "วัดหนองใหญ่",
+      "en": "Wat Nong Yai"
+    },
+    "address": {
+      "en_full": "Moo 15, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 15 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yai-02241002010"
+    }
+  },
+  {
+    "id": "02241002011",
+    "name": {
+      "th": "วัดเทพประทาน",
+      "en": "Wat Thep Prathan"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 8 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-prathan-02241002011"
+    }
+  },
+  {
+    "id": "02241002012",
+    "name": {
+      "th": "วัดประชานิมิตร",
+      "en": "Wat Pracha Nimit"
+    },
+    "address": {
+      "en_full": "Moo 12, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 12 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-nimit-02241002012"
+    }
+  },
+  {
+    "id": "02241002013",
+    "name": {
+      "th": "วัดป่าทุ่งส่าย",
+      "en": "Wat Pa Thung Sai"
+    },
+    "address": {
+      "en_full": "Moo 12, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 12 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thung-sai-02241002013"
+    }
+  },
+  {
+    "id": "02241002014",
+    "name": {
+      "th": "วัดหนองขาหยั่ง",
+      "en": "Wat Nong Kha Yang"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 5 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kha-yang-02241002014"
+    }
+  },
+  {
+    "id": "02241002015",
+    "name": {
+      "th": "วัดเขาพริก",
+      "en": "Wat Khao Phrik"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 5 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-phrik-02241002015"
+    }
+  },
+  {
+    "id": "02241002016",
+    "name": {
+      "th": "วัดเกาะกระทิง",
+      "en": "Wat Ko Krathing"
+    },
+    "address": {
+      "en_full": "Moo 13, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 13 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-krathing-02241002016"
+    }
+  },
+  {
+    "id": "02241002017",
+    "name": {
+      "th": "วัดโพธิ์นิมิต",
+      "en": "Wat Pho Nimit"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 7 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-nimit-02241002017"
+    }
+  },
+  {
+    "id": "02241002018",
+    "name": {
+      "th": "วัดศรีเจริญทอง",
+      "en": "Wat Si Charoen Thong"
+    },
+    "address": {
+      "en_full": "Moo 10, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 10 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-charoen-thong-02241002018"
+    }
+  },
+  {
+    "id": "02241002019",
+    "name": {
+      "th": "วัดเนินสามทหาร",
+      "en": "Wat Noen Sam Thahan"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 2 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sam-thahan-02241002019"
+    }
+  },
+  {
+    "id": "02241002020",
+    "name": {
+      "th": "วัดธรรมรัตน์ใน",
+      "en": "Wat Thammarat Nai"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 6 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammarat-nai-02241002020"
+    }
+  },
+  {
+    "id": "02241002021",
+    "name": {
+      "th": "วัดวังหิน (เขาชะเอมอินทร์ธาราม)",
+      "en": "Wat Wang Hin (Khao Chae-Em Intharam)"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 4 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-hin-khao-chae-em-intharam-02241002021"
+    }
+  },
+  {
+    "id": "02241002026",
+    "name": {
+      "th": "วัดป่าเขาล้อม",
+      "en": "Wat Pa Khao Lom"
+    },
+    "address": {
+      "en_full": "Moo 20, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 20 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khao-lom-02241002026"
+    }
+  },
+  {
+    "id": "02241002027",
+    "name": {
+      "th": "วัดเขากล้วยไม้",
+      "en": "Wat Khao Kluai Mai"
+    },
+    "address": {
+      "en_full": "Moo 14, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 14 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kluai-mai-02241002027"
+    }
+  },
+  {
+    "id": "02241002028",
+    "name": {
+      "th": "วัดใหม่ชัยมงคล",
+      "en": "Wat Mai Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 20, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 20 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-chai-mongkhon-02241002028"
+    }
+  },
+  {
+    "id": "02241002029",
+    "name": {
+      "th": "วัดป่าเขาน้อย",
+      "en": "Wat Pa Khao Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 3 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khao-noi-02241002029"
+    }
+  },
+  {
+    "id": "02241002030",
+    "name": {
+      "th": "วัดห้วยโสม",
+      "en": "Wat Huai Som"
+    },
+    "address": {
+      "en_full": "Moo 11, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 11 คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-som-02241002030"
+    }
+  },
+  {
+    "id": "65124100001",
+    "name": {
+      "th": "วัดหัวฝาย",
+      "en": "Wat Hua Fai"
+    },
+    "address": {
+      "en_full": "Moo 21, Khlong Takrao, Tha Takiap, Chachoengsao, 24160",
+      "th_full": "หมู่ 21 หัวฝาย คลองตะเกรา ท่าตะเกียบ ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "คลองตะเกรา",
+        "en": "Khlong Takrao",
+        "slug": "khlong-takrao"
+      },
+      "district": {
+        "th": "ท่าตะเกียบ",
+        "en": "Tha Takiap",
+        "slug": "tha-takiap"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-fai-65124100001"
+    }
+  }
+]

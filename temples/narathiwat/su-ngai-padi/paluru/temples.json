@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05961101001",
+    "name": {
+      "th": "วัดปริมังคลาวาส",
+      "en": "Wat Pri Mangkhalawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Paluru, Su-ngai Padi, Narathiwat, 96140",
+      "th_full": "หมู่ 1 ปะลุรู สุไหงปาดี นราธิวาส 96140",
+      "subdistrict": {
+        "th": "ปะลุรู",
+        "en": "Paluru",
+        "slug": "paluru"
+      },
+      "district": {
+        "th": "สุไหงปาดี",
+        "en": "Su-ngai Padi",
+        "slug": "su-ngai-padi"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pri-mangkhalawat-05961101001"
+    }
+  },
+  {
+    "id": "05961101002",
+    "name": {
+      "th": "วัดโคกตา",
+      "en": "Wat Khok Ta"
+    },
+    "address": {
+      "en_full": "Moo 1, Paluru, Su-ngai Padi, Narathiwat, 96140",
+      "th_full": "หมู่ 1 ปะลุรู สุไหงปาดี นราธิวาส 96140",
+      "subdistrict": {
+        "th": "ปะลุรู",
+        "en": "Paluru",
+        "slug": "paluru"
+      },
+      "district": {
+        "th": "สุไหงปาดี",
+        "en": "Su-ngai Padi",
+        "slug": "su-ngai-padi"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-ta-05961101002"
+    }
+  }
+]

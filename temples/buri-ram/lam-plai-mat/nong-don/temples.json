@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04311016001",
+    "name": {
+      "th": "วัดบ้านหนองขวาง",
+      "en": "Wat Ban Nong Khwang"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Don, Lam Plai Mat, Buri Ram, 31130",
+      "th_full": "หมู่ 7 หนองโดน ลำปลายมาศ บุรีรัมย์ 31130",
+      "subdistrict": {
+        "th": "หนองโดน",
+        "en": "Nong Don",
+        "slug": "nong-don"
+      },
+      "district": {
+        "th": "ลำปลายมาศ",
+        "en": "Lam Plai Mat",
+        "slug": "lam-plai-mat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-khwang-04311016001"
+    }
+  }
+]

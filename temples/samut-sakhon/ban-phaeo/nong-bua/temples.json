@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02740306001",
+    "name": {
+      "th": "วัดดอนโฆสิตาราม",
+      "en": "Wat Don Khositaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Bua, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 5 หนองบัว บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khositaram-02740306001"
+    }
+  },
+  {
+    "id": "02740306002",
+    "name": {
+      "th": "วัดรางตันนิลประดิษฐ์",
+      "en": "Wat Rang Ton Nin Pradit"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Bua, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 5 หนองบัว บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rang-ton-nin-pradit-02740306002"
+    }
+  },
+  {
+    "id": "02740306003",
+    "name": {
+      "th": "วัดหนองบัว",
+      "en": "Wat Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Bua, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 4 หนองบัว บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-02740306003"
+    }
+  }
+]

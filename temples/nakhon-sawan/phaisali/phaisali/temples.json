@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600901006",
+    "name": {
+      "th": "วัดไพศาลี",
+      "en": "Wat Nong Phai Phai Sali"
+    },
+    "address": {
+      "en_full": "1, Moo 1, Phaisali, Phaisali, Nakhon Sawan, 60220",
+      "th_full": "1 หมู่ 1 ห้วยน้ำลาด ไพศาลี ไพศาลี นครสวรรค์ 60220",
+      "subdistrict": {
+        "th": "ไพศาลี",
+        "en": "Phaisali",
+        "slug": "phaisali"
+      },
+      "district": {
+        "th": "ไพศาลี",
+        "en": "Phaisali",
+        "slug": "phaisali"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phai-phai-sali-02600901006"
+    }
+  },
+  {
+    "id": "02600908001",
+    "name": {
+      "th": "วัดใหม่วารีเย็น",
+      "en": "Wat Mai Wari Yen"
+    },
+    "address": {
+      "en_full": "Moo 8, Phaisali, Phaisali, Nakhon Sawan, 60220",
+      "th_full": "หมู่ 8 ไพศาลี ไพศาลี นครสวรรค์ 60220",
+      "subdistrict": {
+        "th": "ไพศาลี",
+        "en": "Phaisali",
+        "slug": "phaisali"
+      },
+      "district": {
+        "th": "ไพศาลี",
+        "en": "Phaisali",
+        "slug": "phaisali"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-wari-yen-02600908001"
+    }
+  },
+  {
+    "id": "02600908004",
+    "name": {
+      "th": "วัดเขาธรรมบท",
+      "en": "Wat Ban Khao Thammabot"
+    },
+    "address": {
+      "en_full": "Moo 4, Phaisali, Phaisali, Nakhon Sawan, 60220",
+      "th_full": "หมู่ 4 ไพศาลี ไพศาลี นครสวรรค์ 60220",
+      "subdistrict": {
+        "th": "ไพศาลี",
+        "en": "Phaisali",
+        "slug": "phaisali"
+      },
+      "district": {
+        "th": "ไพศาลี",
+        "en": "Phaisali",
+        "slug": "phaisali"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khao-thammabot-02600908004"
+    }
+  }
+]

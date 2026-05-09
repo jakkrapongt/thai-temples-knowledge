@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920410001",
+    "name": {
+      "th": "วัดทุ่งปาหนัน",
+      "en": "Wat Thung Panan"
+    },
+    "address": {
+      "en_full": "Moo 2, Liphang, Palian, Trang, 92180",
+      "th_full": "หมู่ 2 ลิพัง ปะเหลียน ตรัง 92180",
+      "subdistrict": {
+        "th": "ลิพัง",
+        "en": "Liphang",
+        "slug": "liphang"
+      },
+      "district": {
+        "th": "ปะเหลียน",
+        "en": "Palian",
+        "slug": "palian"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-panan-05920410001"
+    }
+  },
+  {
+    "id": "05920410002",
+    "name": {
+      "th": "วัดเขาติง",
+      "en": "Wat Khao Ting"
+    },
+    "address": {
+      "en_full": "Moo 5, Liphang, Palian, Trang, 92180",
+      "th_full": "หมู่ 5 ลิพัง ปะเหลียน ตรัง 92180",
+      "subdistrict": {
+        "th": "ลิพัง",
+        "en": "Liphang",
+        "slug": "liphang"
+      },
+      "district": {
+        "th": "ปะเหลียน",
+        "en": "Palian",
+        "slug": "palian"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-ting-05920410002"
+    }
+  }
+]

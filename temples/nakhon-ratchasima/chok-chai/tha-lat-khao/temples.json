@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04300705001",
+    "name": {
+      "th": "วัดท่าลาดขาว",
+      "en": "Wat Tha Lat Khao"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Lat Khao, Chok Chai, Nakhon Ratchasima, 30190",
+      "th_full": "หมู่ 1 ท่าลาดขาว โชคชัย นครราชสีมา 30190",
+      "subdistrict": {
+        "th": "ท่าลาดขาว",
+        "en": "Tha Lat Khao",
+        "slug": "tha-lat-khao"
+      },
+      "district": {
+        "th": "โชคชัย",
+        "en": "Chok Chai",
+        "slug": "chok-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-lat-khao-04300705001"
+    }
+  },
+  {
+    "id": "04300705002",
+    "name": {
+      "th": "วัดบึงไทย",
+      "en": "Wat Bueng Thai"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Lat Khao, Chok Chai, Nakhon Ratchasima, 30190",
+      "th_full": "หมู่ 8 ท่าลาดขาว โชคชัย นครราชสีมา 30190",
+      "subdistrict": {
+        "th": "ท่าลาดขาว",
+        "en": "Tha Lat Khao",
+        "slug": "tha-lat-khao"
+      },
+      "district": {
+        "th": "โชคชัย",
+        "en": "Chok Chai",
+        "slug": "chok-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-thai-04300705002"
+    }
+  },
+  {
+    "id": "04300705003",
+    "name": {
+      "th": "วัดบึงพระ",
+      "en": "Wat Bueng Phra Aram Luang"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Lat Khao, Chok Chai, Nakhon Ratchasima, 30190",
+      "th_full": "หมู่ 5 ท่าลาดขาว โชคชัย นครราชสีมา 30190",
+      "subdistrict": {
+        "th": "ท่าลาดขาว",
+        "en": "Tha Lat Khao",
+        "slug": "tha-lat-khao"
+      },
+      "district": {
+        "th": "โชคชัย",
+        "en": "Chok Chai",
+        "slug": "chok-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-phra-aram-luang-04300705003"
+    }
+  },
+  {
+    "id": "04300705004",
+    "name": {
+      "th": "วัดหนองแปลน",
+      "en": "Wat Nong Plaen"
+    },
+    "address": {
+      "en_full": "Moo 11, Tha Lat Khao, Chok Chai, Nakhon Ratchasima, 30190",
+      "th_full": "หมู่ 11 ท่าลาดขาว โชคชัย นครราชสีมา 30190",
+      "subdistrict": {
+        "th": "ท่าลาดขาว",
+        "en": "Tha Lat Khao",
+        "slug": "tha-lat-khao"
+      },
+      "district": {
+        "th": "โชคชัย",
+        "en": "Chok Chai",
+        "slug": "chok-chai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-plaen-04300705004"
+    }
+  }
+]

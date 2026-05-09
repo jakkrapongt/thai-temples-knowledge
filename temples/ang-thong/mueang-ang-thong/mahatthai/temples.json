@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150107001",
+    "name": {
+      "th": "วัดลิ้นทอง",
+      "en": "Wat Lin Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Mahatthai, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 3 มหาดไทย เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "มหาดไทย",
+        "en": "Mahatthai",
+        "slug": "mahatthai"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lin-thong-02150107001"
+    }
+  },
+  {
+    "id": "02150107002",
+    "name": {
+      "th": "วัดมหาดไทย",
+      "en": "Wat Mahat Thai"
+    },
+    "address": {
+      "en_full": "Moo 1, Mahatthai, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 1 มหาดไทย เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "มหาดไทย",
+        "en": "Mahatthai",
+        "slug": "mahatthai"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mahat-thai-02150107002"
+    }
+  }
+]

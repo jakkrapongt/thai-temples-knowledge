@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810506001",
+    "name": {
+      "th": "วัดอ่าวลึกเหนือ",
+      "en": "Wat Ao Luek Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Ao Luek Nuea, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 2 อ่าวลึกเหนือ อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "อ่าวลึกเหนือ",
+        "en": "Ao Luek Nuea",
+        "slug": "ao-luek-nuea"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ao-luek-nuea-05810506001"
+    }
+  },
+  {
+    "id": "67281050001",
+    "name": {
+      "th": "วัดถ้ำเพชร",
+      "en": "Diamond Cave Temple"
+    },
+    "address": {
+      "en_full": "Moo 6, Ao Luek Nuea, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 6 ถ้ำเพชร อ่าวลึกเหนือ อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "อ่าวลึกเหนือ",
+        "en": "Ao Luek Nuea",
+        "slug": "ao-luek-nuea"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/diamond-cave-temple-67281050001"
+    }
+  }
+]

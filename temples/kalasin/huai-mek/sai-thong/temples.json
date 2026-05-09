@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04460809001",
+    "name": {
+      "th": "วัดศรีนวลทรายทอง",
+      "en": "Wat Si Nuan Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Sai Thong, Huai Mek, Kalasin, 46170",
+      "th_full": "หมู่ 5 ทรายทอง ห้วยเม็ก กาฬสินธุ์ 46170",
+      "subdistrict": {
+        "th": "ทรายทอง",
+        "en": "Sai Thong",
+        "slug": "sai-thong"
+      },
+      "district": {
+        "th": "ห้วยเม็ก",
+        "en": "Huai Mek",
+        "slug": "huai-mek"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-nuan-sai-thong-04460809001"
+    }
+  },
+  {
+    "id": "04460809002",
+    "name": {
+      "th": "วัดจันทร์ประสิทธิ์",
+      "en": "Wat Chan Prasit"
+    },
+    "address": {
+      "en_full": "Sai Thong, Huai Mek, Kalasin, 46170",
+      "th_full": "ทรายทอง ห้วยเม็ก กาฬสินธุ์ 46170",
+      "subdistrict": {
+        "th": "ทรายทอง",
+        "en": "Sai Thong",
+        "slug": "sai-thong"
+      },
+      "district": {
+        "th": "ห้วยเม็ก",
+        "en": "Huai Mek",
+        "slug": "huai-mek"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-prasit-04460809002"
+    }
+  },
+  {
+    "id": "67246080001",
+    "name": {
+      "th": "วัดป่าวลีพิทักษ์เดช",
+      "en": "Wat Pa Wali Phithak Det"
+    },
+    "address": {
+      "en_full": "Moo 5, Sai Thong, Huai Mek, Kalasin, 46170",
+      "th_full": "หมู่ 5 ทรายทอง ทรายทอง ห้วยเม็ก กาฬสินธุ์ 46170",
+      "subdistrict": {
+        "th": "ทรายทอง",
+        "en": "Sai Thong",
+        "slug": "sai-thong"
+      },
+      "district": {
+        "th": "ห้วยเม็ก",
+        "en": "Huai Mek",
+        "slug": "huai-mek"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wali-phithak-det-67246080001"
+    }
+  }
+]

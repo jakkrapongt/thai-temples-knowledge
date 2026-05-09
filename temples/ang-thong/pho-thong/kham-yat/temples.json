@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150415001",
+    "name": {
+      "th": "วัดโพธิ์ทอง",
+      "en": "Wat Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 9, Kham Yat, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 9 คำหยาด โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "คำหยาด",
+        "en": "Kham Yat",
+        "slug": "kham-yat"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thong-02150415001"
+    }
+  },
+  {
+    "id": "02150415002",
+    "name": {
+      "th": "วัดโพธิ์ทองนอก",
+      "en": "Wat Pho Thong Nok"
+    },
+    "address": {
+      "en_full": "Moo 1, Kham Yat, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 1 คำหยาด โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "คำหยาด",
+        "en": "Kham Yat",
+        "slug": "kham-yat"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-thong-nok-02150415002"
+    }
+  },
+  {
+    "id": "02150415003",
+    "name": {
+      "th": "วัดคำหยาด",
+      "en": "Wat Kham Yat"
+    },
+    "address": {
+      "en_full": "Moo 1, Kham Yat, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 1 คำหยาด โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "คำหยาด",
+        "en": "Kham Yat",
+        "slug": "kham-yat"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-yat-02150415003"
+    }
+  }
+]

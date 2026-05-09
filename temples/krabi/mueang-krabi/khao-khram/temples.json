@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05810105001",
+    "name": {
+      "th": "วัดหนองจิก",
+      "en": "Wat Nong Chik"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Khram, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 2 เขาคราม เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "เขาคราม",
+        "en": "Khao Khram",
+        "slug": "khao-khram"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-chik-05810105001"
+    }
+  },
+  {
+    "id": "05810105002",
+    "name": {
+      "th": "วัดเขาคราม",
+      "en": "Wat Ban Khao Khram"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Khram, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 4 เขาคราม เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "เขาคราม",
+        "en": "Khao Khram",
+        "slug": "khao-khram"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khao-khram-05810105002"
+    }
+  },
+  {
+    "id": "05810105003",
+    "name": {
+      "th": "วัดทุ่งสันติธรรม",
+      "en": "Wat Thung Santi Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Khram, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 1 เขาคราม เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "เขาคราม",
+        "en": "Khao Khram",
+        "slug": "khao-khram"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-santi-tham-05810105003"
+    }
+  }
+]

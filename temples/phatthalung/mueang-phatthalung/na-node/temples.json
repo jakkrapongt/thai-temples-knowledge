@@ -1,0 +1,150 @@
+[
+  {
+    "id": "05930114001",
+    "name": {
+      "th": "วัดหัวหมอน",
+      "en": "Wat Hua Mon"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Node, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 3 นาโหนด เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "นาโหนด",
+        "en": "Na Node",
+        "slug": "na-node"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-mon-05930114001"
+    }
+  },
+  {
+    "id": "05930114002",
+    "name": {
+      "th": "วัดอุทัยธรรมาราม",
+      "en": "Wat Uthai Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Node, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 1 นาโหนด เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "นาโหนด",
+        "en": "Na Node",
+        "slug": "na-node"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthai-thammaram-05930114002"
+    }
+  },
+  {
+    "id": "05930114003",
+    "name": {
+      "th": "วัดต้นไทร",
+      "en": "Wat Ton Sai"
+    },
+    "address": {
+      "en_full": "39, Moo 11, Na Node, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "39 หมู่ 11 ต้นไทร นาโหนด เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "นาโหนด",
+        "en": "Na Node",
+        "slug": "na-node"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-sai-05930114003"
+    }
+  },
+  {
+    "id": "05930114004",
+    "name": {
+      "th": "วัดบ่วงช้าง",
+      "en": "Wat Buang Chang"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Node, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 5 นาโหนด เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "นาโหนด",
+        "en": "Na Node",
+        "slug": "na-node"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-buang-chang-05930114004"
+    }
+  }
+]

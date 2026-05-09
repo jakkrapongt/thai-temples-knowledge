@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140121001",
+    "name": {
+      "th": "วัดไก่เตี้ย",
+      "en": "Wat Kai Tia"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Run, Phra Nakhon Si Ayutthaya, Phra Nakhon Si Ayutthaya, 13000",
+      "th_full": "หมู่ 2 บ้านรุม พระนครศรีอยุธยา พระนครศรีอยุธยา 13000",
+      "subdistrict": {
+        "th": "บ้านรุม",
+        "en": "Ban Run",
+        "slug": "ban-run"
+      },
+      "district": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kai-tia-02140121001"
+    }
+  }
+]

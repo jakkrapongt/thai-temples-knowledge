@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05801106001",
+    "name": {
+      "th": "วัดบางวงศ์",
+      "en": "Wat Bang Wong"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Rup, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 2 บางรูป ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "บางรูป",
+        "en": "Bang Rup",
+        "slug": "bang-rup"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-wong-05801106001"
+    }
+  },
+  {
+    "id": "05801106002",
+    "name": {
+      "th": "วัดประดิษฐาราม",
+      "en": "Wat Pradit Tharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Rup, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 1 บางรูป ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "บางรูป",
+        "en": "Bang Rup",
+        "slug": "bang-rup"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradit-tharam-05801106002"
+    }
+  },
+  {
+    "id": "05801106003",
+    "name": {
+      "th": "วัดหน้าเขารูป",
+      "en": "Wat Na Khao Rup"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Rup, Thung Yai, Nakhon Si Thammarat, 80240",
+      "th_full": "หมู่ 4 บางรูป ทุ่งใหญ่ นครศรีธรรมราช 80240",
+      "subdistrict": {
+        "th": "บางรูป",
+        "en": "Bang Rup",
+        "slug": "bang-rup"
+      },
+      "district": {
+        "th": "ทุ่งใหญ่",
+        "en": "Thung Yai",
+        "slug": "thung-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khao-rup-05801106003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760402001",
+    "name": {
+      "th": "วัดโตนดหลวง",
+      "en": "Wat Tanot Luang"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Kao, Cha-am, Phetchaburi, 76120",
+      "th_full": "หมู่ 9 บางเก่า ชะอำ เพชรบุรี 76120",
+      "subdistrict": {
+        "th": "บางเก่า",
+        "en": "Bang Kao",
+        "slug": "bang-kao"
+      },
+      "district": {
+        "th": "ชะอำ",
+        "en": "Cha-am",
+        "slug": "cha-am"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanot-luang-02760402001"
+    }
+  },
+  {
+    "id": "02760402002",
+    "name": {
+      "th": "วัดสมุทรคาม",
+      "en": "Wat Samut Kham (Ban Kao)"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kao, Cha-am, Phetchaburi, 76120",
+      "th_full": "หมู่ 4 บางเก่า ชะอำ เพชรบุรี 76120",
+      "subdistrict": {
+        "th": "บางเก่า",
+        "en": "Bang Kao",
+        "slug": "bang-kao"
+      },
+      "district": {
+        "th": "ชะอำ",
+        "en": "Cha-am",
+        "slug": "cha-am"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samut-kham-ban-kao-02760402002"
+    }
+  }
+]

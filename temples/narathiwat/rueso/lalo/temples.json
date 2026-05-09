@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05960606001",
+    "name": {
+      "th": "วัดชนาราม",
+      "en": "Wat Chanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Lalo, Rueso, Narathiwat, 96150",
+      "th_full": "หมู่ 8 ลาโละ รือเสาะ นราธิวาส 96150",
+      "subdistrict": {
+        "th": "ลาโละ",
+        "en": "Lalo",
+        "slug": "lalo"
+      },
+      "district": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanaram-05960606001"
+    }
+  }
+]

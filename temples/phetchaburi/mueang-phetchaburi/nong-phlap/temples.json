@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760124001",
+    "name": {
+      "th": "วัดธรรมรังษี",
+      "en": "Wat Thammarangsi (Entrance)"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Phlap, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 7 หนองพลับ เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หนองพลับ",
+        "en": "Nong Phlap",
+        "slug": "nong-phlap"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammarangsi-entrance-02760124001"
+    }
+  },
+  {
+    "id": "02760124002",
+    "name": {
+      "th": "วัดสมอดาน",
+      "en": "Wat Samot Dan"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Phlap, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 1 หนองพลับ เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หนองพลับ",
+        "en": "Nong Phlap",
+        "slug": "nong-phlap"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samot-dan-02760124002"
+    }
+  }
+]

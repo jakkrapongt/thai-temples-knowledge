@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01101303001",
+    "name": {
+      "th": "วัดไตรมิตรวิทยาราม",
+      "en": "Wat Traimit Witthayaram Wora Wiharn (Golden Buddha)"
+    },
+    "address": {
+      "en_full": "Talat Noi, Samphanthawong, Bangkok, 10100",
+      "th_full": "แขวง ตลาดน้อย เขต สัมพันธวงศ์ กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง ตลาดน้อย",
+        "en": "Talat Noi",
+        "slug": "talat-noi"
+      },
+      "district": {
+        "th": "เขต สัมพันธวงศ์",
+        "en": "Samphanthawong",
+        "slug": "samphanthawong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-traimit-witthayaram-wora-wiharn-golden-buddha-01101303001"
+    }
+  },
+  {
+    "id": "01101303002",
+    "name": {
+      "th": "วัดอุภัยราชบำรุง",
+      "en": "Wat Uphai Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Talat Noi, Samphanthawong, Bangkok, 10100",
+      "th_full": "แขวง ตลาดน้อย เขต สัมพันธวงศ์ กรุงเทพมหานคร 10100",
+      "subdistrict": {
+        "th": "แขวง ตลาดน้อย",
+        "en": "Talat Noi",
+        "slug": "talat-noi"
+      },
+      "district": {
+        "th": "เขต สัมพันธวงศ์",
+        "en": "Samphanthawong",
+        "slug": "samphanthawong"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "อนัมนิกาย",
+      "denomination_en": "annam_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uphai-rat-bamrung-01101303002"
+    }
+  }
+]

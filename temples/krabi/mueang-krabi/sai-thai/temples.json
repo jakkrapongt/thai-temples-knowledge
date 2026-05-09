@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810115001",
+    "name": {
+      "th": "วัดไสไทย",
+      "en": "Wat Sai Thai"
+    },
+    "address": {
+      "en_full": "Moo 4, Sai Thai, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 4 ไสไทย เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "ไสไทย",
+        "en": "Sai Thai",
+        "slug": "sai-thai"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thai-05810115001"
+    }
+  },
+  {
+    "id": "65281010001",
+    "name": {
+      "th": "วัดถ้ำผาขาวคีรีวงกต",
+      "en": "Wat Tham Pha Khao Khiri Wongkot"
+    },
+    "address": {
+      "en_full": "Moo 2, Sai Thai, Mueang Krabi, Krabi, 81000",
+      "th_full": "หมู่ 2 หนองกก ไสไทย เมืองกระบี่ กระบี่ 81000",
+      "subdistrict": {
+        "th": "ไสไทย",
+        "en": "Sai Thai",
+        "slug": "sai-thai"
+      },
+      "district": {
+        "th": "เมืองกระบี่",
+        "en": "Mueang Krabi",
+        "slug": "mueang-krabi"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-pha-khao-khiri-wongkot-65281010001"
+    }
+  }
+]

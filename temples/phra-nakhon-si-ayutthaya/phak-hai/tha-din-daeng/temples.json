@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140806001",
+    "name": {
+      "th": "วัดท่าดินแดง",
+      "en": "Wat Thadindang"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Din Daeng, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 2 ท่าดินแดง ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ท่าดินแดง",
+        "en": "Tha Din Daeng",
+        "slug": "tha-din-daeng"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thadindang-02140806001"
+    }
+  }
+]

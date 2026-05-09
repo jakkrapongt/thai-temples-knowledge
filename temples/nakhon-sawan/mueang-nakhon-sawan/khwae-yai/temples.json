@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02600104001",
+    "name": {
+      "th": "วัดปากน้ำโพเหนือ",
+      "en": "Wat Pak Nam Pho Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, Khwae Yai, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 4 แควใหญ่ เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "แควใหญ่",
+        "en": "Khwae Yai",
+        "slug": "khwae-yai"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-nam-pho-nuea-02600104001"
+    }
+  },
+  {
+    "id": "02600104002",
+    "name": {
+      "th": "วัดสโมสร",
+      "en": "Wat Samoson"
+    },
+    "address": {
+      "en_full": "Moo 5, Khwae Yai, Mueang Nakhon Sawan, Nakhon Sawan, 60000",
+      "th_full": "หมู่ 5 แควใหญ่ เมืองนครสวรรค์ นครสวรรค์ 60000",
+      "subdistrict": {
+        "th": "แควใหญ่",
+        "en": "Khwae Yai",
+        "slug": "khwae-yai"
+      },
+      "district": {
+        "th": "เมืองนครสวรรค์",
+        "en": "Mueang Nakhon Sawan",
+        "slug": "mueang-nakhon-sawan"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samoson-02600104002"
+    }
+  }
+]

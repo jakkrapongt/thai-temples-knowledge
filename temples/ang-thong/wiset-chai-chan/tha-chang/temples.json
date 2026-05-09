@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150605001",
+    "name": {
+      "th": "วัดลาดเป็ด",
+      "en": "Wat Lat Pet"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Chang, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 6 ท่าช้าง วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-pet-02150605001"
+    }
+  },
+  {
+    "id": "02150605002",
+    "name": {
+      "th": "วัดโพธิธรรมโชติยาราม",
+      "en": "Wat Pho Tham Chotiyaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Chang, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 5 ท่าช้าง วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-tham-chotiyaram-02150605002"
+    }
+  },
+  {
+    "id": "02150605003",
+    "name": {
+      "th": "วัดสนาม",
+      "en": "Wat Sanam"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Chang, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 5 ท่าช้าง วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-02150605003"
+    }
+  }
+]

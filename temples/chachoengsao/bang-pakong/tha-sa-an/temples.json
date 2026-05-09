@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240402001",
+    "name": {
+      "th": "วัดท่าสะอ้าน",
+      "en": "Wat Tha Sa-an"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Sa-an, Bang Pakong, Chachoengsao, 24130",
+      "th_full": "หมู่ 5 ท่าสะอ้าน บางปะกง ฉะเชิงเทรา 24130",
+      "subdistrict": {
+        "th": "ท่าสะอ้าน",
+        "en": "Tha Sa-an",
+        "slug": "tha-sa-an"
+      },
+      "district": {
+        "th": "บางปะกง",
+        "en": "Bang Pakong",
+        "slug": "bang-pakong"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sa-an-02240402001"
+    }
+  }
+]

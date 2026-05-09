@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02750110001",
+    "name": {
+      "th": "วัดลาดเป้ง",
+      "en": "Wat Lat Peng"
+    },
+    "address": {
+      "en_full": "Moo 3, Nang Takhian, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 3 นางตะเคียน เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "นางตะเคียน",
+        "en": "Nang Takhian",
+        "slug": "nang-takhian"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-peng-02750110001"
+    }
+  },
+  {
+    "id": "02750110003",
+    "name": {
+      "th": "วัดใหม่บางปืน",
+      "en": "Wat Mai Bang Puen"
+    },
+    "address": {
+      "en_full": "Moo 6, Nang Takhian, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 6 นางตะเคียน เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "นางตะเคียน",
+        "en": "Nang Takhian",
+        "slug": "nang-takhian"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-bang-puen-02750110003"
+    }
+  }
+]

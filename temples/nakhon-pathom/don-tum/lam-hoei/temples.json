@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730403001",
+    "name": {
+      "th": "วัดลำเหย",
+      "en": "Wat Lam Hoei"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Hoei, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 4 ลำเหย ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ลำเหย",
+        "en": "Lam Hoei",
+        "slug": "lam-hoei"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-hoei-02730403001"
+    }
+  },
+  {
+    "id": "02730403002",
+    "name": {
+      "th": "วัดทุ่งสีหลง",
+      "en": "Wat Thung Silong"
+    },
+    "address": {
+      "en_full": "Moo 11, Lam Hoei, Don Tum, Nakhon Pathom, 73150",
+      "th_full": "หมู่ 11 ลำเหย ดอนตูม นครปฐม 73150",
+      "subdistrict": {
+        "th": "ลำเหย",
+        "en": "Lam Hoei",
+        "slug": "lam-hoei"
+      },
+      "district": {
+        "th": "ดอนตูม",
+        "en": "Don Tum",
+        "slug": "don-tum"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-silong-02730403002"
+    }
+  }
+]

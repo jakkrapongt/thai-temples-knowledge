@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141204001",
+    "name": {
+      "th": "วัดบ้านแพน",
+      "en": "Wat Ban Len"
+    },
+    "address": {
+      "en_full": "Moo 1, Sam Ko, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 1 สามกอ สามกอ เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "สามกอ",
+        "en": "Sam Ko",
+        "slug": "sam-ko"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-len-02141204001"
+    }
+  },
+  {
+    "id": "02141204002",
+    "name": {
+      "th": "วัดสามกอ",
+      "en": "Wat Som Ko"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Ko, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 2 สามกอ เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "สามกอ",
+        "en": "Sam Ko",
+        "slug": "sam-ko"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-som-ko-02141204002"
+    }
+  },
+  {
+    "id": "67114120001",
+    "name": {
+      "th": "วัดวงศ์วิปัสสนาราม",
+      "en": "Wat Wong Wipatsanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Ko, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 3 สามกอ สามกอ เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "สามกอ",
+        "en": "Sam Ko",
+        "slug": "sam-ko"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wong-wipatsanaram-67114120001"
+    }
+  }
+]

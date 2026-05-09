@@ -1,0 +1,816 @@
+[
+  {
+    "id": "02240201001",
+    "name": {
+      "th": "วัดแจ้ง",
+      "en": "Wat Chaeng"
+    },
+    "address": {
+      "en_full": "Bang Khla, Bang Khla, Chachoengsao, 24110",
+      "th_full": "บางคล้า บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaeng-02240201001"
+    }
+  },
+  {
+    "id": "02240201002",
+    "name": {
+      "th": "วัดโพธิ์",
+      "en": "Wat Pho Bang Khla"
+    },
+    "address": {
+      "en_full": "Bang Khla, Bang Khla, Chachoengsao, 24110",
+      "th_full": "บางคล้า บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-bang-khla-02240201002"
+    }
+  },
+  {
+    "id": "02240204001",
+    "name": {
+      "th": "วัดใหม่บางคล้า",
+      "en": "Wat Mai Bang Khla"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Suan, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 1 บางสวน บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางสวน",
+        "en": "Bang Suan",
+        "slug": "bang-suan"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-bang-khla-02240204001"
+    }
+  },
+  {
+    "id": "02240208001",
+    "name": {
+      "th": "วัดบางกระดาน",
+      "en": "Wat Bang Kradan"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Krachet, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 6 บางกระเจ็ด บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางกระเจ็ด",
+        "en": "Bang Krachet",
+        "slug": "bang-krachet"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kradan-02240208001"
+    }
+  },
+  {
+    "id": "02240208002",
+    "name": {
+      "th": "วัดบางกระเจ็ด",
+      "en": "Wat Bang Krachet"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Krachet, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 บางกระเจ็ด บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางกระเจ็ด",
+        "en": "Bang Krachet",
+        "slug": "bang-krachet"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-krachet-02240208002"
+    }
+  },
+  {
+    "id": "02240208003",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Krachet, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 2 บางกระเจ็ด บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางกระเจ็ด",
+        "en": "Bang Krachet",
+        "slug": "bang-krachet"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-satthatham-02240208003"
+    }
+  },
+  {
+    "id": "02240209001",
+    "name": {
+      "th": "วัดกกสับ",
+      "en": "Wat Kok Sap Nai"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Nam, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 ปากน้ำ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kok-sap-nai-02240209001"
+    }
+  },
+  {
+    "id": "02240209002",
+    "name": {
+      "th": "วัดปากน้ำ",
+      "en": "Wat Pak Nam"
+    },
+    "address": {
+      "en_full": "Moo 7, Pak Nam, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 7 ปากน้ำ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-nam-02240209002"
+    }
+  },
+  {
+    "id": "02240209003",
+    "name": {
+      "th": "วัดมงคลเทพ",
+      "en": "Wat Mongkhon Thep"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Nam, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 2 ปากน้ำ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-thep-02240209003"
+    }
+  },
+  {
+    "id": "02240210001",
+    "name": {
+      "th": "วัดหนองปลาตะเพียน",
+      "en": "Wat Nong Pla Taphian Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Thonglang, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 5 ท่าทองหลาง บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "ท่าทองหลาง",
+        "en": "Tha Thonglang",
+        "slug": "tha-thonglang"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pla-taphian-thong-02240210001"
+    }
+  },
+  {
+    "id": "02240211001",
+    "name": {
+      "th": "วัดสาวชะโงก",
+      "en": "Wat Sao Cha-ngok"
+    },
+    "address": {
+      "en_full": "Moo 1, Sao Cha-ngok, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 1 สาวชะโงก บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "สาวชะโงก",
+        "en": "Sao Cha-ngok",
+        "slug": "sao-cha-ngok"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sao-cha-ngok-02240211001"
+    }
+  },
+  {
+    "id": "02240212001",
+    "name": {
+      "th": "วัดเสม็ดเหนือ (ราษฏร์ยินดี)",
+      "en": "Wat Samet Nuea"
+    },
+    "address": {
+      "en_full": "Moo 1, Samet Nuea, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 1 เสม็ดเหนือ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "เสม็ดเหนือ",
+        "en": "Samet Nuea",
+        "slug": "samet-nuea"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samet-nuea-02240212001"
+    }
+  },
+  {
+    "id": "02240212002",
+    "name": {
+      "th": "วัดบางกระพ้อ",
+      "en": "Wat Bang Krapho"
+    },
+    "address": {
+      "en_full": "Moo 6, Samet Nuea, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 6 เสม็ดเหนือ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "เสม็ดเหนือ",
+        "en": "Samet Nuea",
+        "slug": "samet-nuea"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-krapho-02240212002"
+    }
+  },
+  {
+    "id": "02240212003",
+    "name": {
+      "th": "วัดศรีสุตาราม",
+      "en": "Wat Si Sutaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Samet Nuea, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 3 เสม็ดเหนือ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "เสม็ดเหนือ",
+        "en": "Samet Nuea",
+        "slug": "samet-nuea"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sutaram-02240212003"
+    }
+  },
+  {
+    "id": "02240213001",
+    "name": {
+      "th": "วัดเสม็ดใต้",
+      "en": "Wat Samet Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Samet Tai, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 1 เสม็ดใต้ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "เสม็ดใต้",
+        "en": "Samet Tai",
+        "slug": "samet-tai"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samet-tai-02240213001"
+    }
+  },
+  {
+    "id": "02240213002",
+    "name": {
+      "th": "วัดสนามช้าง",
+      "en": "Wat Sanam Chang"
+    },
+    "address": {
+      "en_full": "Moo 4, Samet Tai, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 เสม็ดใต้ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "เสม็ดใต้",
+        "en": "Samet Tai",
+        "slug": "samet-tai"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-chang-02240213002"
+    }
+  },
+  {
+    "id": "02240213003",
+    "name": {
+      "th": "วัดหัวสวน",
+      "en": "Wat Hua Suan"
+    },
+    "address": {
+      "en_full": "Moo 4, Samet Tai, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 เสม็ดใต้ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "เสม็ดใต้",
+        "en": "Samet Tai",
+        "slug": "samet-tai"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-suan-02240213003"
+    }
+  },
+  {
+    "id": "02240214001",
+    "name": {
+      "th": "วัดทางข้ามน้อย",
+      "en": "Wat Thang Kham Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Hua Sai, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 หัวไทร บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thang-kham-noi-02240214001"
+    }
+  },
+  {
+    "id": "02240214002",
+    "name": {
+      "th": "วัดหัวไทร",
+      "en": "Wat Hua Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Hua Sai, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 1 หัวไทร บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-sai-02240214002"
+    }
+  },
+  {
+    "id": "02240214003",
+    "name": {
+      "th": "วัดลาดบัวขาว",
+      "en": "Wat Lat Bua Khao"
+    },
+    "address": {
+      "en_full": "Moo 5, Hua Sai, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 5 หัวไทร บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-bua-khao-02240214003"
+    }
+  },
+  {
+    "id": "02240214004",
+    "name": {
+      "th": "วัดใหม่คูมอญ",
+      "en": "Wat Mai Khu Mon"
+    },
+    "address": {
+      "en_full": "Moo 3, Hua Sai, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 3 หัวไทร บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-khu-mon-02240214004"
+    }
+  },
+  {
+    "id": "63224020001",
+    "name": {
+      "th": "วัดป่าสังวาลย์กระจ่างธรรม",
+      "en": "Wat Pa Sangwan Krajang Tham"
+    },
+    "address": {
+      "en_full": "Moo 4, Samet Nuea, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 4 เสม็ดเหนือ เสม็ดเหนือ บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "เสม็ดเหนือ",
+        "en": "Samet Nuea",
+        "slug": "samet-nuea"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sangwan-krajang-tham-63224020001"
+    }
+  }
+]

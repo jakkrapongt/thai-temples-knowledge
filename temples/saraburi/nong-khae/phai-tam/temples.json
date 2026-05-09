@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02190307001",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 6, Phai Tam, Nong Khae, Saraburi, 18140",
+      "th_full": "หมู่ 6 ไผ่ต่ำ หนองแค สระบุรี 18140",
+      "subdistrict": {
+        "th": "ไผ่ต่ำ",
+        "en": "Phai Tam",
+        "slug": "phai-tam"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-satthatham-02190307001"
+    }
+  }
+]

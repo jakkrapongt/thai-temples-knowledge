@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05830106001",
+    "name": {
+      "th": "วัดลัฎฐิวนาราม",
+      "en": "Wat Latthi Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Chalong, Mueang Phuket, Phuket, 83130",
+      "th_full": "หมู่ 8 ฉลอง เมืองภูเก็ต ภูเก็ต 83130",
+      "subdistrict": {
+        "th": "ฉลอง",
+        "en": "Chalong",
+        "slug": "chalong"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-latthi-wanaram-05830106001"
+    }
+  },
+  {
+    "id": "05830106002",
+    "name": {
+      "th": "วัดไชยธาราราม",
+      "en": "Wat Chalong"
+    },
+    "address": {
+      "en_full": "Moo 6, Echafa Road, Chalong, Mueang Phuket, Phuket, 83130",
+      "th_full": "หมู่ 6 ถนนเจ้าฟ้า ฉลอง ฉลอง เมืองภูเก็ต ภูเก็ต 83130",
+      "subdistrict": {
+        "th": "ฉลอง",
+        "en": "Chalong",
+        "slug": "chalong"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chalong-05830106002"
+    }
+  },
+  {
+    "id": "05830106003",
+    "name": {
+      "th": "วัดสิริสีลสุภาราม",
+      "en": "Wat Sin Supharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Chalong, Mueang Phuket, Phuket, 83130",
+      "th_full": "หมู่ 6 ฉลอง เมืองภูเก็ต ภูเก็ต 83130",
+      "subdistrict": {
+        "th": "ฉลอง",
+        "en": "Chalong",
+        "slug": "chalong"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sin-supharam-05830106003"
+    }
+  }
+]

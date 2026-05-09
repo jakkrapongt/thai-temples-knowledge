@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850106001",
+    "name": {
+      "th": "วัดวารีบรรพต",
+      "en": "Wat Wari Banphot"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Non, Mueang Ranong, Ranong, 85000",
+      "th_full": "หมู่ 1 บางนอน เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "บางนอน",
+        "en": "Bang Non",
+        "slug": "bang-non"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wari-banphot-05850106001"
+    }
+  }
+]

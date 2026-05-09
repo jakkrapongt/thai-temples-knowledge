@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05941202001",
+    "name": {
+      "th": "วัดปลักปรือ",
+      "en": "Wat Plak Prue"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Tia, Mae Lan, Pattani, 94180",
+      "th_full": "หมู่ 1 ม่วงเตี้ย แม่ลาน ปัตตานี 94180",
+      "subdistrict": {
+        "th": "ม่วงเตี้ย",
+        "en": "Muang Tia",
+        "slug": "muang-tia"
+      },
+      "district": {
+        "th": "แม่ลาน",
+        "en": "Mae Lan",
+        "slug": "mae-lan"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-plak-prue-05941202001"
+    }
+  },
+  {
+    "id": "05941202002",
+    "name": {
+      "th": "วัดทุ่งข่อย",
+      "en": "Wat Thung Khoi"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Tia, Mae Lan, Pattani, 94180",
+      "th_full": "หมู่ 1 ม่วงเตี้ย แม่ลาน ปัตตานี 94180",
+      "subdistrict": {
+        "th": "ม่วงเตี้ย",
+        "en": "Muang Tia",
+        "slug": "muang-tia"
+      },
+      "district": {
+        "th": "แม่ลาน",
+        "en": "Mae Lan",
+        "slug": "mae-lan"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-khoi-05941202002"
+    }
+  }
+]

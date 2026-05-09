@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800603001",
+    "name": {
+      "th": "วัดโพธิ์ใหม่",
+      "en": "Wat Pho Mai"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Khanan, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 2 ท่าขนาน เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "ท่าขนาน",
+        "en": "Tha Khanan",
+        "slug": "tha-khanan"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-mai-05800603001"
+    }
+  },
+  {
+    "id": "05800603002",
+    "name": {
+      "th": "วัดสระแก้ว",
+      "en": "Wat Sa Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Khanan, Chian Yai, Nakhon Si Thammarat, 80190",
+      "th_full": "หมู่ 1 ท่าขนาน เชียรใหญ่ นครศรีธรรมราช 80190",
+      "subdistrict": {
+        "th": "ท่าขนาน",
+        "en": "Tha Khanan",
+        "slug": "tha-khanan"
+      },
+      "district": {
+        "th": "เชียรใหญ่",
+        "en": "Chian Yai",
+        "slug": "chian-yai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-05800603002"
+    }
+  }
+]

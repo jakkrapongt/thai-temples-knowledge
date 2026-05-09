@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02180306001",
+    "name": {
+      "th": "วัดท่านจั่น",
+      "en": "Wat Than Chan"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Khun, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 3 หนองขุ่น วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองขุ่น",
+        "en": "Nong Khun",
+        "slug": "nong-khun"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-than-chan-02180306001"
+    }
+  },
+  {
+    "id": "02180306002",
+    "name": {
+      "th": "วัดหนองแก",
+      "en": "Wat Nong Kae"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Khun, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 5 หนองขุ่น วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองขุ่น",
+        "en": "Nong Khun",
+        "slug": "nong-khun"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kae-02180306002"
+    }
+  },
+  {
+    "id": "02180306003",
+    "name": {
+      "th": "วัดศรีชัยวัฒนาราม",
+      "en": "Wat Si Chai Watthanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Khun, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 1 หนองขุ่น วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองขุ่น",
+        "en": "Nong Khun",
+        "slug": "nong-khun"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chai-watthanaram-02180306003"
+    }
+  }
+]

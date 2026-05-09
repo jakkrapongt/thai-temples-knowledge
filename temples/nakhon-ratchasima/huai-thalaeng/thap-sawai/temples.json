@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04301602001",
+    "name": {
+      "th": "วัดโคกโภคา",
+      "en": "Wat Khok Phokha Thap Sawai"
+    },
+    "address": {
+      "en_full": "Moo 1, Thap Sawai, Huai Thalaeng, Nakhon Ratchasima, 30240",
+      "th_full": "หมู่ 1 ทับสวาย ห้วยแถลง นครราชสีมา 30240",
+      "subdistrict": {
+        "th": "ทับสวาย",
+        "en": "Thap Sawai",
+        "slug": "thap-sawai"
+      },
+      "district": {
+        "th": "ห้วยแถลง",
+        "en": "Huai Thalaeng",
+        "slug": "huai-thalaeng"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-phokha-thap-sawai-04301602001"
+    }
+  },
+  {
+    "id": "04301602002",
+    "name": {
+      "th": "วัดประชาคมาราม",
+      "en": "Wat Pracha Khamaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Thap Sawai, Huai Thalaeng, Nakhon Ratchasima, 30240",
+      "th_full": "หมู่ 8 ทับสวาย ห้วยแถลง นครราชสีมา 30240",
+      "subdistrict": {
+        "th": "ทับสวาย",
+        "en": "Thap Sawai",
+        "slug": "thap-sawai"
+      },
+      "district": {
+        "th": "ห้วยแถลง",
+        "en": "Huai Thalaeng",
+        "slug": "huai-thalaeng"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-khamaram-04301602002"
+    }
+  },
+  {
+    "id": "04301602004",
+    "name": {
+      "th": "วัดสระทอง",
+      "en": "Wat Ban Sa Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Thap Sawai, Huai Thalaeng, Nakhon Ratchasima, 30240",
+      "th_full": "หมู่ 7 ทับสวาย ห้วยแถลง นครราชสีมา 30240",
+      "subdistrict": {
+        "th": "ทับสวาย",
+        "en": "Thap Sawai",
+        "slug": "thap-sawai"
+      },
+      "district": {
+        "th": "ห้วยแถลง",
+        "en": "Huai Thalaeng",
+        "slug": "huai-thalaeng"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sa-thong-04301602004"
+    }
+  }
+]

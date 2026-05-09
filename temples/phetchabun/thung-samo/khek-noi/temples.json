@@ -1,0 +1,39 @@
+[
+  {
+    "id": "68167110001",
+    "name": {
+      "th": "วัดธรรมจาริกเข็กน้อย",
+      "en": "Wat Thammajarik Khek Noi"
+    },
+    "address": {
+      "en_full": "Moo 8, Khek Noi, Thung Samo, Phetchabun, 67280",
+      "th_full": "หมู่ 8 ชัยชนะ เข็กน้อย เขาค้อ เพชรบูรณ์ 67280",
+      "subdistrict": {
+        "th": "เข็กน้อย",
+        "en": "Khek Noi",
+        "slug": "khek-noi"
+      },
+      "district": {
+        "th": "เขาค้อ",
+        "en": "Thung Samo",
+        "slug": "thung-samo"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammajarik-khek-noi-68167110001"
+    }
+  }
+]

@@ -1,0 +1,157 @@
+# Thai Temple Addresses / ที่อยู่วัดไทย
+
+<%- aiIntro %>
+
+This repository contains structured address data for **<%= totalTemples.toLocaleString() %> Buddhist temples** across all **<%= totalProvinces %> provinces** of Thailand, with names and addresses in both Thai and English. Data is available in JSON, NDJSON, and CSV formats. Licensed under CC-BY-4.0, sourced from [wat-thai.org](https://wat-thai.org).
+
+## Overview
+
+| รายการ / Item | ข้อมูล / Details |
+|---------------|-----------------|
+| Total Temples / วัดทั้งหมด | <%= totalTemples.toLocaleString() %> |
+| Provinces / จังหวัด | <%= totalProvinces %> |
+| Districts / อำเภอ | <%= totalDistricts %> |
+| Subdistricts / ตำบล | <%= totalSubdistricts %> |
+| Formats | JSON, NDJSON, CSV |
+| License | CC-BY-4.0 |
+| Source | [wat-thai.org](https://wat-thai.org) |
+| Last Updated | <%= lastUpdated %> |
+
+## Browse by Province / เรียกดูตามจังหวัด
+
+Each province page lists all districts, subdistricts, and temples with full Thai and English postal addresses.
+
+| จังหวัด / Province | จำนวนวัด / Temples | Link |
+|--------------------|--------------------|------|
+<% for (const p of provinces) { -%>
+| <%= p.name.th %> (<%= p.name.en %>) | <%= p.temple_count.toLocaleString() %> | [Browse](temples/<%= p.slug %>/) |
+<% } -%>
+
+## Data Files / ไฟล์ข้อมูล
+
+| File | Format | Description |
+|------|--------|-------------|
+| [all-temples.json](data/all-temples.json) | JSON | All <%= totalTemples.toLocaleString() %> temple records |
+| [all-temples.ndjson](data/all-temples.ndjson) | NDJSON | Newline-delimited JSON for streaming |
+| [all-temples.csv](data/all-temples.csv) | CSV | Flat CSV format |
+| [provinces.json](data/provinces.json) | JSON | 77 provinces metadata |
+| [districts.json](data/districts.json) | JSON | All districts metadata |
+| [subdistricts.json](data/subdistricts.json) | JSON | All subdistricts metadata |
+| [schema.json](data/schema.json) | JSON Schema | Data schema definition |
+
+## Quick Start / เริ่มต้นใช้งาน
+
+### Python
+
+```python
+import json
+
+# Load all temples
+with open("data/all-temples.json", "r", encoding="utf-8") as f:
+    temples = json.load(f)
+
+# Find temples by province
+bangkok_temples = [t for t in temples if t["address"]["province"]["en"] == "Bangkok"]
+print(f"Bangkok has {len(bangkok_temples)} temples")
+
+# Find a specific temple
+for t in temples:
+    if "Phra Kaew" in t["name"]["en"]:
+        print(f"{t['name']['th']} ({t['name']['en']})")
+        print(f"Address: {t['address']['en_full']}")
+```
+
+### JavaScript / Node.js
+
+```javascript
+import { readFileSync } from "fs";
+
+const temples = JSON.parse(readFileSync("data/all-temples.json", "utf-8"));
+
+// Royal temples
+const royalTemples = temples.filter(
+  (t) => t.classification.type_en === "royal_temple"
+);
+console.log(`Royal temples: ${royalTemples.length}`);
+
+// Search by name
+const results = temples.filter((t) =>
+  t.name.en.toLowerCase().includes("phra")
+);
+```
+
+### Streaming (NDJSON)
+
+```javascript
+import { createReadStream } from "fs";
+import { createInterface } from "readline";
+
+const rl = createInterface({
+  input: createReadStream("data/all-temples.ndjson"),
+});
+
+for await (const line of rl) {
+  const temple = JSON.parse(line);
+  if (temple.classification.type_en === "royal_temple") {
+    console.log(temple.name.en);
+  }
+}
+```
+
+## Schema / โครงสร้างข้อมูล
+
+Each temple record contains:
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `id` | string | Unique temple ID |
+| `name.th` | string | Thai name |
+| `name.en` | string | English (Romanized) name |
+| `address.en_full` | string | Full English postal address |
+| `address.th_full` | string | Full Thai address |
+| `address.province` | object | Province (th, en, slug, code) |
+| `address.district` | object | District (th, en, slug) |
+| `address.subdistrict` | object | Subdistrict (th, en, slug) |
+| `address.postal_code` | string | Thai postal code |
+| `classification.type` | string | วัดราษฎร์ or พระอารามหลวง |
+| `classification.type_en` | string | common_temple or royal_temple |
+| `classification.denomination` | string | Buddhist denomination (Thai) |
+| `classification.denomination_en` | string | maha_nikaya, dhammayuttika_nikaya, etc. |
+| `source.url` | string | Original page on wat-thai.org |
+
+Full schema: [data/schema.json](data/schema.json)
+
+## AI Integration
+
+- [llms.txt](docs/llms.txt) — Quick reference for AI agents
+- [llms-full.txt](docs/llms-full.txt) — Summary with per-province links
+- [Per-province data](docs/llms-full/) — Full temple data by province
+
+## Citation / อ้างอิง
+
+If you use this dataset, please cite:
+
+```
+Thai Temple Addresses Dataset (CC-BY-4.0)
+Author: jakkrapongt
+URL: <%= githubUrl %>
+Source: https://wat-thai.org
+```
+
+See [CITATION.cff](CITATION.cff) for machine-readable citation.
+
+## Source / แหล่งข้อมูล
+
+This dataset is a structured mirror of [wat-thai.org](https://wat-thai.org),
+providing Thai Buddhist temple addresses in both Thai and English for
+postal use, official documents, and AI accessibility.
+
+See [docs/methodology.md](docs/methodology.md) for details on data collection and processing.
+
+## License / สัญญาอนุญาต
+
+- **Data** (temple records, addresses): [CC-BY-4.0](LICENSE)
+- **Build code** (build/ directory): [MIT](LICENSE)
+
+You are free to share and adapt this dataset for any purpose, including commercial,
+as long as you give appropriate credit.

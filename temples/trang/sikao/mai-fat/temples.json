@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920504001",
+    "name": {
+      "th": "วัดไม้ฝาด",
+      "en": "Wat Mai Fat"
+    },
+    "address": {
+      "en_full": "Moo 3, Mai Fat, Sikao, Trang, 92150",
+      "th_full": "หมู่ 3 ไม้ฝาด สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "ไม้ฝาด",
+        "en": "Mai Fat",
+        "slug": "mai-fat"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-fat-05920504001"
+    }
+  },
+  {
+    "id": "05920504002",
+    "name": {
+      "th": "วัดห้วยต่อ",
+      "en": "Wat Ban Huai To"
+    },
+    "address": {
+      "en_full": "Moo 1, Mai Fat, Sikao, Trang, 92150",
+      "th_full": "หมู่ 1 ไม้ฝาด สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "ไม้ฝาด",
+        "en": "Mai Fat",
+        "slug": "mai-fat"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-huai-to-05920504002"
+    }
+  }
+]

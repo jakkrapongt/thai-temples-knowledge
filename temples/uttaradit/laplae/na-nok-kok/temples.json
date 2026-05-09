@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03530803001",
+    "name": {
+      "th": "วัดนานกกก",
+      "en": "Wat Na Nok Kok"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Nok Kok, Laplae, Uttaradit, 53130",
+      "th_full": "หมู่ 3 นานกกก ลับแล อุตรดิตถ์ 53130",
+      "subdistrict": {
+        "th": "นานกกก",
+        "en": "Na Nok Kok",
+        "slug": "na-nok-kok"
+      },
+      "district": {
+        "th": "ลับแล",
+        "en": "Laplae",
+        "slug": "laplae"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-nok-kok-03530803001"
+    }
+  }
+]

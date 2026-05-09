@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02110203001",
+    "name": {
+      "th": "วัดนาคราช",
+      "en": "Wat Nakkharat"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Phli Noi, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 11 บางพลีน้อย บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางพลีน้อย",
+        "en": "Bang Phli Noi",
+        "slug": "bang-phli-noi"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nakkharat-02110203001"
+    }
+  },
+  {
+    "id": "02110203002",
+    "name": {
+      "th": "วัดบางพลีน้อย",
+      "en": "Wat Bang Phli Noi"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Phli Noi, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 1 บางพลีน้อย บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางพลีน้อย",
+        "en": "Bang Phli Noi",
+        "slug": "bang-phli-noi"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phli-noi-02110203002"
+    }
+  },
+  {
+    "id": "02110203003",
+    "name": {
+      "th": "วัดเกาะแก้ว",
+      "en": "Wat Ko Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Phli Noi, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 7 บางพลีน้อย บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางพลีน้อย",
+        "en": "Bang Phli Noi",
+        "slug": "bang-phli-noi"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-kaeo-02110203003"
+    }
+  },
+  {
+    "id": "02110203004",
+    "name": {
+      "th": "วัดหอมศีล",
+      "en": "Wat Hom Sin"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phli Noi, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 4 บางพลีน้อย บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บางพลีน้อย",
+        "en": "Bang Phli Noi",
+        "slug": "bang-phli-noi"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hom-sin-02110203004"
+    }
+  }
+]

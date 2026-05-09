@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02150209001",
+    "name": {
+      "th": "วัดบ้านป่า",
+      "en": "Wat Ban Pa"
+    },
+    "address": {
+      "en_full": "Moo 2, Tri Narong, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 2 ป่า ตรีณรงค์ ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "ตรีณรงค์",
+        "en": "Tri Narong",
+        "slug": "tri-narong"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pa-02150209001"
+    }
+  }
+]

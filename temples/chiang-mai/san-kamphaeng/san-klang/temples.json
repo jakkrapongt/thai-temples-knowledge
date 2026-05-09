@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03501313001",
+    "name": {
+      "th": "วัดสันกลางเหนือ",
+      "en": "Wat San Klang Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, San Klang, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 4 สันกลาง สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "สันกลาง",
+        "en": "San Klang",
+        "slug": "san-klang"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-klang-nuea-03501313001"
+    }
+  },
+  {
+    "id": "03501313002",
+    "name": {
+      "th": "วัดสันกลางใต้",
+      "en": "Wat San Klang Tai"
+    },
+    "address": {
+      "en_full": "Moo 5, San Klang, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 5 สันกลาง สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "สันกลาง",
+        "en": "San Klang",
+        "slug": "san-klang"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-klang-tai-03501313002"
+    }
+  },
+  {
+    "id": "03501313003",
+    "name": {
+      "th": "วัดบ้านมอญ",
+      "en": "Wat Ban Mon"
+    },
+    "address": {
+      "en_full": "Moo 1, San Klang, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 1 สันกลาง สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "สันกลาง",
+        "en": "San Klang",
+        "slug": "san-klang"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-mon-03501313003"
+    }
+  },
+  {
+    "id": "03501313004",
+    "name": {
+      "th": "วัดสีมาราม",
+      "en": "Wat Simaram"
+    },
+    "address": {
+      "en_full": "Moo 2, San Klang, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 2 มอญ สันกลาง สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "สันกลาง",
+        "en": "San Klang",
+        "slug": "san-klang"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-simaram-03501313004"
+    }
+  }
+]

@@ -1,0 +1,520 @@
+[
+  {
+    "id": "04451005001",
+    "name": {
+      "th": "วัดศรีธาตุ",
+      "en": "Wat Si That"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 1 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-that-04451005001"
+    }
+  },
+  {
+    "id": "04451005002",
+    "name": {
+      "th": "วัดศิลาอาสน์",
+      "en": "Wat Sila At"
+    },
+    "address": {
+      "en_full": "Moo 13, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 13 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-at-04451005002"
+    }
+  },
+  {
+    "id": "04451005003",
+    "name": {
+      "th": "วัดป่าขี",
+      "en": "Wat Ban Pa Khi"
+    },
+    "address": {
+      "en_full": "Moo 12, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 12 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pa-khi-04451005003"
+    }
+  },
+  {
+    "id": "04451005004",
+    "name": {
+      "th": "วัดสุนทรนิวาส",
+      "en": "Wat Sunthon Niwat"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 9 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunthon-niwat-04451005004"
+    }
+  },
+  {
+    "id": "04451005005",
+    "name": {
+      "th": "วัดชมภูวาปี",
+      "en": "Wat Chomphu Wapi"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 5 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chomphu-wapi-04451005005"
+    }
+  },
+  {
+    "id": "04451005006",
+    "name": {
+      "th": "วัดจริยาสมโพธิ์",
+      "en": "Wat Chariya Sompho"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 2 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chariya-sompho-04451005006"
+    }
+  },
+  {
+    "id": "04451005007",
+    "name": {
+      "th": "วัดบ้านลาด(ราษฎร์วิสิลฐ์)",
+      "en": "Wat Ban Lat (Rat Wisit)"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 3 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lat-rat-wisit-04451005007"
+    }
+  },
+  {
+    "id": "04451005008",
+    "name": {
+      "th": "วัดหนองแป้น",
+      "en": "Wat Nong Paen"
+    },
+    "address": {
+      "en_full": "Moo 11, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 11 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-paen-04451005008"
+    }
+  },
+  {
+    "id": "04451005009",
+    "name": {
+      "th": "วัดหงษ์รัตนาวาส",
+      "en": "Wat Hong Ratthanawat"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 8 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hong-ratthanawat-04451005009"
+    }
+  },
+  {
+    "id": "04451005010",
+    "name": {
+      "th": "วัดหัวกูดินวนาราม",
+      "en": "Wat Hua Ku Din Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 15, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 15 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-ku-din-wanaram-04451005010"
+    }
+  },
+  {
+    "id": "04451005011",
+    "name": {
+      "th": "วัดสามัคคี",
+      "en": "Wat Saeng Thong Udom Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 7 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-thong-udom-samakkhi-04451005011"
+    }
+  },
+  {
+    "id": "04451005012",
+    "name": {
+      "th": "วัดป่าสามัคคีธรรม",
+      "en": "Wat Pa Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 9 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samakkhi-tham-04451005012"
+    }
+  },
+  {
+    "id": "04451005013",
+    "name": {
+      "th": "วัดป่านาเมือง",
+      "en": "Wat Pa Na Mueang"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 6 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-na-mueang-04451005013"
+    }
+  },
+  {
+    "id": "04451005014",
+    "name": {
+      "th": "วัดป่าหนองโกศรี",
+      "en": "Wat Pa Nong Ko Si"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Mueang, Selaphum, Roi Et, 45120",
+      "th_full": "หมู่ 2 นาเมือง เสลภูมิ ร้อยเอ็ด 45120",
+      "subdistrict": {
+        "th": "นาเมือง",
+        "en": "Na Mueang",
+        "slug": "na-mueang"
+      },
+      "district": {
+        "th": "เสลภูมิ",
+        "en": "Selaphum",
+        "slug": "selaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-ko-si-04451005014"
+    }
+  }
+]

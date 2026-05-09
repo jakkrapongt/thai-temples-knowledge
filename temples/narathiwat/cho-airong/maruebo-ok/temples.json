@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05961303001",
+    "name": {
+      "th": "วัดปิเหล็ง",
+      "en": "Wat Pi Leng Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 6, Maruebo Ok, Cho-airong, Narathiwat, 96130",
+      "th_full": "หมู่ 6 มะรือโบออก เจาะไอร้อง นราธิวาส 96130",
+      "subdistrict": {
+        "th": "มะรือโบออก",
+        "en": "Maruebo Ok",
+        "slug": "maruebo-ok"
+      },
+      "district": {
+        "th": "เจาะไอร้อง",
+        "en": "Cho-airong",
+        "slug": "cho-airong"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pi-leng-phatthana-05961303001"
+    }
+  }
+]

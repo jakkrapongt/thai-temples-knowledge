@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05800301001",
+    "name": {
+      "th": "วัดไทรงาม",
+      "en": "Wat Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Kaeo, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 เขาแก้ว ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-ngam-05800301001"
+    }
+  },
+  {
+    "id": "05800301002",
+    "name": {
+      "th": "วัดคีรีกันทราวาส (คีรีกันทร์)",
+      "en": "Wat Khiri Kantharawat (Khiri Kan)"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Kaeo, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 3 เขาแก้ว ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-kantharawat-khiri-kan-05800301002"
+    }
+  },
+  {
+    "id": "05800301003",
+    "name": {
+      "th": "วัดเชิงผาวนาราม (ชายเขา)",
+      "en": "Wat Choeng Pha Wanaram (Chai Khao)"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Kaeo, Lan Saka, Nakhon Si Thammarat, 80230",
+      "th_full": "หมู่ 1 เขาแก้ว ลานสกา นครศรีธรรมราช 80230",
+      "subdistrict": {
+        "th": "เขาแก้ว",
+        "en": "Khao Kaeo",
+        "slug": "khao-kaeo"
+      },
+      "district": {
+        "th": "ลานสกา",
+        "en": "Lan Saka",
+        "slug": "lan-saka"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-pha-wanaram-chai-khao-05800301003"
+    }
+  }
+]

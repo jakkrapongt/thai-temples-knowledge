@@ -1,0 +1,187 @@
+[
+  {
+    "id": "03501302001",
+    "name": {
+      "th": "วัดสันโค้ง",
+      "en": "Wat San Khong"
+    },
+    "address": {
+      "en_full": "Moo 4, Sai Mun, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 4 ทรายมูล สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "ทรายมูล",
+        "en": "Sai Mun",
+        "slug": "sai-mun"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-khong-03501302001"
+    }
+  },
+  {
+    "id": "03501302002",
+    "name": {
+      "th": "วัดชัยชนะมงคล(ป่าเป้า)",
+      "en": "Wat Chai Chana Mongkhon (Pa Pao)"
+    },
+    "address": {
+      "en_full": "Moo 3, Sai Mun, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 3 ทรายมูล สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "ทรายมูล",
+        "en": "Sai Mun",
+        "slug": "sai-mun"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-chana-mongkhon-pa-pao-03501302002"
+    }
+  },
+  {
+    "id": "03501302003",
+    "name": {
+      "th": "วัดทรายมูล",
+      "en": "Wat Kaeng Sai Mun"
+    },
+    "address": {
+      "en_full": "Moo 7, Sai Mun, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 7 ทรายมูล สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "ทรายมูล",
+        "en": "Sai Mun",
+        "slug": "sai-mun"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeng-sai-mun-03501302003"
+    }
+  },
+  {
+    "id": "03501302004",
+    "name": {
+      "th": "วัดดอนมูล",
+      "en": "Wat Don Mun"
+    },
+    "address": {
+      "en_full": "Moo 1, Sai Mun, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 1 ทรายมูล สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "ทรายมูล",
+        "en": "Sai Mun",
+        "slug": "sai-mun"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-mun-03501302004"
+    }
+  },
+  {
+    "id": "03501302005",
+    "name": {
+      "th": "วัดสันก้างปลา",
+      "en": "Wat San Kang Pla"
+    },
+    "address": {
+      "en_full": "Moo 6, Sai Mun, San Kamphaeng, Chiang Mai, 50130",
+      "th_full": "หมู่ 6 ทรายมูล สันกำแพง เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "ทรายมูล",
+        "en": "Sai Mun",
+        "slug": "sai-mun"
+      },
+      "district": {
+        "th": "สันกำแพง",
+        "en": "San Kamphaeng",
+        "slug": "san-kamphaeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-kang-pla-03501302005"
+    }
+  }
+]

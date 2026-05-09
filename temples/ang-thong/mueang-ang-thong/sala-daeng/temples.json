@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150103001",
+    "name": {
+      "th": "วัดท้ายย่าน",
+      "en": "Wat Thai Yan"
+    },
+    "address": {
+      "en_full": "Moo 3, Sala Daeng, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 3 ศาลาแดง เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "ศาลาแดง",
+        "en": "Sala Daeng",
+        "slug": "sala-daeng"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-yan-02150103001"
+    }
+  },
+  {
+    "id": "02150103002",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 6, Sala Daeng, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 6 ศาลาแดง เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "ศาลาแดง",
+        "en": "Sala Daeng",
+        "slug": "sala-daeng"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-02150103002"
+    }
+  },
+  {
+    "id": "02150103003",
+    "name": {
+      "th": "วัดจันทร์นิรมิตร",
+      "en": "Wat Chan Niramit"
+    },
+    "address": {
+      "en_full": "Moo 7, Sala Daeng, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 7 ศาลาแดง เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "ศาลาแดง",
+        "en": "Sala Daeng",
+        "slug": "sala-daeng"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-niramit-02150103003"
+    }
+  }
+]

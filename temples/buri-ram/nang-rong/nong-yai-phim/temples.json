@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310424001",
+    "name": {
+      "th": "วัดศรัทธาประชาบูรณะ",
+      "en": "Wat Sattha Pracha Burana"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Yai Phim, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 7 หนองยายพิมพ์ นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "หนองยายพิมพ์",
+        "en": "Nong Yai Phim",
+        "slug": "nong-yai-phim"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sattha-pracha-burana-04310424001"
+    }
+  },
+  {
+    "id": "04310424002",
+    "name": {
+      "th": "วัดหนองยายพิมพ์",
+      "en": "Wat Nong Yai Phim"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Yai Phim, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 1 หนองยายพิมพ์ นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "หนองยายพิมพ์",
+        "en": "Nong Yai Phim",
+        "slug": "nong-yai-phim"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yai-phim-04310424002"
+    }
+  },
+  {
+    "id": "04310424003",
+    "name": {
+      "th": "วัดป่าจานโคกสมบูรณ์",
+      "en": "Wat Pa Chan Khok Sombun"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Yai Phim, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 8 หนองยายพิมพ์ นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "หนองยายพิมพ์",
+        "en": "Nong Yai Phim",
+        "slug": "nong-yai-phim"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chan-khok-sombun-04310424003"
+    }
+  }
+]

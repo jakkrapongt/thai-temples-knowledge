@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02110301001",
+    "name": {
+      "th": "วัดบางพลีใหญ่ใน",
+      "en": "Wat Bang Phli Yai Nai"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Phli Yai, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 11 บางพลีใหญ่ บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางพลีใหญ่",
+        "en": "Bang Phli Yai",
+        "slug": "bang-phli-yai"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phli-yai-nai-02110301001"
+    }
+  },
+  {
+    "id": "02110301002",
+    "name": {
+      "th": "วัดบางพลีใหญ่กลาง",
+      "en": "Wat Bang Phli Yai Klang"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Phli Yai, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 8 บางพลีใหญ่ บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางพลีใหญ่",
+        "en": "Bang Phli Yai",
+        "slug": "bang-phli-yai"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phli-yai-klang-02110301002"
+    }
+  },
+  {
+    "id": "02110301003",
+    "name": {
+      "th": "วัดสลุด",
+      "en": "Wat Salut"
+    },
+    "address": {
+      "en_full": "Moo 14, Bang Phli Yai, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 14 บางพลีใหญ่ บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางพลีใหญ่",
+        "en": "Bang Phli Yai",
+        "slug": "bang-phli-yai"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-salut-02110301003"
+    }
+  },
+  {
+    "id": "02110301004",
+    "name": {
+      "th": "วัดคลองชวดลากข้าว",
+      "en": "Wat Khlong Chuat Lak Khao"
+    },
+    "address": {
+      "en_full": "Moo 16, Bang Phli Yai, Bang Phli, Samut Prakan, 10540",
+      "th_full": "หมู่ 16 บางพลีใหญ่ บางพลี สมุทรปราการ 10540",
+      "subdistrict": {
+        "th": "บางพลีใหญ่",
+        "en": "Bang Phli Yai",
+        "slug": "bang-phli-yai"
+      },
+      "district": {
+        "th": "บางพลี",
+        "en": "Bang Phli",
+        "slug": "bang-phli"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10540"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-chuat-lak-khao-02110301004"
+    }
+  }
+]

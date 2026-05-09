@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05820502001",
+    "name": {
+      "th": "วัดบางน้ำใส",
+      "en": "Wat Bang Nam Sai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Nai Si, Takua Pa, Phangnga, 82110",
+      "th_full": "หมู่ 1 บางนายสี ตะกั่วป่า พังงา 82110",
+      "subdistrict": {
+        "th": "บางนายสี",
+        "en": "Bang Nai Si",
+        "slug": "bang-nai-si"
+      },
+      "district": {
+        "th": "ตะกั่วป่า",
+        "en": "Takua Pa",
+        "slug": "takua-pa"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-nam-sai-05820502001"
+    }
+  },
+  {
+    "id": "05820502002",
+    "name": {
+      "th": "วัดสวนไผ่",
+      "en": "Wat Suan Phai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Nai Si, Takua Pa, Phangnga, 82110",
+      "th_full": "หมู่ 1 บางนายสี ตะกั่วป่า พังงา 82110",
+      "subdistrict": {
+        "th": "บางนายสี",
+        "en": "Bang Nai Si",
+        "slug": "bang-nai-si"
+      },
+      "district": {
+        "th": "ตะกั่วป่า",
+        "en": "Takua Pa",
+        "slug": "takua-pa"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-phai-05820502002"
+    }
+  }
+]

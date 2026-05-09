@@ -1,0 +1,594 @@
+[
+  {
+    "id": "04421001001",
+    "name": {
+      "th": "วัดป่าสวนธรรมวิเวก(ป่าธรรมวิเวก)",
+      "en": "Wat Pa Suan Tham Wiwek"
+    },
+    "address": {
+      "en_full": "Moo 10, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 10 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-suan-tham-wiwek-04421001001"
+    }
+  },
+  {
+    "id": "04421001002",
+    "name": {
+      "th": "วัดป่าวังยาง",
+      "en": "Wat Pa Wang Yang"
+    },
+    "address": {
+      "en_full": "Moo 4, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 4 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wang-yang-04421001002"
+    }
+  },
+  {
+    "id": "04421001003",
+    "name": {
+      "th": "วัดศรีทัศน์",
+      "en": "Wat Si That"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 1 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-that-04421001003"
+    }
+  },
+  {
+    "id": "04421001004",
+    "name": {
+      "th": "วัดพองโกพัฒนาราม",
+      "en": "Wat Phong Ko Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 11 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phong-ko-phatthanaram-04421001004"
+    }
+  },
+  {
+    "id": "04421001005",
+    "name": {
+      "th": "วัดสายทอง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 3 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-04421001005"
+    }
+  },
+  {
+    "id": "04421001006",
+    "name": {
+      "th": "วัดโพธิ์ตาก",
+      "en": "Wat Pho Tak"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 2 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-tak-04421001006"
+    }
+  },
+  {
+    "id": "04421001007",
+    "name": {
+      "th": "วัดศรีชมภู",
+      "en": "Wat Si Chomphu"
+    },
+    "address": {
+      "en_full": "Moo 5, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 5 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chomphu-04421001007"
+    }
+  },
+  {
+    "id": "04421001008",
+    "name": {
+      "th": "วัดแท่นศิลาอาสน์",
+      "en": "Wat Thaen Sila At"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 7 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thaen-sila-at-04421001008"
+    }
+  },
+  {
+    "id": "04421001009",
+    "name": {
+      "th": "วัดโพธิ์นิมิต",
+      "en": "Wat Pho Nimit"
+    },
+    "address": {
+      "en_full": "Moo 9, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 9 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-nimit-04421001009"
+    }
+  },
+  {
+    "id": "04421001010",
+    "name": {
+      "th": "วัดเวฬุวัน",
+      "en": "Wat Weluwan Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 6 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-weluwan-wanaram-04421001010"
+    }
+  },
+  {
+    "id": "04421001016",
+    "name": {
+      "th": "วัดห้วยเดื่อวนาราม",
+      "en": "Wat Huai Duea Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 8 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-duea-wanaram-04421001016"
+    }
+  },
+  {
+    "id": "04421001017",
+    "name": {
+      "th": "วัดป่าภูรัง",
+      "en": "Wat Pa Phu Rang"
+    },
+    "address": {
+      "en_full": "Moo 11, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 11 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phu-rang-04421001017"
+    }
+  },
+  {
+    "id": "04421001019",
+    "name": {
+      "th": "วัดป่าภูกระดึง",
+      "en": "Wat Pa Phu Kradueng"
+    },
+    "address": {
+      "en_full": "Moo 10, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 10 ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phu-kradueng-04421001019"
+    }
+  },
+  {
+    "id": "65242100001",
+    "name": {
+      "th": "วัดนาน้อยพิพัฒน์วนาราม",
+      "en": "Wat Na Noi Phiphatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 7 นาน้อย ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-noi-phiphatthanaram-65242100001"
+    }
+  },
+  {
+    "id": "65242100002",
+    "name": {
+      "th": "วัดป่านาเจริญ",
+      "en": "Wat Pa Na Charoen"
+    },
+    "address": {
+      "en_full": "Moo 15, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 15 นาเจริญ ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-na-charoen-65242100002"
+    }
+  },
+  {
+    "id": "67142100001",
+    "name": {
+      "th": "วัดนาแปนพัฒนา",
+      "en": "Wat Na Paen Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 9, Si Than, Phu Kradueng, Loei, 42180",
+      "th_full": "หมู่ 9 นาแปนใต้ ศรีฐาน ภูกระดึง เลย 42180",
+      "subdistrict": {
+        "th": "ศรีฐาน",
+        "en": "Si Than",
+        "slug": "si-than"
+      },
+      "district": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng",
+        "slug": "phu-kradueng"
+      },
+      "province": {
+        "th": "เลย",
+        "en": "Loei",
+        "slug": "loei",
+        "code": "42"
+      },
+      "postal_code": "42180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-paen-phatthana-67142100001"
+    }
+  }
+]

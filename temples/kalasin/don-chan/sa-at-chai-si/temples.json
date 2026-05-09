@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04461702001",
+    "name": {
+      "th": "วัดอนงคาศรี",
+      "en": "Wat Anongkhasi"
+    },
+    "address": {
+      "en_full": "Moo 2, Sa-at Chai Si, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 2 สะอาดไชยศรี ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "สะอาดไชยศรี",
+        "en": "Sa-at Chai Si",
+        "slug": "sa-at-chai-si"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anongkhasi-04461702001"
+    }
+  },
+  {
+    "id": "04461702003",
+    "name": {
+      "th": "วัดสระเทพบุตร",
+      "en": "Wat Sa Thepbut"
+    },
+    "address": {
+      "en_full": "Moo 3, Sa-at Chai Si, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 3 สะอาดไชยศรี ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "สะอาดไชยศรี",
+        "en": "Sa-at Chai Si",
+        "slug": "sa-at-chai-si"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-thepbut-04461702003"
+    }
+  },
+  {
+    "id": "04461702004",
+    "name": {
+      "th": "วัดยอดพระธรรมน้ำทิพย์",
+      "en": "Wat Yod PhraTham Numthip"
+    },
+    "address": {
+      "en_full": "Moo 8, Sa-at Chai Si, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 8 สะอาดไชยศรี ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "สะอาดไชยศรี",
+        "en": "Sa-at Chai Si",
+        "slug": "sa-at-chai-si"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yod-phratham-numthip-04461702004"
+    }
+  },
+  {
+    "id": "67146170001",
+    "name": {
+      "th": "วัดป่าเทพสถิตย์",
+      "en": "Wat Pa Thep Sathit"
+    },
+    "address": {
+      "en_full": "Moo 1, Sa-at Chai Si, Don Chan, Kalasin, 46000",
+      "th_full": "หมู่ 1 หนองพอก สะอาดไชยศรี ดอนจาน กาฬสินธุ์ 46000",
+      "subdistrict": {
+        "th": "สะอาดไชยศรี",
+        "en": "Sa-at Chai Si",
+        "slug": "sa-at-chai-si"
+      },
+      "district": {
+        "th": "ดอนจาน",
+        "en": "Don Chan",
+        "slug": "don-chan"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-sathit-67146170001"
+    }
+  }
+]

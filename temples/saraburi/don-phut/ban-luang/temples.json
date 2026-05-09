@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190703001",
+    "name": {
+      "th": "วัดช้าง(กุญชร)",
+      "en": "Wat Chang (Kunchon)"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Luang, Don Phut, Saraburi, 18210",
+      "th_full": "หมู่ 4 บ้านหลวง ดอนพุด สระบุรี 18210",
+      "subdistrict": {
+        "th": "บ้านหลวง",
+        "en": "Ban Luang",
+        "slug": "ban-luang"
+      },
+      "district": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-kunchon-02190703001"
+    }
+  },
+  {
+    "id": "02190703002",
+    "name": {
+      "th": "วัดหนองมน",
+      "en": "Wat Nong Nong Mon"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Luang, Don Phut, Saraburi, 18210",
+      "th_full": "หมู่ 6 บ้านหลวง ดอนพุด สระบุรี 18210",
+      "subdistrict": {
+        "th": "บ้านหลวง",
+        "en": "Ban Luang",
+        "slug": "ban-luang"
+      },
+      "district": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-nong-mon-02190703002"
+    }
+  }
+]

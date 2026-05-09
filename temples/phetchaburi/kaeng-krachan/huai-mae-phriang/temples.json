@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760806001",
+    "name": {
+      "th": "วัดห้วยไผ่",
+      "en": "Ban Huai Phai Priestt's Camp Site"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Mae Phriang, Kaeng Krachan, Phetchaburi, 76170",
+      "th_full": "หมู่ 6 ห้วยแม่เพรียง แก่งกระจาน เพชรบุรี 76170",
+      "subdistrict": {
+        "th": "ห้วยแม่เพรียง",
+        "en": "Huai Mae Phriang",
+        "slug": "huai-mae-phriang"
+      },
+      "district": {
+        "th": "แก่งกระจาน",
+        "en": "Kaeng Krachan",
+        "slug": "kaeng-krachan"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/ban-huai-phai-priestts-camp-site-02760806001"
+    }
+  },
+  {
+    "id": "02760806002",
+    "name": {
+      "th": "วัดห้วยแม่เพรียง",
+      "en": "Wat Huai Mae Phriang"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Mae Phriang, Kaeng Krachan, Phetchaburi, 76170",
+      "th_full": "หมู่ 4 ห้วยแม่เพรียง แก่งกระจาน เพชรบุรี 76170",
+      "subdistrict": {
+        "th": "ห้วยแม่เพรียง",
+        "en": "Huai Mae Phriang",
+        "slug": "huai-mae-phriang"
+      },
+      "district": {
+        "th": "แก่งกระจาน",
+        "en": "Kaeng Krachan",
+        "slug": "kaeng-krachan"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-mae-phriang-02760806002"
+    }
+  }
+]

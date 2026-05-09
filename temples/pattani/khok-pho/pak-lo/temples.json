@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940207001",
+    "name": {
+      "th": "วัดธนาภิมุข (ปากล่อ)",
+      "en": "Wat Thanaphimuk"
+    },
+    "address": {
+      "en_full": "Moo 6, Pak Lo, Khok Pho, Pattani, 94180",
+      "th_full": "หมู่ 6 ปากล่อ โคกโพธิ์ ปัตตานี 94180",
+      "subdistrict": {
+        "th": "ปากล่อ",
+        "en": "Pak Lo",
+        "slug": "pak-lo"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thanaphimuk-05940207001"
+    }
+  },
+  {
+    "id": "05940207002",
+    "name": {
+      "th": "วัดบ้านไร่",
+      "en": "Wat Ban Rai Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Lo, Khok Pho, Pattani, 94180",
+      "th_full": "หมู่ 4 ปากล่อ โคกโพธิ์ ปัตตานี 94180",
+      "subdistrict": {
+        "th": "ปากล่อ",
+        "en": "Pak Lo",
+        "slug": "pak-lo"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rai-phatthana-05940207002"
+    }
+  }
+]

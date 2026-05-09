@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05802103005",
+    "name": {
+      "th": "วัดวังเลา",
+      "en": "Wat Wang Lao"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Reng, Nopphitam, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 2 นาเหรง นบพิตำ นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "นาเหรง",
+        "en": "Na Reng",
+        "slug": "na-reng"
+      },
+      "district": {
+        "th": "นบพิตำ",
+        "en": "Nopphitam",
+        "slug": "nopphitam"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-lao-05802103005"
+    }
+  },
+  {
+    "id": "05802104001",
+    "name": {
+      "th": "วัดท่าพุด",
+      "en": "Wat Tha Phut"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Reng, Nopphitam, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 6 นาเหรง นบพิตำ นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "นาเหรง",
+        "en": "Na Reng",
+        "slug": "na-reng"
+      },
+      "district": {
+        "th": "นบพิตำ",
+        "en": "Nopphitam",
+        "slug": "nopphitam"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-phut-05802104001"
+    }
+  }
+]

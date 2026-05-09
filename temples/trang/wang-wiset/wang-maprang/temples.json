@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920702001",
+    "name": {
+      "th": "วัดวังมะปราง",
+      "en": "Wat Wang Maprang"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Maprang, Wang Wiset, Trang, 92220",
+      "th_full": "หมู่ 2 วังมะปราง วังวิเศษ ตรัง 92220",
+      "subdistrict": {
+        "th": "วังมะปราง",
+        "en": "Wang Maprang",
+        "slug": "wang-maprang"
+      },
+      "district": {
+        "th": "วังวิเศษ",
+        "en": "Wang Wiset",
+        "slug": "wang-wiset"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-maprang-05920702001"
+    }
+  },
+  {
+    "id": "05920702002",
+    "name": {
+      "th": "วัดทุ่งหลวง",
+      "en": "Wat Thung Luang"
+    },
+    "address": {
+      "en_full": "Moo 7, Wang Maprang, Wang Wiset, Trang, 92220",
+      "th_full": "หมู่ 7 วังมะปราง วังวิเศษ ตรัง 92220",
+      "subdistrict": {
+        "th": "วังมะปราง",
+        "en": "Wang Maprang",
+        "slug": "wang-maprang"
+      },
+      "district": {
+        "th": "วังวิเศษ",
+        "en": "Wang Wiset",
+        "slug": "wang-wiset"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-luang-05920702002"
+    }
+  }
+]

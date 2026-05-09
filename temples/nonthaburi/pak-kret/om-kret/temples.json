@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02120609001",
+    "name": {
+      "th": "วัดใหญ่สว่างอารมณ์",
+      "en": "Wat Yai Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 6, Om Kret, Pak Kret, Nonthaburi, 11120",
+      "th_full": "หมู่ 6 อ้อมเกร็ด ปากเกร็ด นนทบุรี 11120",
+      "subdistrict": {
+        "th": "อ้อมเกร็ด",
+        "en": "Om Kret",
+        "slug": "om-kret"
+      },
+      "district": {
+        "th": "ปากเกร็ด",
+        "en": "Pak Kret",
+        "slug": "pak-kret"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-sawang-arom-02120609001"
+    }
+  },
+  {
+    "id": "02120609002",
+    "name": {
+      "th": "วัดสิงห์ทอง",
+      "en": "Wat Sing Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Om Kret, Pak Kret, Nonthaburi, 11120",
+      "th_full": "หมู่ 2 อ้อมเกร็ด ปากเกร็ด นนทบุรี 11120",
+      "subdistrict": {
+        "th": "อ้อมเกร็ด",
+        "en": "Om Kret",
+        "slug": "om-kret"
+      },
+      "district": {
+        "th": "ปากเกร็ด",
+        "en": "Pak Kret",
+        "slug": "pak-kret"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-thong-02120609002"
+    }
+  }
+]

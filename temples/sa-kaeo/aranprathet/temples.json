@@ -1,0 +1,2518 @@
+[
+  {
+    "id": "04270205005",
+    "name": {
+      "th": "วัดป่าหนองเอี่ยน",
+      "en": "Wat Pa Nong Ian"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 7 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-ian-04270205005"
+    }
+  },
+  {
+    "id": "04270601001",
+    "name": {
+      "th": "วัดหลวงอรัญญ์",
+      "en": "Wat Luang Aran"
+    },
+    "address": {
+      "en_full": "Aranprathet, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "อรัญประเทศ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-aran-04270601001"
+    }
+  },
+  {
+    "id": "04270601002",
+    "name": {
+      "th": "วัดวังปลาตอง",
+      "en": "Wat Wang Pla Tong"
+    },
+    "address": {
+      "en_full": "Aranprathet, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "อรัญประเทศ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-pla-tong-04270601002"
+    }
+  },
+  {
+    "id": "04270602001",
+    "name": {
+      "th": "วัดนิคมเขาตาก้อน",
+      "en": "Wat Nikhom Khao Ta Kon"
+    },
+    "address": {
+      "en_full": "Moo 5, Mueang Phai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 เมืองไผ่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "เมืองไผ่",
+        "en": "Mueang Phai",
+        "slug": "mueang-phai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-khao-ta-kon-04270602001"
+    }
+  },
+  {
+    "id": "04270602002",
+    "name": {
+      "th": "วัดเมืองไผ่",
+      "en": "Wat Mueang Phai"
+    },
+    "address": {
+      "en_full": "Moo 1, Mueang Phai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 เมืองไผ่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "เมืองไผ่",
+        "en": "Mueang Phai",
+        "slug": "mueang-phai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-phai-04270602002"
+    }
+  },
+  {
+    "id": "04270602003",
+    "name": {
+      "th": "วัดสมประสงค์",
+      "en": "Wat Somprasong"
+    },
+    "address": {
+      "en_full": "Moo 7, Mueang Phai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 7 เมืองไผ่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "เมืองไผ่",
+        "en": "Mueang Phai",
+        "slug": "mueang-phai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-somprasong-04270602003"
+    }
+  },
+  {
+    "id": "04270602004",
+    "name": {
+      "th": "วัดดงยางประชาสรรค์",
+      "en": "Wat Dong Yang Prachasan"
+    },
+    "address": {
+      "en_full": "Moo 3, Mueang Phai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 เมืองไผ่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "เมืองไผ่",
+        "en": "Mueang Phai",
+        "slug": "mueang-phai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-yang-prachasan-04270602004"
+    }
+  },
+  {
+    "id": "04270602005",
+    "name": {
+      "th": "วัดเนินสะอาด",
+      "en": "Wat Noen Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 2, Mueang Phai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 2 เมืองไผ่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "เมืองไผ่",
+        "en": "Mueang Phai",
+        "slug": "mueang-phai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sa-at-04270602005"
+    }
+  },
+  {
+    "id": "04270603001",
+    "name": {
+      "th": "วัดหนองบัว",
+      "en": "Wat Nong Bua"
+    },
+    "address": {
+      "en_full": "Moo 3, Han Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 หันทราย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หันทราย",
+        "en": "Han Sai",
+        "slug": "han-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-04270603001"
+    }
+  },
+  {
+    "id": "04270603002",
+    "name": {
+      "th": "วัดหันทราย",
+      "en": "Wat Han Sai"
+    },
+    "address": {
+      "en_full": "Moo 6, Han Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 6 หันทราย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หันทราย",
+        "en": "Han Sai",
+        "slug": "han-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-han-sai-04270603002"
+    }
+  },
+  {
+    "id": "04270603003",
+    "name": {
+      "th": "วัดบ่อหลวง",
+      "en": "Wat Bo Luang"
+    },
+    "address": {
+      "en_full": "Moo 9, Han Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 9 หันทราย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หันทราย",
+        "en": "Han Sai",
+        "slug": "han-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-luang-04270603003"
+    }
+  },
+  {
+    "id": "04270603004",
+    "name": {
+      "th": "วัดทุ่งสว่างอารมณ์เย็น",
+      "en": "Wat Thung Sawang Arom Yen"
+    },
+    "address": {
+      "en_full": "Moo 6, Han Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 6 หันทราย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หันทราย",
+        "en": "Han Sai",
+        "slug": "han-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-arom-yen-04270603004"
+    }
+  },
+  {
+    "id": "04270603005",
+    "name": {
+      "th": "วัดหนองบัวใต้",
+      "en": "Wat Nong Bua Tai"
+    },
+    "address": {
+      "en_full": "Moo 4, Han Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 หันทราย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หันทราย",
+        "en": "Han Sai",
+        "slug": "han-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-tai-04270603005"
+    }
+  },
+  {
+    "id": "04270604001",
+    "name": {
+      "th": "วัดเขาน้อย",
+      "en": "Wat Khao Noi Si Chomphu "
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Nam Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 คลองน้ำใส อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองน้ำใส",
+        "en": "Khlong Nam Sai",
+        "slug": "khlong-nam-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-si-chomphu-04270604001"
+    }
+  },
+  {
+    "id": "04270604002",
+    "name": {
+      "th": "วัดสุทธาวาส",
+      "en": "Wat Sutthithawat"
+    },
+    "address": {
+      "en_full": "Moo 9, Khlong Nam Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 9 คลองน้ำใส อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองน้ำใส",
+        "en": "Khlong Nam Sai",
+        "slug": "khlong-nam-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthithawat-04270604002"
+    }
+  },
+  {
+    "id": "04270604003",
+    "name": {
+      "th": "วัดแสนสุข",
+      "en": "Wat Saen Suk"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Nam Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 7 คลองน้ำใส อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองน้ำใส",
+        "en": "Khlong Nam Sai",
+        "slug": "khlong-nam-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saen-suk-04270604003"
+    }
+  },
+  {
+    "id": "04270604004",
+    "name": {
+      "th": "วัดกุดหิน",
+      "en": "Wat Kut Hin"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Nam Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 คลองน้ำใส อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองน้ำใส",
+        "en": "Khlong Nam Sai",
+        "slug": "khlong-nam-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-hin-04270604004"
+    }
+  },
+  {
+    "id": "04270604005",
+    "name": {
+      "th": "วัดเกิดน้ำใส",
+      "en": "Wat Koet Nam Sai"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Nam Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 คลองน้ำใส อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองน้ำใส",
+        "en": "Khlong Nam Sai",
+        "slug": "khlong-nam-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-koet-nam-sai-04270604005"
+    }
+  },
+  {
+    "id": "04270604006",
+    "name": {
+      "th": "วัดป่าอรัญวาสี",
+      "en": "Wat Pa Aranyawasi"
+    },
+    "address": {
+      "en_full": "Moo 11, Khlong Nam Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 11 คลองน้ำใส อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองน้ำใส",
+        "en": "Khlong Nam Sai",
+        "slug": "khlong-nam-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-aranyawasi-04270604006"
+    }
+  },
+  {
+    "id": "04270605001",
+    "name": {
+      "th": "วัดโคกสะแบง",
+      "en": "Wat Khok Sabaeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sabaeng-04270605001"
+    }
+  },
+  {
+    "id": "04270605002",
+    "name": {
+      "th": "วัดประตูชัยอรัญเขต",
+      "en": "Wat Pratu Chai Aranyikhet"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pratu-chai-aranyikhet-04270605002"
+    }
+  },
+  {
+    "id": "04270605003",
+    "name": {
+      "th": "วัดวังมน",
+      "en": "Wat Wang Mon"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-mon-04270605003"
+    }
+  },
+  {
+    "id": "04270605004",
+    "name": {
+      "th": "วัดขาวสะอาด",
+      "en": "Wat Khao Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 9, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 9 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-sa-at-04270605004"
+    }
+  },
+  {
+    "id": "04270605007",
+    "name": {
+      "th": "วัดโสนน้อย",
+      "en": "Wat Sono Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 2 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sono-noi-04270605007"
+    }
+  },
+  {
+    "id": "04270605008",
+    "name": {
+      "th": "วัดท่าข้าม",
+      "en": "Wat Tha Kham"
+    },
+    "address": {
+      "en_full": "Moo 10, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 10 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kham-04270605008"
+    }
+  },
+  {
+    "id": "04270605009",
+    "name": {
+      "th": "วัดทดเจริญ",
+      "en": "Wat Thot Charoen"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 8 ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thot-charoen-04270605009"
+    }
+  },
+  {
+    "id": "04270606001",
+    "name": {
+      "th": "วัดป่าไร่",
+      "en": "Wat Pa Rai"
+    },
+    "address": {
+      "en_full": "Moo 2, Pa Rai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 2 ป่าไร่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ป่าไร่",
+        "en": "Pa Rai",
+        "slug": "pa-rai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-rai-04270606001"
+    }
+  },
+  {
+    "id": "04270606002",
+    "name": {
+      "th": "วัดโคกสะพานขาว",
+      "en": "Wat Khok Saphan Khao"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Rai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 ป่าไร่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ป่าไร่",
+        "en": "Pa Rai",
+        "slug": "pa-rai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-saphan-khao-04270606002"
+    }
+  },
+  {
+    "id": "04270606003",
+    "name": {
+      "th": "วัดหนองหญ้าปล้อง",
+      "en": "Wat Nong Ya Plong"
+    },
+    "address": {
+      "en_full": "Moo 4, Pa Rai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 ป่าไร่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ป่าไร่",
+        "en": "Pa Rai",
+        "slug": "pa-rai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ya-plong-04270606003"
+    }
+  },
+  {
+    "id": "04270606004",
+    "name": {
+      "th": "วัดภูน้ำเกลี้ยง",
+      "en": "Wat Phu Nam Kling"
+    },
+    "address": {
+      "en_full": "Moo 5, Pa Rai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 ป่าไร่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ป่าไร่",
+        "en": "Pa Rai",
+        "slug": "pa-rai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-nam-kling-04270606004"
+    }
+  },
+  {
+    "id": "04270606005",
+    "name": {
+      "th": "วัดกิโลสองศรัทธาราม",
+      "en": "Wat Kilo Song Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Pa Rai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 6 ป่าไร่ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ป่าไร่",
+        "en": "Pa Rai",
+        "slug": "pa-rai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kilo-song-sattharam-04270606005"
+    }
+  },
+  {
+    "id": "04270607001",
+    "name": {
+      "th": "วัดเขาสารภี",
+      "en": "Wat Khao Saraphi"
+    },
+    "address": {
+      "en_full": "Moo 3, Thap Phrik, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 ทับพริก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ทับพริก",
+        "en": "Thap Phrik",
+        "slug": "thap-phrik"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-saraphi-04270607001"
+    }
+  },
+  {
+    "id": "04270607002",
+    "name": {
+      "th": "วัดป้ายเขียววนาราม",
+      "en": "Wat Pai Khiao Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Thap Phrik, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 ทับพริก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ทับพริก",
+        "en": "Thap Phrik",
+        "slug": "thap-phrik"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pai-khiao-wanaram-04270607002"
+    }
+  },
+  {
+    "id": "04270607003",
+    "name": {
+      "th": "วัดทับพริก",
+      "en": "Wat Thap Phrik"
+    },
+    "address": {
+      "en_full": "Moo 6, Thap Phrik, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 6 ทับพริก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ทับพริก",
+        "en": "Thap Phrik",
+        "slug": "thap-phrik"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thap-phrik-04270607003"
+    }
+  },
+  {
+    "id": "04270608001",
+    "name": {
+      "th": "วัดใหม่ไทรทอง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Mai Nong Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 บ้านใหม่หนองไทร อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านใหม่หนองไทร",
+        "en": "Ban Mai Nong Sai",
+        "slug": "ban-mai-nong-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-04270608001"
+    }
+  },
+  {
+    "id": "04270608002",
+    "name": {
+      "th": "วัดอนุบรรพต",
+      "en": "Wat Anu Banphot (Khao Noi) "
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Mai Nong Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 2 บ้านใหม่หนองไทร อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านใหม่หนองไทร",
+        "en": "Ban Mai Nong Sai",
+        "slug": "ban-mai-nong-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anu-banphot-khao-noi-04270608002"
+    }
+  },
+  {
+    "id": "04270608003",
+    "name": {
+      "th": "วัดหนองเทา",
+      "en": "Wat Nong Thao"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Mai Nong Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 บ้านใหม่หนองไทร อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านใหม่หนองไทร",
+        "en": "Ban Mai Nong Sai",
+        "slug": "ban-mai-nong-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-thao-04270608003"
+    }
+  },
+  {
+    "id": "04270609001",
+    "name": {
+      "th": "วัดบ้านโนนสาวเอ้",
+      "en": "Wat Ban Non Sao E"
+    },
+    "address": {
+      "en_full": "Moo 2, Phan Suek, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 2 ผ่านศึก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ผ่านศึก",
+        "en": "Phan Suek",
+        "slug": "phan-suek"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-sao-e-04270609001"
+    }
+  },
+  {
+    "id": "04270609002",
+    "name": {
+      "th": "วัดผ่านศึก",
+      "en": "Wat Phan Suek"
+    },
+    "address": {
+      "en_full": "Moo 4, Phan Suek, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 ผ่านศึก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ผ่านศึก",
+        "en": "Phan Suek",
+        "slug": "phan-suek"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phan-suek-04270609002"
+    }
+  },
+  {
+    "id": "04270609003",
+    "name": {
+      "th": "วัดเขารัง",
+      "en": "Wat Khao Rang"
+    },
+    "address": {
+      "en_full": "Moo 11, Phan Suek, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 11 ผ่านศึก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ผ่านศึก",
+        "en": "Phan Suek",
+        "slug": "phan-suek"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-rang-04270609003"
+    }
+  },
+  {
+    "id": "04270609004",
+    "name": {
+      "th": "วัดพัฒนานิคม",
+      "en": "Wat Phatthana Nikhom"
+    },
+    "address": {
+      "en_full": "Moo 9, Phan Suek, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 9 ผ่านศึก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ผ่านศึก",
+        "en": "Phan Suek",
+        "slug": "phan-suek"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phatthana-nikhom-04270609004"
+    }
+  },
+  {
+    "id": "04270609005",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 8, Phan Suek, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 8 ผ่านศึก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ผ่านศึก",
+        "en": "Phan Suek",
+        "slug": "phan-suek"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-04270609005"
+    }
+  },
+  {
+    "id": "04270609006",
+    "name": {
+      "th": "วัดหนองปรือ",
+      "en": "Wat Nong Prue"
+    },
+    "address": {
+      "en_full": "Moo 7, Phan Suek, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 7 ผ่านศึก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ผ่านศึก",
+        "en": "Phan Suek",
+        "slug": "phan-suek"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-prue-04270609006"
+    }
+  },
+  {
+    "id": "04270610001",
+    "name": {
+      "th": "วัดหนองสังข์",
+      "en": "Wat Nong Sang"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Sang, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 หนองสังข์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หนองสังข์",
+        "en": "Nong Sang",
+        "slug": "nong-sang"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sang-04270610001"
+    }
+  },
+  {
+    "id": "04270610002",
+    "name": {
+      "th": "วัดเหล่าอ้อย",
+      "en": "Wat Lao Nguai"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Sang, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 หนองสังข์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หนองสังข์",
+        "en": "Nong Sang",
+        "slug": "nong-sang"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-nguai-04270610002"
+    }
+  },
+  {
+    "id": "04270610003",
+    "name": {
+      "th": "วัดพุทธนิมิต",
+      "en": "Wat Phuttha Nimit"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Sang, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 หนองสังข์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หนองสังข์",
+        "en": "Nong Sang",
+        "slug": "nong-sang"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-nimit-04270610003"
+    }
+  },
+  {
+    "id": "04270610004",
+    "name": {
+      "th": "วัดเหล่าคลองกลาง",
+      "en": "Wat Lao Khlong Klang"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Sang, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 หนองสังข์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "หนองสังข์",
+        "en": "Nong Sang",
+        "slug": "nong-sang"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-khlong-klang-04270610004"
+    }
+  },
+  {
+    "id": "04270611001",
+    "name": {
+      "th": "วัดวังยาว",
+      "en": "Wat Wang Yao"
+    },
+    "address": {
+      "en_full": "Moo 10, Khlong Thap Chan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 10 คลองทับจันทร์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองทับจันทร์",
+        "en": "Khlong Thap Chan",
+        "slug": "khlong-thap-chan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-yao-04270611001"
+    }
+  },
+  {
+    "id": "04270611002",
+    "name": {
+      "th": "วัดหนองหมูน้อย",
+      "en": "Wat Nong Mu Noi"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Thap Chan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 คลองทับจันทร์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองทับจันทร์",
+        "en": "Khlong Thap Chan",
+        "slug": "khlong-thap-chan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-mu-noi-04270611002"
+    }
+  },
+  {
+    "id": "04270611003",
+    "name": {
+      "th": "วัดคลองวัว",
+      "en": "Wat Khlong Wua"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Thap Chan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 2 คลองทับจันทร์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองทับจันทร์",
+        "en": "Khlong Thap Chan",
+        "slug": "khlong-thap-chan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-wua-04270611003"
+    }
+  },
+  {
+    "id": "04270611004",
+    "name": {
+      "th": "วัดบีกริม",
+      "en": "Wat Bi Krim"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Thap Chan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 8 คลองทับจันทร์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองทับจันทร์",
+        "en": "Khlong Thap Chan",
+        "slug": "khlong-thap-chan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bi-krim-04270611004"
+    }
+  },
+  {
+    "id": "04270611005",
+    "name": {
+      "th": "วัดใหม่ไทยเจริญ",
+      "en": "Wat Mai Thai Charoen"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Thap Chan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 คลองทับจันทร์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองทับจันทร์",
+        "en": "Khlong Thap Chan",
+        "slug": "khlong-thap-chan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-thai-charoen-04270611005"
+    }
+  },
+  {
+    "id": "04270611006",
+    "name": {
+      "th": "วัดเขาดินโสดาราษฎร์บำรุง",
+      "en": "Wat Khao Din Soda Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Thap Chan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 7 คลองทับจันทร์ อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองทับจันทร์",
+        "en": "Khlong Thap Chan",
+        "slug": "khlong-thap-chan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-din-soda-rat-bamrung-04270611006"
+    }
+  },
+  {
+    "id": "04270612001",
+    "name": {
+      "th": "วัดหนองผักบุ้ง",
+      "en": "Wat Nong Phak Bung"
+    },
+    "address": {
+      "en_full": "Moo 3, Fak Huai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 ฟากห้วย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ฟากห้วย",
+        "en": "Fak Huai",
+        "slug": "fak-huai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phak-bung-04270612001"
+    }
+  },
+  {
+    "id": "04270612002",
+    "name": {
+      "th": "วัดชนะไชยศรี",
+      "en": "Wat Chana Chai Si"
+    },
+    "address": {
+      "en_full": "Moo 9, Fak Huai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 9 ฟากห้วย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ฟากห้วย",
+        "en": "Fak Huai",
+        "slug": "fak-huai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chana-chai-si-04270612002"
+    }
+  },
+  {
+    "id": "04270612003",
+    "name": {
+      "th": "วัดราษฎร์บำรุง",
+      "en": "Wat Nong Khu Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 3, Fak Huai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 ฟากห้วย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ฟากห้วย",
+        "en": "Fak Huai",
+        "slug": "fak-huai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khu-rat-bamrung-04270612003"
+    }
+  },
+  {
+    "id": "04270612004",
+    "name": {
+      "th": "วัดสวนอุดม",
+      "en": "Wat Suan Udom"
+    },
+    "address": {
+      "en_full": "Moo 8, Fak Huai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 8 ฟากห้วย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ฟากห้วย",
+        "en": "Fak Huai",
+        "slug": "fak-huai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-udom-04270612004"
+    }
+  },
+  {
+    "id": "04270612007",
+    "name": {
+      "th": "วัดกุดแต้ศรัทธาราม",
+      "en": "Wat Kut Tae Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Fak Huai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 ฟากห้วย อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ฟากห้วย",
+        "en": "Fak Huai",
+        "slug": "fak-huai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kut-tae-sattharam-04270612007"
+    }
+  },
+  {
+    "id": "04270613001",
+    "name": {
+      "th": "วัดบ้านด่านหนองขาม",
+      "en": "Wat Ban Dan Nong Kham"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Dan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 บ้านด่าน อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dan-nong-kham-04270613001"
+    }
+  },
+  {
+    "id": "04270613002",
+    "name": {
+      "th": "วัดบ้านตุ่น",
+      "en": "Wat Ban Tun"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Dan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 บ้านด่าน อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tun-04270613002"
+    }
+  },
+  {
+    "id": "04270613003",
+    "name": {
+      "th": "วัดไทยสามารถ",
+      "en": "Wat Thai Samat"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Dan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 บ้านด่าน อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-samat-04270613003"
+    }
+  },
+  {
+    "id": "04270613005",
+    "name": {
+      "th": "วัดโนนป่าว่าน",
+      "en": "Wat Non Pa Wan"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Dan, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 2 บ้านด่าน อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านด่าน",
+        "en": "Ban Dan",
+        "slug": "ban-dan"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-pa-wan-04270613005"
+    }
+  },
+  {
+    "id": "63227060001",
+    "name": {
+      "th": "วัดป่าธรรมวิเวก",
+      "en": "Wat Pa Thammawiwek"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 ท่าข้าม ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thammawiwek-63227060001"
+    }
+  },
+  {
+    "id": "66127060001",
+    "name": {
+      "th": "วัดพรหมสถิตย์",
+      "en": "Phrom Sathit Monastic Residence"
+    },
+    "address": {
+      "en_full": "Moo 10, Phan Suek, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 10 ประสานมิตร ผ่านศึก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ผ่านศึก",
+        "en": "Phan Suek",
+        "slug": "phan-suek"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/phrom-sathit-monastic-residence-66127060001"
+    }
+  },
+  {
+    "id": "66127060002",
+    "name": {
+      "th": "วัดป่าสวนวาง",
+      "en": "Wat Pa Suan Wang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Mai Nong Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 ใหม่หนองไทร บ้านใหม่หนองไทร อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "บ้านใหม่หนองไทร",
+        "en": "Ban Mai Nong Sai",
+        "slug": "ban-mai-nong-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-suan-wang-66127060002"
+    }
+  },
+  {
+    "id": "66127060003",
+    "name": {
+      "th": "วัดนาดง",
+      "en": "Wat Na Dong"
+    },
+    "address": {
+      "en_full": "Moo 11, Tha Kham, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 11 นาดง ท่าข้าม อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-dong-66127060003"
+    }
+  },
+  {
+    "id": "67127060001",
+    "name": {
+      "th": "วัดคลองหว้า",
+      "en": "Wat Khlong Wa"
+    },
+    "address": {
+      "en_full": "Moo 4, Thap Phrik, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 4 คลองหว้า ทับพริก อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "ทับพริก",
+        "en": "Thap Phrik",
+        "slug": "thap-phrik"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-wa-67127060001"
+    }
+  },
+  {
+    "id": "68127060001",
+    "name": {
+      "th": "วัดใหม่ปากฮ่อง",
+      "en": "Wat Mai Pak Hong"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Nam Sai, Aranprathet, Sa Kaeo, 27120",
+      "th_full": "หมู่ 8 ใหม่ปากฮ่อง คลองน้ำใส อรัญประเทศ สระแก้ว 27120",
+      "subdistrict": {
+        "th": "คลองน้ำใส",
+        "en": "Khlong Nam Sai",
+        "slug": "khlong-nam-sai"
+      },
+      "district": {
+        "th": "อรัญประเทศ",
+        "en": "Aranprathet",
+        "slug": "aranprathet"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pak-hong-68127060001"
+    }
+  }
+]

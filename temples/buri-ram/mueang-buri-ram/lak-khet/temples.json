@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04310122001",
+    "name": {
+      "th": "วัดหลักเขต",
+      "en": "Wat Lak Khet"
+    },
+    "address": {
+      "en_full": "Moo 2, Lak Khet, Mueang Buri Ram, Buri Ram, 31000",
+      "th_full": "หมู่ 2 หลักเขต เมืองบุรีรัมย์ บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "หลักเขต",
+        "en": "Lak Khet",
+        "slug": "lak-khet"
+      },
+      "district": {
+        "th": "เมืองบุรีรัมย์",
+        "en": "Mueang Buri Ram",
+        "slug": "mueang-buri-ram"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-khet-04310122001"
+    }
+  },
+  {
+    "id": "04310122003",
+    "name": {
+      "th": "วัดปริงเปนเขตตาราม",
+      "en": "Wat Pring Pen Khet Taram"
+    },
+    "address": {
+      "en_full": "Moo 10, Lak Khet, Mueang Buri Ram, Buri Ram, 31000",
+      "th_full": "หมู่ 10 หลักเขต เมืองบุรีรัมย์ บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "หลักเขต",
+        "en": "Lak Khet",
+        "slug": "lak-khet"
+      },
+      "district": {
+        "th": "เมืองบุรีรัมย์",
+        "en": "Mueang Buri Ram",
+        "slug": "mueang-buri-ram"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pring-pen-khet-taram-04310122003"
+    }
+  }
+]

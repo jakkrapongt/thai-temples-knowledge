@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190704001",
+    "name": {
+      "th": "วัดโคกโพธิ์",
+      "en": "Wat Khok Pho"
+    },
+    "address": {
+      "en_full": "Moo 1, Dong Ta-ngao, Don Phut, Saraburi, 18210",
+      "th_full": "หมู่ 1 ดงตะงาว ดอนพุด สระบุรี 18210",
+      "subdistrict": {
+        "th": "ดงตะงาว",
+        "en": "Dong Ta-ngao",
+        "slug": "dong-ta-ngao"
+      },
+      "district": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-pho-02190704001"
+    }
+  },
+  {
+    "id": "02190704003",
+    "name": {
+      "th": "วัดดอนทอง",
+      "en": "Wat Don Thong"
+    },
+    "address": {
+      "en_full": "Moo 8, Dong Ta-ngao, Don Phut, Saraburi, 18210",
+      "th_full": "หมู่ 8 ดงตะงาว ดอนพุด สระบุรี 18210",
+      "subdistrict": {
+        "th": "ดงตะงาว",
+        "en": "Dong Ta-ngao",
+        "slug": "dong-ta-ngao"
+      },
+      "district": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-thong-02190704003"
+    }
+  }
+]

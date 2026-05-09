@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05901204001",
+    "name": {
+      "th": "วัดแม่เปียะ",
+      "en": "Wat Mae Pia"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Rhang, Na Mom, Songkhla, 90310",
+      "th_full": "หมู่ 2 คลองหรัง นาหม่อม สงขลา 90310",
+      "subdistrict": {
+        "th": "คลองหรัง",
+        "en": "Khlong Rhang",
+        "slug": "khlong-rhang"
+      },
+      "district": {
+        "th": "นาหม่อม",
+        "en": "Na Mom",
+        "slug": "na-mom"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-pia-05901204001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860708001",
+    "name": {
+      "th": "วัดนอก",
+      "en": "Wat Nok"
+    },
+    "address": {
+      "en_full": "Moo 8, Wisai Tai, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 8 วิสัยใต้ สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "วิสัยใต้",
+        "en": "Wisai Tai",
+        "slug": "wisai-tai"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nok-05860708001"
+    }
+  },
+  {
+    "id": "05860708002",
+    "name": {
+      "th": "วัดควน",
+      "en": "Wat Khuan"
+    },
+    "address": {
+      "en_full": "Moo 4, Wisai Tai, Sawi, Chumphon, 86130",
+      "th_full": "หมู่ 4 วิสัยใต้ สวี ชุมพร 86130",
+      "subdistrict": {
+        "th": "วิสัยใต้",
+        "en": "Wisai Tai",
+        "slug": "wisai-tai"
+      },
+      "district": {
+        "th": "สวี",
+        "en": "Sawi",
+        "slug": "sawi"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-05860708002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930203001",
+    "name": {
+      "th": "วัดคลองเฉลิม",
+      "en": "Wat Khlong Chaloem"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Chaloem, Kong Ra, Phatthalung, 93180",
+      "th_full": "หมู่ 2 พูด คลองเฉลิม กงหรา พัทลุง 93180",
+      "subdistrict": {
+        "th": "คลองเฉลิม",
+        "en": "Khlong Chaloem",
+        "slug": "khlong-chaloem"
+      },
+      "district": {
+        "th": "กงหรา",
+        "en": "Kong Ra",
+        "slug": "kong-ra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-chaloem-05930203001"
+    }
+  },
+  {
+    "id": "05930203002",
+    "name": {
+      "th": "วัดโหล๊ะจังกระ",
+      "en": "Wat Lo Chang Kra"
+    },
+    "address": {
+      "en_full": "Moo 9, Khlong Chaloem, Kong Ra, Phatthalung, 93180",
+      "th_full": "หมู่ 9 คลองเฉลิม กงหรา พัทลุง 93180",
+      "subdistrict": {
+        "th": "คลองเฉลิม",
+        "en": "Khlong Chaloem",
+        "slug": "khlong-chaloem"
+      },
+      "district": {
+        "th": "กงหรา",
+        "en": "Kong Ra",
+        "slug": "kong-ra"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lo-chang-kra-05930203002"
+    }
+  }
+]

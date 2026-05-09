@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03630802001",
+    "name": {
+      "th": "วัดหนองหลวง",
+      "en": "Wat Nong Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Luang, Umphang, Tak, 63170",
+      "th_full": "หมู่ 1 หนองหลวง อุ้มผาง ตาก 63170",
+      "subdistrict": {
+        "th": "หนองหลวง",
+        "en": "Nong Luang",
+        "slug": "nong-luang"
+      },
+      "district": {
+        "th": "อุ้มผาง",
+        "en": "Umphang",
+        "slug": "umphang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-luang-03630802001"
+    }
+  }
+]

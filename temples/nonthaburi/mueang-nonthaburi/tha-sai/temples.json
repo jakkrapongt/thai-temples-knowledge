@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02120105001",
+    "name": {
+      "th": "วัดตำหนักใต้",
+      "en": "Wat Tamnak Tai"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 ท่าทราย เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tamnak-tai-02120105001"
+    }
+  },
+  {
+    "id": "02120105003",
+    "name": {
+      "th": "วัดชมภูเวก",
+      "en": "Chompoowake Temple"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sai, Mueang Nonthaburi, Nonthaburi, 11000",
+      "th_full": "หมู่ 4 ท่าทราย เมืองนนทบุรี นนทบุรี 11000",
+      "subdistrict": {
+        "th": "ท่าทราย",
+        "en": "Tha Sai",
+        "slug": "tha-sai"
+      },
+      "district": {
+        "th": "เมืองนนทบุรี",
+        "en": "Mueang Nonthaburi",
+        "slug": "mueang-nonthaburi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/chompoowake-temple-02120105003"
+    }
+  }
+]

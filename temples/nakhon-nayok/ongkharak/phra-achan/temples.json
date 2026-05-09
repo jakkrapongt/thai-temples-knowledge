@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02260401001",
+    "name": {
+      "th": "วัดสุนทรพิชิตาราม",
+      "en": "Wat Sunthon Phichitram"
+    },
+    "address": {
+      "en_full": "Moo 10, Phra Achan, Ongkharak, Nakhon Nayok, 26120",
+      "th_full": "หมู่ 10 พระอาจารย์ องครักษ์ นครนายก 26120",
+      "subdistrict": {
+        "th": "พระอาจารย์",
+        "en": "Phra Achan",
+        "slug": "phra-achan"
+      },
+      "district": {
+        "th": "องครักษ์",
+        "en": "Ongkharak",
+        "slug": "ongkharak"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunthon-phichitram-02260401001"
+    }
+  }
+]

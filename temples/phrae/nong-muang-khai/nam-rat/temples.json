@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540803001",
+    "name": {
+      "th": "วัดรัตนสุนทร",
+      "en": "Wat Rattana Sunthon"
+    },
+    "address": {
+      "en_full": "Moo 2, Nam Rat, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 2 น้ำรัด หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "น้ำรัด",
+        "en": "Nam Rat",
+        "slug": "nam-rat"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rattana-sunthon-03540803001"
+    }
+  },
+  {
+    "id": "03540803002",
+    "name": {
+      "th": "วัดย่านยาว",
+      "en": "Wat Yan Yao"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Rat, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 3 น้ำรัด หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "น้ำรัด",
+        "en": "Nam Rat",
+        "slug": "nam-rat"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yan-yao-03540803002"
+    }
+  }
+]

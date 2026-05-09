@@ -1,0 +1,557 @@
+[
+  {
+    "id": "04471703001",
+    "name": {
+      "th": "วัดศรีมงคล",
+      "en": "Wat Si Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 1 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mongkhon-04471703001"
+    }
+  },
+  {
+    "id": "04471703002",
+    "name": {
+      "th": "วัดสมสนุก",
+      "en": "Wat Som Sanuk"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 2 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-som-sanuk-04471703002"
+    }
+  },
+  {
+    "id": "04471703003",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 5 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-04471703003"
+    }
+  },
+  {
+    "id": "04471703004",
+    "name": {
+      "th": "วัดทุ่งป่าผาง",
+      "en": "Wat Thung Pa Phang"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 7 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-pa-phang-04471703004"
+    }
+  },
+  {
+    "id": "04471703005",
+    "name": {
+      "th": "วัดป่าโนนขุมเงิน",
+      "en": "Wat Pa Non Khum Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 6 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-non-khum-ngoen-04471703005"
+    }
+  },
+  {
+    "id": "04471703006",
+    "name": {
+      "th": "วัดอินทาราม",
+      "en": "Wat Intharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 4 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-intharam-04471703006"
+    }
+  },
+  {
+    "id": "04471703007",
+    "name": {
+      "th": "วัดบางธรรมนิมิตร",
+      "en": "Wat Bang Tham Nimit"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 3 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-tham-nimit-04471703007"
+    }
+  },
+  {
+    "id": "04471703008",
+    "name": {
+      "th": "วัดเทพนิมิตร",
+      "en": "Wat Pa Thep Nimit Bamphentham"
+    },
+    "address": {
+      "en_full": "Moo 8, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 8 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-nimit-bamphentham-04471703008"
+    }
+  },
+  {
+    "id": "04471703009",
+    "name": {
+      "th": "วัดประดิษฐ์ฐาราม",
+      "en": "Wat Pradit Tharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 6 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradit-tharam-04471703009"
+    }
+  },
+  {
+    "id": "04471703010",
+    "name": {
+      "th": "วัดโพนสว่างอุดมพร",
+      "en": "Wat Phon Sawang Udomphon"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 9 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-sawang-udomphon-04471703010"
+    }
+  },
+  {
+    "id": "04471703011",
+    "name": {
+      "th": "วัดโพนแคนน้อย",
+      "en": "Wat Phon Khaen Noi"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 9 นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-khaen-noi-04471703011"
+    }
+  },
+  {
+    "id": "63247170001",
+    "name": {
+      "th": "วัดธรรมอุดมพร",
+      "en": "Wat Thamma Udom Phon"
+    },
+    "address": {
+      "en_full": "Moo 10, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 10 ปุ่งวัฒนา นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamma-udom-phon-63247170001"
+    }
+  },
+  {
+    "id": "63247170003",
+    "name": {
+      "th": "วัดป่าโพนนาแก้ว",
+      "en": "Wat Pa Phon Na Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 12, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 12 โพนนาแก้ว นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phon-na-kaeo-63247170003"
+    }
+  },
+  {
+    "id": "63247170004",
+    "name": {
+      "th": "วัดป่าเทพรักษา",
+      "en": "Wat Pa Thep Raksa"
+    },
+    "address": {
+      "en_full": "Moo 12, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 12 โพนนาแก้ว นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-raksa-63247170004"
+    }
+  },
+  {
+    "id": "65147170002",
+    "name": {
+      "th": "วัดประไพพานพนา",
+      "en": "Wat Praphai Phan Phana"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Tong Watthana, Phon Na Kaeo, Sakon Nakhon, 47230",
+      "th_full": "หมู่ 5 ปุ่งใหญ่ นาตงวัฒนา โพนนาแก้ว สกลนคร 47230",
+      "subdistrict": {
+        "th": "นาตงวัฒนา",
+        "en": "Na Tong Watthana",
+        "slug": "na-tong-watthana"
+      },
+      "district": {
+        "th": "โพนนาแก้ว",
+        "en": "Phon Na Kaeo",
+        "slug": "phon-na-kaeo"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-praphai-phan-phana-65147170002"
+    }
+  }
+]

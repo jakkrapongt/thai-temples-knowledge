@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810507001",
+    "name": {
+      "th": "วัดไพรสณฑ์",
+      "en": "Wat Phraison"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Yai, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 3 เขาใหญ่ อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "เขาใหญ่",
+        "en": "Khao Yai",
+        "slug": "khao-yai"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraison-05810507001"
+    }
+  },
+  {
+    "id": "05810507002",
+    "name": {
+      "th": "วัดเขาล่อม",
+      "en": "Wat Khao Lom"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Yai, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 1 เขาใหญ่ อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "เขาใหญ่",
+        "en": "Khao Yai",
+        "slug": "khao-yai"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-lom-05810507002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02130304001",
+    "name": {
+      "th": "วัดอัยยิการาม",
+      "en": "Wat Aiyikaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Lam Phak Kut, Thanyaburi, Pathum Thani, 12110",
+      "th_full": "หมู่ 4 ลำผักกูด ธัญบุรี ปทุมธานี 12110",
+      "subdistrict": {
+        "th": "ลำผักกูด",
+        "en": "Lam Phak Kut",
+        "slug": "lam-phak-kut"
+      },
+      "district": {
+        "th": "ธัญบุรี",
+        "en": "Thanyaburi",
+        "slug": "thanyaburi"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aiyikaram-02130304001"
+    }
+  }
+]

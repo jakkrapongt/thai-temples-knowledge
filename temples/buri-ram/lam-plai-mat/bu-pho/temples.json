@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04311005004",
+    "name": {
+      "th": "วัดสว่างบุโพธิ์",
+      "en": "Wat Sawang Bu Pho"
+    },
+    "address": {
+      "en_full": "Moo 1, Bu Pho, Lam Plai Mat, Buri Ram, 31130",
+      "th_full": "หมู่ 1 บุโพธิ์ บุโพธิ์ ลำปลายมาศ บุรีรัมย์ 31130",
+      "subdistrict": {
+        "th": "บุโพธิ์",
+        "en": "Bu Pho",
+        "slug": "bu-pho"
+      },
+      "district": {
+        "th": "ลำปลายมาศ",
+        "en": "Lam Plai Mat",
+        "slug": "lam-plai-mat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-bu-pho-04311005004"
+    }
+  },
+  {
+    "id": "04311015001",
+    "name": {
+      "th": "วัดหนองตาบุญ",
+      "en": "Wat Nong Ta Bun"
+    },
+    "address": {
+      "en_full": "Moo 5, Bu Pho, Lam Plai Mat, Buri Ram, 31130",
+      "th_full": "หมู่ 5 บุโพธิ์ ลำปลายมาศ บุรีรัมย์ 31130",
+      "subdistrict": {
+        "th": "บุโพธิ์",
+        "en": "Bu Pho",
+        "slug": "bu-pho"
+      },
+      "district": {
+        "th": "ลำปลายมาศ",
+        "en": "Lam Plai Mat",
+        "slug": "lam-plai-mat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ta-bun-04311015001"
+    }
+  },
+  {
+    "id": "04311015002",
+    "name": {
+      "th": "วัดตูมหวาน",
+      "en": "Wat Tum Wan"
+    },
+    "address": {
+      "en_full": "Moo 4, Bu Pho, Lam Plai Mat, Buri Ram, 31130",
+      "th_full": "หมู่ 4 บุโพธิ์ ลำปลายมาศ บุรีรัมย์ 31130",
+      "subdistrict": {
+        "th": "บุโพธิ์",
+        "en": "Bu Pho",
+        "slug": "bu-pho"
+      },
+      "district": {
+        "th": "ลำปลายมาศ",
+        "en": "Lam Plai Mat",
+        "slug": "lam-plai-mat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tum-wan-04311015002"
+    }
+  },
+  {
+    "id": "63131100001",
+    "name": {
+      "th": "วัดสัมพันธ์ศรัทธาราม",
+      "en": "Wat Samphan Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Bu Pho, Lam Plai Mat, Buri Ram, 31130",
+      "th_full": "หมู่ 3 บุผู้หญิง บุโพธิ์ ลำปลายมาศ บุรีรัมย์ 31130",
+      "subdistrict": {
+        "th": "บุโพธิ์",
+        "en": "Bu Pho",
+        "slug": "bu-pho"
+      },
+      "district": {
+        "th": "ลำปลายมาศ",
+        "en": "Lam Plai Mat",
+        "slug": "lam-plai-mat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samphan-sattharam-63131100001"
+    }
+  }
+]

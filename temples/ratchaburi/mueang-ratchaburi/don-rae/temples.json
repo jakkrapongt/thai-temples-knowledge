@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700113001",
+    "name": {
+      "th": "วัดทุ่งหญ้าคมบาง",
+      "en": "Wat Thung Ya Khom Bang"
+    },
+    "address": {
+      "en_full": "Moo 10, Don Rae, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 10 ดอนแร่ เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "ดอนแร่",
+        "en": "Don Rae",
+        "slug": "don-rae"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-ya-khom-bang-02700113001"
+    }
+  },
+  {
+    "id": "02700113002",
+    "name": {
+      "th": "วัดนาหนอง",
+      "en": "Wat Na Nong"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Rae, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 2 ดอนแร่ เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "ดอนแร่",
+        "en": "Don Rae",
+        "slug": "don-rae"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-nong-02700113002"
+    }
+  },
+  {
+    "id": "02700113003",
+    "name": {
+      "th": "วัดญาณสัมปันนาราม",
+      "en": "Wat Yan Sampannaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Don Rae, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 6 ดอนแร่ เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "ดอนแร่",
+        "en": "Don Rae",
+        "slug": "don-rae"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yan-sampannaram-02700113003"
+    }
+  }
+]

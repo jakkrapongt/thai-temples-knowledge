@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840702001",
+    "name": {
+      "th": "วัดศรีสุวรรณ",
+      "en": "Wat Si Suwan"
+    },
+    "address": {
+      "en_full": "Moo 2, Samo Thong, Tha Chana, Surat Thani, 84170",
+      "th_full": "หมู่ 2 สมอทอง ท่าชนะ สุราษฎร์ธานี 84170",
+      "subdistrict": {
+        "th": "สมอทอง",
+        "en": "Samo Thong",
+        "slug": "samo-thong"
+      },
+      "district": {
+        "th": "ท่าชนะ",
+        "en": "Tha Chana",
+        "slug": "tha-chana"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suwan-05840702001"
+    }
+  },
+  {
+    "id": "63184070002",
+    "name": {
+      "th": "วัดคลองหินโฉ",
+      "en": "Wat Khlong Hin Cho"
+    },
+    "address": {
+      "en_full": "Moo 5, Samo Thong, Tha Chana, Surat Thani, 84170",
+      "th_full": "หมู่ 5 ทุ่งพลับ สมอทอง ท่าชนะ สุราษฎร์ธานี 84170",
+      "subdistrict": {
+        "th": "สมอทอง",
+        "en": "Samo Thong",
+        "slug": "samo-thong"
+      },
+      "district": {
+        "th": "ท่าชนะ",
+        "en": "Tha Chana",
+        "slug": "tha-chana"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-hin-cho-63184070002"
+    }
+  }
+]

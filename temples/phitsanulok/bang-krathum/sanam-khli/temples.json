@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03650504001",
+    "name": {
+      "th": "วัดสนามคลีตะวันตก",
+      "en": "Wat Sanam Khli Tawan Ok"
+    },
+    "address": {
+      "en_full": "Moo 2, Sanam Khli, Bang Krathum, Phitsanulok, 65110",
+      "th_full": "หมู่ 2 สนามคลี บางกระทุ่ม พิษณุโลก 65110",
+      "subdistrict": {
+        "th": "สนามคลี",
+        "en": "Sanam Khli",
+        "slug": "sanam-khli"
+      },
+      "district": {
+        "th": "บางกระทุ่ม",
+        "en": "Bang Krathum",
+        "slug": "bang-krathum"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-khli-tawan-ok-03650504001"
+    }
+  },
+  {
+    "id": "03650504002",
+    "name": {
+      "th": "วัดสนามคลี(ตะวันออก)",
+      "en": "Wat Sanam Khli (Tawan Ok)"
+    },
+    "address": {
+      "en_full": "Moo 1, Sanam Khli, Bang Krathum, Phitsanulok, 65110",
+      "th_full": "หมู่ 1 สนามคลี บางกระทุ่ม พิษณุโลก 65110",
+      "subdistrict": {
+        "th": "สนามคลี",
+        "en": "Sanam Khli",
+        "slug": "sanam-khli"
+      },
+      "district": {
+        "th": "บางกระทุ่ม",
+        "en": "Bang Krathum",
+        "slug": "bang-krathum"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-khli-tawan-ok-03650504002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04451304001",
+    "name": {
+      "th": "วัดธาตุสุนทร",
+      "en": "Wat That Sunthon"
+    },
+    "address": {
+      "en_full": "Moo 1, Yang Kham, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 1 ยางคำ โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ยางคำ",
+        "en": "Yang Kham",
+        "slug": "yang-kham"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-that-sunthon-04451304001"
+    }
+  },
+  {
+    "id": "04451304002",
+    "name": {
+      "th": "วัดบ้านเหล่าข้าว (สมบูรณ์สุนทราราม)",
+      "en": "Wat Ban Lao Khao"
+    },
+    "address": {
+      "en_full": "Moo 3, Yang Kham, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 3 ยางคำ โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ยางคำ",
+        "en": "Yang Kham",
+        "slug": "yang-kham"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lao-khao-04451304002"
+    }
+  },
+  {
+    "id": "04451304003",
+    "name": {
+      "th": "วัดเวฬุวนาราม",
+      "en": "Wat Pa Bon They Weru Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Yang Kham, Phon Sai, Roi Et, 45240",
+      "th_full": "หมู่ 2 ยางคำ โพนทราย ร้อยเอ็ด 45240",
+      "subdistrict": {
+        "th": "ยางคำ",
+        "en": "Yang Kham",
+        "slug": "yang-kham"
+      },
+      "district": {
+        "th": "โพนทราย",
+        "en": "Phon Sai",
+        "slug": "phon-sai"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bon-they-weru-wanaram-04451304003"
+    }
+  }
+]

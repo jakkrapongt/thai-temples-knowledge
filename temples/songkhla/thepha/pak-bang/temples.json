@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05900502001",
+    "name": {
+      "th": "วัดป่าปากบางเทพาราม",
+      "en": "Wat Pa Pak Bang Thepharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Pak Bang, Thepha, Songkhla, 90150",
+      "th_full": "หมู่ 4 ปากบาง เทพา สงขลา 90150",
+      "subdistrict": {
+        "th": "ปากบาง",
+        "en": "Pak Bang",
+        "slug": "pak-bang"
+      },
+      "district": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pak-bang-thepharam-05900502001"
+    }
+  }
+]

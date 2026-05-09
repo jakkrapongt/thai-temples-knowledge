@@ -1,0 +1,594 @@
+[
+  {
+    "id": "04350102001",
+    "name": {
+      "th": "วัดน้ำคำน้อย",
+      "en": "Wat Nam Kham Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 2 น้ำคำน้อย น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-kham-noi-04350102001"
+    }
+  },
+  {
+    "id": "04350102002",
+    "name": {
+      "th": "วัดตับเต่า",
+      "en": "Wat Tap Tao Si Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 12, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 12 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tap-tao-si-mongkhon-04350102002"
+    }
+  },
+  {
+    "id": "04350102003",
+    "name": {
+      "th": "วัดโพธิ์ศรีทอง",
+      "en": "Wat Pho Si Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 3 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-thong-04350102003"
+    }
+  },
+  {
+    "id": "04350102004",
+    "name": {
+      "th": "วัดสมสะอาด",
+      "en": "Wat Som Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 8, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 8 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-som-sa-at-04350102004"
+    }
+  },
+  {
+    "id": "04350102005",
+    "name": {
+      "th": "วัดวังแคน",
+      "en": "Wat Ban Wang Khaen"
+    },
+    "address": {
+      "en_full": "Moo 10, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 10 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wang-khaen-04350102005"
+    }
+  },
+  {
+    "id": "04350102006",
+    "name": {
+      "th": "วัดน้ำคำใหญ่",
+      "en": "Wat Ban Nam Kham Yai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 1 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nam-kham-yai-04350102006"
+    }
+  },
+  {
+    "id": "04350102007",
+    "name": {
+      "th": "วัดโนนขี้เหล็ก",
+      "en": "Wat Non Khi Lek"
+    },
+    "address": {
+      "en_full": "Moo 4, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 4 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-khi-lek-04350102007"
+    }
+  },
+  {
+    "id": "04350102008",
+    "name": {
+      "th": "วัดห้องพอก",
+      "en": "Wat Hong Phok"
+    },
+    "address": {
+      "en_full": "Moo 6, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 6 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hong-phok-04350102008"
+    }
+  },
+  {
+    "id": "04350102009",
+    "name": {
+      "th": "วัดหนองเสือตาย",
+      "en": "Wat Nong Suea Tai"
+    },
+    "address": {
+      "en_full": "Moo 7, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 7 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-suea-tai-04350102009"
+    }
+  },
+  {
+    "id": "04350102010",
+    "name": {
+      "th": "วัดห้องข่า",
+      "en": "Wat Hong Kha"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 3 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hong-kha-04350102010"
+    }
+  },
+  {
+    "id": "04350102011",
+    "name": {
+      "th": "วัดตับเต่าเก่า",
+      "en": "Wat Tap Tao Kao"
+    },
+    "address": {
+      "en_full": "Moo 11, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 11 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tap-tao-kao-04350102011"
+    }
+  },
+  {
+    "id": "04350102012",
+    "name": {
+      "th": "วัดป่าน้ำคำน้อย",
+      "en": "Wat Pa Nam Kham Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 2 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nam-kham-noi-04350102012"
+    }
+  },
+  {
+    "id": "04350102013",
+    "name": {
+      "th": "วัดบ้านหนองแวง",
+      "en": "Wat Ban Nong Faek"
+    },
+    "address": {
+      "en_full": "Moo 9, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 9 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-faek-04350102013"
+    }
+  },
+  {
+    "id": "04350102014",
+    "name": {
+      "th": "วัดจิตตวิโสธนาราม (บ้านหนองหัวหมู)",
+      "en": "Wat Chittawisothonaram (Ban Nong Hua Mu)"
+    },
+    "address": {
+      "en_full": "Moo 13, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 13 หนองหัวหมู น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chittawisothonaram-ban-nong-hua-mu-04350102014"
+    }
+  },
+  {
+    "id": "04350102019",
+    "name": {
+      "th": "วัดป่าเวฬุวันวนาราม",
+      "en": "Wat Pa Weluwan"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 3 น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-weluwan-04350102019"
+    }
+  },
+  {
+    "id": "63235010004",
+    "name": {
+      "th": "วัดป่าสมสะอาด",
+      "en": "Wat Pa Som Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 8, Nam Kham Yai, Mueang Yasothon, Yasothon, 35000",
+      "th_full": "หมู่ 8 สมสะอาด น้ำคำใหญ่ เมืองยโสธร ยโสธร 35000",
+      "subdistrict": {
+        "th": "น้ำคำใหญ่",
+        "en": "Nam Kham Yai",
+        "slug": "nam-kham-yai"
+      },
+      "district": {
+        "th": "เมืองยโสธร",
+        "en": "Mueang Yasothon",
+        "slug": "mueang-yasothon"
+      },
+      "province": {
+        "th": "ยโสธร",
+        "en": "Yasothon",
+        "slug": "yasothon",
+        "code": "35"
+      },
+      "postal_code": "35000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-som-sa-at-63235010004"
+    }
+  }
+]

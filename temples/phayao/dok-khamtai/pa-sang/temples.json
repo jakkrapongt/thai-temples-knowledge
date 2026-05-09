@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03560507001",
+    "name": {
+      "th": "วัดศรีเมืองมูล",
+      "en": "Wat Si Mueang Mun"
+    },
+    "address": {
+      "en_full": "Moo 7, Pa Sang, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 7 ป่าซาง ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "ป่าซาง",
+        "en": "Pa Sang",
+        "slug": "pa-sang"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mueang-mun-03560507001"
+    }
+  },
+  {
+    "id": "03560507002",
+    "name": {
+      "th": "วัดดอนตัน",
+      "en": "Wat Don Tan"
+    },
+    "address": {
+      "en_full": "Moo 8, Pa Sang, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 8 ป่าซาง ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "ป่าซาง",
+        "en": "Pa Sang",
+        "slug": "pa-sang"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tan-03560507002"
+    }
+  }
+]

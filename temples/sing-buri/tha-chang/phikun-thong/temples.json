@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02170504001",
+    "name": {
+      "th": "วัดพิกุลทอง",
+      "en": "Wat Phikun Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Phikun Thong, Tha Chang, Sing Buri, 16140",
+      "th_full": "หมู่ 3 พิกุลทอง ท่าช้าง สิงห์บุรี 16140",
+      "subdistrict": {
+        "th": "พิกุลทอง",
+        "en": "Phikun Thong",
+        "slug": "phikun-thong"
+      },
+      "district": {
+        "th": "ท่าช้าง",
+        "en": "Tha Chang",
+        "slug": "tha-chang"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16140"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-thong-02170504001"
+    }
+  }
+]

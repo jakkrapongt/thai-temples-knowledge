@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141507001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot  Maharat"
+    },
+    "address": {
+      "en_full": "Moo 2, Chao Pluk, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 2 เจ้าปลุก เจ้าปลุก มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "เจ้าปลุก",
+        "en": "Chao Pluk",
+        "slug": "chao-pluk"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-maharat-02141507001"
+    }
+  },
+  {
+    "id": "02141507002",
+    "name": {
+      "th": "วัดเจ้าปลุก",
+      "en": "Wat Chao Pluk"
+    },
+    "address": {
+      "en_full": "Moo 4, Chao Pluk, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 4 เจ้าปลุก เจ้าปลุก มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "เจ้าปลุก",
+        "en": "Chao Pluk",
+        "slug": "chao-pluk"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chao-pluk-02141507002"
+    }
+  }
+]

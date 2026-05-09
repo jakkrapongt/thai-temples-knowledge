@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05841003001",
+    "name": {
+      "th": "วัดสองพี่น้อง",
+      "en": "Wat Song Phi Nong"
+    },
+    "address": {
+      "en_full": "Moo 1, Khlong Sok, Phanom, Surat Thani, 84250",
+      "th_full": "หมู่ 1 คลองศก พนม สุราษฎร์ธานี 84250",
+      "subdistrict": {
+        "th": "คลองศก",
+        "en": "Khlong Sok",
+        "slug": "khlong-sok"
+      },
+      "district": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-phi-nong-05841003001"
+    }
+  },
+  {
+    "id": "05841003002",
+    "name": {
+      "th": "วัดถ้ำวราราม",
+      "en": "Wat Tham Wararam"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Sok, Phanom, Surat Thani, 84250",
+      "th_full": "หมู่ 4 คลองศก พนม สุราษฎร์ธานี 84250",
+      "subdistrict": {
+        "th": "คลองศก",
+        "en": "Khlong Sok",
+        "slug": "khlong-sok"
+      },
+      "district": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-wararam-05841003002"
+    }
+  },
+  {
+    "id": "05841003003",
+    "name": {
+      "th": "วัดถ้ำพันธุรัตน์",
+      "en": "Wat Tham Phanthurat"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Sok, Phanom, Surat Thani, 84250",
+      "th_full": "หมู่ 6 คลองศก พนม สุราษฎร์ธานี 84250",
+      "subdistrict": {
+        "th": "คลองศก",
+        "en": "Khlong Sok",
+        "slug": "khlong-sok"
+      },
+      "district": {
+        "th": "พนม",
+        "en": "Phanom",
+        "slug": "phanom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-phanthurat-05841003003"
+    }
+  }
+]

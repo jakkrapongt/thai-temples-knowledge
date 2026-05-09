@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02110113001",
+    "name": {
+      "th": "วัดบางด้วนนอก",
+      "en": "Wat Bang Duan Nok"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Duan, Mueang Samut Prakan, Samut Prakan, 10270",
+      "th_full": "หมู่ 6 บางด้วน เมืองสมุทรปราการ สมุทรปราการ 10270",
+      "subdistrict": {
+        "th": "บางด้วน",
+        "en": "Bang Duan",
+        "slug": "bang-duan"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-duan-nok-02110113001"
+    }
+  },
+  {
+    "id": "02110113002",
+    "name": {
+      "th": "วัดบางนางเกรง",
+      "en": "Wat Bang Nang Kreng"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Duan, Mueang Samut Prakan, Samut Prakan, 10270",
+      "th_full": "หมู่ 4 บางด้วน เมืองสมุทรปราการ สมุทรปราการ 10270",
+      "subdistrict": {
+        "th": "บางด้วน",
+        "en": "Bang Duan",
+        "slug": "bang-duan"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-nang-kreng-02110113002"
+    }
+  },
+  {
+    "id": "02110113003",
+    "name": {
+      "th": "วัดบางด้วนใน",
+      "en": "Wat Bang Duan Nai"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Duan, Mueang Samut Prakan, Samut Prakan, 10270",
+      "th_full": "หมู่ 5 บางด้วน เมืองสมุทรปราการ สมุทรปราการ 10270",
+      "subdistrict": {
+        "th": "บางด้วน",
+        "en": "Bang Duan",
+        "slug": "bang-duan"
+      },
+      "district": {
+        "th": "เมืองสมุทรปราการ",
+        "en": "Mueang Samut Prakan",
+        "slug": "mueang-samut-prakan"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-duan-nai-02110113003"
+    }
+  }
+]

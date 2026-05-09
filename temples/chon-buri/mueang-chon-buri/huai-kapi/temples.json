@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200115001",
+    "name": {
+      "th": "วัดเขาเชิงเทียนเทพาราม",
+      "en": "Wat Khao Choeng Thian"
+    },
+    "address": {
+      "en_full": "Moo 7, Huai Kapi, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 7 ห้วยกะปิ เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "ห้วยกะปิ",
+        "en": "Huai Kapi",
+        "slug": "huai-kapi"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-choeng-thian-02200115001"
+    }
+  },
+  {
+    "id": "02200115002",
+    "name": {
+      "th": "วัดจรูญราษฎร์",
+      "en": "Wat Charun Rat"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Kapi, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 1 ห้วยกะปิ เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "ห้วยกะปิ",
+        "en": "Huai Kapi",
+        "slug": "huai-kapi"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charun-rat-02200115002"
+    }
+  },
+  {
+    "id": "02200115003",
+    "name": {
+      "th": "วัดเขาดิน",
+      "en": "Wat Khao Din"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Kapi, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 5 ห้วยกะปิ เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "ห้วยกะปิ",
+        "en": "Huai Kapi",
+        "slug": "huai-kapi"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-din-02200115003"
+    }
+  }
+]

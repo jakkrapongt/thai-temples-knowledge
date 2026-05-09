@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03502003001",
+    "name": {
+      "th": "วัดพระธาตุแสนไห",
+      "en": "Wat Phra That Saen Hai"
+    },
+    "address": {
+      "en_full": "Moo 4, Saen Hai, Wiang Haeng, Chiang Mai, 50350",
+      "th_full": "หมู่ 4 แสนไห เวียงแหง เชียงใหม่ 50350",
+      "subdistrict": {
+        "th": "แสนไห",
+        "en": "Saen Hai",
+        "slug": "saen-hai"
+      },
+      "district": {
+        "th": "เวียงแหง",
+        "en": "Wiang Haeng",
+        "slug": "wiang-haeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-saen-hai-03502003001"
+    }
+  },
+  {
+    "id": "03502003002",
+    "name": {
+      "th": "วัดม่วงป๊อก",
+      "en": "Wat Muang Pok"
+    },
+    "address": {
+      "en_full": "Moo 3, Saen Hai, Wiang Haeng, Chiang Mai, 50350",
+      "th_full": "หมู่ 3 แสนไห เวียงแหง เชียงใหม่ 50350",
+      "subdistrict": {
+        "th": "แสนไห",
+        "en": "Saen Hai",
+        "slug": "saen-hai"
+      },
+      "district": {
+        "th": "เวียงแหง",
+        "en": "Wiang Haeng",
+        "slug": "wiang-haeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-pok-03502003002"
+    }
+  },
+  {
+    "id": "03502003003",
+    "name": {
+      "th": "วัดสามภู",
+      "en": "Wat Sam Pu"
+    },
+    "address": {
+      "en_full": "Moo 2, Saen Hai, Wiang Haeng, Chiang Mai, 50350",
+      "th_full": "หมู่ 2 แสนไห เวียงแหง เชียงใหม่ 50350",
+      "subdistrict": {
+        "th": "แสนไห",
+        "en": "Saen Hai",
+        "slug": "saen-hai"
+      },
+      "district": {
+        "th": "เวียงแหง",
+        "en": "Wiang Haeng",
+        "slug": "wiang-haeng"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50350"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-pu-03502003003"
+    }
+  }
+]

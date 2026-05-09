@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02200508001",
+    "name": {
+      "th": "วัดแหลมแค",
+      "en": "Wat Laem Khae"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Pradu, Phan Thong, Chon Buri, 20160",
+      "th_full": "หมู่ 3 หน้าประดู่ พานทอง ชลบุรี 20160",
+      "subdistrict": {
+        "th": "หน้าประดู่",
+        "en": "Na Pradu",
+        "slug": "na-pradu"
+      },
+      "district": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-khae-02200508001"
+    }
+  }
+]

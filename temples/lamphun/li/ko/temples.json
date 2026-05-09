@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03510405001",
+    "name": {
+      "th": "วัดก้อทุ่ง",
+      "en": "Wat Ko Thung"
+    },
+    "address": {
+      "en_full": "Moo 1, Ko, Li, Lamphun, 51110",
+      "th_full": "หมู่ 1 ก้อ ลี้ ลำพูน 51110",
+      "subdistrict": {
+        "th": "ก้อ",
+        "en": "Ko",
+        "slug": "ko"
+      },
+      "district": {
+        "th": "ลี้",
+        "en": "Li",
+        "slug": "li"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-thung-03510405001"
+    }
+  },
+  {
+    "id": "03510405002",
+    "name": {
+      "th": "วัดก้อยืน",
+      "en": "Wat Koi Yuen"
+    },
+    "address": {
+      "en_full": "Moo 3, Ko, Li, Lamphun, 51110",
+      "th_full": "หมู่ 3 ก้อ ลี้ ลำพูน 51110",
+      "subdistrict": {
+        "th": "ก้อ",
+        "en": "Ko",
+        "slug": "ko"
+      },
+      "district": {
+        "th": "ลี้",
+        "en": "Li",
+        "slug": "li"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-koi-yuen-03510405002"
+    }
+  },
+  {
+    "id": "03510405003",
+    "name": {
+      "th": "วัดโพธิธรรมาราม",
+      "en": "Wat Phothithammaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Ko, Li, Lamphun, 51110",
+      "th_full": "หมู่ 4 ก้อ ลี้ ลำพูน 51110",
+      "subdistrict": {
+        "th": "ก้อ",
+        "en": "Ko",
+        "slug": "ko"
+      },
+      "district": {
+        "th": "ลี้",
+        "en": "Li",
+        "slug": "li"
+      },
+      "province": {
+        "th": "ลำพูน",
+        "en": "Lamphun",
+        "slug": "lamphun",
+        "code": "51"
+      },
+      "postal_code": "51110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phothithammaram-03510405003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02141007001",
+    "name": {
+      "th": "วัดราษฎร์ปุณณาราม",
+      "en": "Wat radpunnaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Phraya Banlue, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 8 คลองพระยาบันลือ ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "คลองพระยาบันลือ",
+        "en": "Khlong Phraya Banlue",
+        "slug": "khlong-phraya-banlue"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-radpunnaram-02141007001"
+    }
+  }
+]

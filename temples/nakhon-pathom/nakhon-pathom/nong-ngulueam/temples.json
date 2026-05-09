@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730124001",
+    "name": {
+      "th": "วัดหนองงูเหลือม",
+      "en": "Wat Nong Ngu Lueam"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Ngulueam, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 5 หนองงูเหลือม เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "หนองงูเหลือม",
+        "en": "Nong Ngulueam",
+        "slug": "nong-ngulueam"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ngu-lueam-02730124001"
+    }
+  }
+]

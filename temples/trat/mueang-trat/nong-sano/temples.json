@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02230103001",
+    "name": {
+      "th": "วัดไทรทอง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Sano, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 2 หนองโสน เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "หนองโสน",
+        "en": "Nong Sano",
+        "slug": "nong-sano"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-02230103001"
+    }
+  },
+  {
+    "id": "02230103002",
+    "name": {
+      "th": "วัดหนองโสน",
+      "en": "Wat Nong Sano"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Sano, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 6 หนองโสน เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "หนองโสน",
+        "en": "Nong Sano",
+        "slug": "nong-sano"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sano-02230103002"
+    }
+  },
+  {
+    "id": "02230103003",
+    "name": {
+      "th": "วัดสระบัว",
+      "en": "Wat Sa Bua"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Sano, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 4 หนองโสน เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "หนองโสน",
+        "en": "Nong Sano",
+        "slug": "nong-sano"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-bua-02230103003"
+    }
+  },
+  {
+    "id": "02230103004",
+    "name": {
+      "th": "วัดเขาน้อยหนองโสน",
+      "en": "Wat Khao Noi Nong Sono"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Sano, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 1 หนองโสน หนองโสน เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "หนองโสน",
+        "en": "Nong Sano",
+        "slug": "nong-sano"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-nong-sono-02230103004"
+    }
+  }
+]

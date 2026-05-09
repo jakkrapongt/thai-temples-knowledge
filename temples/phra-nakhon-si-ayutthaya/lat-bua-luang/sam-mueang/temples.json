@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141003001",
+    "name": {
+      "th": "วัดตรีพาราสีมาเขต",
+      "en": "Wat Tri Phara Sima Khet"
+    },
+    "address": {
+      "en_full": "Moo 5, Sam Mueang, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 5 สามเมือง ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "สามเมือง",
+        "en": "Sam Mueang",
+        "slug": "sam-mueang"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tri-phara-sima-khet-02141003001"
+    }
+  },
+  {
+    "id": "02141003002",
+    "name": {
+      "th": "วัดลาดบัวหลวง",
+      "en": "Wat Lat Bua Luang"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Mueang, Lat Bua Luang, Phra Nakhon Si Ayutthaya, 13230",
+      "th_full": "หมู่ 3 สามเมือง ลาดบัวหลวง พระนครศรีอยุธยา 13230",
+      "subdistrict": {
+        "th": "สามเมือง",
+        "en": "Sam Mueang",
+        "slug": "sam-mueang"
+      },
+      "district": {
+        "th": "ลาดบัวหลวง",
+        "en": "Lat Bua Luang",
+        "slug": "lat-bua-luang"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-bua-luang-02141003002"
+    }
+  }
+]

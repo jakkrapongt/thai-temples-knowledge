@@ -1,0 +1,39 @@
+[
+  {
+    "id": "67210400001",
+    "name": {
+      "th": "วัดธรรมชัชวาลย์มุสิการาม",
+      "en": "Wat Thammachatchawan Musikaram"
+    },
+    "address": {
+      "en_full": "Bang Khae Nuea, Khet Bang Khae, Bangkok, 10160",
+      "th_full": "ท้องที่ถนนพุทธมณฑล สาย 2 แขวง บางแคเหนือ เขต บางแค กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางแคเหนือ",
+        "en": "Bang Khae Nuea",
+        "slug": "bang-khae-nuea"
+      },
+      "district": {
+        "th": "เขต บางแค",
+        "en": "Khet Bang Khae",
+        "slug": "khet-bang-khae"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammachatchawan-musikaram-67210400001"
+    }
+  }
+]

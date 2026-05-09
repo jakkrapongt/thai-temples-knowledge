@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140813001",
+    "name": {
+      "th": "วัดลาดชะโด",
+      "en": "Wat Lat Chado"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Nam Yai, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 3 ลาดชะโด หนองน้ำใหญ่ ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "หนองน้ำใหญ่",
+        "en": "Nong Nam Yai",
+        "slug": "nong-nam-yai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-chado-02140813001"
+    }
+  }
+]

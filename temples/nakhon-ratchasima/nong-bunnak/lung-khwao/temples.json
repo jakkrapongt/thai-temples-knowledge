@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04302207001",
+    "name": {
+      "th": "วัดลุงเขว้า",
+      "en": "Wat Lung Khawao"
+    },
+    "address": {
+      "en_full": "Moo 6, Lung Khwao, Nong Bunnak, Nakhon Ratchasima, 30410",
+      "th_full": "หมู่ 6 ลุงเขว้า หนองบุญมาก นครราชสีมา 30410",
+      "subdistrict": {
+        "th": "ลุงเขว้า",
+        "en": "Lung Khwao",
+        "slug": "lung-khwao"
+      },
+      "district": {
+        "th": "หนองบุญมาก",
+        "en": "Nong Bunnak",
+        "slug": "nong-bunnak"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30410"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lung-khawao-04302207001"
+    }
+  },
+  {
+    "id": "04302207002",
+    "name": {
+      "th": "วัดป่าหนองจาน",
+      "en": "Wat Pa Nong Chan"
+    },
+    "address": {
+      "en_full": "Moo 8, Lung Khwao, Nong Bunnak, Nakhon Ratchasima, 30410",
+      "th_full": "หมู่ 8 ลุงเขว้า หนองบุญมาก นครราชสีมา 30410",
+      "subdistrict": {
+        "th": "ลุงเขว้า",
+        "en": "Lung Khwao",
+        "slug": "lung-khwao"
+      },
+      "district": {
+        "th": "หนองบุญมาก",
+        "en": "Nong Bunnak",
+        "slug": "nong-bunnak"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30410"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-chan-04302207002"
+    }
+  }
+]

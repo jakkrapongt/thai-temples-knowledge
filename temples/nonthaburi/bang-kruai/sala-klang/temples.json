@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02120209001",
+    "name": {
+      "th": "วัดใหม่ผดุงเขต",
+      "en": "Wat Mai Phadung Khet"
+    },
+    "address": {
+      "en_full": "Moo 3, Sala Klang, Bang Kruai, Nonthaburi, 11130",
+      "th_full": "หมู่ 3 ศาลากลาง บางกรวย นนทบุรี 11130",
+      "subdistrict": {
+        "th": "ศาลากลาง",
+        "en": "Sala Klang",
+        "slug": "sala-klang"
+      },
+      "district": {
+        "th": "บางกรวย",
+        "en": "Bang Kruai",
+        "slug": "bang-kruai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-phadung-khet-02120209001"
+    }
+  },
+  {
+    "id": "02120209002",
+    "name": {
+      "th": "วัดป่ามณีกาญจน์",
+      "en": "Wat Pa Maneekarn"
+    },
+    "address": {
+      "en_full": "Moo 3, Sala Klang, Bang Kruai, Nonthaburi, 11130",
+      "th_full": "หมู่ 3 ศาลากลาง บางกรวย นนทบุรี 11130",
+      "subdistrict": {
+        "th": "ศาลากลาง",
+        "en": "Sala Klang",
+        "slug": "sala-klang"
+      },
+      "district": {
+        "th": "บางกรวย",
+        "en": "Bang Kruai",
+        "slug": "bang-kruai"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-maneekarn-02120209002"
+    }
+  }
+]

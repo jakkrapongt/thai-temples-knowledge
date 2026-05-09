@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04311502001",
+    "name": {
+      "th": "วัดโคกขมิ้น",
+      "en": "Wat Khok Khamin"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Khamin, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 3 โคกขมิ้น พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "โคกขมิ้น",
+        "en": "Khok Khamin",
+        "slug": "khok-khamin"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-khamin-04311502001"
+    }
+  },
+  {
+    "id": "04311502002",
+    "name": {
+      "th": "วัดตาพระ",
+      "en": "Wat Ban Ta Phra"
+    },
+    "address": {
+      "en_full": "Moo 13, Khok Khamin, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 13 โคกขมิ้น พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "โคกขมิ้น",
+        "en": "Khok Khamin",
+        "slug": "khok-khamin"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ta-phra-04311502002"
+    }
+  },
+  {
+    "id": "04311502003",
+    "name": {
+      "th": "วัดศรีสมบูรณ์",
+      "en": "Wat Ban Si Sombun"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Khamin, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 6 โคกขมิ้น พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "โคกขมิ้น",
+        "en": "Khok Khamin",
+        "slug": "khok-khamin"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-si-sombun-04311502003"
+    }
+  },
+  {
+    "id": "04311502004",
+    "name": {
+      "th": "วัดป่าหนองอุดม",
+      "en": "Wat Pa Nong Udom"
+    },
+    "address": {
+      "en_full": "Moo 15, Khok Khamin, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 15 โคกขมิ้น พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "โคกขมิ้น",
+        "en": "Khok Khamin",
+        "slug": "khok-khamin"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-udom-04311502004"
+    }
+  }
+]

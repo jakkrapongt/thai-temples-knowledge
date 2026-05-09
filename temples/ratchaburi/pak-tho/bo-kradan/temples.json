@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700809001",
+    "name": {
+      "th": "วัดวิมลมรรคาราม",
+      "en": "Wat Wimon Makkharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Kradan, Pak Tho, Ratchaburi, 70140",
+      "th_full": "หมู่ 4 บ่อกระดาน ปากท่อ ราชบุรี 70140",
+      "subdistrict": {
+        "th": "บ่อกระดาน",
+        "en": "Bo Kradan",
+        "slug": "bo-kradan"
+      },
+      "district": {
+        "th": "ปากท่อ",
+        "en": "Pak Tho",
+        "slug": "pak-tho"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wimon-makkharam-02700809001"
+    }
+  },
+  {
+    "id": "02700809002",
+    "name": {
+      "th": "วัดสุขวราราม",
+      "en": "Wat Sukkha Wararam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bo Kradan, Pak Tho, Ratchaburi, 70140",
+      "th_full": "หมู่ 2 บ่อกระดาน ปากท่อ ราชบุรี 70140",
+      "subdistrict": {
+        "th": "บ่อกระดาน",
+        "en": "Bo Kradan",
+        "slug": "bo-kradan"
+      },
+      "district": {
+        "th": "ปากท่อ",
+        "en": "Pak Tho",
+        "slug": "pak-tho"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukkha-wararam-02700809002"
+    }
+  }
+]

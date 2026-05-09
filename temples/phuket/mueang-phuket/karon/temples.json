@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05830108001",
+    "name": {
+      "th": "วัดกิตติสังฆาราม",
+      "en": "Wat Kitti Sangkharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Karon, Mueang Phuket, Phuket, 83100",
+      "th_full": "หมู่ 2 กะรน เมืองภูเก็ต ภูเก็ต 83100",
+      "subdistrict": {
+        "th": "กะรน",
+        "en": "Karon",
+        "slug": "karon"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kitti-sangkharam-05830108001"
+    }
+  },
+  {
+    "id": "05830108002",
+    "name": {
+      "th": "วัดสุวรรณคีรีเขต",
+      "en": "Wat Suwan Khiri Khet"
+    },
+    "address": {
+      "en_full": "Moo 1, Karon, Mueang Phuket, Phuket, 83100",
+      "th_full": "หมู่ 1 กะรน เมืองภูเก็ต ภูเก็ต 83100",
+      "subdistrict": {
+        "th": "กะรน",
+        "en": "Karon",
+        "slug": "karon"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khiri-khet-05830108002"
+    }
+  },
+  {
+    "id": "63283010001",
+    "name": {
+      "th": "วัดป่ายวนผึ้ง",
+      "en": "Wat Pa Yuan Phueng"
+    },
+    "address": {
+      "en_full": "Moo 1, Karon, Mueang Phuket, Phuket, 83100",
+      "th_full": "หมู่ 1 กะรน กะรน เมืองภูเก็ต ภูเก็ต 83100",
+      "subdistrict": {
+        "th": "กะรน",
+        "en": "Karon",
+        "slug": "karon"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-yuan-phueng-63283010001"
+    }
+  }
+]

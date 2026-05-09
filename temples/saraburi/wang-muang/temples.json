@@ -1,0 +1,890 @@
+[
+  {
+    "id": "02191201001",
+    "name": {
+      "th": "วัดหินซ้อนเหนือ",
+      "en": "Wat Hin Son Nuea"
+    },
+    "address": {
+      "en_full": "Moo 3, Salaeng Phan, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 3 แสลงพัน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "แสลงพัน",
+        "en": "Salaeng Phan",
+        "slug": "salaeng-phan"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hin-son-nuea-02191201001"
+    }
+  },
+  {
+    "id": "02191201002",
+    "name": {
+      "th": "วัดปึกสำโรง",
+      "en": "Wat Puek Samrong"
+    },
+    "address": {
+      "en_full": "Moo 2, Salaeng Phan, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 2 แสลงพัน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "แสลงพัน",
+        "en": "Salaeng Phan",
+        "slug": "salaeng-phan"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-puek-samrong-02191201002"
+    }
+  },
+  {
+    "id": "02191201003",
+    "name": {
+      "th": "วัดมณีโชติ",
+      "en": "Wat Mani Chot"
+    },
+    "address": {
+      "en_full": "Moo 1, Salaeng Phan, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 1 แสลงพัน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "แสลงพัน",
+        "en": "Salaeng Phan",
+        "slug": "salaeng-phan"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-chot-02191201003"
+    }
+  },
+  {
+    "id": "02191201004",
+    "name": {
+      "th": "วัดแสลงพัน",
+      "en": "Wat Salaeng Phan"
+    },
+    "address": {
+      "en_full": "Moo 4, Salaeng Phan, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 4 แสลงพัน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "แสลงพัน",
+        "en": "Salaeng Phan",
+        "slug": "salaeng-phan"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-salaeng-phan-02191201004"
+    }
+  },
+  {
+    "id": "02191201005",
+    "name": {
+      "th": "วัดหนองกรดสามัคคี",
+      "en": "Wat Nong Krot"
+    },
+    "address": {
+      "en_full": "Moo 5, Salaeng Phan, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 5 แสลงพัน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "แสลงพัน",
+        "en": "Salaeng Phan",
+        "slug": "salaeng-phan"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-krot-02191201005"
+    }
+  },
+  {
+    "id": "02191202001",
+    "name": {
+      "th": "วัดปากน้ำ",
+      "en": "Wat Pak Nam"
+    },
+    "address": {
+      "en_full": "Moo 3, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 3 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-nam-02191202001"
+    }
+  },
+  {
+    "id": "02191202002",
+    "name": {
+      "th": "วัดภิบาลวังม่วง",
+      "en": "Wat Aphiban Wang Muang"
+    },
+    "address": {
+      "en_full": "Moo 7, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 7 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aphiban-wang-muang-02191202002"
+    }
+  },
+  {
+    "id": "02191202003",
+    "name": {
+      "th": "วัดมณีขวัญชัย",
+      "en": "Wat Mani Khwan Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 1 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-khwan-chai-02191202003"
+    }
+  },
+  {
+    "id": "02191202004",
+    "name": {
+      "th": "วัดดงมะเกลือ",
+      "en": "Wat Dong Makluea"
+    },
+    "address": {
+      "en_full": "Moo 5, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 5 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-makluea-02191202004"
+    }
+  },
+  {
+    "id": "02191202005",
+    "name": {
+      "th": "วัดท่าระหัด",
+      "en": "Wat Tha Rahat Khong Kasem"
+    },
+    "address": {
+      "en_full": "Moo 8, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 8 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-rahat-khong-kasem-02191202005"
+    }
+  },
+  {
+    "id": "02191202006",
+    "name": {
+      "th": "วัดคำพราน",
+      "en": "Wat Kham Phran"
+    },
+    "address": {
+      "en_full": "Moo 2, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 2 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-phran-02191202006"
+    }
+  },
+  {
+    "id": "02191202007",
+    "name": {
+      "th": "วัดดงน้ำฉ่า",
+      "en": "Wat Dong Nam Cha"
+    },
+    "address": {
+      "en_full": "Moo 8, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 8 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-nam-cha-02191202007"
+    }
+  },
+  {
+    "id": "02191202008",
+    "name": {
+      "th": "วัดตะพานหิน",
+      "en": "Wat Taphan Hin"
+    },
+    "address": {
+      "en_full": "Moo 5, Kham Phran, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 5 คำพราน วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "คำพราน",
+        "en": "Kham Phran",
+        "slug": "kham-phran"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-taphan-hin-02191202008"
+    }
+  },
+  {
+    "id": "02191203001",
+    "name": {
+      "th": "วัดหลังเขา",
+      "en": "Wat Lang Khao Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 4 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lang-khao-wanaram-02191203001"
+    }
+  },
+  {
+    "id": "02191203002",
+    "name": {
+      "th": "วัดป่าลานหินดาด",
+      "en": "Wat Pa Lan Hin Dat"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 6 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-lan-hin-dat-02191203002"
+    }
+  },
+  {
+    "id": "02191203003",
+    "name": {
+      "th": "วัดวังม่วง",
+      "en": "Wat Wang Maung"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 5 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-maung-02191203003"
+    }
+  },
+  {
+    "id": "02191203004",
+    "name": {
+      "th": "วัดโป่งเก้ง",
+      "en": "Wat Pong Keng"
+    },
+    "address": {
+      "en_full": "Moo 10, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 10 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-keng-02191203004"
+    }
+  },
+  {
+    "id": "02191203005",
+    "name": {
+      "th": "วัดคลองมะเกลือ",
+      "en": "Wat Khlong Makluea Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 13, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 13 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-makluea-samakkhi-tham-02191203005"
+    }
+  },
+  {
+    "id": "02191203006",
+    "name": {
+      "th": "วัดซับกระทิง",
+      "en": "Wat Sap Krathing"
+    },
+    "address": {
+      "en_full": "Moo 7, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 7 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-krathing-02191203006"
+    }
+  },
+  {
+    "id": "02191203007",
+    "name": {
+      "th": "วัดหนองบอน",
+      "en": "Wat Nong To"
+    },
+    "address": {
+      "en_full": "Moo 9, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 9 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-to-02191203007"
+    }
+  },
+  {
+    "id": "02191203008",
+    "name": {
+      "th": "วัดวังยาง",
+      "en": "Wat Wang Yang"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 3 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-yang-02191203008"
+    }
+  },
+  {
+    "id": "02191203009",
+    "name": {
+      "th": "วัดหาดเล็บยาว",
+      "en": "Wat Hat Lep Yao"
+    },
+    "address": {
+      "en_full": "Moo 8, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 8 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-lep-yao-02191203009"
+    }
+  },
+  {
+    "id": "02191203010",
+    "name": {
+      "th": "วัดโป่งตะขบ",
+      "en": "Wat Pong Takhop"
+    },
+    "address": {
+      "en_full": "Moo 4, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 4 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-takhop-02191203010"
+    }
+  },
+  {
+    "id": "02191203011",
+    "name": {
+      "th": "วัดสวนมะเดื่อ",
+      "en": "Wat Suan Maduea Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 11, Wang Muang, Wang Muang, Saraburi, 18220",
+      "th_full": "หมู่ 11 วังม่วง วังม่วง สระบุรี 18220",
+      "subdistrict": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "district": {
+        "th": "วังม่วง",
+        "en": "Wang Muang",
+        "slug": "wang-muang"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-maduea-samakkhi-tham-02191203011"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02660611001",
+    "name": {
+      "th": "วัดวังแดง",
+      "en": "Wat Wang Daeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Nang, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 1 ท่านั่ง โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "ท่านั่ง",
+        "en": "Tha Nang",
+        "slug": "tha-nang"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-daeng-02660611001"
+    }
+  },
+  {
+    "id": "02660611002",
+    "name": {
+      "th": "วัดท่านั่ง",
+      "en": "Wat Tha Nang"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Nang, Pho Thale, Phichit, 66130",
+      "th_full": "หมู่ 4 ท่านั่ง โพทะเล พิจิตร 66130",
+      "subdistrict": {
+        "th": "ท่านั่ง",
+        "en": "Tha Nang",
+        "slug": "tha-nang"
+      },
+      "district": {
+        "th": "โพทะเล",
+        "en": "Pho Thale",
+        "slug": "pho-thale"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-nang-02660611002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02120407001",
+    "name": {
+      "th": "วัดพูนพิมลราช",
+      "en": "Wat Phun Phimonrat"
+    },
+    "address": {
+      "en_full": "Moo 4, Phimon Rat, Bang Bua Thong, Nonthaburi, 11110",
+      "th_full": "หมู่ 4 พิมลราช บางบัวทอง นนทบุรี 11110",
+      "subdistrict": {
+        "th": "พิมลราช",
+        "en": "Phimon Rat",
+        "slug": "phimon-rat"
+      },
+      "district": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phun-phimonrat-02120407001"
+    }
+  }
+]

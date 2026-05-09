@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140605001",
+    "name": {
+      "th": "วัดบางเคียนวิเชียรฉาย",
+      "en": "Wat Bang Khian Wichian Chai"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Krasan, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 7 บางกระสั้น บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บางกระสั้น",
+        "en": "Bang Krasan",
+        "slug": "bang-krasan"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khian-wichian-chai-02140605001"
+    }
+  },
+  {
+    "id": "02140605002",
+    "name": {
+      "th": "วัดคลองพุทรา",
+      "en": "Wat Khlong Phutsa"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Krasan, Bang Pa-in, Phra Nakhon Si Ayutthaya, 13160",
+      "th_full": "หมู่ 10 บางกระสั้น บางปะอิน พระนครศรีอยุธยา 13160",
+      "subdistrict": {
+        "th": "บางกระสั้น",
+        "en": "Bang Krasan",
+        "slug": "bang-krasan"
+      },
+      "district": {
+        "th": "บางปะอิน",
+        "en": "Bang Pa-in",
+        "slug": "bang-pa-in"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-phutsa-02140605002"
+    }
+  }
+]

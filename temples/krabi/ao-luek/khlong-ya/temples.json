@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05810508001",
+    "name": {
+      "th": "วัดเจริญราษฎร์ศรัทธา",
+      "en": "Wat Charoenrat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Ya, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 3 คลองยา อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "คลองยา",
+        "en": "Khlong Ya",
+        "slug": "khlong-ya"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoenrat-satthatham-05810508001"
+    }
+  },
+  {
+    "id": "05810508002",
+    "name": {
+      "th": "วัดนิคมวราราม",
+      "en": "Wat Nikhom Wararam"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Ya, Ao Luek, Krabi, 81110",
+      "th_full": "หมู่ 6 คลองยา อ่าวลึก กระบี่ 81110",
+      "subdistrict": {
+        "th": "คลองยา",
+        "en": "Khlong Ya",
+        "slug": "khlong-ya"
+      },
+      "district": {
+        "th": "อ่าวลึก",
+        "en": "Ao Luek",
+        "slug": "ao-luek"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-wararam-05810508002"
+    }
+  }
+]

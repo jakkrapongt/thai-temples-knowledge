@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04370702002",
+    "name": {
+      "th": "วัดโคกกลาง(เจริญจิต)",
+      "en": "Wat Khok Klang (Charoen Chit)"
+    },
+    "address": {
+      "en_full": "Moo 5, Khok Klang, Lue Amnat, Amnat Charoen, 37000",
+      "th_full": "หมู่ 5 โคกกลาง ลืออำนาจ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "โคกกลาง",
+        "en": "Khok Klang",
+        "slug": "khok-klang"
+      },
+      "district": {
+        "th": "ลืออำนาจ",
+        "en": "Lue Amnat",
+        "slug": "lue-amnat"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-klang-charoen-chit-04370702002"
+    }
+  },
+  {
+    "id": "04370707001",
+    "name": {
+      "th": "วัดกุลเชฎโฐ",
+      "en": "Wat Pa Kut Khet Tho"
+    },
+    "address": {
+      "en_full": "Khok Klang, Lue Amnat, Amnat Charoen, 37000",
+      "th_full": "โคกกลาง ลืออำนาจ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "โคกกลาง",
+        "en": "Khok Klang",
+        "slug": "khok-klang"
+      },
+      "district": {
+        "th": "ลืออำนาจ",
+        "en": "Lue Amnat",
+        "slug": "lue-amnat"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kut-khet-tho-04370707001"
+    }
+  },
+  {
+    "id": "63237070001",
+    "name": {
+      "th": "วัดป่าพรประสิทธิ์",
+      "en": "Wat Pa Phra Prasit"
+    },
+    "address": {
+      "en_full": "Moo 7, Khok Klang, Lue Amnat, Amnat Charoen, 37000",
+      "th_full": "หมู่ 7 ม่วง โคกกลาง ลืออำนาจ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "โคกกลาง",
+        "en": "Khok Klang",
+        "slug": "khok-klang"
+      },
+      "district": {
+        "th": "ลืออำนาจ",
+        "en": "Lue Amnat",
+        "slug": "lue-amnat"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phra-prasit-63237070001"
+    }
+  },
+  {
+    "id": "65237070001",
+    "name": {
+      "th": "วัดป่าเครือซูดแสงธรรม",
+      "en": "Wat Pa Khrua Sut Saeng Tham"
+    },
+    "address": {
+      "en_full": "Moo 10, Khok Klang, Lue Amnat, Amnat Charoen, 37000",
+      "th_full": "หมู่ 10 เครือซูด โคกกลาง ลืออำนาจ อำนาจเจริญ 37000",
+      "subdistrict": {
+        "th": "โคกกลาง",
+        "en": "Khok Klang",
+        "slug": "khok-klang"
+      },
+      "district": {
+        "th": "ลืออำนาจ",
+        "en": "Lue Amnat",
+        "slug": "lue-amnat"
+      },
+      "province": {
+        "th": "อำนาจเจริญ",
+        "en": "Amnat Charoen",
+        "slug": "amnat-charoen",
+        "code": "37"
+      },
+      "postal_code": "37000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khrua-sut-saeng-tham-65237070001"
+    }
+  }
+]

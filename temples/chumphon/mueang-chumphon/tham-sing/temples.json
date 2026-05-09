@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05860117001",
+    "name": {
+      "th": "วัดถ้ำสิงห์",
+      "en": "Wat Tham Sing"
+    },
+    "address": {
+      "en_full": "Moo 1, Tham Sing, Mueang Chumphon, Chumphon, 86100",
+      "th_full": "หมู่ 1 ถ้ำสิงห์ เมืองชุมพร ชุมพร 86100",
+      "subdistrict": {
+        "th": "ถ้ำสิงห์",
+        "en": "Tham Sing",
+        "slug": "tham-sing"
+      },
+      "district": {
+        "th": "เมืองชุมพร",
+        "en": "Mueang Chumphon",
+        "slug": "mueang-chumphon"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-sing-05860117001"
+    }
+  },
+  {
+    "id": "05860117002",
+    "name": {
+      "th": "วัดรัตนมงคล",
+      "en": "Wat Ratnmngkhl"
+    },
+    "address": {
+      "en_full": "Moo 5, Tham Sing, Mueang Chumphon, Chumphon, 86100",
+      "th_full": "หมู่ 5 ถ้ำสิงห์ เมืองชุมพร ชุมพร 86100",
+      "subdistrict": {
+        "th": "ถ้ำสิงห์",
+        "en": "Tham Sing",
+        "slug": "tham-sing"
+      },
+      "district": {
+        "th": "เมืองชุมพร",
+        "en": "Mueang Chumphon",
+        "slug": "mueang-chumphon"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ratnmngkhl-05860117002"
+    }
+  }
+]

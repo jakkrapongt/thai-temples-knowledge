@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03580201006",
+    "name": {
+      "th": "วัดประตูเมือง",
+      "en": "Wat Pratu Mueang"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Ngao, Khun Yuam, Mae Hong Son, 58140",
+      "th_full": "หมู่ 3 แม่เงา ขุนยวม แม่ฮ่องสอน 58140",
+      "subdistrict": {
+        "th": "แม่เงา",
+        "en": "Mae Ngao",
+        "slug": "mae-ngao"
+      },
+      "district": {
+        "th": "ขุนยวม",
+        "en": "Khun Yuam",
+        "slug": "khun-yuam"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pratu-mueang-03580201006"
+    }
+  },
+  {
+    "id": "03580202001",
+    "name": {
+      "th": "วัดต่อแพ",
+      "en": "Wat To Phae"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Ngao, Khun Yuam, Mae Hong Son, 58140",
+      "th_full": "หมู่ 1 แม่เงา ขุนยวม แม่ฮ่องสอน 58140",
+      "subdistrict": {
+        "th": "แม่เงา",
+        "en": "Mae Ngao",
+        "slug": "mae-ngao"
+      },
+      "district": {
+        "th": "ขุนยวม",
+        "en": "Khun Yuam",
+        "slug": "khun-yuam"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-to-phae-03580202001"
+    }
+  }
+]

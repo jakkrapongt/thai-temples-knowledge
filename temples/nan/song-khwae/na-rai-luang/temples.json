@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03551301001",
+    "name": {
+      "th": "วัดสองแคว",
+      "en": "Wat Song Khwae"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Rai Luang, Song Khwae, Nan, 55160",
+      "th_full": "หมู่ 5 นาไร่หลวง สองแคว น่าน 55160",
+      "subdistrict": {
+        "th": "นาไร่หลวง",
+        "en": "Na Rai Luang",
+        "slug": "na-rai-luang"
+      },
+      "district": {
+        "th": "สองแคว",
+        "en": "Song Khwae",
+        "slug": "song-khwae"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-khwae-03551301001"
+    }
+  },
+  {
+    "id": "03551301002",
+    "name": {
+      "th": "วัดหางทุ่ง",
+      "en": "Wat Hang Thung"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Rai Luang, Song Khwae, Nan, 55160",
+      "th_full": "หมู่ 3 นาไร่หลวง สองแคว น่าน 55160",
+      "subdistrict": {
+        "th": "นาไร่หลวง",
+        "en": "Na Rai Luang",
+        "slug": "na-rai-luang"
+      },
+      "district": {
+        "th": "สองแคว",
+        "en": "Song Khwae",
+        "slug": "song-khwae"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hang-thung-03551301002"
+    }
+  },
+  {
+    "id": "03551301003",
+    "name": {
+      "th": "วัดปางปุก",
+      "en": "Wat Pang Puk"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Rai Luang, Song Khwae, Nan, 55160",
+      "th_full": "หมู่ 2 นาไร่หลวง สองแคว น่าน 55160",
+      "subdistrict": {
+        "th": "นาไร่หลวง",
+        "en": "Na Rai Luang",
+        "slug": "na-rai-luang"
+      },
+      "district": {
+        "th": "สองแคว",
+        "en": "Song Khwae",
+        "slug": "song-khwae"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pang-puk-03551301003"
+    }
+  }
+]

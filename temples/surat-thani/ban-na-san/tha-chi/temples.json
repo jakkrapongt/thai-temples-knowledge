@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05841205001",
+    "name": {
+      "th": "วัดท่าเจริญ",
+      "en": "Wat Tha Charoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Chi, Ban Na San, Surat Thani, 84120",
+      "th_full": "หมู่ 2 นาลึก ท่าชี บ้านนาสาร สุราษฎร์ธานี 84120",
+      "subdistrict": {
+        "th": "ท่าชี",
+        "en": "Tha Chi",
+        "slug": "tha-chi"
+      },
+      "district": {
+        "th": "บ้านนาสาร",
+        "en": "Ban Na San",
+        "slug": "ban-na-san"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-charoen-05841205001"
+    }
+  },
+  {
+    "id": "05841205002",
+    "name": {
+      "th": "วัดชัยศรีรัตนธรรมาราม",
+      "en": "Wat Chai Si Rattana Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Chi, Ban Na San, Surat Thani, 84120",
+      "th_full": "หมู่ 6 ท่าชี บ้านนาสาร สุราษฎร์ธานี 84120",
+      "subdistrict": {
+        "th": "ท่าชี",
+        "en": "Tha Chi",
+        "slug": "tha-chi"
+      },
+      "district": {
+        "th": "บ้านนาสาร",
+        "en": "Ban Na San",
+        "slug": "ban-na-san"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-si-rattana-thammaram-05841205002"
+    }
+  }
+]

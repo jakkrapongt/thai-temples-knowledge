@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02610504001",
+    "name": {
+      "th": "วัดห้วยรอบ",
+      "en": "Wat Huai Rap"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Rop, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "หมู่ 2 ห้วยรอบ หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "ห้วยรอบ",
+        "en": "Huai Rop",
+        "slug": "huai-rop"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-rap-02610504001"
+    }
+  }
+]

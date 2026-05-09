@@ -1,0 +1,76 @@
+[
+  {
+    "id": "65212040001",
+    "name": {
+      "th": "วัดป่ามั่นเจริญบัวธรรม",
+      "en": "Wat Pa Man Charoen Bua Tham"
+    },
+    "address": {
+      "en_full": "Moo 14, Bang Bua Thong, Bang Bua Thong, Nonthaburi, 11110",
+      "th_full": "หมู่ 14 คลองลำรีล่าง บางบัวทอง บางบัวทอง นนทบุรี 11110",
+      "subdistrict": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "district": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-man-charoen-bua-tham-65212040001"
+    }
+  },
+  {
+    "id": "67112040001",
+    "name": {
+      "th": "วัดนันทาภิรตาราม",
+      "en": "Wat Nanthaphirataram"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Bua Thong, Bang Bua Thong, Nonthaburi, 11110",
+      "th_full": "หมู่ 8 คลองเจ๊ก บางบัวทอง บางบัวทอง นนทบุรี 11110",
+      "subdistrict": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "district": {
+        "th": "บางบัวทอง",
+        "en": "Bang Bua Thong",
+        "slug": "bang-bua-thong"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nanthaphirataram-67112040001"
+    }
+  }
+]

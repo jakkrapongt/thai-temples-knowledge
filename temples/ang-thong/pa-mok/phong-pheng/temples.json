@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150308001",
+    "name": {
+      "th": "วัดถนน",
+      "en": "Wat Tanon Suttaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Phong Pheng, Pa Mok, Ang Thong, 14130",
+      "th_full": "หมู่ 1 โผงเผง ป่าโมก อ่างทอง 14130",
+      "subdistrict": {
+        "th": "โผงเผง",
+        "en": "Phong Pheng",
+        "slug": "phong-pheng"
+      },
+      "district": {
+        "th": "ป่าโมก",
+        "en": "Pa Mok",
+        "slug": "pa-mok"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanon-suttaram-02150308001"
+    }
+  },
+  {
+    "id": "02150308002",
+    "name": {
+      "th": "วัดพิจารณ์โสภณ",
+      "en": "Wat Phichan Sophon"
+    },
+    "address": {
+      "en_full": "Moo 8, Phong Pheng, Pa Mok, Ang Thong, 14130",
+      "th_full": "หมู่ 8 โผงเผง ป่าโมก อ่างทอง 14130",
+      "subdistrict": {
+        "th": "โผงเผง",
+        "en": "Phong Pheng",
+        "slug": "phong-pheng"
+      },
+      "district": {
+        "th": "ป่าโมก",
+        "en": "Pa Mok",
+        "slug": "pa-mok"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phichan-sophon-02150308002"
+    }
+  }
+]

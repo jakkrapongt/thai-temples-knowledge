@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700713001",
+    "name": {
+      "th": "วัดเฉลิมอาสน์",
+      "en": "Wat Chaloem At"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Chumphon, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 2 ท่าชุมพล โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "ท่าชุมพล",
+        "en": "Tha Chumphon",
+        "slug": "tha-chumphon"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaloem-at-02700713001"
+    }
+  },
+  {
+    "id": "02700713002",
+    "name": {
+      "th": "วัดท่าหลวงพล",
+      "en": "Wat Tha Luang Phon"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Chumphon, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 6 ท่าชุมพล โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "ท่าชุมพล",
+        "en": "Tha Chumphon",
+        "slug": "tha-chumphon"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-luang-phon-02700713002"
+    }
+  },
+  {
+    "id": "02700713003",
+    "name": {
+      "th": "วัดชัยรัตน์",
+      "en": "Wat Chai Rat"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Chumphon, Photharam, Ratchaburi, 70120",
+      "th_full": "หมู่ 4 ท่าชุมพล โพธาราม ราชบุรี 70120",
+      "subdistrict": {
+        "th": "ท่าชุมพล",
+        "en": "Tha Chumphon",
+        "slug": "tha-chumphon"
+      },
+      "district": {
+        "th": "โพธาราม",
+        "en": "Photharam",
+        "slug": "photharam"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-rat-02700713003"
+    }
+  }
+]

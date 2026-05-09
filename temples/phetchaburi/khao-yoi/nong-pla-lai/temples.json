@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760205001",
+    "name": {
+      "th": "วัดเวฬุวนาราม (บ้านไผ่)",
+      "en": "Wat Werunaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Pla Lai, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 3 หนองปลาไหล เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "หนองปลาไหล",
+        "en": "Nong Pla Lai",
+        "slug": "nong-pla-lai"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-werunaram-02760205001"
+    }
+  },
+  {
+    "id": "02760205002",
+    "name": {
+      "th": "วัดหนองปลาไหล",
+      "en": "Wat Nong Pla Lai"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Pla Lai, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 2 หนองปลาไหล เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "หนองปลาไหล",
+        "en": "Nong Pla Lai",
+        "slug": "nong-pla-lai"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pla-lai-02760205002"
+    }
+  },
+  {
+    "id": "02760205003",
+    "name": {
+      "th": "วัดเขาสมอระบัง",
+      "en": "Wat Khao Samo Rabang"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Pla Lai, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 1 หนองปลาไหล เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "หนองปลาไหล",
+        "en": "Nong Pla Lai",
+        "slug": "nong-pla-lai"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-samo-rabang-02760205003"
+    }
+  }
+]

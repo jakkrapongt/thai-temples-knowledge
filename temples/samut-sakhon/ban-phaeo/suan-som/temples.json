@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02740311001",
+    "name": {
+      "th": "วัดสวนส้ม",
+      "en": "Wat Suan Som"
+    },
+    "address": {
+      "en_full": "Moo 2, Suan Som, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 2 สวนส้ม บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "สวนส้ม",
+        "en": "Suan Som",
+        "slug": "suan-som"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-som-02740311001"
+    }
+  },
+  {
+    "id": "02740311002",
+    "name": {
+      "th": "วัดศรีสินมา",
+      "en": "Wat Si Sin Ma"
+    },
+    "address": {
+      "en_full": "Moo 4, Suan Som, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 4 สวนส้ม บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "สวนส้ม",
+        "en": "Suan Som",
+        "slug": "suan-som"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sin-ma-02740311002"
+    }
+  },
+  {
+    "id": "02740311003",
+    "name": {
+      "th": "วัดเทพรัตนาราม",
+      "en": "Wat Thep Rattana Ram"
+    },
+    "address": {
+      "en_full": "Moo 1, Suan Som, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 1 สวนส้ม บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "สวนส้ม",
+        "en": "Suan Som",
+        "slug": "suan-som"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-rattana-ram-02740311003"
+    }
+  }
+]

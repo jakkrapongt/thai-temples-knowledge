@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02750210001",
+    "name": {
+      "th": "วัดโพธิ์งาม",
+      "en": "Wat Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Nok Khwaek, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 2 บางนกแขวก บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางนกแขวก",
+        "en": "Bang Nok Khwaek",
+        "slug": "bang-nok-khwaek"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-ngam-02750210001"
+    }
+  },
+  {
+    "id": "02750210002",
+    "name": {
+      "th": "วัดเจริญสุขาราม",
+      "en": "Wat Charoen Sukharam Worawihan"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Nok Khwaek, Bang Khonthi, Samut Songkhram, 75120",
+      "th_full": "หมู่ 5 บางนกแขวก บางคนที สมุทรสงคราม 75120",
+      "subdistrict": {
+        "th": "บางนกแขวก",
+        "en": "Bang Nok Khwaek",
+        "slug": "bang-nok-khwaek"
+      },
+      "district": {
+        "th": "บางคนที",
+        "en": "Bang Khonthi",
+        "slug": "bang-khonthi"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-sukharam-worawihan-02750210002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02220212001",
+    "name": {
+      "th": "วัดบ่อเวฬุวนาราม",
+      "en": "Wat Bo Welu Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Welu, Khlung, Chanthaburi, 22150",
+      "th_full": "หมู่ 1 บ่อเวฬุ ขลุง จันทบุรี 22150",
+      "subdistrict": {
+        "th": "บ่อเวฬุ",
+        "en": "Bo Welu",
+        "slug": "bo-welu"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-welu-wanaram-02220212001"
+    }
+  },
+  {
+    "id": "02220212003",
+    "name": {
+      "th": "วัดเขาทอง",
+      "en": "Wat Khao Thong"
+    },
+    "address": {
+      "en_full": "Moo 7, Bo Welu, Khlung, Chanthaburi, 22150",
+      "th_full": "หมู่ 7 บ่อเวฬุ ขลุง จันทบุรี 22150",
+      "subdistrict": {
+        "th": "บ่อเวฬุ",
+        "en": "Bo Welu",
+        "slug": "bo-welu"
+      },
+      "district": {
+        "th": "ขลุง",
+        "en": "Khlung",
+        "slug": "khlung"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-thong-02220212003"
+    }
+  }
+]

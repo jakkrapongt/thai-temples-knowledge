@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150407001",
+    "name": {
+      "th": "วัดข่อย",
+      "en": "Wat Khoi"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Rang Nok, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 1 โพธิ์รังนก โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "โพธิ์รังนก",
+        "en": "Pho Rang Nok",
+        "slug": "pho-rang-nok"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khoi-02150407001"
+    }
+  },
+  {
+    "id": "02150407002",
+    "name": {
+      "th": "วัดบุญเกิด",
+      "en": "Wat Bun Koet"
+    },
+    "address": {
+      "en_full": "Moo 3, Pho Rang Nok, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 3 โพธิ์รังนก โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "โพธิ์รังนก",
+        "en": "Pho Rang Nok",
+        "slug": "pho-rang-nok"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-koet-02150407002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03520507001",
+    "name": {
+      "th": "วัดปงมะโอ",
+      "en": "Wat Pong Ma-O"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban On, Ngao, Lampang, 52110",
+      "th_full": "หมู่ 4 บ้านอ้อน งาว ลำปาง 52110",
+      "subdistrict": {
+        "th": "บ้านอ้อน",
+        "en": "Ban On",
+        "slug": "ban-on"
+      },
+      "district": {
+        "th": "งาว",
+        "en": "Ngao",
+        "slug": "ngao"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-ma-o-03520507001"
+    }
+  },
+  {
+    "id": "03520507002",
+    "name": {
+      "th": "วัดแม่กวัก",
+      "en": "Wat Mae Kwak"
+    },
+    "address": {
+      "en_full": "128, Moo 7, Ban On, Ngao, Lampang, 52110",
+      "th_full": "128 หมู่ 7 แม่กวักดอนแก้ว บ้านอ้อน งาว ลำปาง 52110",
+      "subdistrict": {
+        "th": "บ้านอ้อน",
+        "en": "Ban On",
+        "slug": "ban-on"
+      },
+      "district": {
+        "th": "งาว",
+        "en": "Ngao",
+        "slug": "ngao"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-kwak-03520507002"
+    }
+  },
+  {
+    "id": "03520507003",
+    "name": {
+      "th": "วัดบ้านอ้อน",
+      "en": "Wat Ban On"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban On, Ngao, Lampang, 52110",
+      "th_full": "หมู่ 2 บ้านอ้อน งาว ลำปาง 52110",
+      "subdistrict": {
+        "th": "บ้านอ้อน",
+        "en": "Ban On",
+        "slug": "ban-on"
+      },
+      "district": {
+        "th": "งาว",
+        "en": "Ngao",
+        "slug": "ngao"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-on-03520507003"
+    }
+  }
+]

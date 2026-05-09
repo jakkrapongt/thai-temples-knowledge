@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190311001",
+    "name": {
+      "th": "วัดโคกมะตูม",
+      "en": "Wat Khok Matum"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Khai Nam, Nong Khae, Saraburi, 18140",
+      "th_full": "หมู่ 6 หนองไข่น้ำ หนองแค สระบุรี 18140",
+      "subdistrict": {
+        "th": "หนองไข่น้ำ",
+        "en": "Nong Khai Nam",
+        "slug": "nong-khai-nam"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-matum-02190311001"
+    }
+  },
+  {
+    "id": "02190311002",
+    "name": {
+      "th": "วัดใหญ่วันนา",
+      "en": "Wat Yai Bang Na"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Khai Nam, Nong Khae, Saraburi, 18140",
+      "th_full": "หมู่ 10 หนองไข่น้ำ หนองแค สระบุรี 18140",
+      "subdistrict": {
+        "th": "หนองไข่น้ำ",
+        "en": "Nong Khai Nam",
+        "slug": "nong-khai-nam"
+      },
+      "district": {
+        "th": "หนองแค",
+        "en": "Nong Khae",
+        "slug": "nong-khae"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-bang-na-02190311002"
+    }
+  }
+]

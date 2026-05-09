@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02610503001",
+    "name": {
+      "th": "วัดดอนกลอย",
+      "en": "Wat Don Kloi"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Kloi, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "หมู่ 5 ดอนกลอย หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "ดอนกลอย",
+        "en": "Don Kloi",
+        "slug": "don-kloi"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-kloi-02610503001"
+    }
+  },
+  {
+    "id": "02610503002",
+    "name": {
+      "th": "วัดเก้านิ้ว",
+      "en": "Wat Kao Nio"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Kloi, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "หมู่ 4 ดอนกลอย หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "ดอนกลอย",
+        "en": "Don Kloi",
+        "slug": "don-kloi"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kao-nio-02610503002"
+    }
+  },
+  {
+    "id": "02610503003",
+    "name": {
+      "th": "วัดสุทธาวาส",
+      "en": "Wat Suthawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Kloi, Nong Khayang, Uthai Thani, 61130",
+      "th_full": "หมู่ 3 ดอนกลอย หนองขาหย่าง อุทัยธานี 61130",
+      "subdistrict": {
+        "th": "ดอนกลอย",
+        "en": "Don Kloi",
+        "slug": "don-kloi"
+      },
+      "district": {
+        "th": "หนองขาหย่าง",
+        "en": "Nong Khayang",
+        "slug": "nong-khayang"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suthawat-02610503003"
+    }
+  }
+]

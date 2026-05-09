@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820704001",
+    "name": {
+      "th": "วัดคีรีวงก์",
+      "en": "Wat Khiri Wong"
+    },
+    "address": {
+      "en_full": "Moo 3, Tham Thonglang, Thap Put, Phangnga, 82180",
+      "th_full": "หมู่ 3 ไม้งาม ถ้ำทองหลาง ทับปุด พังงา 82180",
+      "subdistrict": {
+        "th": "ถ้ำทองหลาง",
+        "en": "Tham Thonglang",
+        "slug": "tham-thonglang"
+      },
+      "district": {
+        "th": "ทับปุด",
+        "en": "Thap Put",
+        "slug": "thap-put"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-wong-05820704001"
+    }
+  }
+]

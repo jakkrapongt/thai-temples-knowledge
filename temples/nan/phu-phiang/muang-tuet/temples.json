@@ -1,0 +1,187 @@
+[
+  {
+    "id": "03551401001",
+    "name": {
+      "th": "วัดพระธาตุแช่แห้ง",
+      "en": "Wat Phra That Chae Haeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Muang Tuet, Phu Phiang, Nan, 55000",
+      "th_full": "หมู่ 3 ม่วงตึ๊ด ภูเพียง น่าน 55000",
+      "subdistrict": {
+        "th": "ม่วงตึ๊ด",
+        "en": "Muang Tuet",
+        "slug": "muang-tuet"
+      },
+      "district": {
+        "th": "ภูเพียง",
+        "en": "Phu Phiang",
+        "slug": "phu-phiang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-chae-haeng-03551401001"
+    }
+  },
+  {
+    "id": "03551401002",
+    "name": {
+      "th": "วัดร้องตอง",
+      "en": "Wat Rong Tong"
+    },
+    "address": {
+      "en_full": "Moo 2, Muang Tuet, Phu Phiang, Nan, 55000",
+      "th_full": "หมู่ 2 ม่วงตึ๊ด ภูเพียง น่าน 55000",
+      "subdistrict": {
+        "th": "ม่วงตึ๊ด",
+        "en": "Muang Tuet",
+        "slug": "muang-tuet"
+      },
+      "district": {
+        "th": "ภูเพียง",
+        "en": "Phu Phiang",
+        "slug": "phu-phiang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-tong-03551401002"
+    }
+  },
+  {
+    "id": "03551401003",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "Wat Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 5, Muang Tuet, Phu Phiang, Nan, 55000",
+      "th_full": "หมู่ 5 ม่วงตึ๊ด ภูเพียง น่าน 55000",
+      "subdistrict": {
+        "th": "ม่วงตึ๊ด",
+        "en": "Muang Tuet",
+        "slug": "muang-tuet"
+      },
+      "district": {
+        "th": "ภูเพียง",
+        "en": "Phu Phiang",
+        "slug": "phu-phiang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bun-rueang-03551401003"
+    }
+  },
+  {
+    "id": "03551401004",
+    "name": {
+      "th": "วัดม่วงตึ๊ด",
+      "en": "Wat Muang Tuet"
+    },
+    "address": {
+      "en_full": "Moo 4, Muang Tuet, Phu Phiang, Nan, 55000",
+      "th_full": "หมู่ 4 ม่วงตึ๊ด ม่วงตึ๊ด ภูเพียง น่าน 55000",
+      "subdistrict": {
+        "th": "ม่วงตึ๊ด",
+        "en": "Muang Tuet",
+        "slug": "muang-tuet"
+      },
+      "district": {
+        "th": "ภูเพียง",
+        "en": "Phu Phiang",
+        "slug": "phu-phiang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-tuet-03551401004"
+    }
+  },
+  {
+    "id": "03551401005",
+    "name": {
+      "th": "วัดป่าหัด",
+      "en": "Wat Pa Hat"
+    },
+    "address": {
+      "en_full": "Moo 1, Muang Tuet, Phu Phiang, Nan, 55000",
+      "th_full": "หมู่ 1 ม่วงตึ๊ด ภูเพียง น่าน 55000",
+      "subdistrict": {
+        "th": "ม่วงตึ๊ด",
+        "en": "Muang Tuet",
+        "slug": "muang-tuet"
+      },
+      "district": {
+        "th": "ภูเพียง",
+        "en": "Phu Phiang",
+        "slug": "phu-phiang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-hat-03551401005"
+    }
+  }
+]

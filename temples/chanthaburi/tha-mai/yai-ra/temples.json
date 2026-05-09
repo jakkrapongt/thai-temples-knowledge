@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02220302001",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Yai Ra, Tha Mai, Chanthaburi, 22120",
+      "th_full": "ยายร้า ท่าใหม่ จันทบุรี 22120",
+      "subdistrict": {
+        "th": "ยายร้า",
+        "en": "Yai Ra",
+        "slug": "yai-ra"
+      },
+      "district": {
+        "th": "ท่าใหม่",
+        "en": "Tha Mai",
+        "slug": "tha-mai"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-02220302001"
+    }
+  }
+]

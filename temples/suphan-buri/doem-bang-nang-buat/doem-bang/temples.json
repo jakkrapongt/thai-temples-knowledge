@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720202001",
+    "name": {
+      "th": "วัดเดิมบาง",
+      "en": "Wat Doem Bang"
+    },
+    "address": {
+      "en_full": "Moo 1, Doem Bang, Doem Bang Nang Buat, Suphan Buri, 72120",
+      "th_full": "หมู่ 1 เดิมบาง เดิมบางนางบวช สุพรรณบุรี 72120",
+      "subdistrict": {
+        "th": "เดิมบาง",
+        "en": "Doem Bang",
+        "slug": "doem-bang"
+      },
+      "district": {
+        "th": "เดิมบางนางบวช",
+        "en": "Doem Bang Nang Buat",
+        "slug": "doem-bang-nang-buat"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doem-bang-02720202001"
+    }
+  },
+  {
+    "id": "02720202002",
+    "name": {
+      "th": "วัดท่าเตียน",
+      "en": "Wat Tha Tian"
+    },
+    "address": {
+      "en_full": "Moo 4, Doem Bang, Doem Bang Nang Buat, Suphan Buri, 72120",
+      "th_full": "หมู่ 4 เดิมบาง เดิมบางนางบวช สุพรรณบุรี 72120",
+      "subdistrict": {
+        "th": "เดิมบาง",
+        "en": "Doem Bang",
+        "slug": "doem-bang"
+      },
+      "district": {
+        "th": "เดิมบางนางบวช",
+        "en": "Doem Bang Nang Buat",
+        "slug": "doem-bang-nang-buat"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-tian-02720202002"
+    }
+  }
+]

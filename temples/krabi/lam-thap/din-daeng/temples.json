@@ -1,0 +1,39 @@
+[
+  {
+    "id": "65181070001",
+    "name": {
+      "th": "วัดถ้ำดินแดง",
+      "en": "Wat Tham Din Daeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Din Daeng, Lam Thap, Krabi, 81120",
+      "th_full": "หมู่ 1 นาปู ดินแดง ลำทับ กระบี่ 81120",
+      "subdistrict": {
+        "th": "ดินแดง",
+        "en": "Din Daeng",
+        "slug": "din-daeng"
+      },
+      "district": {
+        "th": "ลำทับ",
+        "en": "Lam Thap",
+        "slug": "lam-thap"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-din-daeng-65181070001"
+    }
+  }
+]

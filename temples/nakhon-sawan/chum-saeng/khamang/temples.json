@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02600311001",
+    "name": {
+      "th": "วัดฆะมัง",
+      "en": "Wat Khamang"
+    },
+    "address": {
+      "en_full": "Moo 5, Khamang, Chum Saeng, Nakhon Sawan, 60120",
+      "th_full": "หมู่ 5 ฆะมัง ชุมแสง นครสวรรค์ 60120",
+      "subdistrict": {
+        "th": "ฆะมัง",
+        "en": "Khamang",
+        "slug": "khamang"
+      },
+      "district": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khamang-02600311001"
+    }
+  },
+  {
+    "id": "02600311002",
+    "name": {
+      "th": "วัดพิกุล",
+      "en": "Wat Phikun"
+    },
+    "address": {
+      "en_full": "Moo 7, Khamang, Chum Saeng, Nakhon Sawan, 60120",
+      "th_full": "หมู่ 7 ฆะมัง ชุมแสง นครสวรรค์ 60120",
+      "subdistrict": {
+        "th": "ฆะมัง",
+        "en": "Khamang",
+        "slug": "khamang"
+      },
+      "district": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-02600311002"
+    }
+  },
+  {
+    "id": "02600311003",
+    "name": {
+      "th": "วัดแหลมยาง",
+      "en": "Wat Laem Yang"
+    },
+    "address": {
+      "en_full": "Moo 1, Khamang, Chum Saeng, Nakhon Sawan, 60120",
+      "th_full": "หมู่ 1 ฆะมัง ชุมแสง นครสวรรค์ 60120",
+      "subdistrict": {
+        "th": "ฆะมัง",
+        "en": "Khamang",
+        "slug": "khamang"
+      },
+      "district": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-yang-02600311003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04311505001",
+    "name": {
+      "th": "วัดบ้านสำโรง",
+      "en": "Wat Ban Samrong"
+    },
+    "address": {
+      "en_full": "Moo 5, Samrong, Phlapphla Chai, Buri Ram, 31250",
+      "th_full": "หมู่ 5 สำโรง พลับพลาชัย บุรีรัมย์ 31250",
+      "subdistrict": {
+        "th": "สำโรง",
+        "en": "Samrong",
+        "slug": "samrong"
+      },
+      "district": {
+        "th": "พลับพลาชัย",
+        "en": "Phlapphla Chai",
+        "slug": "phlapphla-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-samrong-04311505001"
+    }
+  }
+]

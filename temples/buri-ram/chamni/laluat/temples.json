@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04311805001",
+    "name": {
+      "th": "วัดละลวด",
+      "en": "Wat Lalun"
+    },
+    "address": {
+      "en_full": "Moo 6, Laluat, Chamni, Buri Ram, 31110",
+      "th_full": "หมู่ 6 ละลวด ชำนิ บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ละลวด",
+        "en": "Laluat",
+        "slug": "laluat"
+      },
+      "district": {
+        "th": "ชำนิ",
+        "en": "Chamni",
+        "slug": "chamni"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lalun-04311805001"
+    }
+  },
+  {
+    "id": "04311805002",
+    "name": {
+      "th": "วัดหนองพะอง",
+      "en": "Wat Nong Pha-Ong Chanthraram"
+    },
+    "address": {
+      "en_full": "Moo 2, Laluat, Chamni, Buri Ram, 31110",
+      "th_full": "หมู่ 2 ละลวด ชำนิ บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ละลวด",
+        "en": "Laluat",
+        "slug": "laluat"
+      },
+      "district": {
+        "th": "ชำนิ",
+        "en": "Chamni",
+        "slug": "chamni"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-pha-ong-chanthraram-04311805002"
+    }
+  }
+]

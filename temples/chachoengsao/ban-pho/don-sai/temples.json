@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240506001",
+    "name": {
+      "th": "วัดดอนทราย",
+      "en": "Wat Don Sai"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Sai, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 4 ดอนทราย บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "ดอนทราย",
+        "en": "Don Sai",
+        "slug": "don-sai"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sai-02240506001"
+    }
+  }
+]

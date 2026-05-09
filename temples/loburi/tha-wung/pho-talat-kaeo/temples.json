@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02160503001",
+    "name": {
+      "th": "วัดสนามไชย",
+      "en": "Wat Sanam Chai"
+    },
+    "address": {
+      "en_full": "Moo 3, Pho Talat Kaeo, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 3 โพตลาดแก้ว ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "โพตลาดแก้ว",
+        "en": "Pho Talat Kaeo",
+        "slug": "pho-talat-kaeo"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-chai-02160503001"
+    }
+  },
+  {
+    "id": "02160503002",
+    "name": {
+      "th": "วัดโพธิ์แก้ว",
+      "en": "Wat Pho Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Talat Kaeo, Tha Wung, Loburi, 15150",
+      "th_full": "หมู่ 1 โพตลาดแก้ว ท่าวุ้ง ลพบุรี 15150",
+      "subdistrict": {
+        "th": "โพตลาดแก้ว",
+        "en": "Pho Talat Kaeo",
+        "slug": "pho-talat-kaeo"
+      },
+      "district": {
+        "th": "ท่าวุ้ง",
+        "en": "Tha Wung",
+        "slug": "tha-wung"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-kaeo-02160503002"
+    }
+  }
+]

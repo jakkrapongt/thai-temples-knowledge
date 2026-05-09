@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02220101001",
+    "name": {
+      "th": "วัดโบสถ์เมือง",
+      "en": "Wat Bot Mueang"
+    },
+    "address": {
+      "en_full": "Talat, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "ตลาด เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-mueang-02220101001"
+    }
+  },
+  {
+    "id": "02220101002",
+    "name": {
+      "th": "วัดใหม่",
+      "en": "Wat Mai Mueang Chan"
+    },
+    "address": {
+      "en_full": "Talat, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "ตลาด เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-mueang-chan-02220101002"
+    }
+  },
+  {
+    "id": "02220101003",
+    "name": {
+      "th": "วัดป่าคลองกุ้ง",
+      "en": "Wat Pa Khlong Kung"
+    },
+    "address": {
+      "en_full": "Talat, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "ตลาด เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khlong-kung-02220101003"
+    }
+  },
+  {
+    "id": "02220101004",
+    "name": {
+      "th": "วัดตะบกเตี้ย",
+      "en": "Wat Tabok Tia"
+    },
+    "address": {
+      "en_full": "Moo 10, Talat, Mueang Chanthaburi, Chanthaburi, 22000",
+      "th_full": "หมู่ 10 ตลาด เมืองจันทบุรี จันทบุรี 22000",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "เมืองจันทบุรี",
+        "en": "Mueang Chanthaburi",
+        "slug": "mueang-chanthaburi"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tabok-tia-02220101004"
+    }
+  }
+]

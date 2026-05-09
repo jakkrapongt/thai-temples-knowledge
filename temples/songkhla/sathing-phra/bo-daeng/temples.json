@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900210001",
+    "name": {
+      "th": "วัดพิกุล",
+      "en": "Wat Phikun"
+    },
+    "address": {
+      "en_full": "Moo 6, Bo Daeng, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 6 บ่อแดง สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "บ่อแดง",
+        "en": "Bo Daeng",
+        "slug": "bo-daeng"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-05900210001"
+    }
+  },
+  {
+    "id": "05900210002",
+    "name": {
+      "th": "วัดบ่อแดง",
+      "en": "Wat Bo Daeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Daeng, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 3 บ่อแดง สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "บ่อแดง",
+        "en": "Bo Daeng",
+        "slug": "bo-daeng"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-daeng-05900210002"
+    }
+  },
+  {
+    "id": "05900210003",
+    "name": {
+      "th": "วัดวาส",
+      "en": "Wat Suphawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Bo Daeng, Sathing Phra, Songkhla, 90190",
+      "th_full": "หมู่ 2 บ่อแดง สทิงพระ สงขลา 90190",
+      "subdistrict": {
+        "th": "บ่อแดง",
+        "en": "Bo Daeng",
+        "slug": "bo-daeng"
+      },
+      "district": {
+        "th": "สทิงพระ",
+        "en": "Sathing Phra",
+        "slug": "sathing-phra"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suphawat-05900210003"
+    }
+  }
+]

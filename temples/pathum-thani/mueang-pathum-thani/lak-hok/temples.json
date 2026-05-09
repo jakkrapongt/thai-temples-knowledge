@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130114001",
+    "name": {
+      "th": "วัดรังสิต",
+      "en": "Wat Rangsit"
+    },
+    "address": {
+      "en_full": "Moo 7, Lak Hok, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 7 หลักหก เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "หลักหก",
+        "en": "Lak Hok",
+        "slug": "lak-hok"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rangsit-02130114001"
+    }
+  },
+  {
+    "id": "02130114002",
+    "name": {
+      "th": "วัดนาวง",
+      "en": "Wat Na Wong"
+    },
+    "address": {
+      "en_full": "Moo 1, Lak Hok, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 1 หลักหก เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "หลักหก",
+        "en": "Lak Hok",
+        "slug": "lak-hok"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-wong-02130114002"
+    }
+  }
+]

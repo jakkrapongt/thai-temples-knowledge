@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02710510001",
+    "name": {
+      "th": "วัดดอนตาลเสี้ยน",
+      "en": "Wat Don Tan Sian"
+    },
+    "address": {
+      "en_full": "Moo 5, Ulok Si Muen, Tha Maka, Kanchanaburi, 71130",
+      "th_full": "หมู่ 5 อุโลกสี่หมื่น ท่ามะกา กาญจนบุรี 71130",
+      "subdistrict": {
+        "th": "อุโลกสี่หมื่น",
+        "en": "Ulok Si Muen",
+        "slug": "ulok-si-muen"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tan-sian-02710510001"
+    }
+  },
+  {
+    "id": "02710510002",
+    "name": {
+      "th": "วัดผึ้งหลวง",
+      "en": "Wat Phueng Luang"
+    },
+    "address": {
+      "en_full": "Moo 3, Ulok Si Muen, Tha Maka, Kanchanaburi, 71130",
+      "th_full": "หมู่ 3 หนองซ่อนผึ้ง อุโลกสี่หมื่น ท่ามะกา กาญจนบุรี 71130",
+      "subdistrict": {
+        "th": "อุโลกสี่หมื่น",
+        "en": "Ulok Si Muen",
+        "slug": "ulok-si-muen"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phueng-luang-02710510002"
+    }
+  }
+]

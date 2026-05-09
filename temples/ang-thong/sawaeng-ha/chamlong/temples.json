@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150507001",
+    "name": {
+      "th": "วัดหัวสะแกออก",
+      "en": "Wat Hua Sakae Ok"
+    },
+    "address": {
+      "en_full": "Moo 3, Chamlong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 3 จำลอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "จำลอง",
+        "en": "Chamlong",
+        "slug": "chamlong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-sakae-ok-02150507001"
+    }
+  },
+  {
+    "id": "02150507002",
+    "name": {
+      "th": "วัดหัวสะแกตก",
+      "en": "Wat Hua Sakae Tok"
+    },
+    "address": {
+      "en_full": "Moo 4, Chamlong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 4 จำลอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "จำลอง",
+        "en": "Chamlong",
+        "slug": "chamlong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-sakae-tok-02150507002"
+    }
+  },
+  {
+    "id": "02150507003",
+    "name": {
+      "th": "วัดรัตนาราม",
+      "en": "Wat Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Chamlong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 2 จำลอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "จำลอง",
+        "en": "Chamlong",
+        "slug": "chamlong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rattanaram-02150507003"
+    }
+  }
+]

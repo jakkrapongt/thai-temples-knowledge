@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05850101001",
+    "name": {
+      "th": "วัดสุวรรณคีรีวิหาร",
+      "en": "Wat Suwan Khiri Wihan"
+    },
+    "address": {
+      "en_full": "Khao Niwet, Mueang Ranong, Ranong, 85000",
+      "th_full": "เขานิเวศน์ เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "เขานิเวศน์",
+        "en": "Khao Niwet",
+        "slug": "khao-niwet"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khiri-wihan-05850101001"
+    }
+  },
+  {
+    "id": "05850101002",
+    "name": {
+      "th": "วัดอุปนันทาราม",
+      "en": "Wat Uppanantharam"
+    },
+    "address": {
+      "en_full": "Khao Niwet, Mueang Ranong, Ranong, 85000",
+      "th_full": "เขานิเวศน์ เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "เขานิเวศน์",
+        "en": "Khao Niwet",
+        "slug": "khao-niwet"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uppanantharam-05850101002"
+    }
+  }
+]

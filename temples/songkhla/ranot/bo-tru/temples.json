@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900706001",
+    "name": {
+      "th": "วัดพระเจดีย์งาม",
+      "en": "Wat Phra Chedi Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bo Tru, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 2 บ่อตรุ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ่อตรุ",
+        "en": "Bo Tru",
+        "slug": "bo-tru"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-chedi-ngam-05900706001"
+    }
+  },
+  {
+    "id": "05900706002",
+    "name": {
+      "th": "วัดสีหยัง",
+      "en": "Wat Si Yang"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Tru, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 3 บ่อตรุ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ่อตรุ",
+        "en": "Bo Tru",
+        "slug": "bo-tru"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-yang-05900706002"
+    }
+  },
+  {
+    "id": "05900706003",
+    "name": {
+      "th": "วัดประดู่",
+      "en": "Wat Pradu"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Tru, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 3 บ่อตรุ ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "บ่อตรุ",
+        "en": "Bo Tru",
+        "slug": "bo-tru"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pradu-05900706003"
+    }
+  }
+]

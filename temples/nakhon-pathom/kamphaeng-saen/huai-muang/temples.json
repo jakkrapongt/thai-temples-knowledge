@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730211001",
+    "name": {
+      "th": "วัดท่าเสา",
+      "en": "Wat Tha Sao"
+    },
+    "address": {
+      "en_full": "Moo 9, Huai Muang, Kamphaeng Saen, Nakhon Pathom, 73180",
+      "th_full": "หมู่ 9 ห้วยม่วง กำแพงแสน นครปฐม 73180",
+      "subdistrict": {
+        "th": "ห้วยม่วง",
+        "en": "Huai Muang",
+        "slug": "huai-muang"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sao-02730211001"
+    }
+  },
+  {
+    "id": "02730211002",
+    "name": {
+      "th": "วัดปทุมทองสุทธาราม",
+      "en": "Wat Pathumthong suttharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Muang, Kamphaeng Saen, Nakhon Pathom, 73180",
+      "th_full": "หมู่ 5 ห้วยม่วง กำแพงแสน นครปฐม 73180",
+      "subdistrict": {
+        "th": "ห้วยม่วง",
+        "en": "Huai Muang",
+        "slug": "huai-muang"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathumthong-suttharam-02730211002"
+    }
+  }
+]

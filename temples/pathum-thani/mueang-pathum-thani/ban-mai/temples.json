@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02130102001",
+    "name": {
+      "th": "วัดเทียนถวาย",
+      "en": "Wat Thian Thawai"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Mai, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 2 บ้านใหม่ เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thian-thawai-02130102001"
+    }
+  },
+  {
+    "id": "02130102002",
+    "name": {
+      "th": "วัดดาวดึงษ์",
+      "en": "Wat Daowadueng"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Mai, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 5 บ้านใหม่ เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-daowadueng-02130102002"
+    }
+  },
+  {
+    "id": "02130102003",
+    "name": {
+      "th": "วัดเทพสรธรรมาราม",
+      "en": "Thepsorntammaram Temple"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Mai, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 3 บ้านใหม่ เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/thepsorntammaram-temple-02130102003"
+    }
+  },
+  {
+    "id": "67113010001",
+    "name": {
+      "th": "วัดกก",
+      "en": "Wat Kok"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Mai, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 2 คลองบางตะองค์ บ้านใหม่ เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บ้านใหม่",
+        "en": "Ban Mai",
+        "slug": "ban-mai"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kok-67113010001"
+    }
+  }
+]

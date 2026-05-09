@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150703001",
+    "name": {
+      "th": "วัดสามขาว",
+      "en": "Wat Sam Khao"
+    },
+    "address": {
+      "en_full": "Moo 2, Op Thom, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 2 อบทม สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "อบทม",
+        "en": "Op Thom",
+        "slug": "op-thom"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-khao-02150703001"
+    }
+  },
+  {
+    "id": "02150703002",
+    "name": {
+      "th": "วัดวงษ์สุวรรณ",
+      "en": "Wat Wong Suwan"
+    },
+    "address": {
+      "en_full": "Moo 6, Op Thom, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 6 อบทม สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "อบทม",
+        "en": "Op Thom",
+        "slug": "op-thom"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wong-suwan-02150703002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100508001",
+    "name": {
+      "th": "วัดศิริพงษ์ธรรมนิมิต",
+      "en": "Wat Siri Phong Thamnimit"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Raeng, Khet Bang Khen, Bangkok, 10220",
+      "th_full": "หมู่ 6 แขวง ท่าแร้ง เขต บางเขน กรุงเทพมหานคร 10220",
+      "subdistrict": {
+        "th": "แขวง ท่าแร้ง",
+        "en": "Tha Raeng",
+        "slug": "tha-raeng"
+      },
+      "district": {
+        "th": "เขต บางเขน",
+        "en": "Khet Bang Khen",
+        "slug": "khet-bang-khen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-phong-thamnimit-01100508001"
+    }
+  }
+]

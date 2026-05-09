@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720708001",
+    "name": {
+      "th": "วัดใหม่นพรัตน์",
+      "en": "Wat Mai Noppharat"
+    },
+    "address": {
+      "en_full": "Moo 1, Noen Phra Prang, Song Phi Nong, Suphan Buri, 72110",
+      "th_full": "หมู่ 1 เนินพระปรางค์ สองพี่น้อง สุพรรณบุรี 72110",
+      "subdistrict": {
+        "th": "เนินพระปรางค์",
+        "en": "Noen Phra Prang",
+        "slug": "noen-phra-prang"
+      },
+      "district": {
+        "th": "สองพี่น้อง",
+        "en": "Song Phi Nong",
+        "slug": "song-phi-nong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-noppharat-02720708001"
+    }
+  },
+  {
+    "id": "02720708002",
+    "name": {
+      "th": "วัดเนินพระปรางค์",
+      "en": "Wat Noen Maprang"
+    },
+    "address": {
+      "en_full": "Moo 4, Noen Phra Prang, Song Phi Nong, Suphan Buri, 72110",
+      "th_full": "หมู่ 4 เนินพระปรางค์ สองพี่น้อง สุพรรณบุรี 72110",
+      "subdistrict": {
+        "th": "เนินพระปรางค์",
+        "en": "Noen Phra Prang",
+        "slug": "noen-phra-prang"
+      },
+      "district": {
+        "th": "สองพี่น้อง",
+        "en": "Song Phi Nong",
+        "slug": "song-phi-nong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-maprang-02720708002"
+    }
+  }
+]

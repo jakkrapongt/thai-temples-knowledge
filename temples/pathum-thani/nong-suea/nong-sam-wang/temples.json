@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02130405001",
+    "name": {
+      "th": "วัดโปรยฝน",
+      "en": "Wat Proi Fon"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Sam Wang, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 12 หนองสามวัง หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "หนองสามวัง",
+        "en": "Nong Sam Wang",
+        "slug": "nong-sam-wang"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-proi-fon-02130405001"
+    }
+  },
+  {
+    "id": "02130405002",
+    "name": {
+      "th": "วัดสุนทริการาม",
+      "en": "Wat Suntharikaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Sam Wang, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 8 หนองสามวัง หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "หนองสามวัง",
+        "en": "Nong Sam Wang",
+        "slug": "nong-sam-wang"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suntharikaram-02130405002"
+    }
+  },
+  {
+    "id": "02130405003",
+    "name": {
+      "th": "วัดธรรมราษฎร์เจริญผล",
+      "en": "Wat Thammarat Charoen Phon"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Sam Wang, Nong Suea, Pathum Thani, 12170",
+      "th_full": "หมู่ 6 หนองสามวัง หนองเสือ ปทุมธานี 12170",
+      "subdistrict": {
+        "th": "หนองสามวัง",
+        "en": "Nong Sam Wang",
+        "slug": "nong-sam-wang"
+      },
+      "district": {
+        "th": "หนองเสือ",
+        "en": "Nong Suea",
+        "slug": "nong-suea"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thammarat-charoen-phon-02130405003"
+    }
+  }
+]

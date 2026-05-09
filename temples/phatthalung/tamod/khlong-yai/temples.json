@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05930403001",
+    "name": {
+      "th": "วัดพรุนายขาว",
+      "en": "Wat Phru Nai Khao"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Yai, Tamod, Phatthalung, 93160",
+      "th_full": "หมู่ 6 คลองใหญ่ ตะโหมด พัทลุง 93160",
+      "subdistrict": {
+        "th": "คลองใหญ่",
+        "en": "Khlong Yai",
+        "slug": "khlong-yai"
+      },
+      "district": {
+        "th": "ตะโหมด",
+        "en": "Tamod",
+        "slug": "tamod"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phru-nai-khao-05930403001"
+    }
+  }
+]

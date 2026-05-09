@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700501001",
+    "name": {
+      "th": "วัดดอนตูม",
+      "en": "Wat Don Tum"
+    },
+    "address": {
+      "en_full": "Ban Pong, Ban Pong, Ratchaburi, 70110",
+      "th_full": "บ้านโป่ง บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tum-02700501001"
+    }
+  },
+  {
+    "id": "02700501002",
+    "name": {
+      "th": "วัดบ้านโป่ง",
+      "en": "Wat Ban Pong"
+    },
+    "address": {
+      "en_full": "Ban Pong, Ban Pong, Ratchaburi, 70110",
+      "th_full": "บ้านโป่ง บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-pong-02700501002"
+    }
+  }
+]

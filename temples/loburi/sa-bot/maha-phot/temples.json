@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02160802001",
+    "name": {
+      "th": "วัดมหาโพธิ์",
+      "en": "Wat Pho Maha Pho"
+    },
+    "address": {
+      "en_full": "Moo 7, Maha Phot, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 7 มหาโพธิ สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "มหาโพธิ",
+        "en": "Maha Phot",
+        "slug": "maha-phot"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-maha-pho-02160802001"
+    }
+  },
+  {
+    "id": "02160802002",
+    "name": {
+      "th": "วัดบ้านคลอง (โพธิ์กลางบ้านคลอง)",
+      "en": "Wat Ban Khlong (Pho Klang Ban Khlong)"
+    },
+    "address": {
+      "en_full": "Moo 6, Maha Phot, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 6 มหาโพธิ สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "มหาโพธิ",
+        "en": "Maha Phot",
+        "slug": "maha-phot"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khlong-pho-klang-ban-khlong-02160802002"
+    }
+  },
+  {
+    "id": "02160802003",
+    "name": {
+      "th": "วัดกระดานเลื่อน",
+      "en": "Wat Kradan Luean"
+    },
+    "address": {
+      "en_full": "Moo 5, Maha Phot, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 5 มหาโพธิ สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "มหาโพธิ",
+        "en": "Maha Phot",
+        "slug": "maha-phot"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kradan-luean-02160802003"
+    }
+  },
+  {
+    "id": "02160802008",
+    "name": {
+      "th": "วัดหนองกระทุ่ม",
+      "en": "Wat Nong Krathum"
+    },
+    "address": {
+      "en_full": "Moo 9, Maha Phot, Sa Bot, Loburi, 15240",
+      "th_full": "หมู่ 9 มหาโพธิ สระโบสถ์ ลพบุรี 15240",
+      "subdistrict": {
+        "th": "มหาโพธิ",
+        "en": "Maha Phot",
+        "slug": "maha-phot"
+      },
+      "district": {
+        "th": "สระโบสถ์",
+        "en": "Sa Bot",
+        "slug": "sa-bot"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-krathum-02160802008"
+    }
+  }
+]

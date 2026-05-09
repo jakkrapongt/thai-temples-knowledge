@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720107001",
+    "name": {
+      "th": "วัดดอนตาล",
+      "en": "Wat Don Tan"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Tan, Mueang Suphan Buri, Suphan Buri, 72000",
+      "th_full": "หมู่ 1 ดอนตาล เมืองสุพรรณบุรี สุพรรณบุรี 72000",
+      "subdistrict": {
+        "th": "ดอนตาล",
+        "en": "Don Tan",
+        "slug": "don-tan"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tan-02720107001"
+    }
+  },
+  {
+    "id": "02720107002",
+    "name": {
+      "th": "วัดไผ่เกาะโพธิ์งาม",
+      "en": "Wat Phai Ko Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Tan, Mueang Suphan Buri, Suphan Buri, 72000",
+      "th_full": "หมู่ 4 ดอนตาล เมืองสุพรรณบุรี สุพรรณบุรี 72000",
+      "subdistrict": {
+        "th": "ดอนตาล",
+        "en": "Don Tan",
+        "slug": "don-tan"
+      },
+      "district": {
+        "th": "เมืองสุพรรณบุรี",
+        "en": "Mueang Suphan Buri",
+        "slug": "mueang-suphan-buri"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-ko-pho-ngam-02720107002"
+    }
+  }
+]

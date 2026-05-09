@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02720710001",
+    "name": {
+      "th": "วัดสองพี่น้อง",
+      "en": "Wat Song Phi Nong"
+    },
+    "address": {
+      "en_full": "Moo 3, Ton Tan, Song Phi Nong, Suphan Buri, 72110",
+      "th_full": "หมู่ 3 ต้นตาล สองพี่น้อง สุพรรณบุรี 72110",
+      "subdistrict": {
+        "th": "ต้นตาล",
+        "en": "Ton Tan",
+        "slug": "ton-tan"
+      },
+      "district": {
+        "th": "สองพี่น้อง",
+        "en": "Song Phi Nong",
+        "slug": "song-phi-nong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72110"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-phi-nong-02720710001"
+    }
+  },
+  {
+    "id": "02720710002",
+    "name": {
+      "th": "วัดโคกงูเห่า",
+      "en": "Wat Khok Ngu Hao"
+    },
+    "address": {
+      "en_full": "Moo 5, Ton Tan, Song Phi Nong, Suphan Buri, 72110",
+      "th_full": "หมู่ 5 ต้นตาล สองพี่น้อง สุพรรณบุรี 72110",
+      "subdistrict": {
+        "th": "ต้นตาล",
+        "en": "Ton Tan",
+        "slug": "ton-tan"
+      },
+      "district": {
+        "th": "สองพี่น้อง",
+        "en": "Song Phi Nong",
+        "slug": "song-phi-nong"
+      },
+      "province": {
+        "th": "สุพรรณบุรี",
+        "en": "Suphan Buri",
+        "slug": "suphan-buri",
+        "code": "72"
+      },
+      "postal_code": "72110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-ngu-hao-02720710002"
+    }
+  }
+]

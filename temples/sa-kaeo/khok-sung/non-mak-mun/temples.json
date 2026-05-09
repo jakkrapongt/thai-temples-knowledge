@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04270803001",
+    "name": {
+      "th": "วัดหนองจาน",
+      "en": "Wat Nong Khai"
+    },
+    "address": {
+      "en_full": "Moo 3, Non Mak Mun, Khok Sung, Sa Kaeo, 27120",
+      "th_full": "หมู่ 3 โนนหมากมุ่น โคกสูง สระแก้ว 27120",
+      "subdistrict": {
+        "th": "โนนหมากมุ่น",
+        "en": "Non Mak Mun",
+        "slug": "non-mak-mun"
+      },
+      "district": {
+        "th": "โคกสูง",
+        "en": "Khok Sung",
+        "slug": "khok-sung"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khai-04270803001"
+    }
+  },
+  {
+    "id": "04270803002",
+    "name": {
+      "th": "วัดอรัญญิการาม",
+      "en": "Wat Aranyikaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Non Mak Mun, Khok Sung, Sa Kaeo, 27120",
+      "th_full": "หมู่ 1 โนนหมากมุ่น โคกสูง สระแก้ว 27120",
+      "subdistrict": {
+        "th": "โนนหมากมุ่น",
+        "en": "Non Mak Mun",
+        "slug": "non-mak-mun"
+      },
+      "district": {
+        "th": "โคกสูง",
+        "en": "Khok Sung",
+        "slug": "khok-sung"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyikaram-04270803002"
+    }
+  },
+  {
+    "id": "04270803003",
+    "name": {
+      "th": "วัดอ่างศิลา",
+      "en": "Wat Ang Sila Sena Rat Uthit"
+    },
+    "address": {
+      "en_full": "Moo 5, Non Mak Mun, Khok Sung, Sa Kaeo, 27120",
+      "th_full": "หมู่ 5 โนนหมากมุ่น โคกสูง สระแก้ว 27120",
+      "subdistrict": {
+        "th": "โนนหมากมุ่น",
+        "en": "Non Mak Mun",
+        "slug": "non-mak-mun"
+      },
+      "district": {
+        "th": "โคกสูง",
+        "en": "Khok Sung",
+        "slug": "khok-sung"
+      },
+      "province": {
+        "th": "สระแก้ว",
+        "en": "Sa Kaeo",
+        "slug": "sa-kaeo",
+        "code": "27"
+      },
+      "postal_code": "27120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ang-sila-sena-rat-uthit-04270803003"
+    }
+  }
+]

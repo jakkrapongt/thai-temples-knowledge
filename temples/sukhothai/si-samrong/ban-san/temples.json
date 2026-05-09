@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640609001",
+    "name": {
+      "th": "วัดหนองเรียง",
+      "en": "Wat Nong Riang"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban San, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 7 บ้านซ่าน ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "บ้านซ่าน",
+        "en": "Ban San",
+        "slug": "ban-san"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-riang-03640609001"
+    }
+  },
+  {
+    "id": "03640611001",
+    "name": {
+      "th": "วัดบ้านซ่าน",
+      "en": "Wat Ban San"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban San, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 2 บ้านซ่าน ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "บ้านซ่าน",
+        "en": "Ban San",
+        "slug": "ban-san"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-san-03640611001"
+    }
+  },
+  {
+    "id": "03640611002",
+    "name": {
+      "th": "วัดปากคลองแดน",
+      "en": "Wat Pak Khlong Daen"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban San, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 8 บ้านซ่าน ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "บ้านซ่าน",
+        "en": "Ban San",
+        "slug": "ban-san"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khlong-daen-03640611002"
+    }
+  }
+]

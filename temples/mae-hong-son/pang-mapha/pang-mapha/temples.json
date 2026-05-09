@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03580702001",
+    "name": {
+      "th": "วัดแม่ละนา",
+      "en": "Wat Mae Lana"
+    },
+    "address": {
+      "en_full": "Moo 1, Pang Mapha, Pang Mapha, Mae Hong Son, 58150",
+      "th_full": "หมู่ 1 ปางมะผ้า ปางมะผ้า แม่ฮ่องสอน 58150",
+      "subdistrict": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "district": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-lana-03580702001"
+    }
+  },
+  {
+    "id": "03580702002",
+    "name": {
+      "th": "วัดปางคาม",
+      "en": "Wat Pung Yam"
+    },
+    "address": {
+      "en_full": "Moo 2, Pang Mapha, Pang Mapha, Mae Hong Son, 58150",
+      "th_full": "หมู่ 2 ปางมะผ้า ปางมะผ้า แม่ฮ่องสอน 58150",
+      "subdistrict": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "district": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pung-yam-03580702002"
+    }
+  }
+]

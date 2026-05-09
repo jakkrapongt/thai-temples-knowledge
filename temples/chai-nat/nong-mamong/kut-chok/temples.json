@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02180704001",
+    "name": {
+      "th": "วัดบ้านทับ",
+      "en": "Wat Ban Tha"
+    },
+    "address": {
+      "en_full": "Moo 3, Kut Chok, Nong Mamong, Chai Nat, 17120",
+      "th_full": "หมู่ 3 กุดจอก หนองมะโมง ชัยนาท 17120",
+      "subdistrict": {
+        "th": "กุดจอก",
+        "en": "Kut Chok",
+        "slug": "kut-chok"
+      },
+      "district": {
+        "th": "หนองมะโมง",
+        "en": "Nong Mamong",
+        "slug": "nong-mamong"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tha-02180704001"
+    }
+  },
+  {
+    "id": "02180704002",
+    "name": {
+      "th": "วัดศรีสโมสร",
+      "en": "Wat Si Samoson"
+    },
+    "address": {
+      "en_full": "Moo 1, Kut Chok, Nong Mamong, Chai Nat, 17120",
+      "th_full": "หมู่ 1 กุดจอก หนองมะโมง ชัยนาท 17120",
+      "subdistrict": {
+        "th": "กุดจอก",
+        "en": "Kut Chok",
+        "slug": "kut-chok"
+      },
+      "district": {
+        "th": "หนองมะโมง",
+        "en": "Nong Mamong",
+        "slug": "nong-mamong"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-samoson-02180704002"
+    }
+  },
+  {
+    "id": "02180704003",
+    "name": {
+      "th": "วัดดงพระเจดีย์",
+      "en": "Wat Dong Pra Chedi Thammataram"
+    },
+    "address": {
+      "en_full": "Moo 2, Kut Chok, Nong Mamong, Chai Nat, 17120",
+      "th_full": "หมู่ 2 กุดจอก หนองมะโมง ชัยนาท 17120",
+      "subdistrict": {
+        "th": "กุดจอก",
+        "en": "Kut Chok",
+        "slug": "kut-chok"
+      },
+      "district": {
+        "th": "หนองมะโมง",
+        "en": "Nong Mamong",
+        "slug": "nong-mamong"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-pra-chedi-thammataram-02180704003"
+    }
+  },
+  {
+    "id": "02180704004",
+    "name": {
+      "th": "วัดหนองขนาก",
+      "en": "Wat Nong Khanak "
+    },
+    "address": {
+      "en_full": "Moo 4, Kut Chok, Nong Mamong, Chai Nat, 17120",
+      "th_full": "หมู่ 4 กุดจอก หนองมะโมง ชัยนาท 17120",
+      "subdistrict": {
+        "th": "กุดจอก",
+        "en": "Kut Chok",
+        "slug": "kut-chok"
+      },
+      "district": {
+        "th": "หนองมะโมง",
+        "en": "Nong Mamong",
+        "slug": "nong-mamong"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khanak-02180704004"
+    }
+  }
+]

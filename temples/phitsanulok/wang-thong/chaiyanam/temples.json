@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03650810001",
+    "name": {
+      "th": "วัดเกาะแก้วประชานุรักษ์",
+      "en": "Wat Ko Kaeo Prachanurak"
+    },
+    "address": {
+      "en_full": "Moo 2, Chaiyanam, Wang Thong, Phitsanulok, 65130",
+      "th_full": "หมู่ 2 ชัยนาม วังทอง พิษณุโลก 65130",
+      "subdistrict": {
+        "th": "ชัยนาม",
+        "en": "Chaiyanam",
+        "slug": "chaiyanam"
+      },
+      "district": {
+        "th": "วังทอง",
+        "en": "Wang Thong",
+        "slug": "wang-thong"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-kaeo-prachanurak-03650810001"
+    }
+  },
+  {
+    "id": "03650810002",
+    "name": {
+      "th": "วัดไชยนาม",
+      "en": "Wat Chai Nam"
+    },
+    "address": {
+      "en_full": "Moo 1, Chaiyanam, Wang Thong, Phitsanulok, 65130",
+      "th_full": "หมู่ 1 ชัยนาม วังทอง พิษณุโลก 65130",
+      "subdistrict": {
+        "th": "ชัยนาม",
+        "en": "Chaiyanam",
+        "slug": "chaiyanam"
+      },
+      "district": {
+        "th": "วังทอง",
+        "en": "Wang Thong",
+        "slug": "wang-thong"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-nam-03650810002"
+    }
+  },
+  {
+    "id": "03650810003",
+    "name": {
+      "th": "วัดบึงพร้าว",
+      "en": "wat beungproa"
+    },
+    "address": {
+      "en_full": "Moo 3, Chaiyanam, Wang Thong, Phitsanulok, 65130",
+      "th_full": "หมู่ 3 ชัยนาม วังทอง พิษณุโลก 65130",
+      "subdistrict": {
+        "th": "ชัยนาม",
+        "en": "Chaiyanam",
+        "slug": "chaiyanam"
+      },
+      "district": {
+        "th": "วังทอง",
+        "en": "Wang Thong",
+        "slug": "wang-thong"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-beungproa-03650810003"
+    }
+  }
+]

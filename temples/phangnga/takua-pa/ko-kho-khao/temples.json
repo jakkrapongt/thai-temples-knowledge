@@ -1,0 +1,39 @@
+[
+  {
+    "id": "67182050001",
+    "name": {
+      "th": "วัดกันตาดาราม",
+      "en": "Wat Kantataram"
+    },
+    "address": {
+      "en_full": "Moo 3, Ko Kho Khao, Takua Pa, Phangnga, 82190",
+      "th_full": "หมู่ 3 ปากเกาะ เกาะคอเขา ตะกั่วป่า พังงา 82190",
+      "subdistrict": {
+        "th": "เกาะคอเขา",
+        "en": "Ko Kho Khao",
+        "slug": "ko-kho-khao"
+      },
+      "district": {
+        "th": "ตะกั่วป่า",
+        "en": "Takua Pa",
+        "slug": "takua-pa"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kantataram-67182050001"
+    }
+  }
+]

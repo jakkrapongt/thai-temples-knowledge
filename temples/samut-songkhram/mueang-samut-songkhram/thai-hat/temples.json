@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02750106001",
+    "name": {
+      "th": "วัดวชิรคาม",
+      "en": "Wat Wachirakham"
+    },
+    "address": {
+      "en_full": "Moo 4, Thai Hat, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 4 ท้ายหาด เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "ท้ายหาด",
+        "en": "Thai Hat",
+        "slug": "thai-hat"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wachirakham-02750106001"
+    }
+  },
+  {
+    "id": "02750106002",
+    "name": {
+      "th": "วัดท้ายหาด",
+      "en": "Wat Thai Hat"
+    },
+    "address": {
+      "en_full": "Moo 3, Thai Hat, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 3 ท้ายหาด เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "ท้ายหาด",
+        "en": "Thai Hat",
+        "slug": "thai-hat"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-hat-02750106002"
+    }
+  }
+]

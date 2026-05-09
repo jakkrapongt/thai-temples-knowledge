@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04470116001",
+    "name": {
+      "th": "วัดหนองบัวใหญ่",
+      "en": "Wat Thung Son Tio Tho"
+    },
+    "address": {
+      "en_full": "Moo 1, That Na Weng, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 1 ธาตุนาเวง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุนาเวง",
+        "en": "That Na Weng",
+        "slug": "that-na-weng"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-son-tio-tho-04470116001"
+    }
+  },
+  {
+    "id": "04470116002",
+    "name": {
+      "th": "วัดบ้านดงพัฒนา",
+      "en": "Wat Ban Dong Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 4, That Na Weng, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 4 ธาตุนาเวง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุนาเวง",
+        "en": "That Na Weng",
+        "slug": "that-na-weng"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dong-phatthana-04470116002"
+    }
+  },
+  {
+    "id": "04470116003",
+    "name": {
+      "th": "วัดอัมลการาม",
+      "en": "Wat Amlakaram"
+    },
+    "address": {
+      "en_full": "Moo 5, That Na Weng, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 5 ธาตุนาเวง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "ธาตุนาเวง",
+        "en": "That Na Weng",
+        "slug": "that-na-weng"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amlakaram-04470116003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01101801001",
+    "name": {
+      "th": "วัดพิชยญาติการาม",
+      "en": "Wat Phichai Yat"
+    },
+    "address": {
+      "en_full": "Somdet Chao Phraya, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง สมเด็จเจ้าพระยา เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง สมเด็จเจ้าพระยา",
+        "en": "Somdet Chao Phraya",
+        "slug": "somdet-chao-phraya"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phichai-yat-01101801001"
+    }
+  },
+  {
+    "id": "01101801002",
+    "name": {
+      "th": "วัดอนงคาราม",
+      "en": "Wat Anongkharam"
+    },
+    "address": {
+      "en_full": "Somdet Chao Phraya, Khlong San, Bangkok, 10600",
+      "th_full": "แขวง สมเด็จเจ้าพระยา เขต คลองสาน กรุงเทพมหานคร 10600",
+      "subdistrict": {
+        "th": "แขวง สมเด็จเจ้าพระยา",
+        "en": "Somdet Chao Phraya",
+        "slug": "somdet-chao-phraya"
+      },
+      "district": {
+        "th": "เขต คลองสาน",
+        "en": "Khlong San",
+        "slug": "khlong-san"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10600"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anongkharam-01101801002"
+    }
+  }
+]

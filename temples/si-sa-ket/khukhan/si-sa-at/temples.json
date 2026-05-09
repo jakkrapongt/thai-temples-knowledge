@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04330528001",
+    "name": {
+      "th": "วัดศรีสะอาด",
+      "en": "Wat Si Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Sa-at, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 1 ศรีสะอาด ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ศรีสะอาด",
+        "en": "Si Sa-at",
+        "slug": "si-sa-at"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sa-at-04330528001"
+    }
+  },
+  {
+    "id": "04330528002",
+    "name": {
+      "th": "วัดทุ่งบังอิงวิหาร",
+      "en": "Wat Thung Bang Ing Wihan"
+    },
+    "address": {
+      "en_full": "Moo 8, Si Sa-at, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 8 ศรีสะอาด ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ศรีสะอาด",
+        "en": "Si Sa-at",
+        "slug": "si-sa-at"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-bang-ing-wihan-04330528002"
+    }
+  },
+  {
+    "id": "68133050003",
+    "name": {
+      "th": "วัดภูมิร่มเย็น",
+      "en": "Wat Phum Rom Yen"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Sa-at, Khukhan, Si Sa Ket, 33140",
+      "th_full": "หมู่ 2 ภูมิร่มเย็น ศรีสะอาด ขุขันธ์ ศรีสะเกษ 33140",
+      "subdistrict": {
+        "th": "ศรีสะอาด",
+        "en": "Si Sa-at",
+        "slug": "si-sa-at"
+      },
+      "district": {
+        "th": "ขุขันธ์",
+        "en": "Khukhan",
+        "slug": "khukhan"
+      },
+      "province": {
+        "th": "ศรีสะเกษ",
+        "en": "Si Sa Ket",
+        "slug": "si-sa-ket",
+        "code": "33"
+      },
+      "postal_code": "33140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phum-rom-yen-68133050003"
+    }
+  }
+]

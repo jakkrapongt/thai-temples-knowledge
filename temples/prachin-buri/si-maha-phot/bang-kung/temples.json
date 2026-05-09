@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02250805001",
+    "name": {
+      "th": "วัดบุพพาราม",
+      "en": "Wat Buppharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Kung, Si Maha Phot, Prachin Buri, 25140",
+      "th_full": "หมู่ 1 บางกุ้ง ศรีมหาโพธิ ปราจีนบุรี 25140",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "ศรีมหาโพธิ",
+        "en": "Si Maha Phot",
+        "slug": "si-maha-phot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-buppharam-02250805001"
+    }
+  },
+  {
+    "id": "02250805003",
+    "name": {
+      "th": "วัดอัมพวันครุฑธาวาส",
+      "en": "Wat Amphawan Khrutthawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kung, Si Maha Phot, Prachin Buri, 25140",
+      "th_full": "หมู่ 4 บางกุ้ง ศรีมหาโพธิ ปราจีนบุรี 25140",
+      "subdistrict": {
+        "th": "บางกุ้ง",
+        "en": "Bang Kung",
+        "slug": "bang-kung"
+      },
+      "district": {
+        "th": "ศรีมหาโพธิ",
+        "en": "Si Maha Phot",
+        "slug": "si-maha-phot"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-khrutthawat-02250805003"
+    }
+  }
+]

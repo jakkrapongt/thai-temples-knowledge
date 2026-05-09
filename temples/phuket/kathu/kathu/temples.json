@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05830201001",
+    "name": {
+      "th": "วัดกะทู้",
+      "en": "Wat Kathu"
+    },
+    "address": {
+      "en_full": "Moo 4, Kathu, Kathu, Phuket, 83120",
+      "th_full": "หมู่ 4 กะทู้ กะทู้ ภูเก็ต 83120",
+      "subdistrict": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "district": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kathu-05830201001"
+    }
+  },
+  {
+    "id": "05830201002",
+    "name": {
+      "th": "วัดอนุภาษกฤษฎาราม",
+      "en": "Wat Anuphat Kritsadaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Kathu, Kathu, Phuket, 83120",
+      "th_full": "หมู่ 1 กะทู้ กะทู้ ภูเก็ต 83120",
+      "subdistrict": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "district": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anuphat-kritsadaram-05830201002"
+    }
+  },
+  {
+    "id": "05830201004",
+    "name": {
+      "th": "วัดกิตติวนาราม",
+      "en": "Wat Kittawanaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Kathu, Kathu, Phuket, 83120",
+      "th_full": "หมู่ 1 กะทู้ กะทู้ ภูเก็ต 83120",
+      "subdistrict": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "district": {
+        "th": "กะทู้",
+        "en": "Kathu",
+        "slug": "kathu"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kittawanaram-05830201004"
+    }
+  }
+]

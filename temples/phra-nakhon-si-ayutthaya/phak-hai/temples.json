@@ -1,0 +1,853 @@
+[
+  {
+    "id": "02140801001",
+    "name": {
+      "th": "วัดโพธิผักไห่",
+      "en": "Wat Pho Phak Hai"
+    },
+    "address": {
+      "en_full": "Moo 4, Phak Hai, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 4 ผักไห่ ผักไห่ ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-phak-hai-02140801001"
+    }
+  },
+  {
+    "id": "02140801002",
+    "name": {
+      "th": "วัดชีโพน",
+      "en": "Wat SheePhon"
+    },
+    "address": {
+      "en_full": "Moo 1, Phak Hai, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 1 ชีโพน ผักไห่ ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sheephon-02140801002"
+    }
+  },
+  {
+    "id": "02140801003",
+    "name": {
+      "th": "วัดราษฎร์นิยม",
+      "en": "Wat Rat Niyom"
+    },
+    "address": {
+      "en_full": "Moo 7, Phak Hai, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 7 ผักไห่ ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-niyom-02140801003"
+    }
+  },
+  {
+    "id": "02140802001",
+    "name": {
+      "th": "วัดบ้านอ้อ",
+      "en": "Wat Ban O"
+    },
+    "address": {
+      "en_full": "Moo 8, Ammarit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 8 อมฤต ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "อมฤต",
+        "en": "Ammarit",
+        "slug": "ammarit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-o-02140802001"
+    }
+  },
+  {
+    "id": "02140802002",
+    "name": {
+      "th": "วัดอมฤตสิทธาราม",
+      "en": "Wat Ammarit Sitharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Ammarit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 3 อมฤต ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "อมฤต",
+        "en": "Ammarit",
+        "slug": "ammarit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ammarit-sitharam-02140802002"
+    }
+  },
+  {
+    "id": "02140802003",
+    "name": {
+      "th": "วัดตึกคชหิรัญศรัทธาราม",
+      "en": "Wat Tuek Khot Hiranyasarattharam"
+    },
+    "address": {
+      "en_full": "Moo 7, Ammarit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 7 อมฤต ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "อมฤต",
+        "en": "Ammarit",
+        "slug": "ammarit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tuek-khot-hiranyasarattharam-02140802003"
+    }
+  },
+  {
+    "id": "02140803001",
+    "name": {
+      "th": "วัดบ้านแค",
+      "en": "Wat Ban Khae"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Khae, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 6 บ้านแค ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "บ้านแค",
+        "en": "Ban Khae",
+        "slug": "ban-khae"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khae-02140803001"
+    }
+  },
+  {
+    "id": "02140804001",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 4, Lat Nam Khem, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 4 ลาดน้ำเค็ม ลาดน้ำเค็ม ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ลาดน้ำเค็ม",
+        "en": "Lat Nam Khem",
+        "slug": "lat-nam-khem"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-02140804001"
+    }
+  },
+  {
+    "id": "02140804002",
+    "name": {
+      "th": "วัดคงษาสุทธาราม",
+      "en": "Wat Khongkha Suttharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Lat Nam Khem, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 1 ลาดน้ำเค็ม ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ลาดน้ำเค็ม",
+        "en": "Lat Nam Khem",
+        "slug": "lat-nam-khem"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khongkha-suttharam-02140804002"
+    }
+  },
+  {
+    "id": "02140805001",
+    "name": {
+      "th": "วัดตาลานเหนือ",
+      "en": "Wat Talan Nuea"
+    },
+    "address": {
+      "en_full": "Moo 4, Ta Lan, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 4 ตาลาน ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ตาลาน",
+        "en": "Ta Lan",
+        "slug": "ta-lan"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-talan-nuea-02140805001"
+    }
+  },
+  {
+    "id": "02140806001",
+    "name": {
+      "th": "วัดท่าดินแดง",
+      "en": "Wat Thadindang"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Din Daeng, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 2 ท่าดินแดง ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ท่าดินแดง",
+        "en": "Tha Din Daeng",
+        "slug": "tha-din-daeng"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thadindang-02140806001"
+    }
+  },
+  {
+    "id": "02140807001",
+    "name": {
+      "th": "วัดดอนลาน",
+      "en": "Wat Don Lan"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Lan, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 2 ดอนลาน ดอนลาน ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "ดอนลาน",
+        "en": "Don Lan",
+        "slug": "don-lan"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-lan-02140807001"
+    }
+  },
+  {
+    "id": "02140808001",
+    "name": {
+      "th": "วัดนาคู (สว่างอารมณ์)",
+      "en": "Wat Nakhu (Sawang Arom)"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Khu, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 5 นาคู ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "นาคู",
+        "en": "Na Khu",
+        "slug": "na-khu"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nakhu-sawang-arom-02140808001"
+    }
+  },
+  {
+    "id": "02140809001",
+    "name": {
+      "th": "วัดฤาไชย",
+      "en": "Wat Rue Chai"
+    },
+    "address": {
+      "en_full": "Moo 5, Kudi, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 5 กุฎี ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "กุฎี",
+        "en": "Kudi",
+        "slug": "kudi"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rue-chai-02140809001"
+    }
+  },
+  {
+    "id": "02140809002",
+    "name": {
+      "th": "วัดโคกทอง",
+      "en": "Wat Khok Thong"
+    },
+    "address": {
+      "en_full": "Moo 12, Kudi, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 12 กุฎี ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "กุฎี",
+        "en": "Kudi",
+        "slug": "kudi"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-thong-02140809002"
+    }
+  },
+  {
+    "id": "02140810001",
+    "name": {
+      "th": "วัดลำตะเคียน",
+      "en": "Wat Lam Takhian"
+    },
+    "address": {
+      "en_full": "Moo 3, Lam Takhian, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 3 ลำตะเคียน ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "ลำตะเคียน",
+        "en": "Lam Takhian",
+        "slug": "lam-takhian"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-takhian-02140810001"
+    }
+  },
+  {
+    "id": "02140811001",
+    "name": {
+      "th": "วัดโพธิ์เผือก",
+      "en": "Wat Phophueak"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Chang, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 3 โคกช้าง โคกช้าง ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "โคกช้าง",
+        "en": "Khok Chang",
+        "slug": "khok-chang"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phophueak-02140811001"
+    }
+  },
+  {
+    "id": "02140812001",
+    "name": {
+      "th": "วัดจักราช",
+      "en": "Wat Chakkarat"
+    },
+    "address": {
+      "en_full": "Moo 6, Chakkarat, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 6 จักราช ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "จักราช",
+        "en": "Chakkarat",
+        "slug": "chakkarat"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chakkarat-02140812001"
+    }
+  },
+  {
+    "id": "02140813001",
+    "name": {
+      "th": "วัดลาดชะโด",
+      "en": "Wat Lat Chado"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Nam Yai, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 3 ลาดชะโด หนองน้ำใหญ่ ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "หนองน้ำใหญ่",
+        "en": "Nong Nam Yai",
+        "slug": "nong-nam-yai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-chado-02140813001"
+    }
+  },
+  {
+    "id": "02140814001",
+    "name": {
+      "th": "วัดลาดชิด",
+      "en": "Wat Ladchid"
+    },
+    "address": {
+      "en_full": "Moo 6, Lat Chit, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 6 ลาดชิด ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "ลาดชิด",
+        "en": "Lat Chit",
+        "slug": "lat-chit"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ladchid-02140814001"
+    }
+  },
+  {
+    "id": "02140815001",
+    "name": {
+      "th": "วัดหน้าโคก",
+      "en": "Wat Na Khok"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Khok, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 2 หน้าโคก ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "หน้าโคก",
+        "en": "Na Khok",
+        "slug": "na-khok"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khok-02140815001"
+    }
+  },
+  {
+    "id": "02140816001",
+    "name": {
+      "th": "วัดตาลานใต้",
+      "en": "Wat Talan Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Yai, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 1 ตาลานใต้ บ้านใหญ่ ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "บ้านใหญ่",
+        "en": "Ban Yai",
+        "slug": "ban-yai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-talan-tai-02140816001"
+    }
+  },
+  {
+    "id": "02140816002",
+    "name": {
+      "th": "วัดย่านอ่างทอง",
+      "en": "Wat Yan Ang Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Yai, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 6 ย่านอ่างทอง บ้านใหญ่ ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "บ้านใหญ่",
+        "en": "Ban Yai",
+        "slug": "ban-yai"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yan-ang-thong-02140816002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240508001",
+    "name": {
+      "th": "วัดประศาสน์โสภณ",
+      "en": "Wat Prasat Sophon"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Phlap, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 1 ท่าพลับ บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "ท่าพลับ",
+        "en": "Tha Phlap",
+        "slug": "tha-phlap"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasat-sophon-02240508001"
+    }
+  },
+  {
+    "id": "02240508002",
+    "name": {
+      "th": "วัดเกาะชัน",
+      "en": "Wat Ko Chan"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Phlap, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 3 ท่าพลับ บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "ท่าพลับ",
+        "en": "Tha Phlap",
+        "slug": "tha-phlap"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-chan-02240508002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02610202001",
+    "name": {
+      "th": "วัดมะเดื่อ",
+      "en": "Wat Maduea"
+    },
+    "address": {
+      "en_full": "Moo 4, Thung Na Thai, Thap Than, Uthai Thani, 61120",
+      "th_full": "หมู่ 4 ทุ่งนาไทย ทัพทัน อุทัยธานี 61120",
+      "subdistrict": {
+        "th": "ทุ่งนาไทย",
+        "en": "Thung Na Thai",
+        "slug": "thung-na-thai"
+      },
+      "district": {
+        "th": "ทัพทัน",
+        "en": "Thap Than",
+        "slug": "thap-than"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maduea-02610202001"
+    }
+  },
+  {
+    "id": "02610202002",
+    "name": {
+      "th": "วัดเขาโคกโค",
+      "en": "Wat Khao Khok Kho"
+    },
+    "address": {
+      "en_full": "Moo 3, Thung Na Thai, Thap Than, Uthai Thani, 61120",
+      "th_full": "หมู่ 3 ทุ่งนาไทย ทัพทัน อุทัยธานี 61120",
+      "subdistrict": {
+        "th": "ทุ่งนาไทย",
+        "en": "Thung Na Thai",
+        "slug": "thung-na-thai"
+      },
+      "district": {
+        "th": "ทัพทัน",
+        "en": "Thap Than",
+        "slug": "thap-than"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-khok-kho-02610202002"
+    }
+  }
+]

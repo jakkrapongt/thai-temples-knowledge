@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141504001",
+    "name": {
+      "th": "วัดน้ำเต้า",
+      "en": "Wat Nam Tao"
+    },
+    "address": {
+      "en_full": "Moo 3, Namtao, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 3 น้ำเต้า น้ำเต้า มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "น้ำเต้า",
+        "en": "Namtao",
+        "slug": "namtao"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-tao-02141504001"
+    }
+  },
+  {
+    "id": "02141504002",
+    "name": {
+      "th": "วัดคลองบุญ",
+      "en": "Wat Khlong Bun"
+    },
+    "address": {
+      "en_full": "Moo 1, Namtao, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 1 น้ำเต้า มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "น้ำเต้า",
+        "en": "Namtao",
+        "slug": "namtao"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-bun-02141504002"
+    }
+  },
+  {
+    "id": "02141504003",
+    "name": {
+      "th": "วัดสุวรรณธรรมาราม",
+      "en": "Wat Suwan Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Namtao, Maha Rat, Phra Nakhon Si Ayutthaya, 13150",
+      "th_full": "หมู่ 1 น้ำเต้า มหาราช พระนครศรีอยุธยา 13150",
+      "subdistrict": {
+        "th": "น้ำเต้า",
+        "en": "Namtao",
+        "slug": "namtao"
+      },
+      "district": {
+        "th": "มหาราช",
+        "en": "Maha Rat",
+        "slug": "maha-rat"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-thammaram-02141504003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04300105004",
+    "name": {
+      "th": "วัดพุดซา",
+      "en": "Wat Phutsa"
+    },
+    "address": {
+      "en_full": "122, Moo 2, Phanao, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "122 หมู่ 2 พะเนา เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "พะเนา",
+        "en": "Phanao",
+        "slug": "phanao"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutsa-04300105004"
+    }
+  },
+  {
+    "id": "04300123001",
+    "name": {
+      "th": "วัดหนองสายไพร",
+      "en": "Wat Nong Sai Phrai"
+    },
+    "address": {
+      "en_full": "Moo 3, Phanao, Mueang Nakhon Ratchasima, Nakhon Ratchasima, 30000",
+      "th_full": "หมู่ 3 พะเนา เมืองนครราชสีมา นครราชสีมา 30000",
+      "subdistrict": {
+        "th": "พะเนา",
+        "en": "Phanao",
+        "slug": "phanao"
+      },
+      "district": {
+        "th": "เมืองนครราชสีมา",
+        "en": "Mueang Nakhon Ratchasima",
+        "slug": "mueang-nakhon-ratchasima"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sai-phrai-04300123001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540406001",
+    "name": {
+      "th": "วัดมงคลถาวร",
+      "en": "Wat Mongkhon Thawon"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Kwang, Sung Men, Phrae, 54130",
+      "th_full": "หมู่ 4 บ้านกวาง สูงเม่น แพร่ 54130",
+      "subdistrict": {
+        "th": "บ้านกวาง",
+        "en": "Ban Kwang",
+        "slug": "ban-kwang"
+      },
+      "district": {
+        "th": "สูงเม่น",
+        "en": "Sung Men",
+        "slug": "sung-men"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-thawon-03540406001"
+    }
+  },
+  {
+    "id": "03540406002",
+    "name": {
+      "th": "วัดกุญชรนิมิต",
+      "en": "Wat Kunchon Nimit"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Kwang, Sung Men, Phrae, 54130",
+      "th_full": "หมู่ 5 บ้านกวาง สูงเม่น แพร่ 54130",
+      "subdistrict": {
+        "th": "บ้านกวาง",
+        "en": "Ban Kwang",
+        "slug": "ban-kwang"
+      },
+      "district": {
+        "th": "สูงเม่น",
+        "en": "Sung Men",
+        "slug": "sung-men"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kunchon-nimit-03540406002"
+    }
+  }
+]

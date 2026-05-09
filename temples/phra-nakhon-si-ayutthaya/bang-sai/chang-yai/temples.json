@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140420001",
+    "name": {
+      "th": "วัดช้างใหญ่",
+      "en": "Wat Chang Yai"
+    },
+    "address": {
+      "en_full": "Moo 1, Chang Yai, Bang Sai, Phra Nakhon Si Ayutthaya, 13290",
+      "th_full": "หมู่ 1 ช้างใหญ่ ช้างใหญ่ บางไทร พระนครศรีอยุธยา 13290",
+      "subdistrict": {
+        "th": "ช้างใหญ่",
+        "en": "Chang Yai",
+        "slug": "chang-yai"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13290"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-yai-02140420001"
+    }
+  }
+]

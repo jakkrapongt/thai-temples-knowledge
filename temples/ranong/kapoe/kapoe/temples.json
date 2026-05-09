@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05850302001",
+    "name": {
+      "th": "วัดปทุมธาราราม",
+      "en": "Wat Pathum Thararam"
+    },
+    "address": {
+      "en_full": "Moo 5, Kapoe, Kapoe, Ranong, 85120",
+      "th_full": "หมู่ 5 กะเปอร์ กะเปอร์ ระนอง 85120",
+      "subdistrict": {
+        "th": "กะเปอร์",
+        "en": "Kapoe",
+        "slug": "kapoe"
+      },
+      "district": {
+        "th": "กะเปอร์",
+        "en": "Kapoe",
+        "slug": "kapoe"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-thararam-05850302001"
+    }
+  },
+  {
+    "id": "05850302002",
+    "name": {
+      "th": "วัดธรรมาวุธาราม",
+      "en": "Wat Thamma Wuttharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Kapoe, Kapoe, Ranong, 85120",
+      "th_full": "หมู่ 4 กะเปอร์ กะเปอร์ ระนอง 85120",
+      "subdistrict": {
+        "th": "กะเปอร์",
+        "en": "Kapoe",
+        "slug": "kapoe"
+      },
+      "district": {
+        "th": "กะเปอร์",
+        "en": "Kapoe",
+        "slug": "kapoe"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamma-wuttharam-05850302002"
+    }
+  }
+]

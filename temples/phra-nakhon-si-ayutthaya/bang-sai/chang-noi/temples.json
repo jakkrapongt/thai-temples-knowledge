@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140412001",
+    "name": {
+      "th": "วัดโบสถ์อินทราราม",
+      "en": "Wat Bot In Thraram"
+    },
+    "address": {
+      "en_full": "Moo 1, Chang Noi, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 1 ช้างน้อย บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ช้างน้อย",
+        "en": "Chang Noi",
+        "slug": "chang-noi"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-in-thraram-02140412001"
+    }
+  },
+  {
+    "id": "02140412002",
+    "name": {
+      "th": "วัดอนุกุญชราราม",
+      "en": "Wat Anukunchararam"
+    },
+    "address": {
+      "en_full": "Moo 2, Chang Noi, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 2 ช้างน้อย ช้างน้อย บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ช้างน้อย",
+        "en": "Chang Noi",
+        "slug": "chang-noi"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-anukunchararam-02140412002"
+    }
+  }
+]

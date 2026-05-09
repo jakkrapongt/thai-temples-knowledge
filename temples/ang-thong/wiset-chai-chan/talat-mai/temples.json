@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02150615001",
+    "name": {
+      "th": "วัดตลาดใหม่",
+      "en": "Wat Talat Mai"
+    },
+    "address": {
+      "en_full": "Moo 5, Talat Mai, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 5 ตลาดใหม่ วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "ตลาดใหม่",
+        "en": "Talat Mai",
+        "slug": "talat-mai"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-talat-mai-02150615001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540113001",
+    "name": {
+      "th": "วัดวังหงษ์ใต้",
+      "en": "Wat Wang Hong Tai"
+    },
+    "address": {
+      "en_full": "Moo 7, Wang Hong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 7 วังหงษ์ เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "วังหงษ์",
+        "en": "Wang Hong",
+        "slug": "wang-hong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-hong-tai-03540113001"
+    }
+  },
+  {
+    "id": "03540113002",
+    "name": {
+      "th": "วัดวังหงษ์เหนือ",
+      "en": "Wat Wang Hong Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Hong, Mueang Phrae, Phrae, 54000",
+      "th_full": "หมู่ 2 วังหงษ์ เมืองแพร่ แพร่ 54000",
+      "subdistrict": {
+        "th": "วังหงษ์",
+        "en": "Wang Hong",
+        "slug": "wang-hong"
+      },
+      "district": {
+        "th": "เมืองแพร่",
+        "en": "Mueang Phrae",
+        "slug": "mueang-phrae"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-hong-nuea-03540113002"
+    }
+  }
+]

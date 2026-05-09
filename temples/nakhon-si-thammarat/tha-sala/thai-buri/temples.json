@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800809001",
+    "name": {
+      "th": "วัดโคกเหล็ก",
+      "en": "Wat Khok Lek"
+    },
+    "address": {
+      "en_full": "Moo 9, Thai buri, Tha Sala, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 9 ไทยบุรี ท่าศาลา นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "ไทยบุรี",
+        "en": "Thai buri",
+        "slug": "thai-buri"
+      },
+      "district": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-lek-05800809001"
+    }
+  },
+  {
+    "id": "05800809002",
+    "name": {
+      "th": "วัดพระอาสน์",
+      "en": "Wat Phra At"
+    },
+    "address": {
+      "en_full": "Moo 5, Thai buri, Tha Sala, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 5 ไทยบุรี ท่าศาลา นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "ไทยบุรี",
+        "en": "Thai buri",
+        "slug": "thai-buri"
+      },
+      "district": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-at-05800809002"
+    }
+  }
+]

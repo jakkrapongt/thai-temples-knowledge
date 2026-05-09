@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05820302001",
+    "name": {
+      "th": "วัดปาโมกข์",
+      "en": "Wat Pa Mok"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Na, Kapong, Phangnga, 82170",
+      "th_full": "หมู่ 3 ท่านา กะปง พังงา 82170",
+      "subdistrict": {
+        "th": "ท่านา",
+        "en": "Tha Na",
+        "slug": "tha-na"
+      },
+      "district": {
+        "th": "กะปง",
+        "en": "Kapong",
+        "slug": "kapong"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-mok-05820302001"
+    }
+  },
+  {
+    "id": "05820302002",
+    "name": {
+      "th": "วัดอินทภูมิ",
+      "en": "Wat In Thaphum"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Na, Kapong, Phangnga, 82170",
+      "th_full": "หมู่ 2 ท่านา กะปง พังงา 82170",
+      "subdistrict": {
+        "th": "ท่านา",
+        "en": "Tha Na",
+        "slug": "tha-na"
+      },
+      "district": {
+        "th": "กะปง",
+        "en": "Kapong",
+        "slug": "kapong"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-in-thaphum-05820302002"
+    }
+  }
+]

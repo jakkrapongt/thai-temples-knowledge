@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05841501001",
+    "name": {
+      "th": "วัดเวียงสระ",
+      "en": "Wat Wiang Sa"
+    },
+    "address": {
+      "en_full": "Moo 7, Wiang Sa, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 7 เวียงสระ เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiang-sa-05841501001"
+    }
+  },
+  {
+    "id": "05841501002",
+    "name": {
+      "th": "วัดคลองตาล",
+      "en": "Wat Khlong Tan"
+    },
+    "address": {
+      "en_full": "Moo 8, Wiang Sa, Wiang Sa, Surat Thani, 84190",
+      "th_full": "หมู่ 8 เวียงสระ เวียงสระ สุราษฎร์ธานี 84190",
+      "subdistrict": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "district": {
+        "th": "เวียงสระ",
+        "en": "Wiang Sa",
+        "slug": "wiang-sa"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-tan-05841501002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150207001",
+    "name": {
+      "th": "วัดกำแพง",
+      "en": "Wat Kamphaeng"
+    },
+    "address": {
+      "en_full": "Moo 3, Lak Fa, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 3 หลักฟ้า ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "หลักฟ้า",
+        "en": "Lak Fa",
+        "slug": "lak-fa"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kamphaeng-02150207001"
+    }
+  },
+  {
+    "id": "02150207002",
+    "name": {
+      "th": "วัดปทุมคงคา(ประทุมคงคาราม)",
+      "en": "Wat Pathum Khongkharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Lak Fa, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 1 หลักฟ้า ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "หลักฟ้า",
+        "en": "Lak Fa",
+        "slug": "lak-fa"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-khongkharam-02150207002"
+    }
+  }
+]

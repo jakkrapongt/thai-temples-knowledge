@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03650302005",
+    "name": {
+      "th": "วัดโคกผักหวาน",
+      "en": "Wat Khok Phak Wan"
+    },
+    "address": {
+      "en_full": "Moo 1, Bo Phak, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 1 นาตอน บ่อภาค ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ่อภาค",
+        "en": "Bo Phak",
+        "slug": "bo-phak"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-phak-wan-03650302005"
+    }
+  },
+  {
+    "id": "03650305001",
+    "name": {
+      "th": "วัดขวดน้ำมัน",
+      "en": "Wat Khuat Namman"
+    },
+    "address": {
+      "en_full": "Moo 2, Bo Phak, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 2 บ่อภาค ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ่อภาค",
+        "en": "Bo Phak",
+        "slug": "bo-phak"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuat-namman-03650305001"
+    }
+  },
+  {
+    "id": "03650305002",
+    "name": {
+      "th": "วัดบ่อภาค",
+      "en": "Wat Bo Kat"
+    },
+    "address": {
+      "en_full": "Moo 5, Bo Phak, Chat Trakan, Phitsanulok, 65170",
+      "th_full": "หมู่ 5 บ่อภาค ชาติตระการ พิษณุโลก 65170",
+      "subdistrict": {
+        "th": "บ่อภาค",
+        "en": "Bo Phak",
+        "slug": "bo-phak"
+      },
+      "district": {
+        "th": "ชาติตระการ",
+        "en": "Chat Trakan",
+        "slug": "chat-trakan"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-kat-03650305002"
+    }
+  }
+]

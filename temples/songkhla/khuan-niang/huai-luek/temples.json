@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901303001",
+    "name": {
+      "th": "วัดท่าหยี",
+      "en": "Wat Thayi"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Luek, Khuan Niang, Songkhla, 90220",
+      "th_full": "หมู่ 6 ห้วยลึก ควนเนียง สงขลา 90220",
+      "subdistrict": {
+        "th": "ห้วยลึก",
+        "en": "Huai Luek",
+        "slug": "huai-luek"
+      },
+      "district": {
+        "th": "ควนเนียง",
+        "en": "Khuan Niang",
+        "slug": "khuan-niang"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thayi-05901303001"
+    }
+  },
+  {
+    "id": "05901304001",
+    "name": {
+      "th": "วัดท่าข้าม",
+      "en": "Wat Tha Kham"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Luek, Khuan Niang, Songkhla, 90220",
+      "th_full": "หมู่ 1 ห้วยลึก ควนเนียง สงขลา 90220",
+      "subdistrict": {
+        "th": "ห้วยลึก",
+        "en": "Huai Luek",
+        "slug": "huai-luek"
+      },
+      "district": {
+        "th": "ควนเนียง",
+        "en": "Khuan Niang",
+        "slug": "khuan-niang"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kham-05901304001"
+    }
+  }
+]

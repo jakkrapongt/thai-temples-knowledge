@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04310708001",
+    "name": {
+      "th": "วัดสหมิตรนฤมาน",
+      "en": "Wat Sahamit Narueman"
+    },
+    "address": {
+      "en_full": "Moo 6, Khok Yang, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 6 โคกย่าง ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "โคกย่าง",
+        "en": "Khok Yang",
+        "slug": "khok-yang"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sahamit-narueman-04310708001"
+    }
+  },
+  {
+    "id": "04310708002",
+    "name": {
+      "th": "วัดโคกย่าง",
+      "en": "Wat Khok Yang"
+    },
+    "address": {
+      "en_full": "Moo 2, Khok Yang, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 2 โคกย่าง ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "โคกย่าง",
+        "en": "Khok Yang",
+        "slug": "khok-yang"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-yang-04310708002"
+    }
+  },
+  {
+    "id": "04310708003",
+    "name": {
+      "th": "วัดบ้านประทัดบุ",
+      "en": "Wat Ban Prathat Bu"
+    },
+    "address": {
+      "en_full": "Moo 1, Khok Yang, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 1 โคกย่าง ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "โคกย่าง",
+        "en": "Khok Yang",
+        "slug": "khok-yang"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-prathat-bu-04310708003"
+    }
+  },
+  {
+    "id": "04310708004",
+    "name": {
+      "th": "วัดบ้านเก็ม",
+      "en": "Wat Ban Ket"
+    },
+    "address": {
+      "en_full": "Moo 5, Khok Yang, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 5 โคกย่าง ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "โคกย่าง",
+        "en": "Khok Yang",
+        "slug": "khok-yang"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ket-04310708004"
+    }
+  }
+]

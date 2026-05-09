@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150413001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Aram"
+    },
+    "address": {
+      "en_full": "Moo 1, Sam Ngam, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 1 สามง่าม โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "สามง่าม",
+        "en": "Sam Ngam",
+        "slug": "sam-ngam"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-aram-02150413001"
+    }
+  },
+  {
+    "id": "02150413002",
+    "name": {
+      "th": "วัดโพธิ์เกรียบ",
+      "en": "Wat Pho Kriap"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Ngam, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 6 สามง่าม โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "สามง่าม",
+        "en": "Sam Ngam",
+        "slug": "sam-ngam"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-kriap-02150413002"
+    }
+  }
+]

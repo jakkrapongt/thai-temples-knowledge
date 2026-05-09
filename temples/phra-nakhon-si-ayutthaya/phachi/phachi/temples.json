@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140901001",
+    "name": {
+      "th": "วัดอุทการาม",
+      "en": "Wat Uthkaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Phachi, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 4 ภาชี ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthkaram-02140901001"
+    }
+  },
+  {
+    "id": "02140901002",
+    "name": {
+      "th": "วัดเจริญธรรม",
+      "en": "Wat Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Phachi, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 3 ภาชี ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-tham-02140901002"
+    }
+  },
+  {
+    "id": "02140901003",
+    "name": {
+      "th": "วัดภาชี",
+      "en": "Wat Phachi"
+    },
+    "address": {
+      "en_full": "Moo 6, Phachi, Phachi, Phra Nakhon Si Ayutthaya, 13140",
+      "th_full": "หมู่ 6 ภาชี ภาชี พระนครศรีอยุธยา 13140",
+      "subdistrict": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "district": {
+        "th": "ภาชี",
+        "en": "Phachi",
+        "slug": "phachi"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phachi-02140901003"
+    }
+  }
+]

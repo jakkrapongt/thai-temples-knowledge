@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03502306001",
+    "name": {
+      "th": "วัดแม่ตะไคร้",
+      "en": "Wat Mae Takhrai"
+    },
+    "address": {
+      "en_full": "Tha Nuea, Mae On, Chiang Mai, 50130",
+      "th_full": "ทาเหนือ แม่ออน เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "ทาเหนือ",
+        "en": "Tha Nuea",
+        "slug": "tha-nuea"
+      },
+      "district": {
+        "th": "แม่ออน",
+        "en": "Mae On",
+        "slug": "mae-on"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-takhrai-03502306001"
+    }
+  },
+  {
+    "id": "03502306002",
+    "name": {
+      "th": "วัดบ้านใหม่ดอนแก้ว",
+      "en": "Wat Mai Don Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Nuea, Mae On, Chiang Mai, 50130",
+      "th_full": "หมู่ 2 ทาเหนือ แม่ออน เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "ทาเหนือ",
+        "en": "Tha Nuea",
+        "slug": "tha-nuea"
+      },
+      "district": {
+        "th": "แม่ออน",
+        "en": "Mae On",
+        "slug": "mae-on"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-don-kaeo-03502306002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03540802001",
+    "name": {
+      "th": "วัดหนองม่วงไข่",
+      "en": "Wat Muang Khai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Muang Khai, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 1 หนองม่วงไข่ หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-khai-03540802001"
+    }
+  },
+  {
+    "id": "03540802002",
+    "name": {
+      "th": "วัดปทุมธรรมาราม",
+      "en": "Wat Pathum Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Muang Khai, Nong Muang Khai, Phrae, 54170",
+      "th_full": "หมู่ 4 หนองม่วงไข่ หนองม่วงไข่ แพร่ 54170",
+      "subdistrict": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "district": {
+        "th": "หนองม่วงไข่",
+        "en": "Nong Muang Khai",
+        "slug": "nong-muang-khai"
+      },
+      "province": {
+        "th": "แพร่",
+        "en": "Phrae",
+        "slug": "phrae",
+        "code": "54"
+      },
+      "postal_code": "54170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-thammaram-03540802002"
+    }
+  }
+]

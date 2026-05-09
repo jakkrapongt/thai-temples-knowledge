@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04310106004",
+    "name": {
+      "th": "วัดช่างหิน",
+      "en": "Wat Chang Hin"
+    },
+    "address": {
+      "en_full": "Moo 8, Sanuan, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 8 สนวน ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สนวน",
+        "en": "Sanuan",
+        "slug": "sanuan"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-hin-04310106004"
+    }
+  },
+  {
+    "id": "04311605001",
+    "name": {
+      "th": "วัดสนวนนอก",
+      "en": "Wat Sanuan Nok"
+    },
+    "address": {
+      "en_full": "Moo 2, Sanuan, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 2 สนวน ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สนวน",
+        "en": "Sanuan",
+        "slug": "sanuan"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanuan-nok-04311605001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900307001",
+    "name": {
+      "th": "วัดน้ำขาวใน",
+      "en": "Wat Nam Khao Nai"
+    },
+    "address": {
+      "en_full": "Moo 6, Nam Khao, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 6 น้ำขาว จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "น้ำขาว",
+        "en": "Nam Khao",
+        "slug": "nam-khao"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-khao-nai-05900307001"
+    }
+  },
+  {
+    "id": "05900307002",
+    "name": {
+      "th": "วัดน้ำขาวนอก",
+      "en": "Wat Nam Khao Nok"
+    },
+    "address": {
+      "en_full": "Moo 3, Nam Khao, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 3 น้ำขาว จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "น้ำขาว",
+        "en": "Nam Khao",
+        "slug": "nam-khao"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-khao-nok-05900307002"
+    }
+  },
+  {
+    "id": "05900307003",
+    "name": {
+      "th": "วัดบูรณาราม",
+      "en": "Wat Buranaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Nam Khao, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 11 น้ำขาว จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "น้ำขาว",
+        "en": "Nam Khao",
+        "slug": "nam-khao"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-buranaram-05900307003"
+    }
+  }
+]

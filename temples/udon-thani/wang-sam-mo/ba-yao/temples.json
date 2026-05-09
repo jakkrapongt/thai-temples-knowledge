@@ -1,0 +1,187 @@
+[
+  {
+    "id": "04411003001",
+    "name": {
+      "th": "วัดภูดิน",
+      "en": "Wat Phu Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Ba Yao, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 2 บะยาว วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "บะยาว",
+        "en": "Ba Yao",
+        "slug": "ba-yao"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-ngoen-04411003001"
+    }
+  },
+  {
+    "id": "04411003002",
+    "name": {
+      "th": "วัดศรีชุมพร",
+      "en": "Wat Si Chumphon"
+    },
+    "address": {
+      "en_full": "Moo 6, Ba Yao, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 6 บะยาว วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "บะยาว",
+        "en": "Ba Yao",
+        "slug": "ba-yao"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chumphon-04411003002"
+    }
+  },
+  {
+    "id": "62141100002",
+    "name": {
+      "th": "วัดมาลานิมิต",
+      "en": "Wat Mala Nimit"
+    },
+    "address": {
+      "en_full": "Moo 4, Ba Yao, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 4 นาตาด บะยาว วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "บะยาว",
+        "en": "Ba Yao",
+        "slug": "ba-yao"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mala-nimit-62141100002"
+    }
+  },
+  {
+    "id": "63241100001",
+    "name": {
+      "th": "วัดป่าภูยานาง",
+      "en": "Wat Pa Phu Ya Nang"
+    },
+    "address": {
+      "en_full": "221, Moo 7, Ba Yao, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "221 หมู่ 7 นาโปร่ง บะยาว วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "บะยาว",
+        "en": "Ba Yao",
+        "slug": "ba-yao"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phu-ya-nang-63241100001"
+    }
+  },
+  {
+    "id": "65141100001",
+    "name": {
+      "th": "วัดมัคคพัฒนาราม",
+      "en": "Wat Makkha Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Ba Yao, Wang Sam Mo, Udon Thani, 41280",
+      "th_full": "หมู่ 3 นานกชุม บะยาว วังสามหมอ อุดรธานี 41280",
+      "subdistrict": {
+        "th": "บะยาว",
+        "en": "Ba Yao",
+        "slug": "ba-yao"
+      },
+      "district": {
+        "th": "วังสามหมอ",
+        "en": "Wang Sam Mo",
+        "slug": "wang-sam-mo"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makkha-phatthanaram-65141100001"
+    }
+  }
+]

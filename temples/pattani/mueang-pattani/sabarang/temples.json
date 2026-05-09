@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940101001",
+    "name": {
+      "th": "วัดนพวงศาราม",
+      "en": "Wat Nopphawong Saram"
+    },
+    "address": {
+      "en_full": "Moo 1, Sabarang, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 สะบารัง เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "สะบารัง",
+        "en": "Sabarang",
+        "slug": "sabarang"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nopphawong-saram-05940101001"
+    }
+  }
+]

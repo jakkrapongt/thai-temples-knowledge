@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04400101001",
+    "name": {
+      "th": "วัดธาตุ",
+      "en": "Wat That"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-that-04400101001"
+    }
+  },
+  {
+    "id": "04400101002",
+    "name": {
+      "th": "วัดกลาง",
+      "en": "Wat Klang"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-04400101002"
+    }
+  },
+  {
+    "id": "04400101003",
+    "name": {
+      "th": "วัดหนองแวง",
+      "en": "Wat Nong Waeng"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-waeng-04400101003"
+    }
+  },
+  {
+    "id": "04400101004",
+    "name": {
+      "th": "วัดศรีนวล",
+      "en": "Wat Si Nuan"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-nuan-04400101004"
+    }
+  },
+  {
+    "id": "04400101005",
+    "name": {
+      "th": "วัดโพธิ์ (โพธิ์โนนทัน)",
+      "en": "Lhongpupo Meditation Center"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 2 ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/lhongpupo-meditation-center-04400101005"
+    }
+  },
+  {
+    "id": "04400101006",
+    "name": {
+      "th": "วัดจอมศรี",
+      "en": "Wat Chom Si"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-si-04400101006"
+    }
+  },
+  {
+    "id": "04400101007",
+    "name": {
+      "th": "วัดศรีจันทร์",
+      "en": "Wat Si Chan"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chan-04400101007"
+    }
+  },
+  {
+    "id": "04400101008",
+    "name": {
+      "th": "วัดมรรคสำราญ",
+      "en": "Wat Mak Samran"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mak-samran-04400101008"
+    }
+  },
+  {
+    "id": "04400101009",
+    "name": {
+      "th": "วัดโนนชัยวนาราม",
+      "en": "Wat Non Chai Wararam"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-chai-wararam-04400101009"
+    }
+  },
+  {
+    "id": "04400101010",
+    "name": {
+      "th": "วัดศรีธาตุ",
+      "en": "Wat Si That"
+    },
+    "address": {
+      "en_full": "Moo 14, Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 14 ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-that-04400101010"
+    }
+  },
+  {
+    "id": "04400101011",
+    "name": {
+      "th": "วัดป่าวิเวกธรรม",
+      "en": "Wat Pa Wiwek Tham"
+    },
+    "address": {
+      "en_full": "Moo 4, Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 4 ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wiwek-tham-04400101011"
+    }
+  },
+  {
+    "id": "04400101012",
+    "name": {
+      "th": "วัดป่าชัยวัน",
+      "en": "Wat Pa Chai Wan"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chai-wan-04400101012"
+    }
+  },
+  {
+    "id": "04400101013",
+    "name": {
+      "th": "วัดวุฒาราม",
+      "en": "Wat Wuttharam"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wuttharam-04400101013"
+    }
+  },
+  {
+    "id": "04400101014",
+    "name": {
+      "th": "วัดตราชูวนาราม",
+      "en": "Wat Trachu Wanaram"
+    },
+    "address": {
+      "en_full": "Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trachu-wanaram-04400101014"
+    }
+  },
+  {
+    "id": "04400101015",
+    "name": {
+      "th": "วัดศรีสว่างโนนทัน",
+      "en": "Wat Si Sawang Non Than"
+    },
+    "address": {
+      "en_full": "Moo 3, Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 3 ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawang-non-than-04400101015"
+    }
+  },
+  {
+    "id": "04400101016",
+    "name": {
+      "th": "วัดป่าอดุลยาราม",
+      "en": "Wat Pa Adunyaram"
+    },
+    "address": {
+      "en_full": "Moo 16, Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 16 ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-adunyaram-04400101016"
+    }
+  },
+  {
+    "id": "04400101017",
+    "name": {
+      "th": "วัดป่าศิริวันวนาราม",
+      "en": "Wat Pa Siriwan Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Nai Mueang, Mueang Khon Kaen, Khon Kaen, 40000",
+      "th_full": "หมู่ 6 ในเมือง เมืองขอนแก่น ขอนแก่น 40000",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "เมืองขอนแก่น",
+        "en": "Mueang Khon Kaen",
+        "slug": "mueang-khon-kaen"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-siriwan-wanaram-04400101017"
+    }
+  }
+]

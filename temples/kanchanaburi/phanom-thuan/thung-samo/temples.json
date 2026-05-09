@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02710903001",
+    "name": {
+      "th": "วัดทุ่งสมอ",
+      "en": "Wat Thung Samo"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Samo, Phanom Thuan, Kanchanaburi, 71140",
+      "th_full": "หมู่ 2 ทุ่งสมอ พนมทวน กาญจนบุรี 71140",
+      "subdistrict": {
+        "th": "ทุ่งสมอ",
+        "en": "Thung Samo",
+        "slug": "thung-samo"
+      },
+      "district": {
+        "th": "พนมทวน",
+        "en": "Phanom Thuan",
+        "slug": "phanom-thuan"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-samo-02710903001"
+    }
+  }
+]

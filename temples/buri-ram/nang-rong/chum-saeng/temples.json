@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04310405001",
+    "name": {
+      "th": "วัดทุ่งโพธิ์",
+      "en": "Wat Ban Thung Pho"
+    },
+    "address": {
+      "en_full": "Moo 11, Chum Saeng, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 11 ชุมแสง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thung-pho-04310405001"
+    }
+  },
+  {
+    "id": "04310405002",
+    "name": {
+      "th": "วัดมะค่ากระสัง",
+      "en": "Wat Makha Krasang"
+    },
+    "address": {
+      "en_full": "Moo 12, Chum Saeng, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 12 ชุมแสง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makha-krasang-04310405002"
+    }
+  },
+  {
+    "id": "04310405003",
+    "name": {
+      "th": "วัดเสลา",
+      "en": "Wat Ban Salao"
+    },
+    "address": {
+      "en_full": "Moo 7, Chum Saeng, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 7 ชุมแสง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ชุมแสง",
+        "en": "Chum Saeng",
+        "slug": "chum-saeng"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-salao-04310405003"
+    }
+  }
+]

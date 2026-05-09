@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05900501001",
+    "name": {
+      "th": "วัดสุริยาราม",
+      "en": "Wat Siriya Ram"
+    },
+    "address": {
+      "en_full": "Moo 1, Thepha, Thepha, Songkhla, 90150",
+      "th_full": "หมู่ 1 เทพา เทพา สงขลา 90150",
+      "subdistrict": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "district": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siriya-ram-05900501001"
+    }
+  },
+  {
+    "id": "05900501002",
+    "name": {
+      "th": "วัดพิกุลบุญญาราม",
+      "en": "Wat Phikun Bunyaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Thepha, Thepha, Songkhla, 90150",
+      "th_full": "หมู่ 1 เทพา เทพา สงขลา 90150",
+      "subdistrict": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "district": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-bunyaram-05900501002"
+    }
+  },
+  {
+    "id": "63290050001",
+    "name": {
+      "th": "วัดสุรพิมลธรรมาราม",
+      "en": "Wat Sura Phimon Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Thepha, Thepha, Songkhla, 90150",
+      "th_full": "หมู่ 7 เสาธง เทพา เทพา สงขลา 90150",
+      "subdistrict": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "district": {
+        "th": "เทพา",
+        "en": "Thepha",
+        "slug": "thepha"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sura-phimon-thammaram-63290050001"
+    }
+  }
+]

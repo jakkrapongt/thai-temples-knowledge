@@ -1,0 +1,2185 @@
+[
+  {
+    "id": "03530000001",
+    "name": {
+      "th": "วัดนาคะนึง",
+      "en": "Wat Na Khanueng"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Yang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 6 นายาง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นายาง",
+        "en": "Na Yang",
+        "slug": "na-yang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khanueng-03530000001"
+    }
+  },
+  {
+    "id": "03530701001",
+    "name": {
+      "th": "วัดหน้าพระธาตุ",
+      "en": "Wat Na Phra That"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 1 ในเมือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-phra-that-03530701001"
+    }
+  },
+  {
+    "id": "03530701002",
+    "name": {
+      "th": "วัดมหาธาตุ",
+      "en": "Wat Maha That"
+    },
+    "address": {
+      "en_full": "Moo 3, Nai Mueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 3 ในเมือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maha-that-03530701002"
+    }
+  },
+  {
+    "id": "03530701003",
+    "name": {
+      "th": "วัดวังพะเนียด",
+      "en": "Wat Wangpha-niat"
+    },
+    "address": {
+      "en_full": "Moo 5, Nai Mueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 ในเมือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wangpha-niat-03530701003"
+    }
+  },
+  {
+    "id": "03530701004",
+    "name": {
+      "th": "วัดคลองละวาน",
+      "en": "Wat Khlong Lawan"
+    },
+    "address": {
+      "en_full": "Moo 6, Nai Mueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 6 ในเมือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-lawan-03530701004"
+    }
+  },
+  {
+    "id": "03530701005",
+    "name": {
+      "th": "วัดนางลิง",
+      "en": "Wat Nang Ling"
+    },
+    "address": {
+      "en_full": "Moo 7, Nai Mueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 7 ในเมือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-ling-03530701005"
+    }
+  },
+  {
+    "id": "03530702001",
+    "name": {
+      "th": "วัดบ้านดารา",
+      "en": "Wat Ban Dara"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Dara, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 4 บ้านดารา พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "บ้านดารา",
+        "en": "Ban Dara",
+        "slug": "ban-dara"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dara-03530702001"
+    }
+  },
+  {
+    "id": "03530702002",
+    "name": {
+      "th": "วัดวังสัมโม",
+      "en": "Wat Wang Sammo"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Dara, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 2 บ้านดารา พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "บ้านดารา",
+        "en": "Ban Dara",
+        "slug": "ban-dara"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-sammo-03530702002"
+    }
+  },
+  {
+    "id": "03530702003",
+    "name": {
+      "th": "วัดบ้านเกาะ",
+      "en": "Wat Ban Ko"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Dara, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 3 บ้านดารา พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "บ้านดารา",
+        "en": "Ban Dara",
+        "slug": "ban-dara"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ko-03530702003"
+    }
+  },
+  {
+    "id": "03530702004",
+    "name": {
+      "th": "วัดวังสะโม",
+      "en": "Wat Ban Wang Samo"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Dara, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 1 บ้านดารา พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "บ้านดารา",
+        "en": "Ban Dara",
+        "slug": "ban-dara"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wang-samo-03530702004"
+    }
+  },
+  {
+    "id": "03530702005",
+    "name": {
+      "th": "วัดโพธิ์ดาราราม",
+      "en": "Wat Pho Dararam"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Dara, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 5 บ้านดารา พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "บ้านดารา",
+        "en": "Ban Dara",
+        "slug": "ban-dara"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-dararam-03530702005"
+    }
+  },
+  {
+    "id": "03530703001",
+    "name": {
+      "th": "วัดไร่อ้อย",
+      "en": "Wat Rai Oi"
+    },
+    "address": {
+      "en_full": "Moo 6, Rai Oi, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 6 ไร่อ้อย พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ไร่อ้อย",
+        "en": "Rai Oi",
+        "slug": "rai-oi"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rai-oi-03530703001"
+    }
+  },
+  {
+    "id": "03530703002",
+    "name": {
+      "th": "วัดวังผักรุง",
+      "en": "Wat Wang Phak Bung"
+    },
+    "address": {
+      "en_full": "Moo 3, Rai Oi, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 3 ไร่อ้อย พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ไร่อ้อย",
+        "en": "Rai Oi",
+        "slug": "rai-oi"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-phak-bung-03530703002"
+    }
+  },
+  {
+    "id": "03530703003",
+    "name": {
+      "th": "วัดท่าดินแดง",
+      "en": "Wat Tha Din Daeng"
+    },
+    "address": {
+      "en_full": "Moo 5, Rai Oi, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 ไร่อ้อย พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ไร่อ้อย",
+        "en": "Rai Oi",
+        "slug": "rai-oi"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-din-daeng-03530703003"
+    }
+  },
+  {
+    "id": "03530703004",
+    "name": {
+      "th": "วัดคลองละมุง",
+      "en": "Wat Khlong Lamung"
+    },
+    "address": {
+      "en_full": "Moo 5, Rai Oi, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 ไร่อ้อย พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ไร่อ้อย",
+        "en": "Rai Oi",
+        "slug": "rai-oi"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-lamung-03530703004"
+    }
+  },
+  {
+    "id": "03530703005",
+    "name": {
+      "th": "วัดใหม่สามัคคีธรรม",
+      "en": "Wat Mai Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 5, Rai Oi, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 ไร่อ้อย พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ไร่อ้อย",
+        "en": "Rai Oi",
+        "slug": "rai-oi"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-samakkhi-tham-03530703005"
+    }
+  },
+  {
+    "id": "03530703006",
+    "name": {
+      "th": "วัดวังตอ",
+      "en": "Wat Wang To Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Rai Oi, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 7 ไร่อ้อย พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ไร่อ้อย",
+        "en": "Rai Oi",
+        "slug": "rai-oi"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-to-samakkhi-tham-03530703006"
+    }
+  },
+  {
+    "id": "03530704001",
+    "name": {
+      "th": "วัดเต่าไห",
+      "en": "Wat Tao Hai"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 3 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tao-hai-03530704001"
+    }
+  },
+  {
+    "id": "03530704002",
+    "name": {
+      "th": "วัดภักดีราษฎร์บูรณาราม",
+      "en": "Wat Phakdi Rat Buranaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 1 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phakdi-rat-buranaram-03530704002"
+    }
+  },
+  {
+    "id": "03530704003",
+    "name": {
+      "th": "วัดชำสอง",
+      "en": "Wat Cham Song"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 6 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cham-song-03530704003"
+    }
+  },
+  {
+    "id": "03530704004",
+    "name": {
+      "th": "วัดประชาศรัทธาธรรม",
+      "en": "Wat Pracha Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 4 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-satthatham-03530704004"
+    }
+  },
+  {
+    "id": "03530704005",
+    "name": {
+      "th": "วัดชำหนึ่ง",
+      "en": "Wat Cham Nueng Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 5 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cham-nueng-samakkhi-tham-03530704005"
+    }
+  },
+  {
+    "id": "03530704006",
+    "name": {
+      "th": "วัดวงษ์สวรรค์สุทธาวาส",
+      "en": "Wat Wong Sawan Sutthawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 2 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wong-sawan-sutthawat-03530704006"
+    }
+  },
+  {
+    "id": "03530704007",
+    "name": {
+      "th": "วัดชำตก",
+      "en": "Wat Cham Tok"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 8 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cham-tok-03530704007"
+    }
+  },
+  {
+    "id": "03530704010",
+    "name": {
+      "th": "วัดราษฎร์เจริญธรรม",
+      "en": "Wat Rat Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 10, Tha Sak, Phichai, Uttaradit, 53220",
+      "th_full": "หมู่ 10 ท่าสัก พิชัย อุตรดิตถ์ 53220",
+      "subdistrict": {
+        "th": "ท่าสัก",
+        "en": "Tha Sak",
+        "slug": "tha-sak"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-charoen-tham-03530704010"
+    }
+  },
+  {
+    "id": "03530705001",
+    "name": {
+      "th": "วัดขวางชัยภูมิ",
+      "en": "Wat Khwang Chaiyaphum"
+    },
+    "address": {
+      "en_full": "Moo 1, Kho Rum, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 1 คอรุม พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "คอรุม",
+        "en": "Kho Rum",
+        "slug": "kho-rum"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khwang-chaiyaphum-03530705001"
+    }
+  },
+  {
+    "id": "03530705002",
+    "name": {
+      "th": "วัดกองโค",
+      "en": "Wat Kong Kho"
+    },
+    "address": {
+      "en_full": "Moo 3, Kho Rum, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 3 คอรุม พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "คอรุม",
+        "en": "Kho Rum",
+        "slug": "kho-rum"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kong-kho-03530705002"
+    }
+  },
+  {
+    "id": "03530705003",
+    "name": {
+      "th": "วัดคลองกล้วย",
+      "en": "Wat Khlong Kluai"
+    },
+    "address": {
+      "en_full": "Moo 8, Kho Rum, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 8 คอรุม พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "คอรุม",
+        "en": "Kho Rum",
+        "slug": "kho-rum"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-kluai-03530705003"
+    }
+  },
+  {
+    "id": "03530705004",
+    "name": {
+      "th": "วัดบางนา",
+      "en": "Wat Bang Na"
+    },
+    "address": {
+      "en_full": "Moo 7, Kho Rum, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 7 คอรุม พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "คอรุม",
+        "en": "Kho Rum",
+        "slug": "kho-rum"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-na-03530705004"
+    }
+  },
+  {
+    "id": "03530705005",
+    "name": {
+      "th": "วัดป่าแต้ว",
+      "en": "Wat Pa Taeo"
+    },
+    "address": {
+      "en_full": "Moo 4, Kho Rum, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 4 คอรุม พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "คอรุม",
+        "en": "Kho Rum",
+        "slug": "kho-rum"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-taeo-03530705005"
+    }
+  },
+  {
+    "id": "03530705006",
+    "name": {
+      "th": "วัดราษฎร์ประดิษฐ์",
+      "en": "Wat Rat Pradit"
+    },
+    "address": {
+      "en_full": "Moo  5, Kho Rum, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่  5 คอรุม พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "คอรุม",
+        "en": "Kho Rum",
+        "slug": "kho-rum"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-pradit-03530705006"
+    }
+  },
+  {
+    "id": "03530705007",
+    "name": {
+      "th": "วัดเอกา",
+      "en": "Wat Eka"
+    },
+    "address": {
+      "en_full": "Moo 1, Kho Rum, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 1 คอรุม พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "คอรุม",
+        "en": "Kho Rum",
+        "slug": "kho-rum"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-eka-03530705007"
+    }
+  },
+  {
+    "id": "03530706001",
+    "name": {
+      "th": "วัดท่าไม้เหนือ",
+      "en": "Wat Tha Mai Nuea"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Mo, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 บ้านหม้อ พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านหม้อ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-mai-nuea-03530706001"
+    }
+  },
+  {
+    "id": "03530706002",
+    "name": {
+      "th": "วัดโรงม้า",
+      "en": "Wat Rong Ma"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Mo, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 1 บ้านหม้อ พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านหม้อ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-ma-03530706002"
+    }
+  },
+  {
+    "id": "03530706003",
+    "name": {
+      "th": "วัดโพธาราม",
+      "en": "Wat Photharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Mo, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 6 บ้านหม้อ พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านหม้อ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-photharam-03530706003"
+    }
+  },
+  {
+    "id": "03530706004",
+    "name": {
+      "th": "วัดบึงสัมพันธ์",
+      "en": "Wat Bueng Samphan"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Mo, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 บ้านหม้อ พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านหม้อ",
+        "en": "Ban Mo",
+        "slug": "ban-mo"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-samphan-03530706004"
+    }
+  },
+  {
+    "id": "03530707001",
+    "name": {
+      "th": "วัดดอกไม้",
+      "en": "Wat Dok Mai"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Mafueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 2 ท่ามะเฟือง ท่ามะเฟือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ท่ามะเฟือง",
+        "en": "Tha Mafueang",
+        "slug": "tha-mafueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dok-mai-03530707001"
+    }
+  },
+  {
+    "id": "03530707002",
+    "name": {
+      "th": "วัดป่ากะพี้",
+      "en": "Wat Pa Kaphi"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Mafueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 4 ท่ามะเฟือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ท่ามะเฟือง",
+        "en": "Tha Mafueang",
+        "slug": "tha-mafueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kaphi-03530707002"
+    }
+  },
+  {
+    "id": "03530707003",
+    "name": {
+      "th": "วัดศรีจำปาศักดิ์",
+      "en": "Wat Si Champa Sak Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Mafueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 1 ท่ามะเฟือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ท่ามะเฟือง",
+        "en": "Tha Mafueang",
+        "slug": "tha-mafueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-champa-sak-samakkhi-tham-03530707003"
+    }
+  },
+  {
+    "id": "03530707007",
+    "name": {
+      "th": "วัดนิคมพิชัย",
+      "en": "Wat Nikhom Phichai"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Mafueang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 8 ท่ามะเฟือง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "ท่ามะเฟือง",
+        "en": "Tha Mafueang",
+        "slug": "tha-mafueang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-phichai-03530707007"
+    }
+  },
+  {
+    "id": "03530708001",
+    "name": {
+      "th": "วัดหาดกำแพง",
+      "en": "Wat Hat Kamphaeng"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Khon, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 บ้านโคน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านโคน",
+        "en": "Ban Khon",
+        "slug": "ban-khon"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-kamphaeng-03530708001"
+    }
+  },
+  {
+    "id": "03530708002",
+    "name": {
+      "th": "วัดคลองกะพั้ว",
+      "en": "Wat Khlong Kaphua"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Khon, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 6 บ้านโคน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านโคน",
+        "en": "Ban Khon",
+        "slug": "ban-khon"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-kaphua-03530708002"
+    }
+  },
+  {
+    "id": "03530708003",
+    "name": {
+      "th": "วัดเด่นกระต่าย",
+      "en": "Den Kratai temple"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Khon, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 7 บ้านโคน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านโคน",
+        "en": "Ban Khon",
+        "slug": "ban-khon"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/den-kratai-temple-03530708003"
+    }
+  },
+  {
+    "id": "03530709001",
+    "name": {
+      "th": "วัดพระยาปันแดน",
+      "en": "Wat Phraya Pan Daen"
+    },
+    "address": {
+      "en_full": "Moo 4, Phaya Maen, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 4 พญาแมน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "พญาแมน",
+        "en": "Phaya Maen",
+        "slug": "phaya-maen"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraya-pan-daen-03530709001"
+    }
+  },
+  {
+    "id": "03530709002",
+    "name": {
+      "th": "วัดบ้านดง",
+      "en": "Wat Ban Dong"
+    },
+    "address": {
+      "en_full": "Moo 3, Phaya Maen, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 3 พญาแมน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "พญาแมน",
+        "en": "Phaya Maen",
+        "slug": "phaya-maen"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dong-03530709002"
+    }
+  },
+  {
+    "id": "03530709003",
+    "name": {
+      "th": "วัดบุพพาราม",
+      "en": "Wat Buppharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Phaya Maen, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 1 พญาแมน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "พญาแมน",
+        "en": "Phaya Maen",
+        "slug": "phaya-maen"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-buppharam-03530709003"
+    }
+  },
+  {
+    "id": "03530709004",
+    "name": {
+      "th": "วัดนาอิน",
+      "en": "Wat Na In"
+    },
+    "address": {
+      "en_full": "Moo 3, Na In, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 3 นาอิน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นาอิน",
+        "en": "Na In",
+        "slug": "na-in"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-in-03530709004"
+    }
+  },
+  {
+    "id": "03530709005",
+    "name": {
+      "th": "วัดเกาะวารี",
+      "en": "Wat Ko Wari"
+    },
+    "address": {
+      "en_full": "Moo 5, Phaya Maen, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 พญาแมน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "พญาแมน",
+        "en": "Phaya Maen",
+        "slug": "phaya-maen"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-wari-03530709005"
+    }
+  },
+  {
+    "id": "03530709006",
+    "name": {
+      "th": "วัดบ้านขอม",
+      "en": "Wat Ban Khom"
+    },
+    "address": {
+      "en_full": "Moo 5, Phaya Maen, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 พญาแมน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "พญาแมน",
+        "en": "Phaya Maen",
+        "slug": "phaya-maen"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khom-03530709006"
+    }
+  },
+  {
+    "id": "03530709007",
+    "name": {
+      "th": "วัดทุ่งป่ากระถิน",
+      "en": "Wat Thung Pa Krathin"
+    },
+    "address": {
+      "en_full": "Moo 6, Phaya Maen, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 6 พญาแมน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "พญาแมน",
+        "en": "Phaya Maen",
+        "slug": "phaya-maen"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-pa-krathin-03530709007"
+    }
+  },
+  {
+    "id": "03530710001",
+    "name": {
+      "th": "วัดฟากบึง",
+      "en": "Wat Fak Bueng"
+    },
+    "address": {
+      "en_full": "Moo 4, Na In, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 4 นาอิน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นาอิน",
+        "en": "Na In",
+        "slug": "na-in"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-fak-bueng-03530710001"
+    }
+  },
+  {
+    "id": "03530710003",
+    "name": {
+      "th": "วัดคีรีรัตนวนาราม",
+      "en": "Wat Khiri Rattanawanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Na In, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 7 นาอิน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นาอิน",
+        "en": "Na In",
+        "slug": "na-in"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-rattanawanaram-03530710003"
+    }
+  },
+  {
+    "id": "03530711001",
+    "name": {
+      "th": "วัดนายาง",
+      "en": "Wat Na Yang"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Yang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 4 นายาง นายาง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นายาง",
+        "en": "Na Yang",
+        "slug": "na-yang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-yang-03530711001"
+    }
+  },
+  {
+    "id": "03530711002",
+    "name": {
+      "th": "วัดคีรีวงกต",
+      "en": "Wat Khiri Wongkot"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Yang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 2 นายาง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นายาง",
+        "en": "Na Yang",
+        "slug": "na-yang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-wongkot-03530711002"
+    }
+  },
+  {
+    "id": "03530711003",
+    "name": {
+      "th": "วัดนาอิซาง",
+      "en": "Wat Na I Sang"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Yang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 1 นายาง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นายาง",
+        "en": "Na Yang",
+        "slug": "na-yang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-i-sang-03530711003"
+    }
+  },
+  {
+    "id": "03530711004",
+    "name": {
+      "th": "วัดเขาดินสุวรรณบาท",
+      "en": "Wat Khao Din Suwan Bat"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Yang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 3 นายาง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นายาง",
+        "en": "Na Yang",
+        "slug": "na-yang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-din-suwan-bat-03530711004"
+    }
+  },
+  {
+    "id": "03530711005",
+    "name": {
+      "th": "วัดหลักร้อย",
+      "en": "Wat Lak Roi"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Yang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 5 นายาง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นายาง",
+        "en": "Na Yang",
+        "slug": "na-yang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-roi-03530711005"
+    }
+  },
+  {
+    "id": "63153070001",
+    "name": {
+      "th": "วัดคลองเรียงงาม",
+      "en": "Wat Khlong Riang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Khon, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 8 คลองเรียงงาม บ้านโคน พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "บ้านโคน",
+        "en": "Ban Khon",
+        "slug": "ban-khon"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-riang-ngam-63153070001"
+    }
+  },
+  {
+    "id": "66153070001",
+    "name": {
+      "th": "วัดบ่อรักสามัคคีธรรม",
+      "en": "Wat Bo Rak Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Yang, Phichai, Uttaradit, 53120",
+      "th_full": "หมู่ 7 หลักร้อย นายาง พิชัย อุตรดิตถ์ 53120",
+      "subdistrict": {
+        "th": "นายาง",
+        "en": "Na Yang",
+        "slug": "na-yang"
+      },
+      "district": {
+        "th": "พิชัย",
+        "en": "Phichai",
+        "slug": "phichai"
+      },
+      "province": {
+        "th": "อุตรดิตถ์",
+        "en": "Uttaradit",
+        "slug": "uttaradit",
+        "code": "53"
+      },
+      "postal_code": "53120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-rak-samakkhi-tham-66153070001"
+    }
+  }
+]

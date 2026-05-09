@@ -1,0 +1,409 @@
+[
+  {
+    "id": "02710110001",
+    "name": {
+      "th": "วัดไทยวิวัฒนาราม",
+      "en": "Wat Thai Wiwat Naram"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 1 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-wiwat-naram-02710110001"
+    }
+  },
+  {
+    "id": "02710110002",
+    "name": {
+      "th": "วัดพรหมกิตติยาราม",
+      "en": "Wat Phrom Kittiyaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 9 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-kittiyaram-02710110002"
+    }
+  },
+  {
+    "id": "02710110003",
+    "name": {
+      "th": "วัดทุ่งนาคราช",
+      "en": "Wat Thung Nakkharat"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 7 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-nakkharat-02710110003"
+    }
+  },
+  {
+    "id": "02710110004",
+    "name": {
+      "th": "วัดถ้ำพุหว้า",
+      "en": "Wat Tham Phuwa"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 7 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-phuwa-02710110004"
+    }
+  },
+  {
+    "id": "02710110005",
+    "name": {
+      "th": "วัดถ้ำสัตบรรคูหา",
+      "en": "Wat Tham Sattaban Khuha"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 4 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-sattaban-khuha-02710110005"
+    }
+  },
+  {
+    "id": "02710110006",
+    "name": {
+      "th": "วัดถ้ำเขาปูน",
+      "en": "Wat Tham Khao Pun"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 3 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-khao-pun-02710110006"
+    }
+  },
+  {
+    "id": "02710110007",
+    "name": {
+      "th": "วัดถ้ำคีรีธรรม",
+      "en": "Wat Tham Khiritham"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 7 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-khiritham-02710110007"
+    }
+  },
+  {
+    "id": "02710110008",
+    "name": {
+      "th": "วัดเมตตาธรรมโพธิญาณ",
+      "en": "Wat Mettatham"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 7 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "จีนนิกาย",
+      "denomination_en": "chinese_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mettatham-02710110008"
+    }
+  },
+  {
+    "id": "02710110009",
+    "name": {
+      "th": "วัดถ้ำเจริญธรรม",
+      "en": "Wat Tham Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 8 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-charoen-tham-02710110009"
+    }
+  },
+  {
+    "id": "02710110012",
+    "name": {
+      "th": "วัดโพธิสัตว์บรรพต",
+      "en": "Wat Phothisat Banphot Nimit"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 1 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phothisat-banphot-nimit-02710110012"
+    }
+  },
+  {
+    "id": "02710110013",
+    "name": {
+      "th": "วัดเขาช่องเสด็จ",
+      "en": "Wat Chong Sadej"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Ya, Mueang Kanchanaburi, Kanchanaburi, 71000",
+      "th_full": "หมู่ 1 หนองหญ้า เมืองกาญจนบุรี กาญจนบุรี 71000",
+      "subdistrict": {
+        "th": "หนองหญ้า",
+        "en": "Nong Ya",
+        "slug": "nong-ya"
+      },
+      "district": {
+        "th": "เมืองกาญจนบุรี",
+        "en": "Mueang Kanchanaburi",
+        "slug": "mueang-kanchanaburi"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chong-sadej-02710110013"
+    }
+  }
+]

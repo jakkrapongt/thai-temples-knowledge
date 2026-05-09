@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05820104001",
+    "name": {
+      "th": "วัดบางเสียด",
+      "en": "Wat Bang Siat"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Toei, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 4 บางเตย เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "บางเตย",
+        "en": "Bang Toei",
+        "slug": "bang-toei"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-siat-05820104001"
+    }
+  },
+  {
+    "id": "05820104002",
+    "name": {
+      "th": "วัดบางเตย",
+      "en": "Wat Bang Toei"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Toei, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 1 บางเตย เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "บางเตย",
+        "en": "Bang Toei",
+        "slug": "bang-toei"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-toei-05820104002"
+    }
+  },
+  {
+    "id": "05820104003",
+    "name": {
+      "th": "วัดป่าพุทธอุทยานเฉลิมพระเกียรติ",
+      "en": "WAT PA PHUT TA UTTHAYAN CHALOEM PHRA KIAT OF H.M. THE KING (KHAO MUANG)"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Toei, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 3 เขาเฒ่า บางเตย เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "บางเตย",
+        "en": "Bang Toei",
+        "slug": "bang-toei"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phut-ta-utthayan-chaloem-phra-kiat-of-hm-the-king-khao-muang-05820104003"
+    }
+  }
+]

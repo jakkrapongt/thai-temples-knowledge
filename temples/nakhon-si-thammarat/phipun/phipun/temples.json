@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800501001",
+    "name": {
+      "th": "วัดโบราณาราม",
+      "en": "Wat Boranram"
+    },
+    "address": {
+      "en_full": "Moo 4, Phipun, Phipun, Nakhon Si Thammarat, 80270",
+      "th_full": "หมู่ 4 พิปูน พิปูน นครศรีธรรมราช 80270",
+      "subdistrict": {
+        "th": "พิปูน",
+        "en": "Phipun",
+        "slug": "phipun"
+      },
+      "district": {
+        "th": "พิปูน",
+        "en": "Phipun",
+        "slug": "phipun"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-boranram-05800501001"
+    }
+  },
+  {
+    "id": "05800501002",
+    "name": {
+      "th": "วัดมังคลาราม",
+      "en": "Wat Mangkhala Ram"
+    },
+    "address": {
+      "en_full": "Moo 1, Phipun, Phipun, Nakhon Si Thammarat, 80270",
+      "th_full": "หมู่ 1 พิปูน พิปูน นครศรีธรรมราช 80270",
+      "subdistrict": {
+        "th": "พิปูน",
+        "en": "Phipun",
+        "slug": "phipun"
+      },
+      "district": {
+        "th": "พิปูน",
+        "en": "Phipun",
+        "slug": "phipun"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mangkhala-ram-05800501002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850105001",
+    "name": {
+      "th": "วัดปากน้ำประชารังสฤษดิ์",
+      "en": "Wat Paknam Pracha Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Nam, Mueang Ranong, Ranong, 85000",
+      "th_full": "หมู่ 2 ปากน้ำ เมืองระนอง ระนอง 85000",
+      "subdistrict": {
+        "th": "ปากน้ำ",
+        "en": "Pak Nam",
+        "slug": "pak-nam"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-paknam-pracha-rangsarit-05850105001"
+    }
+  }
+]

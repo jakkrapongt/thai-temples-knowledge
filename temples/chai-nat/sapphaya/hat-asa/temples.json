@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02180407001",
+    "name": {
+      "th": "วัดยางศรีเจริญ",
+      "en": "Wat Yang Sri Charoen School"
+    },
+    "address": {
+      "en_full": "Moo 4, Hat Asa, Sapphaya, Chai Nat, 17150",
+      "th_full": "หมู่ 4 หาดอาษา สรรพยา ชัยนาท 17150",
+      "subdistrict": {
+        "th": "หาดอาษา",
+        "en": "Hat Asa",
+        "slug": "hat-asa"
+      },
+      "district": {
+        "th": "สรรพยา",
+        "en": "Sapphaya",
+        "slug": "sapphaya"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-sri-charoen-school-02180407001"
+    }
+  },
+  {
+    "id": "02180407002",
+    "name": {
+      "th": "วัดหาดอาษา",
+      "en": "Wat Hat A Sa"
+    },
+    "address": {
+      "en_full": "Moo 1, Hat Asa, Sapphaya, Chai Nat, 17150",
+      "th_full": "หมู่ 1 หาดอาษา สรรพยา ชัยนาท 17150",
+      "subdistrict": {
+        "th": "หาดอาษา",
+        "en": "Hat Asa",
+        "slug": "hat-asa"
+      },
+      "district": {
+        "th": "สรรพยา",
+        "en": "Sapphaya",
+        "slug": "sapphaya"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-a-sa-02180407002"
+    }
+  },
+  {
+    "id": "63118040001",
+    "name": {
+      "th": "วัดศรีมงคล",
+      "en": "Wat Si Mong Khon"
+    },
+    "address": {
+      "en_full": "Moo 6, Hat Asa, Sapphaya, Chai Nat, 17150",
+      "th_full": "หมู่ 6 ศรีมงคล หาดอาษา สรรพยา ชัยนาท 17150",
+      "subdistrict": {
+        "th": "หาดอาษา",
+        "en": "Hat Asa",
+        "slug": "hat-asa"
+      },
+      "district": {
+        "th": "สรรพยา",
+        "en": "Sapphaya",
+        "slug": "sapphaya"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mong-khon-63118040001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03630502001",
+    "name": {
+      "th": "วัดแม่ต้านเหนือ",
+      "en": "Mae Tan Nuea Temple"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Tan, Tha Song Yang, Tak, 63150",
+      "th_full": "หมู่ 2 แม่ต้าน ท่าสองยาง ตาก 63150",
+      "subdistrict": {
+        "th": "แม่ต้าน",
+        "en": "Mae Tan",
+        "slug": "mae-tan"
+      },
+      "district": {
+        "th": "ท่าสองยาง",
+        "en": "Tha Song Yang",
+        "slug": "tha-song-yang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/mae-tan-nuea-temple-03630502001"
+    }
+  },
+  {
+    "id": "03630502002",
+    "name": {
+      "th": "วัดอรัญญาวาส",
+      "en": "Wat Aranyawat"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae Tan, Tha Song Yang, Tak, 63150",
+      "th_full": "หมู่ 1 แม่ต้าน ท่าสองยาง ตาก 63150",
+      "subdistrict": {
+        "th": "แม่ต้าน",
+        "en": "Mae Tan",
+        "slug": "mae-tan"
+      },
+      "district": {
+        "th": "ท่าสองยาง",
+        "en": "Tha Song Yang",
+        "slug": "tha-song-yang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyawat-03630502002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940310001",
+    "name": {
+      "th": "วัดสุนันทาราม",
+      "en": "Wat Sunantharam (Nam Dam)"
+    },
+    "address": {
+      "en_full": "Moo 3, Pulo Puyo, Nong Chik, Pattani, 94170",
+      "th_full": "หมู่ 3 ปุโละปุโย หนองจิก ปัตตานี 94170",
+      "subdistrict": {
+        "th": "ปุโละปุโย",
+        "en": "Pulo Puyo",
+        "slug": "pulo-puyo"
+      },
+      "district": {
+        "th": "หนองจิก",
+        "en": "Nong Chik",
+        "slug": "nong-chik"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sunantharam-nam-dam-05940310001"
+    }
+  }
+]

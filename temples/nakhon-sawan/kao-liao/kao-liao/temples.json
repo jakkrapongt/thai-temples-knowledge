@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02600602001",
+    "name": {
+      "th": "วัดเก้าเลี้ยว",
+      "en": "Wat Kao Liao"
+    },
+    "address": {
+      "en_full": "Moo 1, Kao Liao, Kao Liao, Nakhon Sawan, 60230",
+      "th_full": "หมู่ 1 เก้าเลี้ยว เก้าเลี้ยว นครสวรรค์ 60230",
+      "subdistrict": {
+        "th": "เก้าเลี้ยว",
+        "en": "Kao Liao",
+        "slug": "kao-liao"
+      },
+      "district": {
+        "th": "เก้าเลี้ยว",
+        "en": "Kao Liao",
+        "slug": "kao-liao"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kao-liao-02600602001"
+    }
+  },
+  {
+    "id": "65260060001",
+    "name": {
+      "th": "วัดป่าเก้าเลี้ยว",
+      "en": "Wat Pa Kao Liao"
+    },
+    "address": {
+      "en_full": "Moo 5, Kao Liao, Kao Liao, Nakhon Sawan, 60230",
+      "th_full": "หมู่ 5 หาดเสลา เก้าเลี้ยว เก้าเลี้ยว นครสวรรค์ 60230",
+      "subdistrict": {
+        "th": "เก้าเลี้ยว",
+        "en": "Kao Liao",
+        "slug": "kao-liao"
+      },
+      "district": {
+        "th": "เก้าเลี้ยว",
+        "en": "Kao Liao",
+        "slug": "kao-liao"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kao-liao-65260060001"
+    }
+  }
+]

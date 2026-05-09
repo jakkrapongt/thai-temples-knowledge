@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03551001001",
+    "name": {
+      "th": "วัดนาทะนุง",
+      "en": "Wat Na Thanung"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Thanung, Na Muen, Nan, 55180",
+      "th_full": "หมู่ 3 นาทะนุง นาหมื่น น่าน 55180",
+      "subdistrict": {
+        "th": "นาทะนุง",
+        "en": "Na Thanung",
+        "slug": "na-thanung"
+      },
+      "district": {
+        "th": "นาหมื่น",
+        "en": "Na Muen",
+        "slug": "na-muen"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-thanung-03551001001"
+    }
+  },
+  {
+    "id": "03551001002",
+    "name": {
+      "th": "วัดดอนมูล",
+      "en": "Wat Don Mun"
+    },
+    "address": {
+      "en_full": "Moo 14, Na Thanung, Na Muen, Nan, 55180",
+      "th_full": "หมู่ 14 นาทะนุง นาหมื่น น่าน 55180",
+      "subdistrict": {
+        "th": "นาทะนุง",
+        "en": "Na Thanung",
+        "slug": "na-thanung"
+      },
+      "district": {
+        "th": "นาหมื่น",
+        "en": "Na Muen",
+        "slug": "na-muen"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-mun-03551001002"
+    }
+  }
+]

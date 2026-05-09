@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02191011001",
+    "name": {
+      "th": "วัดชุ้ง",
+      "en": "Wat Sung"
+    },
+    "address": {
+      "en_full": "Moo 4, Mueang Kao, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 4 เมืองเก่า เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เมืองเก่า",
+        "en": "Mueang Kao",
+        "slug": "mueang-kao"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sung-02191011001"
+    }
+  },
+  {
+    "id": "02191011002",
+    "name": {
+      "th": "วัดจันทบุรี",
+      "en": "Wat Chanthaburi"
+    },
+    "address": {
+      "en_full": "Moo 6, Mueang Kao, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 6 เมืองเก่า เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เมืองเก่า",
+        "en": "Mueang Kao",
+        "slug": "mueang-kao"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chanthaburi-02191011002"
+    }
+  },
+  {
+    "id": "02191011003",
+    "name": {
+      "th": "วัดสุธาวุฒิ",
+      "en": "Wat Suthawut"
+    },
+    "address": {
+      "en_full": "Moo 8, Mueang Kao, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 8 เมืองเก่า เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เมืองเก่า",
+        "en": "Mueang Kao",
+        "slug": "mueang-kao"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suthawut-02191011003"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05801607001",
+    "name": {
+      "th": "วัดนพคุณ",
+      "en": "Wat Nopphakhun"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Nop, Hua Sai, Nakhon Si Thammarat, 80170",
+      "th_full": "หมู่ 1 บางนบ หัวไทร นครศรีธรรมราช 80170",
+      "subdistrict": {
+        "th": "บางนบ",
+        "en": "Bang Nop",
+        "slug": "bang-nop"
+      },
+      "district": {
+        "th": "หัวไทร",
+        "en": "Hua Sai",
+        "slug": "hua-sai"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nopphakhun-05801607001"
+    }
+  }
+]

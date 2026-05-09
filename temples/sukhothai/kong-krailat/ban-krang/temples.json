@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03640402001",
+    "name": {
+      "th": "วัดบ้านกร่าง",
+      "en": "Wat Ban Krang"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Krang, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 2 บ้านกร่าง กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "บ้านกร่าง",
+        "en": "Ban Krang",
+        "slug": "ban-krang"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-krang-03640402001"
+    }
+  },
+  {
+    "id": "03640402002",
+    "name": {
+      "th": "วัดขวาง",
+      "en": "Wat Khwang"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Krang, Kong Krailat, Sukhothai, 64170",
+      "th_full": "หมู่ 3 บ้านกร่าง กงไกรลาศ สุโขทัย 64170",
+      "subdistrict": {
+        "th": "บ้านกร่าง",
+        "en": "Ban Krang",
+        "slug": "ban-krang"
+      },
+      "district": {
+        "th": "กงไกรลาศ",
+        "en": "Kong Krailat",
+        "slug": "kong-krailat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khwang-03640402002"
+    }
+  }
+]

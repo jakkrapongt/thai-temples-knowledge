@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730207001",
+    "name": {
+      "th": "วัดนิยมธรรมวราราม",
+      "en": "Wat Niyom Thamma Wararam"
+    },
+    "address": {
+      "en_full": "Moo 8, Thung Bua, Kamphaeng Saen, Nakhon Pathom, 73140",
+      "th_full": "หมู่ 8 ทุ่งบัว กำแพงแสน นครปฐม 73140",
+      "subdistrict": {
+        "th": "ทุ่งบัว",
+        "en": "Thung Bua",
+        "slug": "thung-bua"
+      },
+      "district": {
+        "th": "กำแพงแสน",
+        "en": "Kamphaeng Saen",
+        "slug": "kamphaeng-saen"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-niyom-thamma-wararam-02730207001"
+    }
+  }
+]

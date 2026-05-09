@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02240701001",
+    "name": {
+      "th": "วัดเตาอิฐ",
+      "en": "Wat Tao It"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Kha, Ratchasan, Chachoengsao, 24120",
+      "th_full": "หมู่ 4 บางคา ราชสาส์น ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "บางคา",
+        "en": "Bang Kha",
+        "slug": "bang-kha"
+      },
+      "district": {
+        "th": "ราชสาส์น",
+        "en": "Ratchasan",
+        "slug": "ratchasan"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tao-it-02240701001"
+    }
+  },
+  {
+    "id": "02240701002",
+    "name": {
+      "th": "วัดจรเข้ตาย",
+      "en": "Wat Chorakhe Tai"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Kha, Ratchasan, Chachoengsao, 24120",
+      "th_full": "หมู่ 6 บางคา ราชสาส์น ฉะเชิงเทรา 24120",
+      "subdistrict": {
+        "th": "บางคา",
+        "en": "Bang Kha",
+        "slug": "bang-kha"
+      },
+      "district": {
+        "th": "ราชสาส์น",
+        "en": "Ratchasan",
+        "slug": "ratchasan"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chorakhe-tai-02240701002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900801001",
+    "name": {
+      "th": "วัดทุ่งบัว",
+      "en": "Wat Thung Bua"
+    },
+    "address": {
+      "en_full": "Moo 1, Krasae Sin, Krasae Sin, Songkhla, 90270",
+      "th_full": "หมู่ 1 กระแสสินธุ์ กระแสสินธุ์ สงขลา 90270",
+      "subdistrict": {
+        "th": "กระแสสินธุ์",
+        "en": "Krasae Sin",
+        "slug": "krasae-sin"
+      },
+      "district": {
+        "th": "กระแสสินธุ์",
+        "en": "Krasae Sin",
+        "slug": "krasae-sin"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-bua-05900801001"
+    }
+  },
+  {
+    "id": "05900804001",
+    "name": {
+      "th": "วัดอินทราวาส",
+      "en": "Wat Intrawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Krasae Sin, Krasae Sin, Songkhla, 90270",
+      "th_full": "หมู่ 4 กระแสสินธุ์ กระแสสินธุ์ สงขลา 90270",
+      "subdistrict": {
+        "th": "กระแสสินธุ์",
+        "en": "Krasae Sin",
+        "slug": "krasae-sin"
+      },
+      "district": {
+        "th": "กระแสสินธุ์",
+        "en": "Krasae Sin",
+        "slug": "krasae-sin"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-intrawat-05900804001"
+    }
+  }
+]

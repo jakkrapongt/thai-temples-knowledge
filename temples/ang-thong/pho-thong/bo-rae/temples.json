@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150411001",
+    "name": {
+      "th": "วัดท่าโขลงกิตติยาราม",
+      "en": "Wat Tha Khlong Kittiyaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Bo Rae, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 4 บ่อแร่ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "บ่อแร่",
+        "en": "Bo Rae",
+        "slug": "bo-rae"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-khlong-kittiyaram-02150411001"
+    }
+  },
+  {
+    "id": "02150411002",
+    "name": {
+      "th": "วัดกลาง (กลางพุฒนิมิต)",
+      "en": "Wat Klang (Klang Phut Nimit)"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Rae, Pho Thong, Ang Thong, 14120",
+      "th_full": "หมู่ 3 บ่อแร่ โพธิ์ทอง อ่างทอง 14120",
+      "subdistrict": {
+        "th": "บ่อแร่",
+        "en": "Bo Rae",
+        "slug": "bo-rae"
+      },
+      "district": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-klang-klang-phut-nimit-02150411002"
+    }
+  }
+]

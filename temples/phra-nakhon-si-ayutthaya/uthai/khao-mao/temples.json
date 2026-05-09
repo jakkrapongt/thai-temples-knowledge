@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141411001",
+    "name": {
+      "th": "วัดโตนด",
+      "en": "Wat Tanot"
+    },
+    "address": {
+      "en_full": "Moo 10, Khao Mao, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 10 ข้าวเม่า อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "ข้าวเม่า",
+        "en": "Khao Mao",
+        "slug": "khao-mao"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tanot-02141411001"
+    }
+  },
+  {
+    "id": "02141411002",
+    "name": {
+      "th": "วัดไทรพุทธรังสี",
+      "en": "Wat Sai Phuttha Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 11, Khao Mao, Uthai, Phra Nakhon Si Ayutthaya, 13210",
+      "th_full": "หมู่ 11 ข้าวเม่า อุทัย พระนครศรีอยุธยา 13210",
+      "subdistrict": {
+        "th": "ข้าวเม่า",
+        "en": "Khao Mao",
+        "slug": "khao-mao"
+      },
+      "district": {
+        "th": "อุทัย",
+        "en": "Uthai",
+        "slug": "uthai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-phuttha-rangsi-02141411002"
+    }
+  }
+]

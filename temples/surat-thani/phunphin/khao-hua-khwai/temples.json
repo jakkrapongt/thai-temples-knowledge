@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05841701011",
+    "name": {
+      "th": "วัดสันติคีรีรมย์",
+      "en": "Wat Santi Khiri Rom"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Hua Khwai, Phunphin, Surat Thani, 84130",
+      "th_full": "หมู่ 2 เขาหัวควาย พุนพิน สุราษฎร์ธานี 84130",
+      "subdistrict": {
+        "th": "เขาหัวควาย",
+        "en": "Khao Hua Khwai",
+        "slug": "khao-hua-khwai"
+      },
+      "district": {
+        "th": "พุนพิน",
+        "en": "Phunphin",
+        "slug": "phunphin"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santi-khiri-rom-05841701011"
+    }
+  }
+]

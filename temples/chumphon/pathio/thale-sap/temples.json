@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860302001",
+    "name": {
+      "th": "วัดดอนแตง",
+      "en": "Wat Don Daneg"
+    },
+    "address": {
+      "en_full": "Moo 2, Thale Sap, Pathio, Chumphon, 86160",
+      "th_full": "หมู่ 2 ทะเลทรัพย์ ปะทิว ชุมพร 86160",
+      "subdistrict": {
+        "th": "ทะเลทรัพย์",
+        "en": "Thale Sap",
+        "slug": "thale-sap"
+      },
+      "district": {
+        "th": "ปะทิว",
+        "en": "Pathio",
+        "slug": "pathio"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-daneg-05860302001"
+    }
+  },
+  {
+    "id": "05860302002",
+    "name": {
+      "th": "วัดถ้ำทะเลทรัพย์",
+      "en": "Wat Tham Thale Sap"
+    },
+    "address": {
+      "en_full": "Moo 7, Thale Sap, Pathio, Chumphon, 86160",
+      "th_full": "หมู่ 7 ทะเลทรัพย์ ปะทิว ชุมพร 86160",
+      "subdistrict": {
+        "th": "ทะเลทรัพย์",
+        "en": "Thale Sap",
+        "slug": "thale-sap"
+      },
+      "district": {
+        "th": "ปะทิว",
+        "en": "Pathio",
+        "slug": "pathio"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-thale-sap-05860302002"
+    }
+  },
+  {
+    "id": "05860302003",
+    "name": {
+      "th": "วัดศิริราษฎร์บำรุง",
+      "en": "Wat Sirirasdrbamrung"
+    },
+    "address": {
+      "en_full": "Moo 4, Thale Sap, Pathio, Chumphon, 86160",
+      "th_full": "หมู่ 4 ทะเลทรัพย์ ปะทิว ชุมพร 86160",
+      "subdistrict": {
+        "th": "ทะเลทรัพย์",
+        "en": "Thale Sap",
+        "slug": "thale-sap"
+      },
+      "district": {
+        "th": "ปะทิว",
+        "en": "Pathio",
+        "slug": "pathio"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sirirasdrbamrung-05860302003"
+    }
+  }
+]

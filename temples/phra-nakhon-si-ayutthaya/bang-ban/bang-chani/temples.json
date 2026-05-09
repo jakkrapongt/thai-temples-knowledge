@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140515001",
+    "name": {
+      "th": "วัดโคกหิรัญ",
+      "en": "Wat Khok Hiran"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Chani, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 2 บางชะนี บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "บางชะนี",
+        "en": "Bang Chani",
+        "slug": "bang-chani"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-hiran-02140515001"
+    }
+  }
+]

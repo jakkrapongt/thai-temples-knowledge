@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700110001",
+    "name": {
+      "th": "วัดโพธิ์ราษฏร์ศรัทธาธรรม",
+      "en": "Wat Pho Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Ruean, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 2 สามเรือน เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "สามเรือน",
+        "en": "Sam Ruean",
+        "slug": "sam-ruean"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-rat-satthatham-02700110001"
+    }
+  },
+  {
+    "id": "02700110002",
+    "name": {
+      "th": "วัดเกาะเจริญธรรม",
+      "en": "Wat Ko Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Ruean, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 6 สามเรือน เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "สามเรือน",
+        "en": "Sam Ruean",
+        "slug": "sam-ruean"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-charoen-tham-02700110002"
+    }
+  },
+  {
+    "id": "66170010001",
+    "name": {
+      "th": "วัดคลองสามเรือน",
+      "en": "Wat Khlong Sam Ruean"
+    },
+    "address": {
+      "en_full": "Moo 4, Sam Ruean, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 4 โคกคราม สามเรือน เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "สามเรือน",
+        "en": "Sam Ruean",
+        "slug": "sam-ruean"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-sam-ruean-66170010001"
+    }
+  }
+]

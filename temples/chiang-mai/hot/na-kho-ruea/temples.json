@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03501606001",
+    "name": {
+      "th": "วัดอรัญญาวาส",
+      "en": "Wat Aranyawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Kho Ruea, Hot, Chiang Mai, 50240",
+      "th_full": "หมู่ 2 นาคอเรือ ฮอด เชียงใหม่ 50240",
+      "subdistrict": {
+        "th": "นาคอเรือ",
+        "en": "Na Kho Ruea",
+        "slug": "na-kho-ruea"
+      },
+      "district": {
+        "th": "ฮอด",
+        "en": "Hot",
+        "slug": "hot"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyawat-03501606001"
+    }
+  }
+]

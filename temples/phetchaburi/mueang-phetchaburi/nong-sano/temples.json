@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760107001",
+    "name": {
+      "th": "วัดชมพูพน",
+      "en": "Wat Chom Phu Phon"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Sano, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 2 หนองโสน เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หนองโสน",
+        "en": "Nong Sano",
+        "slug": "nong-sano"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-phu-phon-02760107001"
+    }
+  },
+  {
+    "id": "02760107002",
+    "name": {
+      "th": "วัดสิงห์",
+      "en": "Wat Sing"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Sano, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 6 หนองโสน เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "หนองโสน",
+        "en": "Nong Sano",
+        "slug": "nong-sano"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sing-02760107002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02730106001",
+    "name": {
+      "th": "วัดพะเนียงแตก",
+      "en": "Wat Phaniang Taek"
+    },
+    "address": {
+      "en_full": "Moo 4, Map Khae, Nakhon Pathom, Nakhon Pathom, 73000",
+      "th_full": "หมู่ 4 มาบแค เมืองนครปฐม นครปฐม 73000",
+      "subdistrict": {
+        "th": "มาบแค",
+        "en": "Map Khae",
+        "slug": "map-khae"
+      },
+      "district": {
+        "th": "เมืองนครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phaniang-taek-02730106001"
+    }
+  }
+]

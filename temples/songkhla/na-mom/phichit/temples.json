@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05901202001",
+    "name": {
+      "th": "วัดเนินพิจิตร",
+      "en": "Wat Noen Phichit"
+    },
+    "address": {
+      "en_full": "Moo 1, Phichit, Na Mom, Songkhla, 90310",
+      "th_full": "หมู่ 1 พิจิตร นาหม่อม สงขลา 90310",
+      "subdistrict": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit"
+      },
+      "district": {
+        "th": "นาหม่อม",
+        "en": "Na Mom",
+        "slug": "na-mom"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-phichit-05901202001"
+    }
+  },
+  {
+    "id": "05901202002",
+    "name": {
+      "th": "วัดพรหมประดิษฐ์",
+      "en": "Wat Phrom Pradit"
+    },
+    "address": {
+      "en_full": "Moo 4, Phichit, Na Mom, Songkhla, 90310",
+      "th_full": "หมู่ 4 พิจิตร นาหม่อม สงขลา 90310",
+      "subdistrict": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit"
+      },
+      "district": {
+        "th": "นาหม่อม",
+        "en": "Na Mom",
+        "slug": "na-mom"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-pradit-05901202002"
+    }
+  },
+  {
+    "id": "05901202003",
+    "name": {
+      "th": "วัดโคกพยอมสุการาม",
+      "en": "Wat Khok Phayom Sukaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Phichit, Na Mom, Songkhla, 90310",
+      "th_full": "หมู่ 3 พิจิตร นาหม่อม สงขลา 90310",
+      "subdistrict": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit"
+      },
+      "district": {
+        "th": "นาหม่อม",
+        "en": "Na Mom",
+        "slug": "na-mom"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90310"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-phayom-sukaram-05901202003"
+    }
+  }
+]

@@ -1,0 +1,594 @@
+[
+  {
+    "id": "04302106001",
+    "name": {
+      "th": "วัดจันทึก",
+      "en": "Wat Chan Thuek"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 1 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-thuek-04302106001"
+    }
+  },
+  {
+    "id": "04302106002",
+    "name": {
+      "th": "วัดหนองสาหร่าย",
+      "en": "Wat Nong Sarai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 1 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sarai-04302106002"
+    }
+  },
+  {
+    "id": "04302106003",
+    "name": {
+      "th": "วัดทรายทอง",
+      "en": "Wat Mai Hatsai Thong Nong Yai"
+    },
+    "address": {
+      "en_full": "1, Moo 19, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "1 หมู่ 19 คลองทราย หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-hatsai-thong-nong-yai-04302106003"
+    }
+  },
+  {
+    "id": "04302106004",
+    "name": {
+      "th": "วัดพุทธนิคม",
+      "en": "Wat Phuttha Nikhom"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 11 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuttha-nikhom-04302106004"
+    }
+  },
+  {
+    "id": "04302106005",
+    "name": {
+      "th": "วัดไตรรัตน์",
+      "en": "Wat Trai Rat"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 4 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trai-rat-04302106005"
+    }
+  },
+  {
+    "id": "04302106006",
+    "name": {
+      "th": "วัดศรีมาศราษฎร์บำรุง",
+      "en": "Wat Si Mat Rat Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 8 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mat-rat-bamrung-04302106006"
+    }
+  },
+  {
+    "id": "04302106007",
+    "name": {
+      "th": "วัดศรีสำราญ",
+      "en": "Wat Si Samran"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 9 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-samran-04302106007"
+    }
+  },
+  {
+    "id": "04302106008",
+    "name": {
+      "th": "วัดคลองยาง",
+      "en": "Wat Khlong Yang"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 3 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-yang-04302106008"
+    }
+  },
+  {
+    "id": "04302106009",
+    "name": {
+      "th": "วัดนิคมผัง 16",
+      "en": "Wat Nikom Pang 16"
+    },
+    "address": {
+      "en_full": "Moo 13, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 13 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikom-pang-16-04302106009"
+    }
+  },
+  {
+    "id": "04302106010",
+    "name": {
+      "th": "วัดถ้ำพระธาตุ",
+      "en": "Wat Tham Phra That"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 11 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-phra-that-04302106010"
+    }
+  },
+  {
+    "id": "04302106011",
+    "name": {
+      "th": "วัดซับหวาย",
+      "en": "Wat Sap Wai"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 5 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-wai-04302106011"
+    }
+  },
+  {
+    "id": "04302106012",
+    "name": {
+      "th": "วัดโคกสง่า",
+      "en": "Wat Khok Sa-nga"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 2 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sa-nga-04302106012"
+    }
+  },
+  {
+    "id": "04302106013",
+    "name": {
+      "th": "วัดเขาน้อยคงคาราม",
+      "en": "Wat Khao Noi Khongkharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 4 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-noi-khongkharam-04302106013"
+    }
+  },
+  {
+    "id": "63130210003",
+    "name": {
+      "th": "วัดหนองไผ่ล้อม",
+      "en": "Wat Nong Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 14, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 14 หนองไผ่ล้อม หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phai-lom-63130210003"
+    }
+  },
+  {
+    "id": "63230210002",
+    "name": {
+      "th": "วัดป่าพรหมประทาน",
+      "en": "Wat Pa Phrom Prathan"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 11 ซับยาง หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phrom-prathan-63230210002"
+    }
+  },
+  {
+    "id": "66230210002",
+    "name": {
+      "th": "วัดประสิทธิ์สันติธรรมาราม",
+      "en": "Wat Prasit Santi Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Sarai, Pak Chong, Nakhon Ratchasima, 30130",
+      "th_full": "หมู่ 9 ผัง 13 หนองสาหร่าย ปากช่อง นครราชสีมา 30130",
+      "subdistrict": {
+        "th": "หนองสาหร่าย",
+        "en": "Nong Sarai",
+        "slug": "nong-sarai"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasit-santi-thammaram-66230210002"
+    }
+  }
+]

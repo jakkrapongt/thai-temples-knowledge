@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03550802001",
+    "name": {
+      "th": "วัดศรีดอนชัย",
+      "en": "Wat Si Don Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ngop, Thung Chang, Nan, 55130",
+      "th_full": "หมู่ 1 งอบ ทุ่งช้าง น่าน 55130",
+      "subdistrict": {
+        "th": "งอบ",
+        "en": "Ngop",
+        "slug": "ngop"
+      },
+      "district": {
+        "th": "ทุ่งช้าง",
+        "en": "Thung Chang",
+        "slug": "thung-chang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-don-chai-03550802001"
+    }
+  },
+  {
+    "id": "03550802002",
+    "name": {
+      "th": "วัดทุ่งสุน",
+      "en": "Wat Thung Sun"
+    },
+    "address": {
+      "en_full": "Moo 4, Ngop, Thung Chang, Nan, 55130",
+      "th_full": "หมู่ 4 งอบ ทุ่งช้าง น่าน 55130",
+      "subdistrict": {
+        "th": "งอบ",
+        "en": "Ngop",
+        "slug": "ngop"
+      },
+      "district": {
+        "th": "ทุ่งช้าง",
+        "en": "Thung Chang",
+        "slug": "thung-chang"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sun-03550802002"
+    }
+  }
+]

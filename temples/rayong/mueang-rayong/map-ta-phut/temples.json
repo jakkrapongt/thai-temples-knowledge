@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210114001",
+    "name": {
+      "th": "วัดมาบตาพุด",
+      "en": "Wat Maptaphut"
+    },
+    "address": {
+      "en_full": "Map Ta Phut, Mueang Rayong, Rayong, 21150",
+      "th_full": "มาบตาพุด เมืองระยอง ระยอง 21150",
+      "subdistrict": {
+        "th": "มาบตาพุด",
+        "en": "Map Ta Phut",
+        "slug": "map-ta-phut"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maptaphut-02210114001"
+    }
+  },
+  {
+    "id": "02210114002",
+    "name": {
+      "th": "วัดตากวน",
+      "en": "Wat Takuan Khongkharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Map Ta Phut, Mueang Rayong, Rayong, 21150",
+      "th_full": "หมู่ 3 มาบตาพุด เมืองระยอง ระยอง 21150",
+      "subdistrict": {
+        "th": "มาบตาพุด",
+        "en": "Map Ta Phut",
+        "slug": "map-ta-phut"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takuan-khongkharam-02210114002"
+    }
+  },
+  {
+    "id": "02210114003",
+    "name": {
+      "th": "วัดโสภณวนาราม",
+      "en": "Wat Sophon Wanaram"
+    },
+    "address": {
+      "en_full": "Map Ta Phut, Mueang Rayong, Rayong, 21150",
+      "th_full": "มาบตาพุด เมืองระยอง ระยอง 21150",
+      "subdistrict": {
+        "th": "มาบตาพุด",
+        "en": "Map Ta Phut",
+        "slug": "map-ta-phut"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sophon-wanaram-02210114003"
+    }
+  }
+]

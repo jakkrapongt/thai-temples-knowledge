@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02660503001",
+    "name": {
+      "th": "วัดปากคลองไข่เน่า",
+      "en": "Wat Pak Khlong Khai Nao"
+    },
+    "address": {
+      "en_full": "Moo 2, Ho Krai, Bang Mun Nak, Phichit, 66120",
+      "th_full": "หมู่ 2 หอไกร บางมูลนาก พิจิตร 66120",
+      "subdistrict": {
+        "th": "หอไกร",
+        "en": "Ho Krai",
+        "slug": "ho-krai"
+      },
+      "district": {
+        "th": "บางมูลนาก",
+        "en": "Bang Mun Nak",
+        "slug": "bang-mun-nak"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-khlong-khai-nao-02660503001"
+    }
+  },
+  {
+    "id": "02660503002",
+    "name": {
+      "th": "วัดหอไกร",
+      "en": "Wat Ho Krai"
+    },
+    "address": {
+      "en_full": "Moo 3, Ho Krai, Bang Mun Nak, Phichit, 66120",
+      "th_full": "หมู่ 3 หอไกร บางมูลนาก พิจิตร 66120",
+      "subdistrict": {
+        "th": "หอไกร",
+        "en": "Ho Krai",
+        "slug": "ho-krai"
+      },
+      "district": {
+        "th": "บางมูลนาก",
+        "en": "Bang Mun Nak",
+        "slug": "bang-mun-nak"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ho-krai-02660503002"
+    }
+  }
+]

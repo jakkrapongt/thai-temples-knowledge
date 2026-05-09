@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140406001",
+    "name": {
+      "th": "วัดบางแขยง",
+      "en": "Wat Bang Khayaeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Yi Tho, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 4 บางแขยง บางยี่โท บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "บางยี่โท",
+        "en": "Bang Yi Tho",
+        "slug": "bang-yi-tho"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khayaeng-02140406001"
+    }
+  },
+  {
+    "id": "02140406002",
+    "name": {
+      "th": "วัดบางยี่โท",
+      "en": "Wat Bang Yi Tho"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Yi Tho, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 1 บางยี่โท บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "บางยี่โท",
+        "en": "Bang Yi Tho",
+        "slug": "bang-yi-tho"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-yi-tho-02140406002"
+    }
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02740302001",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธากะยาราม",
+      "en": "Wat Rat Sattha Kayaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Lak Sam, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 2 หลักสาม บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หลักสาม",
+        "en": "Lak Sam",
+        "slug": "lak-sam"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-sattha-kayaram-02740302001"
+    }
+  },
+  {
+    "id": "02740302002",
+    "name": {
+      "th": "วัดธรรมจริยาภิรมย์",
+      "en": "Wat Tham Chariya Phirom"
+    },
+    "address": {
+      "en_full": "Moo 1, Lak Sam, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 1 หลักสาม บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หลักสาม",
+        "en": "Lak Sam",
+        "slug": "lak-sam"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-chariya-phirom-02740302002"
+    }
+  },
+  {
+    "id": "02740302003",
+    "name": {
+      "th": "วัดวังชัยทรัพย์วิมล",
+      "en": "Wat Wang Chai Sap Wimon"
+    },
+    "address": {
+      "en_full": "Moo 5, Lak Sam, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 5 หลักสาม บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หลักสาม",
+        "en": "Lak Sam",
+        "slug": "lak-sam"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-chai-sap-wimon-02740302003"
+    }
+  },
+  {
+    "id": "02740302005",
+    "name": {
+      "th": "วัดป่าสุวัฑฒนาราม",
+      "en": "Wat Pa Suwatthana Ram"
+    },
+    "address": {
+      "en_full": "Moo 11, Lak Sam, Ban Phaeo, Samut Sakhon, 74120",
+      "th_full": "หมู่ 11 หลักสาม บ้านแพ้ว สมุทรสาคร 74120",
+      "subdistrict": {
+        "th": "หลักสาม",
+        "en": "Lak Sam",
+        "slug": "lak-sam"
+      },
+      "district": {
+        "th": "บ้านแพ้ว",
+        "en": "Ban Phaeo",
+        "slug": "ban-phaeo"
+      },
+      "province": {
+        "th": "สมุทรสาคร",
+        "en": "Samut Sakhon",
+        "slug": "samut-sakhon",
+        "code": "74"
+      },
+      "postal_code": "74120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-suwatthana-ram-02740302005"
+    }
+  }
+]

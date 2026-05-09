@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760615001",
+    "name": {
+      "th": "วัดเนินหนองโสน",
+      "en": "Wat Noen Nong Sano"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Khong, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 3 ห้วยข้อง บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ห้วยข้อง",
+        "en": "Huai Khong",
+        "slug": "huai-khong"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-nong-sano-02760615001"
+    }
+  },
+  {
+    "id": "02760615002",
+    "name": {
+      "th": "วัดไทรทอง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Khong, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 3 ห้วยข้อง บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ห้วยข้อง",
+        "en": "Huai Khong",
+        "slug": "huai-khong"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-02760615002"
+    }
+  }
+]

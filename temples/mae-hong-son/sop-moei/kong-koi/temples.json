@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03580603001",
+    "name": {
+      "th": "วัดกองก๋อย",
+      "en": "Wat Ban Kong Koi"
+    },
+    "address": {
+      "en_full": "Moo 1, Kong Koi, Sop Moei, Mae Hong Son, 58110",
+      "th_full": "หมู่ 1 กองก๋อย สบเมย แม่ฮ่องสอน 58110",
+      "subdistrict": {
+        "th": "กองก๋อย",
+        "en": "Kong Koi",
+        "slug": "kong-koi"
+      },
+      "district": {
+        "th": "สบเมย",
+        "en": "Sop Moei",
+        "slug": "sop-moei"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kong-koi-03580603001"
+    }
+  }
+]

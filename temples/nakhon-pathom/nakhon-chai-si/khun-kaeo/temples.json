@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730307001",
+    "name": {
+      "th": "วัดประชานาถ",
+      "en": "Wat Prachanat"
+    },
+    "address": {
+      "en_full": "Moo 2, Khun Kaeo, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 2 ขุนแก้ว นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "ขุนแก้ว",
+        "en": "Khun Kaeo",
+        "slug": "khun-kaeo"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prachanat-02730307001"
+    }
+  },
+  {
+    "id": "02730307002",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 4, Khun Kaeo, Nakhon Chai Si, Nakhon Pathom, 73120",
+      "th_full": "หมู่ 4 ขุนแก้ว นครชัยศรี นครปฐม 73120",
+      "subdistrict": {
+        "th": "ขุนแก้ว",
+        "en": "Khun Kaeo",
+        "slug": "khun-kaeo"
+      },
+      "district": {
+        "th": "นครชัยศรี",
+        "en": "Nakhon Chai Si",
+        "slug": "nakhon-chai-si"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-02730307002"
+    }
+  }
+]

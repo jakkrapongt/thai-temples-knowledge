@@ -1,0 +1,631 @@
+[
+  {
+    "id": "02670509001",
+    "name": {
+      "th": "วัดลำกระทิงทอง",
+      "en": "Wat Lam Krathing Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 2 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-krathing-thong-02670509001"
+    }
+  },
+  {
+    "id": "02670509002",
+    "name": {
+      "th": "วัดภูน้ำหยด",
+      "en": "Wat Phu Nam Yot"
+    },
+    "address": {
+      "en_full": "Moo 9, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 9 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-nam-yot-02670509002"
+    }
+  },
+  {
+    "id": "02670509003",
+    "name": {
+      "th": "วัดรวมทรัพย์",
+      "en": "Wat Ruam Sap Wararam"
+    },
+    "address": {
+      "en_full": "Moo 6, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 6 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ruam-sap-wararam-02670509003"
+    }
+  },
+  {
+    "id": "02670509004",
+    "name": {
+      "th": "วัดพรหมประชาสรรค์",
+      "en": "Wat Phrom Pracha San"
+    },
+    "address": {
+      "en_full": "Moo 14, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 14 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-pracha-san-02670509004"
+    }
+  },
+  {
+    "id": "02670509005",
+    "name": {
+      "th": "วัดบ้านวังลึก",
+      "en": "Wat Ban Wang Luek"
+    },
+    "address": {
+      "en_full": "Moo 15, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 15 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wang-luek-02670509005"
+    }
+  },
+  {
+    "id": "02670509006",
+    "name": {
+      "th": "วัดกลุ่มชัยนาทสามัคคีธรรม",
+      "en": "Wat Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 10, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 10 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-tham-02670509006"
+    }
+  },
+  {
+    "id": "02670509007",
+    "name": {
+      "th": "วัดสามัคคีพัฒนา",
+      "en": "Wat Samakkhi Phatthana"
+    },
+    "address": {
+      "en_full": "124, Moo 1, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "124 หมู่ 1 ยางสามต้น ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-phatthana-02670509007"
+    }
+  },
+  {
+    "id": "02670509008",
+    "name": {
+      "th": "วัดป่าพัฒนาราม",
+      "en": "Wat Pa Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 12, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 12 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phatthanaram-02670509008"
+    }
+  },
+  {
+    "id": "02670509009",
+    "name": {
+      "th": "วัดป่าภูน้ำหยดปัญจคีรี",
+      "en": "Wat Pa Phu Nam Yot Panchakhiri"
+    },
+    "address": {
+      "en_full": "Moo 12, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 12 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phu-nam-yot-panchakhiri-02670509009"
+    }
+  },
+  {
+    "id": "02670509010",
+    "name": {
+      "th": "วัดยางสามต้น",
+      "en": "Wat Yang Sam Ton"
+    },
+    "address": {
+      "en_full": "Moo 1, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 1 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-sam-ton-02670509010"
+    }
+  },
+  {
+    "id": "02670509011",
+    "name": {
+      "th": "วัดใหม่เทพประสิทธิ์",
+      "en": "Wat Thep Prasit"
+    },
+    "address": {
+      "en_full": "Moo 5, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 5 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-prasit-02670509011"
+    }
+  },
+  {
+    "id": "02670509012",
+    "name": {
+      "th": "วัดเสนาสน์",
+      "en": "Wat Senasan"
+    },
+    "address": {
+      "en_full": "Moo 7, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 7 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-senasan-02670509012"
+    }
+  },
+  {
+    "id": "02670509013",
+    "name": {
+      "th": "วัดเขาเสนาสนาราม",
+      "en": "Wat Khao Sena Sanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 7 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-sena-sanaram-02670509013"
+    }
+  },
+  {
+    "id": "02670509014",
+    "name": {
+      "th": "วัดคลองยางศิริธรรม",
+      "en": "Wat Khlong Yang Siri Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 3 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-yang-siri-tham-02670509014"
+    }
+  },
+  {
+    "id": "02670509015",
+    "name": {
+      "th": "วัดยางจ่าสามัคคีธรรม",
+      "en": "Wat Yang Cha Samakkhitham"
+    },
+    "address": {
+      "en_full": "Moo 12, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 12 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-cha-samakkhitham-02670509015"
+    }
+  },
+  {
+    "id": "02670509016",
+    "name": {
+      "th": "วัดซับดีปรีศรีวนาราม",
+      "en": "Wat Sap Di Pri Si Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "หมู่ 4 ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-di-pri-si-wanaram-02670509016"
+    }
+  },
+  {
+    "id": "63167050001",
+    "name": {
+      "th": "วัดเขาชนสามัคคี",
+      "en": "Wat Khao Chon Samakkhi"
+    },
+    "address": {
+      "en_full": "97, Moo 11, Phu Nam Yot, Wichian Buri, Phetchabun, 67180",
+      "th_full": "97 หมู่ 11 ซับม่วง ภูน้ำหยด วิเชียรบุรี เพชรบูรณ์ 67180",
+      "subdistrict": {
+        "th": "ภูน้ำหยด",
+        "en": "Phu Nam Yot",
+        "slug": "phu-nam-yot"
+      },
+      "district": {
+        "th": "วิเชียรบุรี",
+        "en": "Wichian Buri",
+        "slug": "wichian-buri"
+      },
+      "province": {
+        "th": "เพชรบูรณ์",
+        "en": "Phetchabun",
+        "slug": "phetchabun",
+        "code": "67"
+      },
+      "postal_code": "67180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-chon-samakkhi-63167050001"
+    }
+  }
+]

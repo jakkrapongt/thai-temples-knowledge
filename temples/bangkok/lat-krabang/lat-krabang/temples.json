@@ -1,0 +1,150 @@
+[
+  {
+    "id": "01101101001",
+    "name": {
+      "th": "วัดปลูกศรัทธา",
+      "en": "Wat Pluk Sattha"
+    },
+    "address": {
+      "en_full": "Moo 3, Lat Krabang, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 3 แขวง ลาดกระบัง เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pluk-sattha-01101101001"
+    }
+  },
+  {
+    "id": "01101101002",
+    "name": {
+      "th": "วัดลาดกระบัง",
+      "en": "Wat Lat Krabang"
+    },
+    "address": {
+      "en_full": "Moo 4, Lat Krabang, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 4 แขวง ลาดกระบัง เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lat-krabang-01101101002"
+    }
+  },
+  {
+    "id": "01101101003",
+    "name": {
+      "th": "วัดสังฆราชา",
+      "en": "Wat Sangkha Racha"
+    },
+    "address": {
+      "en_full": "Moo 5, Lat Krabang, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 5 แขวง ลาดกระบัง เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sangkha-racha-01101101003"
+    }
+  },
+  {
+    "id": "01101101004",
+    "name": {
+      "th": "วัดลานบุญ",
+      "en": "Wat Lan Bun"
+    },
+    "address": {
+      "en_full": "Moo 7, Lat Krabang, Lat Krabang, Bangkok, 10520",
+      "th_full": "หมู่ 7 แขวง ลาดกระบัง เขต ลาดกระบัง กรุงเทพมหานคร 10520",
+      "subdistrict": {
+        "th": "แขวง ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "district": {
+        "th": "เขต ลาดกระบัง",
+        "en": "Lat Krabang",
+        "slug": "lat-krabang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10520"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lan-bun-01101101004"
+    }
+  }
+]

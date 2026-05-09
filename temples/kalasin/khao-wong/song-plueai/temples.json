@@ -1,0 +1,150 @@
+[
+  {
+    "id": "04460602001",
+    "name": {
+      "th": "วัดกกต้อง",
+      "en": "Wat Kok Tong"
+    },
+    "address": {
+      "en_full": "Moo 4, Song Plueai, Khao Wong, Kalasin, 46160",
+      "th_full": "หมู่ 4 สงเปลือย เขาวง กาฬสินธุ์ 46160",
+      "subdistrict": {
+        "th": "สงเปลือย",
+        "en": "Song Plueai",
+        "slug": "song-plueai"
+      },
+      "district": {
+        "th": "เขาวง",
+        "en": "Khao Wong",
+        "slug": "khao-wong"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kok-tong-04460602001"
+    }
+  },
+  {
+    "id": "04460602002",
+    "name": {
+      "th": "วัดหนองแสง",
+      "en": "Wat Ban Nong Daeng"
+    },
+    "address": {
+      "en_full": "Moo 12, Song Plueai, Khao Wong, Kalasin, 46160",
+      "th_full": "หมู่ 12 สงเปลือย เขาวง กาฬสินธุ์ 46160",
+      "subdistrict": {
+        "th": "สงเปลือย",
+        "en": "Song Plueai",
+        "slug": "song-plueai"
+      },
+      "district": {
+        "th": "เขาวง",
+        "en": "Khao Wong",
+        "slug": "khao-wong"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-daeng-04460602002"
+    }
+  },
+  {
+    "id": "04460602003",
+    "name": {
+      "th": "วัดบ้านนาวี",
+      "en": "Wat Ban Nawi"
+    },
+    "address": {
+      "en_full": "Moo 6, Song Plueai, Khao Wong, Kalasin, 46160",
+      "th_full": "หมู่ 6 สงเปลือย เขาวง กาฬสินธุ์ 46160",
+      "subdistrict": {
+        "th": "สงเปลือย",
+        "en": "Song Plueai",
+        "slug": "song-plueai"
+      },
+      "district": {
+        "th": "เขาวง",
+        "en": "Khao Wong",
+        "slug": "khao-wong"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nawi-04460602003"
+    }
+  },
+  {
+    "id": "04460602004",
+    "name": {
+      "th": "วัดวังคำ",
+      "en": "Wat Wang Mon"
+    },
+    "address": {
+      "en_full": "Moo 7, Song Plueai, Khao Wong, Kalasin, 46160",
+      "th_full": "หมู่ 7 สงเปลือย เขาวง กาฬสินธุ์ 46160",
+      "subdistrict": {
+        "th": "สงเปลือย",
+        "en": "Song Plueai",
+        "slug": "song-plueai"
+      },
+      "district": {
+        "th": "เขาวง",
+        "en": "Khao Wong",
+        "slug": "khao-wong"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-mon-04460602004"
+    }
+  }
+]

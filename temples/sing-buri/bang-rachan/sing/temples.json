@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02170201001",
+    "name": {
+      "th": "วัดน้อยนางหงษ์",
+      "en": "Wat Noi Nang Hong"
+    },
+    "address": {
+      "en_full": "Moo 2, Sing, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 2 สิงห์ บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "สิงห์",
+        "en": "Sing",
+        "slug": "sing"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noi-nang-hong-02170201001"
+    }
+  },
+  {
+    "id": "02170201002",
+    "name": {
+      "th": "วัดประสิทธิ์คุณากร",
+      "en": "Wat Prasit Khunakon"
+    },
+    "address": {
+      "en_full": "Moo 1, Sing, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 1 สิงห์ บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "สิงห์",
+        "en": "Sing",
+        "slug": "sing"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prasit-khunakon-02170201002"
+    }
+  },
+  {
+    "id": "02170201003",
+    "name": {
+      "th": "วัดท่าวนธรรมรังษี",
+      "en": "Wat Tha Won Thammarangsi"
+    },
+    "address": {
+      "en_full": "Moo 5, Sing, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 5 สิงห์ บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "สิงห์",
+        "en": "Sing",
+        "slug": "sing"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-won-thammarangsi-02170201003"
+    }
+  }
+]

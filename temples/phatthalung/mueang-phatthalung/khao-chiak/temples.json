@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05930103001",
+    "name": {
+      "th": "วัดเขาเจียก",
+      "en": "Wat Khao Chiak"
+    },
+    "address": {
+      "en_full": "Moo 6, Khao Chiak, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 6 เขาเจียก เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "เขาเจียก",
+        "en": "Khao Chiak",
+        "slug": "khao-chiak"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-chiak-05930103001"
+    }
+  },
+  {
+    "id": "05930103002",
+    "name": {
+      "th": "วัดโคกชะงาย",
+      "en": "Wat Khok Cha Ngai"
+    },
+    "address": {
+      "en_full": "Moo 9, Khao Chiak, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 9 เขาเจียก เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "เขาเจียก",
+        "en": "Khao Chiak",
+        "slug": "khao-chiak"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-cha-ngai-05930103002"
+    }
+  },
+  {
+    "id": "05930103003",
+    "name": {
+      "th": "วัดนางลาด",
+      "en": "Wat Nang Lat"
+    },
+    "address": {
+      "en_full": "Moo 11, Khao Chiak, Mueang Phatthalung, Phatthalung, 93000",
+      "th_full": "หมู่ 11 เขาเจียก เมืองพัทลุง พัทลุง 93000",
+      "subdistrict": {
+        "th": "เขาเจียก",
+        "en": "Khao Chiak",
+        "slug": "khao-chiak"
+      },
+      "district": {
+        "th": "เมืองพัทลุง",
+        "en": "Mueang Phatthalung",
+        "slug": "mueang-phatthalung"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-lat-05930103003"
+    }
+  }
+]

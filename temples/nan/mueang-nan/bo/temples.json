@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03550102001",
+    "name": {
+      "th": "วัดภูเวียง",
+      "en": "Wat Kaen"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo, Mueang Nan, Nan, 55000",
+      "th_full": "หมู่ 3 บ่อ เมืองน่าน น่าน 55000",
+      "subdistrict": {
+        "th": "บ่อ",
+        "en": "Bo",
+        "slug": "bo"
+      },
+      "district": {
+        "th": "เมืองน่าน",
+        "en": "Mueang Nan",
+        "slug": "mueang-nan"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaen-03550102001"
+    }
+  },
+  {
+    "id": "67155010001",
+    "name": {
+      "th": "วัดหาดปลาแห้ง",
+      "en": "Wat Hat Pla Haeng"
+    },
+    "address": {
+      "en_full": "Moo 9, Bo, Mueang Nan, Nan, 55000",
+      "th_full": "หมู่ 9 หาดปลาแห้ง บ่อ เมืองน่าน น่าน 55000",
+      "subdistrict": {
+        "th": "บ่อ",
+        "en": "Bo",
+        "slug": "bo"
+      },
+      "district": {
+        "th": "เมืองน่าน",
+        "en": "Mueang Nan",
+        "slug": "mueang-nan"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-pla-haeng-67155010001"
+    }
+  }
+]

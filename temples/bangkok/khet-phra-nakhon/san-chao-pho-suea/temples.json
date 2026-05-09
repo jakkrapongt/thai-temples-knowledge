@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01100105001",
+    "name": {
+      "th": "วัดบุรณศิริมาตยาราม",
+      "en": "Wat Burana Siri Matayaram"
+    },
+    "address": {
+      "en_full": "5, Asdangkh Road, San Chao Pho Suea, Khet Phra Nakhon, Bangkok, 10200",
+      "th_full": "5 ถนนอัษฎางค์ แขวง ศาลเจ้าพ่อเสือ เขต พระนคร กรุงเทพมหานคร 10200",
+      "subdistrict": {
+        "th": "แขวง ศาลเจ้าพ่อเสือ",
+        "en": "San Chao Pho Suea",
+        "slug": "san-chao-pho-suea"
+      },
+      "district": {
+        "th": "เขต พระนคร",
+        "en": "Khet Phra Nakhon",
+        "slug": "khet-phra-nakhon"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10200"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burana-siri-matayaram-01100105001"
+    }
+  }
+]

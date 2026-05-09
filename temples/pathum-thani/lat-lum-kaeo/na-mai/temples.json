@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02130507001",
+    "name": {
+      "th": "วัดหน้าไม้",
+      "en": "Wat Namai"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Mai, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 5 หน้าไม้ ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "หน้าไม้",
+        "en": "Na Mai",
+        "slug": "na-mai"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-namai-02130507001"
+    }
+  },
+  {
+    "id": "02130507002",
+    "name": {
+      "th": "วัดเนกขัมมาราม",
+      "en": "Wat Nekkham Maram"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Mai, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 2 หน้าไม้ ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "หน้าไม้",
+        "en": "Na Mai",
+        "slug": "na-mai"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nekkham-maram-02130507002"
+    }
+  },
+  {
+    "id": "02130507003",
+    "name": {
+      "th": "วัดป่าไขแสงธรรมาราม",
+      "en": "Wat Pa Khai Saeng Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Na Mai, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 7 หน้าไม้ ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "หน้าไม้",
+        "en": "Na Mai",
+        "slug": "na-mai"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khai-saeng-thammaram-02130507003"
+    }
+  }
+]

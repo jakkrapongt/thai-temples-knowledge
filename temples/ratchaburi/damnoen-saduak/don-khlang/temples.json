@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02700406001",
+    "name": {
+      "th": "วัดดอนคลัง",
+      "en": "Wat Don Khlang"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Khlang, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 4 ดอนคลัง ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ดอนคลัง",
+        "en": "Don Khlang",
+        "slug": "don-khlang"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khlang-02700406001"
+    }
+  },
+  {
+    "id": "02700406002",
+    "name": {
+      "th": "วัดโคกตับเป็ด",
+      "en": "Wat Khok Tap Pet"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Khlang, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 1 ดอนคลัง ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "ดอนคลัง",
+        "en": "Don Khlang",
+        "slug": "don-khlang"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-tap-pet-02700406002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02170406001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 3, Hua Pa, Phrom Buri, Sing Buri, 16120",
+      "th_full": "หมู่ 3 หัวป่า พรหมบุรี สิงห์บุรี 16120",
+      "subdistrict": {
+        "th": "หัวป่า",
+        "en": "Hua Pa",
+        "slug": "hua-pa"
+      },
+      "district": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-02170406001"
+    }
+  },
+  {
+    "id": "02170406002",
+    "name": {
+      "th": "วัดพรหมเทพาวาส",
+      "en": "Wat Phrom Thephawat"
+    },
+    "address": {
+      "en_full": "Moo 2, Hua Pa, Phrom Buri, Sing Buri, 16120",
+      "th_full": "หมู่ 2 หัวป่า พรหมบุรี สิงห์บุรี 16120",
+      "subdistrict": {
+        "th": "หัวป่า",
+        "en": "Hua Pa",
+        "slug": "hua-pa"
+      },
+      "district": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-thephawat-02170406002"
+    }
+  },
+  {
+    "id": "02170406003",
+    "name": {
+      "th": "วัดหัวป่า",
+      "en": "Wat Hua Pa"
+    },
+    "address": {
+      "en_full": "Moo 1, Hua Pa, Phrom Buri, Sing Buri, 16120",
+      "th_full": "หมู่ 1 หัวป่า พรหมบุรี สิงห์บุรี 16120",
+      "subdistrict": {
+        "th": "หัวป่า",
+        "en": "Hua Pa",
+        "slug": "hua-pa"
+      },
+      "district": {
+        "th": "พรหมบุรี",
+        "en": "Phrom Buri",
+        "slug": "phrom-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-pa-02170406003"
+    }
+  }
+]

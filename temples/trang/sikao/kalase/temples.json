@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05920503001",
+    "name": {
+      "th": "วัดเจริญร่มเมือง",
+      "en": "Wat Charoen Rom Mueang"
+    },
+    "address": {
+      "en_full": "Moo 8, Kalase, Sikao, Trang, 92150",
+      "th_full": "หมู่ 8 กะลาเส สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "กะลาเส",
+        "en": "Kalase",
+        "slug": "kalase"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-rom-mueang-05920503001"
+    }
+  },
+  {
+    "id": "05920503002",
+    "name": {
+      "th": "วัดกมลศรี",
+      "en": "Wat Kamon Si"
+    },
+    "address": {
+      "en_full": "Moo 1, Kalase, Sikao, Trang, 92150",
+      "th_full": "หมู่ 1 กะลาเส สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "กะลาเส",
+        "en": "Kalase",
+        "slug": "kalase"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kamon-si-05920503002"
+    }
+  },
+  {
+    "id": "66192050001",
+    "name": {
+      "th": "วัดพรุเตยเชษฐวนาราม",
+      "en": "Wat Phru Toei Chet Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Kalase, Sikao, Trang, 92150",
+      "th_full": "หมู่ 4 พรุเตยบ้านตีน กะลาเส สิเกา ตรัง 92150",
+      "subdistrict": {
+        "th": "กะลาเส",
+        "en": "Kalase",
+        "slug": "kalase"
+      },
+      "district": {
+        "th": "สิเกา",
+        "en": "Sikao",
+        "slug": "sikao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phru-toei-chet-wanaram-66192050001"
+    }
+  }
+]

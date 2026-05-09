@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150505001",
+    "name": {
+      "th": "วัดสีบัวทอง",
+      "en": "Wat Si Bua Thong"
+    },
+    "address": {
+      "en_full": "110, Moo 2, Si Bua Thong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "110 หมู่ 2 สีบัวทอง สีบัวทอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "สีบัวทอง",
+        "en": "Si Bua Thong",
+        "slug": "si-bua-thong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bua-thong-02150505001"
+    }
+  },
+  {
+    "id": "02150505002",
+    "name": {
+      "th": "วัดแก้วกระจ่าง",
+      "en": "Wat Kaeo Krachang"
+    },
+    "address": {
+      "en_full": "Moo 7, Si Bua Thong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 7 สีบัวทอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "สีบัวทอง",
+        "en": "Si Bua Thong",
+        "slug": "si-bua-thong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-krachang-02150505002"
+    }
+  },
+  {
+    "id": "02150505003",
+    "name": {
+      "th": "วัดเรไร",
+      "en": "Wat Rerai"
+    },
+    "address": {
+      "en_full": "Moo 2, Si Bua Thong, Sawaeng Ha, Ang Thong, 14150",
+      "th_full": "หมู่ 2 สีบัวทอง แสวงหา อ่างทอง 14150",
+      "subdistrict": {
+        "th": "สีบัวทอง",
+        "en": "Si Bua Thong",
+        "slug": "si-bua-thong"
+      },
+      "district": {
+        "th": "แสวงหา",
+        "en": "Sawaeng Ha",
+        "slug": "sawaeng-ha"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rerai-02150505003"
+    }
+  }
+]

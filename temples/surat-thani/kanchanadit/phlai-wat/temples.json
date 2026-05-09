@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840207001",
+    "name": {
+      "th": "วัดพ่วง",
+      "en": "Wat Phuang"
+    },
+    "address": {
+      "en_full": "Moo 5, Phlai Wat, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 5 พลายวาส กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "พลายวาส",
+        "en": "Phlai Wat",
+        "slug": "phlai-wat"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phuang-05840207001"
+    }
+  },
+  {
+    "id": "05840207004",
+    "name": {
+      "th": "วัดอุภัยชนาราม",
+      "en": "Wat Uphai Chanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Phlai Wat, Kanchanadit, Surat Thani, 84160",
+      "th_full": "หมู่ 6 พลายวาส กาญจนดิษฐ์ สุราษฎร์ธานี 84160",
+      "subdistrict": {
+        "th": "พลายวาส",
+        "en": "Phlai Wat",
+        "slug": "phlai-wat"
+      },
+      "district": {
+        "th": "กาญจนดิษฐ์",
+        "en": "Kanchanadit",
+        "slug": "kanchanadit"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uphai-chanaram-05840207004"
+    }
+  }
+]

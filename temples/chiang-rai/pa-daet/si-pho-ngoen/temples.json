@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03570606001",
+    "name": {
+      "th": "วัดอาโยนาราม",
+      "en": "Wat Ayonaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Si Pho Ngoen, Pa Daet, Chiang Rai, 57190",
+      "th_full": "หมู่ 8 ศรีโพธิ์เงิน ป่าแดด เชียงราย 57190",
+      "subdistrict": {
+        "th": "ศรีโพธิ์เงิน",
+        "en": "Si Pho Ngoen",
+        "slug": "si-pho-ngoen"
+      },
+      "district": {
+        "th": "ป่าแดด",
+        "en": "Pa Daet",
+        "slug": "pa-daet"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ayonaram-03570606001"
+    }
+  },
+  {
+    "id": "03570606002",
+    "name": {
+      "th": "วัดดอนศิลา",
+      "en": "Wat Don Sila"
+    },
+    "address": {
+      "en_full": "Moo 8, Si Pho Ngoen, Pa Daet, Chiang Rai, 57190",
+      "th_full": "หมู่ 8 ศรีโพธิ์เงิน ป่าแดด เชียงราย 57190",
+      "subdistrict": {
+        "th": "ศรีโพธิ์เงิน",
+        "en": "Si Pho Ngoen",
+        "slug": "si-pho-ngoen"
+      },
+      "district": {
+        "th": "ป่าแดด",
+        "en": "Pa Daet",
+        "slug": "pa-daet"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sila-03570606002"
+    }
+  }
+]

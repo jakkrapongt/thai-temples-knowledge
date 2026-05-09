@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03650605001",
+    "name": {
+      "th": "วัดหอกลอง",
+      "en": "Wat Ban Ho Klong"
+    },
+    "address": {
+      "en_full": "191, Moo 6, Ho Klong, Phrom Phiram, Phitsanulok, 65150",
+      "th_full": "191 หมู่ 6 หอกลอง หอกลอง พรหมพิราม พิษณุโลก 65150",
+      "subdistrict": {
+        "th": "หอกลอง",
+        "en": "Ho Klong",
+        "slug": "ho-klong"
+      },
+      "district": {
+        "th": "พรหมพิราม",
+        "en": "Phrom Phiram",
+        "slug": "phrom-phiram"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ho-klong-03650605001"
+    }
+  },
+  {
+    "id": "03650605002",
+    "name": {
+      "th": "วัดกระบังมังคลาราม",
+      "en": "Wat Krabang Mang Khala Ram"
+    },
+    "address": {
+      "en_full": "Moo 2, Ho Klong, Phrom Phiram, Phitsanulok, 65150",
+      "th_full": "หมู่ 2 หอกลอง พรหมพิราม พิษณุโลก 65150",
+      "subdistrict": {
+        "th": "หอกลอง",
+        "en": "Ho Klong",
+        "slug": "ho-klong"
+      },
+      "district": {
+        "th": "พรหมพิราม",
+        "en": "Phrom Phiram",
+        "slug": "phrom-phiram"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krabang-mang-khala-ram-03650605002"
+    }
+  },
+  {
+    "id": "03650605003",
+    "name": {
+      "th": "วัดลำคลองโปร่งนก",
+      "en": "Wat Lam Khlong Prong Nok"
+    },
+    "address": {
+      "en_full": "Moo 5, Ho Klong, Phrom Phiram, Phitsanulok, 65150",
+      "th_full": "หมู่ 5 หอกลอง พรหมพิราม พิษณุโลก 65150",
+      "subdistrict": {
+        "th": "หอกลอง",
+        "en": "Ho Klong",
+        "slug": "ho-klong"
+      },
+      "district": {
+        "th": "พรหมพิราม",
+        "en": "Phrom Phiram",
+        "slug": "phrom-phiram"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-khlong-prong-nok-03650605003"
+    }
+  }
+]

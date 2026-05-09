@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05820404001",
+    "name": {
+      "th": "วัดดิตถาราม",
+      "en": "Wat Dit Tharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Yu, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 ท่าอยู่ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ท่าอยู่",
+        "en": "Tha Yu",
+        "slug": "tha-yu"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dit-tharam-05820404001"
+    }
+  }
+]

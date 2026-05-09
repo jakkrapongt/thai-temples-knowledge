@@ -1,0 +1,224 @@
+[
+  {
+    "id": "02110401001",
+    "name": {
+      "th": "วัดทรงธรรม",
+      "en": "Wat Song Tham Worawihan"
+    },
+    "address": {
+      "en_full": "Moo 2, Talat, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 2 ตลาด พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-tham-worawihan-02110401001"
+    }
+  },
+  {
+    "id": "02110401002",
+    "name": {
+      "th": "วัดพญาปราบปัจจามิตร",
+      "en": "phrayaprap patjamit temple"
+    },
+    "address": {
+      "en_full": "Moo 1, Talat, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 1 ตลาด พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/phrayaprap-patjamit-temple-02110401002"
+    }
+  },
+  {
+    "id": "02110401003",
+    "name": {
+      "th": "วัดอาษาสงคราม",
+      "en": "Wat Asa Songkhram"
+    },
+    "address": {
+      "en_full": "Moo 1, Talat, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 1 ตลาด พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-asa-songkhram-02110401003"
+    }
+  },
+  {
+    "id": "02110401004",
+    "name": {
+      "th": "วัดแค",
+      "en": "Wat Kae"
+    },
+    "address": {
+      "en_full": "Moo 3, Phyaphayaphphiriyakich Road, Talat, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 3 ถนนพยาพายัพพิริยะกิจ ตลาด พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kae-02110401004"
+    }
+  },
+  {
+    "id": "02110401005",
+    "name": {
+      "th": "วัดโมกข์",
+      "en": "Wat Mok"
+    },
+    "address": {
+      "en_full": "Moo 3, Talat, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 3 ตลาด พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mok-02110401005"
+    }
+  },
+  {
+    "id": "02110401006",
+    "name": {
+      "th": "วัดจวนดำรงค์ราชพลขันธ์",
+      "en": "Wat Chuan Damrong Ratchaphonlakhan"
+    },
+    "address": {
+      "en_full": "Moo 1, Talat, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 1 ตลาด พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "ตลาด",
+        "en": "Talat",
+        "slug": "talat"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chuan-damrong-ratchaphonlakhan-02110401006"
+    }
+  }
+]

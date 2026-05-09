@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200116001",
+    "name": {
+      "th": "วัดเตาปูน",
+      "en": "Wat Tao Pun"
+    },
+    "address": {
+      "en_full": "Moo 5, Samet, Mueang Chon Buri, Chon Buri, 20130",
+      "th_full": "หมู่ 5 เสม็ด เมืองชลบุรี ชลบุรี 20130",
+      "subdistrict": {
+        "th": "เสม็ด",
+        "en": "Samet",
+        "slug": "samet"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tao-pun-02200116001"
+    }
+  },
+  {
+    "id": "02200116002",
+    "name": {
+      "th": "วัดเสม็ด",
+      "en": "Wat Samet"
+    },
+    "address": {
+      "en_full": "Moo 3, Samet, Mueang Chon Buri, Chon Buri, 20130",
+      "th_full": "หมู่ 3 เสม็ด เมืองชลบุรี ชลบุรี 20130",
+      "subdistrict": {
+        "th": "เสม็ด",
+        "en": "Samet",
+        "slug": "samet"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samet-02200116002"
+    }
+  },
+  {
+    "id": "02200116003",
+    "name": {
+      "th": "วัดเมืองใหม่",
+      "en": "Wat Mueang Mai"
+    },
+    "address": {
+      "en_full": "Moo 3, Samet, Mueang Chon Buri, Chon Buri, 20130",
+      "th_full": "หมู่ 3 เสม็ด เมืองชลบุรี ชลบุรี 20130",
+      "subdistrict": {
+        "th": "เสม็ด",
+        "en": "Samet",
+        "slug": "samet"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-mai-02200116003"
+    }
+  }
+]

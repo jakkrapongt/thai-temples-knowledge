@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02260410001",
+    "name": {
+      "th": "วัดราษฎร์ศรัทธาธรรม",
+      "en": "Wat Rat Satthatham"
+    },
+    "address": {
+      "en_full": "Moo 2, Chumphon, Ongkharak, Nakhon Nayok, 26120",
+      "th_full": "หมู่ 2 ชุมพล องครักษ์ นครนายก 26120",
+      "subdistrict": {
+        "th": "ชุมพล",
+        "en": "Chumphon",
+        "slug": "chumphon"
+      },
+      "district": {
+        "th": "องครักษ์",
+        "en": "Ongkharak",
+        "slug": "ongkharak"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-satthatham-02260410001"
+    }
+  }
+]

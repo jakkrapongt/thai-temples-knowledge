@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05820605001",
+    "name": {
+      "th": "วัดสามัคคีธรรม",
+      "en": "Wat Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Nang Khao, Khura Buri, Phangnga, 82150",
+      "th_full": "หมู่ 2 ทางด่าน แม่นางขาว คุระบุรี พังงา 82150",
+      "subdistrict": {
+        "th": "แม่นางขาว",
+        "en": "Mae Nang Khao",
+        "slug": "mae-nang-khao"
+      },
+      "district": {
+        "th": "คุระบุรี",
+        "en": "Khura Buri",
+        "slug": "khura-buri"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-tham-05820605001"
+    }
+  },
+  {
+    "id": "05820605002",
+    "name": {
+      "th": "วัดสวนวาง",
+      "en": "Suan Wang Priest 's Camp Site"
+    },
+    "address": {
+      "en_full": "Moo 6, Mae Nang Khao, Khura Buri, Phangnga, 82150",
+      "th_full": "หมู่ 6 แม่นางขาว คุระบุรี พังงา 82150",
+      "subdistrict": {
+        "th": "แม่นางขาว",
+        "en": "Mae Nang Khao",
+        "slug": "mae-nang-khao"
+      },
+      "district": {
+        "th": "คุระบุรี",
+        "en": "Khura Buri",
+        "slug": "khura-buri"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/suan-wang-priest-s-camp-site-05820605002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700410001",
+    "name": {
+      "th": "วัดใหม่สี่หมื่น",
+      "en": "Wat Mai Si Muean"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Muen, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 1 สี่หมื่น ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "สี่หมื่น",
+        "en": "Si Muen",
+        "slug": "si-muen"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-si-muean-02700410001"
+    }
+  },
+  {
+    "id": "02700410002",
+    "name": {
+      "th": "วัดตาลบำรุงกิจ (ตาล)",
+      "en": "Wat Tan Bamrungkit"
+    },
+    "address": {
+      "en_full": "Moo 1, Si Muen, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 1 สี่หมื่น ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "สี่หมื่น",
+        "en": "Si Muen",
+        "slug": "si-muen"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tan-bamrungkit-02700410002"
+    }
+  },
+  {
+    "id": "02700410003",
+    "name": {
+      "th": "วัดคูหาสวรรค์",
+      "en": "Wat Khuha Sawan"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Muen, Damnoen Saduak, Ratchaburi, 70130",
+      "th_full": "หมู่ 6 สี่หมื่น ดำเนินสะดวก ราชบุรี 70130",
+      "subdistrict": {
+        "th": "สี่หมื่น",
+        "en": "Si Muen",
+        "slug": "si-muen"
+      },
+      "district": {
+        "th": "ดำเนินสะดวก",
+        "en": "Damnoen Saduak",
+        "slug": "damnoen-saduak"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuha-sawan-02700410003"
+    }
+  }
+]

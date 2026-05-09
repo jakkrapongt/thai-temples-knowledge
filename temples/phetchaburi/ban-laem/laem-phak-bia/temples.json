@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760705001",
+    "name": {
+      "th": "วัดสมุทรโคดม",
+      "en": "Wat Samutkhodom"
+    },
+    "address": {
+      "en_full": "Moo 1, Laem Phak Bia, Ban Laem, Phetchaburi, 76100",
+      "th_full": "หมู่ 1 แหลมผักเบี้ย บ้านแหลม เพชรบุรี 76100",
+      "subdistrict": {
+        "th": "แหลมผักเบี้ย",
+        "en": "Laem Phak Bia",
+        "slug": "laem-phak-bia"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samutkhodom-02760705001"
+    }
+  },
+  {
+    "id": "02760705002",
+    "name": {
+      "th": "วัดสมุทรธาราม(สมุทธาราม)",
+      "en": "Wat Samuttharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Laem Phak Bia, Ban Laem, Phetchaburi, 76100",
+      "th_full": "หมู่ 3 แหลมผักเบี้ย บ้านแหลม เพชรบุรี 76100",
+      "subdistrict": {
+        "th": "แหลมผักเบี้ย",
+        "en": "Laem Phak Bia",
+        "slug": "laem-phak-bia"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samuttharam-02760705002"
+    }
+  }
+]

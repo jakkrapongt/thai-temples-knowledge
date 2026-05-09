@@ -1,0 +1,779 @@
+[
+  {
+    "id": "04341904001",
+    "name": {
+      "th": "วัดเลียบวิลัย",
+      "en": "Wat Liap Wilai"
+    },
+    "address": {
+      "en_full": "Moo 4, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 4 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-liap-wilai-04341904001"
+    }
+  },
+  {
+    "id": "04341904002",
+    "name": {
+      "th": "วัดมุจลินทวราราม",
+      "en": "Wat Mutchalin Thraram"
+    },
+    "address": {
+      "en_full": "Moo 14, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 14 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mutchalin-thraram-04341904002"
+    }
+  },
+  {
+    "id": "04341904003",
+    "name": {
+      "th": "วัดเลียบมงคล",
+      "en": "Wat Liap Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 7, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 7 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-liap-mongkhon-04341904003"
+    }
+  },
+  {
+    "id": "04341904004",
+    "name": {
+      "th": "วัดอัมพามงคล",
+      "en": "Wat Ampha Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 8, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 8 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ampha-mongkhon-04341904004"
+    }
+  },
+  {
+    "id": "04341904005",
+    "name": {
+      "th": "วัดเทพนิมิต",
+      "en": "Wat Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 2 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-04341904005"
+    }
+  },
+  {
+    "id": "04341904006",
+    "name": {
+      "th": "วัดศิริวรรณ",
+      "en": "Wat Siriwan"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 5 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siriwan-04341904006"
+    }
+  },
+  {
+    "id": "04341904007",
+    "name": {
+      "th": "วัดศรีนวนลำดวน",
+      "en": "Wat Si Nuan Lamduan"
+    },
+    "address": {
+      "en_full": "Moo 6, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 6 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-nuan-lamduan-04341904007"
+    }
+  },
+  {
+    "id": "04341904008",
+    "name": {
+      "th": "วัดศรีมงคล",
+      "en": "Wat Si Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 9, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 9 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-mongkhon-04341904008"
+    }
+  },
+  {
+    "id": "04341904009",
+    "name": {
+      "th": "วัดสว่างอัมพา",
+      "en": "Wat Sawang Ampha"
+    },
+    "address": {
+      "en_full": "Moo 11, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 11 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-ampha-04341904009"
+    }
+  },
+  {
+    "id": "04341904010",
+    "name": {
+      "th": "วัดหนองแสง",
+      "en": "Wat Nong Saeng"
+    },
+    "address": {
+      "en_full": "Moo 12, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 12 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-saeng-04341904010"
+    }
+  },
+  {
+    "id": "04341904011",
+    "name": {
+      "th": "วัดเวฬุวัน",
+      "en": "Wat Weluwan"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 3 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-weluwan-04341904011"
+    }
+  },
+  {
+    "id": "04341904012",
+    "name": {
+      "th": "วัดป่าเทพบูรมย์",
+      "en": "Wat Pa Thep Burom"
+    },
+    "address": {
+      "en_full": "Moo 10, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 10 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thep-burom-04341904012"
+    }
+  },
+  {
+    "id": "04341904013",
+    "name": {
+      "th": "วัดนาเจริญนอก",
+      "en": "Wat Na Charoen Nok"
+    },
+    "address": {
+      "en_full": "Moo 16, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 16 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-charoen-nok-04341904013"
+    }
+  },
+  {
+    "id": "04341904014",
+    "name": {
+      "th": "วัดดอนใหญ่",
+      "en": "Wat Don Yai"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 2 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-yai-04341904014"
+    }
+  },
+  {
+    "id": "04341904015",
+    "name": {
+      "th": "วัดม่วงงาม",
+      "en": "Wat Muang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 18, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 18 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-ngam-04341904015"
+    }
+  },
+  {
+    "id": "04341904016",
+    "name": {
+      "th": "วัดแก่งเจริญสุข",
+      "en": "Wat Kaeng Charoen Suk"
+    },
+    "address": {
+      "en_full": "Moo 22, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 22 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeng-charoen-suk-04341904016"
+    }
+  },
+  {
+    "id": "04341904017",
+    "name": {
+      "th": "วัดป่าดอนจิก",
+      "en": "Wat Pa Don Chik"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 1 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-don-chik-04341904017"
+    }
+  },
+  {
+    "id": "04341904018",
+    "name": {
+      "th": "วัดป่าทุ่งเทวา",
+      "en": "Wat Pa Thung Thewa"
+    },
+    "address": {
+      "en_full": "Moo 23, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 23 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thung-thewa-04341904018"
+    }
+  },
+  {
+    "id": "04341904023",
+    "name": {
+      "th": "วัดทุ่งแสงตะวัน",
+      "en": "Wat Thung Saeng Tawan"
+    },
+    "address": {
+      "en_full": "Moo 19, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 19 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-saeng-tawan-04341904023"
+    }
+  },
+  {
+    "id": "04341904024",
+    "name": {
+      "th": "วัดป่าห้วยกว้าง",
+      "en": "Wat Pa Huai Kwang"
+    },
+    "address": {
+      "en_full": "Moo 8, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 8 ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-huai-kwang-04341904024"
+    }
+  },
+  {
+    "id": "66134190001",
+    "name": {
+      "th": "วัดป่าภูดินธรรมาราม",
+      "en": "Wat Pa Phu Din Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Chik, Phibun Mangsahan, Ubon Ratchathani, 34110",
+      "th_full": "หมู่ 3 หนองไผ่ ดอนจิก พิบูลมังสาหาร อุบลราชธานี 34110",
+      "subdistrict": {
+        "th": "ดอนจิก",
+        "en": "Don Chik",
+        "slug": "don-chik"
+      },
+      "district": {
+        "th": "พิบูลมังสาหาร",
+        "en": "Phibun Mangsahan",
+        "slug": "phibun-mangsahan"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phu-din-thammaram-66134190001"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02710509001",
+    "name": {
+      "th": "วัดลูกแก",
+      "en": "Wat Luk Kae"
+    },
+    "address": {
+      "en_full": "Moo 7, Don Khamin, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 7 ดอนขมิ้น ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ดอนขมิ้น",
+        "en": "Don Khamin",
+        "slug": "don-khamin"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luk-kae-02710509001"
+    }
+  },
+  {
+    "id": "02710509002",
+    "name": {
+      "th": "วัดดอนขมิ้น",
+      "en": "Wat Don Khamin"
+    },
+    "address": {
+      "en_full": "Moo 3, Don Khamin, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 3 ดอนขมิ้น ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ดอนขมิ้น",
+        "en": "Don Khamin",
+        "slug": "don-khamin"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khamin-02710509002"
+    }
+  },
+  {
+    "id": "02710509003",
+    "name": {
+      "th": "วัดโพธิ์เย็น",
+      "en": "Wat Pho Yen"
+    },
+    "address": {
+      "en_full": "Moo 7, Don Khamin, Tha Maka, Kanchanaburi, 71120",
+      "th_full": "หมู่ 7 ดอนขมิ้น ท่ามะกา กาญจนบุรี 71120",
+      "subdistrict": {
+        "th": "ดอนขมิ้น",
+        "en": "Don Khamin",
+        "slug": "don-khamin"
+      },
+      "district": {
+        "th": "ท่ามะกา",
+        "en": "Tha Maka",
+        "slug": "tha-maka"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "จีนนิกาย",
+      "denomination_en": "chinese_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-yen-02710509003"
+    }
+  }
+]

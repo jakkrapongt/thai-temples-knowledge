@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02230112001",
+    "name": {
+      "th": "วัดเนินสูง",
+      "en": "Wat Noen Sung"
+    },
+    "address": {
+      "en_full": "Moo 4, Takang, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 4 ตะกาง เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "ตะกาง",
+        "en": "Takang",
+        "slug": "takang"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sung-02230112001"
+    }
+  },
+  {
+    "id": "02230112002",
+    "name": {
+      "th": "วัดตะกาง",
+      "en": "Wat Takang"
+    },
+    "address": {
+      "en_full": "Moo 3, Takang, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 3 ตะกาง เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "ตะกาง",
+        "en": "Takang",
+        "slug": "takang"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takang-02230112002"
+    }
+  },
+  {
+    "id": "63223010001",
+    "name": {
+      "th": "วัดป่าบุญล้อมวรคุณ",
+      "en": "Wat Pa Bun Lom Worakhun"
+    },
+    "address": {
+      "en_full": "Moo 1, Takang, Mueang Trat, Trat, 23000",
+      "th_full": "หมู่ 1 ท่าเลื่อน ตะกาง เมืองตราด ตราด 23000",
+      "subdistrict": {
+        "th": "ตะกาง",
+        "en": "Takang",
+        "slug": "takang"
+      },
+      "district": {
+        "th": "เมืองตราด",
+        "en": "Mueang Trat",
+        "slug": "mueang-trat"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bun-lom-worakhun-63223010001"
+    }
+  }
+]

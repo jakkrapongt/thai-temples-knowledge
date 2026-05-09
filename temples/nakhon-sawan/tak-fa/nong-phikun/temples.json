@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02601204001",
+    "name": {
+      "th": "วัดหนองพิกุล",
+      "en": "Wat Nong Phikun"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Phikun, Tak Fa, Nakhon Sawan, 60190",
+      "th_full": "หมู่ 1 หนองพิกุล ตากฟ้า นครสวรรค์ 60190",
+      "subdistrict": {
+        "th": "หนองพิกุล",
+        "en": "Nong Phikun",
+        "slug": "nong-phikun"
+      },
+      "district": {
+        "th": "ตากฟ้า",
+        "en": "Tak Fa",
+        "slug": "tak-fa"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phikun-02601204001"
+    }
+  },
+  {
+    "id": "02601204002",
+    "name": {
+      "th": "วัดห้วยลำใย",
+      "en": "Wat Huai Lamyai"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Phikun, Tak Fa, Nakhon Sawan, 60190",
+      "th_full": "หมู่ 4 หนองพิกุล ตากฟ้า นครสวรรค์ 60190",
+      "subdistrict": {
+        "th": "หนองพิกุล",
+        "en": "Nong Phikun",
+        "slug": "nong-phikun"
+      },
+      "district": {
+        "th": "ตากฟ้า",
+        "en": "Tak Fa",
+        "slug": "tak-fa"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-lamyai-02601204002"
+    }
+  }
+]

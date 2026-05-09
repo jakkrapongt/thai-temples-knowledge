@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "02600201001",
+    "name": {
+      "th": "วัดโกรกพระเหนือ",
+      "en": "Wat Krok Phra Nuea"
+    },
+    "address": {
+      "en_full": "Moo 3, Krok Phra, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 3 โกรกพระ โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krok-phra-nuea-02600201001"
+    }
+  },
+  {
+    "id": "02600201002",
+    "name": {
+      "th": "วัดโกรกพระใต้",
+      "en": "Wat Krik Phra Tai"
+    },
+    "address": {
+      "en_full": "Moo 4, Krok Phra, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 4 โกรกพระ โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krik-phra-tai-02600201002"
+    }
+  },
+  {
+    "id": "02600202001",
+    "name": {
+      "th": "วัดยางตาล",
+      "en": "Wat Yang Tan"
+    },
+    "address": {
+      "en_full": "Moo 4, Yang Tan, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 4 ยางตาล โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ยางตาล",
+        "en": "Yang Tan",
+        "slug": "yang-tan"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-tan-02600202001"
+    }
+  },
+  {
+    "id": "02600202002",
+    "name": {
+      "th": "วัดบ้านหว้า",
+      "en": "Wat Ban Wa"
+    },
+    "address": {
+      "en_full": "Moo 2, Yang Tan, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 2 ยางตาล โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ยางตาล",
+        "en": "Yang Tan",
+        "slug": "yang-tan"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wa-02600202002"
+    }
+  },
+  {
+    "id": "02600202003",
+    "name": {
+      "th": "วัดประชาศึกษา",
+      "en": "Wat Pracha Suksa"
+    },
+    "address": {
+      "en_full": "Moo 7, Yang Tan, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 7 ยางตาล โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ยางตาล",
+        "en": "Yang Tan",
+        "slug": "yang-tan"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-suksa-02600202003"
+    }
+  },
+  {
+    "id": "02600203001",
+    "name": {
+      "th": "วัดบางมะฝ่อ",
+      "en": "Wat Bang Mafo"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Mafo, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 2 บางมะฝ่อ โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางมะฝ่อ",
+        "en": "Bang Mafo",
+        "slug": "bang-mafo"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-mafo-02600203001"
+    }
+  },
+  {
+    "id": "02600203002",
+    "name": {
+      "th": "วัดดงชะพลู",
+      "en": "Wat Dong Chaphu"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Mafo, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 5 บางมะฝ่อ โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางมะฝ่อ",
+        "en": "Bang Mafo",
+        "slug": "bang-mafo"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-chaphu-02600203002"
+    }
+  },
+  {
+    "id": "02600203003",
+    "name": {
+      "th": "วัดเนินเวียง",
+      "en": "Wat Noen Wiang"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Mafo, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 5 บางมะฝ่อ โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางมะฝ่อ",
+        "en": "Bang Mafo",
+        "slug": "bang-mafo"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-wiang-02600203003"
+    }
+  },
+  {
+    "id": "02600204001",
+    "name": {
+      "th": "วัดบางประมุง",
+      "en": "Wat Bang Pramung"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Pramung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 5 บางประมุง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางประมุง",
+        "en": "Bang Pramung",
+        "slug": "bang-pramung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-pramung-02600204001"
+    }
+  },
+  {
+    "id": "02600204002",
+    "name": {
+      "th": "วัดท่าซุด",
+      "en": "Wat Tha Chut"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Pramung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 1 บางประมุง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางประมุง",
+        "en": "Bang Pramung",
+        "slug": "bang-pramung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-chut-02600204002"
+    }
+  },
+  {
+    "id": "02600204003",
+    "name": {
+      "th": "วัดมโนราษฎร์",
+      "en": "Wat Mano Rat"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Pramung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 8 บางประมุง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางประมุง",
+        "en": "Bang Pramung",
+        "slug": "bang-pramung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mano-rat-02600204003"
+    }
+  },
+  {
+    "id": "02600204004",
+    "name": {
+      "th": "วัดเกษมศานติ์",
+      "en": "Wat Kasemsan"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Pramung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 6 บางประมุง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางประมุง",
+        "en": "Bang Pramung",
+        "slug": "bang-pramung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasemsan-02600204004"
+    }
+  },
+  {
+    "id": "02600204005",
+    "name": {
+      "th": "วัดช่องรวก",
+      "en": "Wat Chong Ruak"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Pramung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 7 บางประมุง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "บางประมุง",
+        "en": "Bang Pramung",
+        "slug": "bang-pramung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chong-ruak-02600204005"
+    }
+  },
+  {
+    "id": "02600205001",
+    "name": {
+      "th": "วัดนากลาง",
+      "en": "Wat Na Klang"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Klang, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 1 นากลาง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "นากลาง",
+        "en": "Na Klang",
+        "slug": "na-klang"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-klang-02600205001"
+    }
+  },
+  {
+    "id": "02600205002",
+    "name": {
+      "th": "วัดท่าทราย",
+      "en": "Wat Tha Sai"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Klang, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 4 นากลาง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "นากลาง",
+        "en": "Na Klang",
+        "slug": "na-klang"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sai-02600205002"
+    }
+  },
+  {
+    "id": "02600205003",
+    "name": {
+      "th": "วัดสามัคคีราษฎร์",
+      "en": "Wat Samakkhi Rat"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Klang, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 4 นากลาง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "นากลาง",
+        "en": "Na Klang",
+        "slug": "na-klang"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-rat-02600205003"
+    }
+  },
+  {
+    "id": "02600206001",
+    "name": {
+      "th": "วัดศาลาแดง",
+      "en": "Wat Sala Daeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Sala Daeng, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 2 ศาลาแดง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ศาลาแดง",
+        "en": "Sala Daeng",
+        "slug": "sala-daeng"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-daeng-02600206001"
+    }
+  },
+  {
+    "id": "02600206002",
+    "name": {
+      "th": "วัดกระจังงาม",
+      "en": "Wat Kradang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Sala Daeng, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 4 ศาลาแดง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ศาลาแดง",
+        "en": "Sala Daeng",
+        "slug": "sala-daeng"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kradang-ngam-02600206002"
+    }
+  },
+  {
+    "id": "02600207001",
+    "name": {
+      "th": "วัดบ่อพลับ",
+      "en": "Wat Bo Phlap"
+    },
+    "address": {
+      "en_full": "Moo 3, Noen Kwao, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 3 เนินกว้าว โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินกว้าว",
+        "en": "Noen Kwao",
+        "slug": "noen-kwao"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-phlap-02600207001"
+    }
+  },
+  {
+    "id": "02600207002",
+    "name": {
+      "th": "วัดหนองพรมหน่อ",
+      "en": "Wat Nong Phrom No"
+    },
+    "address": {
+      "en_full": "Moo 6, Noen Kwao, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 6 เนินกว้าว โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินกว้าว",
+        "en": "Noen Kwao",
+        "slug": "noen-kwao"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phrom-no-02600207002"
+    }
+  },
+  {
+    "id": "02600208001",
+    "name": {
+      "th": "วัดเนินกะพี้",
+      "en": "Wat Noen Kraphi"
+    },
+    "address": {
+      "en_full": "Moo 1, Noen Sala, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 1 เนินศาลา โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินศาลา",
+        "en": "Noen Sala",
+        "slug": "noen-sala"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-kraphi-02600208001"
+    }
+  },
+  {
+    "id": "02600208002",
+    "name": {
+      "th": "วัดทองคำอิง",
+      "en": "Wat Thong Kham Ing"
+    },
+    "address": {
+      "en_full": "Moo 3, Noen Sala, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 3 เนินศาลา โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินศาลา",
+        "en": "Noen Sala",
+        "slug": "noen-sala"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-kham-ing-02600208002"
+    }
+  },
+  {
+    "id": "02600208003",
+    "name": {
+      "th": "วัดเขาถ้ำพระ",
+      "en": "Wat Khao Tham Phra"
+    },
+    "address": {
+      "en_full": "Moo 8, Noen Sala, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 8 เนินศาลา โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "เนินศาลา",
+        "en": "Noen Sala",
+        "slug": "noen-sala"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-tham-phra-02600208003"
+    }
+  },
+  {
+    "id": "02600209001",
+    "name": {
+      "th": "วัดตากแดด",
+      "en": "Wat Tak Daet"
+    },
+    "address": {
+      "en_full": "Moo 5, Hat Sung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 5 หาดสูง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "หาดสูง",
+        "en": "Hat Sung",
+        "slug": "hat-sung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tak-daet-02600209001"
+    }
+  },
+  {
+    "id": "02600209002",
+    "name": {
+      "th": "วัดหาดสูง",
+      "en": "Wat Hat Sung"
+    },
+    "address": {
+      "en_full": "Moo 2, Hat Sung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 2 หาดสูง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "หาดสูง",
+        "en": "Hat Sung",
+        "slug": "hat-sung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hat-sung-02600209002"
+    }
+  },
+  {
+    "id": "02600209003",
+    "name": {
+      "th": "วัดเนินหญ้าคา",
+      "en": "Wat Noen Ya Kha"
+    },
+    "address": {
+      "en_full": "Moo 6, Hat Sung, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 6 หาดสูง โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "หาดสูง",
+        "en": "Hat Sung",
+        "slug": "hat-sung"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-ya-kha-02600209003"
+    }
+  },
+  {
+    "id": "68160020001",
+    "name": {
+      "th": "วัดตานิวพัฒนาราม",
+      "en": "Wat Ta Nio Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Yang Tan, Krok Phra, Nakhon Sawan, 60170",
+      "th_full": "หมู่ 6 ตานิว ยางตาล โกรกพระ นครสวรรค์ 60170",
+      "subdistrict": {
+        "th": "ยางตาล",
+        "en": "Yang Tan",
+        "slug": "yang-tan"
+      },
+      "district": {
+        "th": "โกรกพระ",
+        "en": "Krok Phra",
+        "slug": "krok-phra"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ta-nio-phatthanaram-68160020001"
+    }
+  }
+]

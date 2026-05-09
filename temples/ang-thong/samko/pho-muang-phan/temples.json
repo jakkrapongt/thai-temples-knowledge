@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150704001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot Amphawa Angthong"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Muang Phan, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 1 โพธิ์ม่วงพันธ์ สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "โพธิ์ม่วงพันธ์",
+        "en": "Pho Muang Phan",
+        "slug": "pho-muang-phan"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-amphawa-angthong-02150704001"
+    }
+  },
+  {
+    "id": "02150704002",
+    "name": {
+      "th": "วัดท่าชุมนุม",
+      "en": "Wat Tha Chumnum"
+    },
+    "address": {
+      "en_full": "Moo 4, Pho Muang Phan, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 4 โพธิ์ม่วงพันธ์ สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "โพธิ์ม่วงพันธ์",
+        "en": "Pho Muang Phan",
+        "slug": "pho-muang-phan"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-chumnum-02150704002"
+    }
+  }
+]

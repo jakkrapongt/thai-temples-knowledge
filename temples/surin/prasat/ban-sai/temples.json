@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04320510001",
+    "name": {
+      "th": "วัดสุขุมาลัย",
+      "en": "Wat Sukhumalai"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Sai, Prasat, Surin, 32140",
+      "th_full": "หมู่ 3 บ้านไทร ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "บ้านไทร",
+        "en": "Ban Sai",
+        "slug": "ban-sai"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhumalai-04320510001"
+    }
+  },
+  {
+    "id": "04320510002",
+    "name": {
+      "th": "วัดอัมพาราม",
+      "en": "Wat Ampharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Ban Sai, Prasat, Surin, 32140",
+      "th_full": "หมู่ 4 บ้านไทร ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "บ้านไทร",
+        "en": "Ban Sai",
+        "slug": "ban-sai"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ampharam-04320510002"
+    }
+  },
+  {
+    "id": "04320510003",
+    "name": {
+      "th": "วัดป่าไทรทอง",
+      "en": "Wat Pa Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Sai, Prasat, Surin, 32140",
+      "th_full": "หมู่ 2 บ้านไทร ปราสาท สุรินทร์ 32140",
+      "subdistrict": {
+        "th": "บ้านไทร",
+        "en": "Ban Sai",
+        "slug": "ban-sai"
+      },
+      "district": {
+        "th": "ปราสาท",
+        "en": "Prasat",
+        "slug": "prasat"
+      },
+      "province": {
+        "th": "สุรินทร์",
+        "en": "Surin",
+        "slug": "surin",
+        "code": "32"
+      },
+      "postal_code": "32140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sai-thong-04320510003"
+    }
+  }
+]

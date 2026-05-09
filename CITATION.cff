@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+    website: "https://wat-thai.org"
+title: "Thai Temple Addresses Dataset"
+version: "2026.05"
+date-released: "2026-05-09"
+url: "https://github.com/jakkrapongt/thai-temples-knowledge"
+repository-code: "https://github.com/jakkrapongt/thai-temples-knowledge"
+license: CC-BY-4.0
+keywords:
+  - thailand
+  - thai-temples
+  - postal-addresses
+  - thai-language
+  - dataset
+  - geographic-data
+abstract: >
+  Open dataset of 43,941 Thai Buddhist temple addresses in both Thai and
+  English, sourced from wat-thai.org. Includes hierarchical browse
+  (province > district > subdistrict) and aggregate data files in
+  multiple formats. Designed for postal use, official documents, and
+  AI agent integration.

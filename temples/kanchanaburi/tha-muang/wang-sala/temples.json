@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02710603001",
+    "name": {
+      "th": "วัดโพธิ์ศรีสุขาราม",
+      "en": "Wat Pho Si Sukharam"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Sala, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 3 วังศาลา ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "วังศาลา",
+        "en": "Wang Sala",
+        "slug": "wang-sala"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-sukharam-02710603001"
+    }
+  },
+  {
+    "id": "02710603002",
+    "name": {
+      "th": "วัดวังศาลา",
+      "en": "Wat Wang Sala"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Sala, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 1 วังศาลา ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "วังศาลา",
+        "en": "Wang Sala",
+        "slug": "wang-sala"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-sala-02710603002"
+    }
+  },
+  {
+    "id": "02710603003",
+    "name": {
+      "th": "วัดหนองเสือ",
+      "en": "Wat Nong Suea"
+    },
+    "address": {
+      "en_full": "Moo 4, Wang Sala, Tha Muang, Kanchanaburi, 71110",
+      "th_full": "หมู่ 4 วังศาลา ท่าม่วง กาญจนบุรี 71110",
+      "subdistrict": {
+        "th": "วังศาลา",
+        "en": "Wang Sala",
+        "slug": "wang-sala"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-suea-02710603003"
+    }
+  }
+]

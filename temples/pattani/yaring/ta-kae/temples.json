@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05940906001",
+    "name": {
+      "th": "วัดกุสาวดี",
+      "en": "Wat Kusawadi"
+    },
+    "address": {
+      "en_full": "Moo 4, Ta Kae, Yaring, Pattani, 94150",
+      "th_full": "หมู่ 4 ตาแกะ ยะหริ่ง ปัตตานี 94150",
+      "subdistrict": {
+        "th": "ตาแกะ",
+        "en": "Ta Kae",
+        "slug": "ta-kae"
+      },
+      "district": {
+        "th": "ยะหริ่ง",
+        "en": "Yaring",
+        "slug": "yaring"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kusawadi-05940906001"
+    }
+  }
+]

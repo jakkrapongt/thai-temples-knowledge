@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02190106001",
+    "name": {
+      "th": "วัดหงษ์ดาราวาส",
+      "en": "Wat Ton Tan"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Chong, Mueang Saraburi, Saraburi, 18000",
+      "th_full": "หมู่ 1 นาโฉง เมืองสระบุรี สระบุรี 18000",
+      "subdistrict": {
+        "th": "นาโฉง",
+        "en": "Na Chong",
+        "slug": "na-chong"
+      },
+      "district": {
+        "th": "เมืองสระบุรี",
+        "en": "Mueang Saraburi",
+        "slug": "mueang-saraburi"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-tan-02190106001"
+    }
+  }
+]

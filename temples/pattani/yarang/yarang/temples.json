@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05941001002",
+    "name": {
+      "th": "วัดสุขาวดี",
+      "en": "Wat Sukhawadi"
+    },
+    "address": {
+      "en_full": "Moo 3, Yarang, Yarang, Pattani, 94160",
+      "th_full": "หมู่ 3 ยะรัง ยะรัง ปัตตานี 94160",
+      "subdistrict": {
+        "th": "ยะรัง",
+        "en": "Yarang",
+        "slug": "yarang"
+      },
+      "district": {
+        "th": "ยะรัง",
+        "en": "Yarang",
+        "slug": "yarang"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukhawadi-05941001002"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03580307001",
+    "name": {
+      "th": "วัดโป่งสา",
+      "en": "Wat Pong Sa"
+    },
+    "address": {
+      "en_full": "Moo 1, Pong Sa, Pai, Mae Hong Son, 58130",
+      "th_full": "หมู่ 1 โป่งสา ปาย แม่ฮ่องสอน 58130",
+      "subdistrict": {
+        "th": "โป่งสา",
+        "en": "Pong Sa",
+        "slug": "pong-sa"
+      },
+      "district": {
+        "th": "ปาย",
+        "en": "Pai",
+        "slug": "pai"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-sa-03580307001"
+    }
+  },
+  {
+    "id": "03580307002",
+    "name": {
+      "th": "วัดป่าแม่เหมืองหลวง",
+      "en": "Wat Pa Mae Mueang Luang"
+    },
+    "address": {
+      "en_full": "Moo 4, Pong Sa, Pai, Mae Hong Son, 58130",
+      "th_full": "หมู่ 4 โป่งสา ปาย แม่ฮ่องสอน 58130",
+      "subdistrict": {
+        "th": "โป่งสา",
+        "en": "Pong Sa",
+        "slug": "pong-sa"
+      },
+      "district": {
+        "th": "ปาย",
+        "en": "Pai",
+        "slug": "pai"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-mae-mueang-luang-03580307002"
+    }
+  }
+]

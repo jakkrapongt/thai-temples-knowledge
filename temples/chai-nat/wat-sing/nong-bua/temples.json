@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02180304001",
+    "name": {
+      "th": "วัดกะทง",
+      "en": "Wat Krathong"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Bua, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 3 หนองบัว วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krathong-02180304001"
+    }
+  },
+  {
+    "id": "02180304002",
+    "name": {
+      "th": "วัดปทุมธาราม",
+      "en": "Wat Pathum Tharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Bua, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 2 หนองบัว วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-tharam-02180304002"
+    }
+  },
+  {
+    "id": "02180304003",
+    "name": {
+      "th": "วัดบำรุงธรรม",
+      "en": "Wat Mai Bumrung Tham"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Bua, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 1 หนองบัว วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-bumrung-tham-02180304003"
+    }
+  },
+  {
+    "id": "02180304004",
+    "name": {
+      "th": "วัดดอนตูมกมลาวาส",
+      "en": "Wat Don Tum Kamalawat"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Bua, Wat Sing, Chai Nat, 17120",
+      "th_full": "หมู่ 5 หนองบัว วัดสิงห์ ชัยนาท 17120",
+      "subdistrict": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "district": {
+        "th": "วัดสิงห์",
+        "en": "Wat Sing",
+        "slug": "wat-sing"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-tum-kamalawat-02180304004"
+    }
+  }
+]

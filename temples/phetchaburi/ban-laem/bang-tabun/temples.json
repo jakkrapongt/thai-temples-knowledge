@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760706001",
+    "name": {
+      "th": "วัดปากลัด",
+      "en": "Wat Pak Lat"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Tabun, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 3 บางตะบูน บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "บางตะบูน",
+        "en": "Bang Tabun",
+        "slug": "bang-tabun"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-lat-02760706001"
+    }
+  },
+  {
+    "id": "02760706002",
+    "name": {
+      "th": "วัดคุ้งตำหนัก",
+      "en": "Wat Khung Tamnak"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Tabun, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 7 บางตะบูน บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "บางตะบูน",
+        "en": "Bang Tabun",
+        "slug": "bang-tabun"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khung-tamnak-02760706002"
+    }
+  },
+  {
+    "id": "02760706003",
+    "name": {
+      "th": "วัดบางสามแพรก",
+      "en": "Wat Bang Sam Phraek"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Tabun, Ban Laem, Phetchaburi, 76110",
+      "th_full": "หมู่ 8 บางตะบูน บ้านแหลม เพชรบุรี 76110",
+      "subdistrict": {
+        "th": "บางตะบูน",
+        "en": "Bang Tabun",
+        "slug": "bang-tabun"
+      },
+      "district": {
+        "th": "บ้านแหลม",
+        "en": "Ban Laem",
+        "slug": "ban-laem"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sam-phraek-02760706003"
+    }
+  }
+]

@@ -1,0 +1,446 @@
+[
+  {
+    "id": "04451102001",
+    "name": {
+      "th": "วัดบ้านแคน",
+      "en": "Wat Ban Khok"
+    },
+    "address": {
+      "en_full": "Moo 5, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 5 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-04451102001"
+    }
+  },
+  {
+    "id": "04451102002",
+    "name": {
+      "th": "วัดป่าเรไร",
+      "en": "Wat Pa Rerai Santitham"
+    },
+    "address": {
+      "en_full": "Moo 2, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 2 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-rerai-santitham-04451102002"
+    }
+  },
+  {
+    "id": "04451102003",
+    "name": {
+      "th": "วัดบ้านภูงา",
+      "en": "Wat Ban Phu Nga"
+    },
+    "address": {
+      "en_full": "Moo 4, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 4 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phu-nga-04451102003"
+    }
+  },
+  {
+    "id": "04451102004",
+    "name": {
+      "th": "วัดนิกรบำรุง",
+      "en": "Wat Nikhon Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 3, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 3 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhon-bamrung-04451102004"
+    }
+  },
+  {
+    "id": "04451102005",
+    "name": {
+      "th": "วัดบ้านดอกไม้",
+      "en": "Wat Ban Dok Mai"
+    },
+    "address": {
+      "en_full": "Moo 1, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 1 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dok-mai-04451102005"
+    }
+  },
+  {
+    "id": "04451102006",
+    "name": {
+      "th": "วัดบ้านยางเลิง",
+      "en": "Wat Ban Yang Loeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 6 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-yang-loeng-04451102006"
+    }
+  },
+  {
+    "id": "04451102007",
+    "name": {
+      "th": "วัดบ้านโคกใหญ่",
+      "en": "Wat Ban Khok Yai"
+    },
+    "address": {
+      "en_full": "Moo 9, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 9 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-yai-04451102007"
+    }
+  },
+  {
+    "id": "04451102008",
+    "name": {
+      "th": "วัดบ้านโคกน้อย",
+      "en": "Wat Ban Khok Noi"
+    },
+    "address": {
+      "en_full": "Moo 7, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 7 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-noi-04451102008"
+    }
+  },
+  {
+    "id": "04451102009",
+    "name": {
+      "th": "วัดใหม่หมอตา",
+      "en": "Wat Mai Mo Ta"
+    },
+    "address": {
+      "en_full": "Moo 11, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 11 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-mo-ta-04451102009"
+    }
+  },
+  {
+    "id": "04451102011",
+    "name": {
+      "th": "วัดชัยมงคล",
+      "en": "Wat Phrasi Chai Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 10, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 10 ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrasi-chai-mongkhon-04451102011"
+    }
+  },
+  {
+    "id": "65145110001",
+    "name": {
+      "th": "วัดใต้โพธิ์ทอง",
+      "en": "Wat Tai Pho Thong"
+    },
+    "address": {
+      "en_full": "Moo 5, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 5 ยางเลิง ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tai-pho-thong-65145110001"
+    }
+  },
+  {
+    "id": "66245110001",
+    "name": {
+      "th": "วัดป่าพลังบุญ",
+      "en": "Wat Pa Phalang Bun"
+    },
+    "address": {
+      "en_full": "Moo 4, Dok Mai, Suwannaphum, Roi Et, 45130",
+      "th_full": "หมู่ 4 ภูงา ดอกไม้ สุวรรณภูมิ ร้อยเอ็ด 45130",
+      "subdistrict": {
+        "th": "ดอกไม้",
+        "en": "Dok Mai",
+        "slug": "dok-mai"
+      },
+      "district": {
+        "th": "สุวรรณภูมิ",
+        "en": "Suwannaphum",
+        "slug": "suwannaphum"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phalang-bun-66245110001"
+    }
+  }
+]

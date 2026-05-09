@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02660508001",
+    "name": {
+      "th": "วัดห้วยเขน",
+      "en": "Wat Huai Khen"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Khen, Bang Mun Nak, Phichit, 66120",
+      "th_full": "หมู่ 3 ห้วยเขน บางมูลนาก พิจิตร 66120",
+      "subdistrict": {
+        "th": "ห้วยเขน",
+        "en": "Huai Khen",
+        "slug": "huai-khen"
+      },
+      "district": {
+        "th": "บางมูลนาก",
+        "en": "Bang Mun Nak",
+        "slug": "bang-mun-nak"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-khen-02660508001"
+    }
+  }
+]

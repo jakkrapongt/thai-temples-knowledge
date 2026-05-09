@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02141205001",
+    "name": {
+      "th": "วัดสุธาโภชน์",
+      "en": "Wat Sutha Phot"
+    },
+    "address": {
+      "en_full": "Moo 8, Bang Nom Kho, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 8 บางนมโค เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "บางนมโค",
+        "en": "Bang Nom Kho",
+        "slug": "bang-nom-kho"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutha-phot-02141205001"
+    }
+  },
+  {
+    "id": "02141205002",
+    "name": {
+      "th": "วัดบางนมโค",
+      "en": "watbangnomko"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Nom Kho, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 3 บางนมโค เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "บางนมโค",
+        "en": "Bang Nom Kho",
+        "slug": "bang-nom-kho"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/watbangnomko-02141205002"
+    }
+  },
+  {
+    "id": "02141205003",
+    "name": {
+      "th": "วัดมารวิชัย",
+      "en": "Wat Manwichai"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Nom Kho, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 9 บางนมโค เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "บางนมโค",
+        "en": "Bang Nom Kho",
+        "slug": "bang-nom-kho"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-manwichai-02141205003"
+    }
+  }
+]

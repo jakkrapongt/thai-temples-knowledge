@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02610614001",
+    "name": {
+      "th": "วัดพุ่มบำเพ็ญธรรม",
+      "en": "Wat Phum Bamphen Tham"
+    },
+    "address": {
+      "en_full": "Moo 4, Chao Wat, Ban Rai, Uthai Thani, 61140",
+      "th_full": "หมู่ 4 เจ้าวัด บ้านไร่ อุทัยธานี 61140",
+      "subdistrict": {
+        "th": "เจ้าวัด",
+        "en": "Chao Wat",
+        "slug": "chao-wat"
+      },
+      "district": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phum-bamphen-tham-02610614001"
+    }
+  },
+  {
+    "id": "02610614002",
+    "name": {
+      "th": "วัดเจ้าวัด",
+      "en": "Wat Chao Wat"
+    },
+    "address": {
+      "en_full": "Moo 1, Chao Wat, Ban Rai, Uthai Thani, 61140",
+      "th_full": "หมู่ 1 เจ้าวัด บ้านไร่ อุทัยธานี 61140",
+      "subdistrict": {
+        "th": "เจ้าวัด",
+        "en": "Chao Wat",
+        "slug": "chao-wat"
+      },
+      "district": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chao-wat-02610614002"
+    }
+  },
+  {
+    "id": "02610614003",
+    "name": {
+      "th": "วัดบ้านบุ่ง",
+      "en": "Wat Ban Bung"
+    },
+    "address": {
+      "en_full": "Moo 5, Chao Wat, Ban Rai, Uthai Thani, 61140",
+      "th_full": "หมู่ 5 เจ้าวัด บ้านไร่ อุทัยธานี 61140",
+      "subdistrict": {
+        "th": "เจ้าวัด",
+        "en": "Chao Wat",
+        "slug": "chao-wat"
+      },
+      "district": {
+        "th": "บ้านไร่",
+        "en": "Ban Rai",
+        "slug": "ban-rai"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-bung-02610614003"
+    }
+  }
+]

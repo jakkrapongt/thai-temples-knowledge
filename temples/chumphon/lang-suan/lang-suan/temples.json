@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860401001",
+    "name": {
+      "th": "วัดโตนด",
+      "en": "Wat Otnd"
+    },
+    "address": {
+      "en_full": "Lang Suan, Lang Suan, Chumphon, 86110",
+      "th_full": "หลังสวน หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-otnd-05860401001"
+    }
+  },
+  {
+    "id": "05860401002",
+    "name": {
+      "th": "วัดด่านประชากร",
+      "en": "Wat Danprachakr"
+    },
+    "address": {
+      "en_full": "Lang Suan, Lang Suan, Chumphon, 86110",
+      "th_full": "หลังสวน หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-danprachakr-05860401002"
+    }
+  },
+  {
+    "id": "05860401003",
+    "name": {
+      "th": "วัดท่าโพธิ์",
+      "en": "Wat Thaophthi"
+    },
+    "address": {
+      "en_full": "Lang Suan, Lang Suan, Chumphon, 86110",
+      "th_full": "หลังสวน หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thaophthi-05860401003"
+    }
+  }
+]

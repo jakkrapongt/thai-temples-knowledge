@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02170205001",
+    "name": {
+      "th": "วัดสะเดา",
+      "en": "Wat Sadao"
+    },
+    "address": {
+      "en_full": "Moo 1, Mae La, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 1 แม่ลา บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "แม่ลา",
+        "en": "Mae La",
+        "slug": "mae-la"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sadao-02170205001"
+    }
+  },
+  {
+    "id": "02170205002",
+    "name": {
+      "th": "วัดแหลมคาง",
+      "en": "Wat Lame Khang"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae La, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 2 แม่ลา บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "แม่ลา",
+        "en": "Mae La",
+        "slug": "mae-la"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lame-khang-02170205002"
+    }
+  },
+  {
+    "id": "02170205003",
+    "name": {
+      "th": "วัดสุขใจดี",
+      "en": "Wat Sukjai Di"
+    },
+    "address": {
+      "en_full": "Moo 4, Mae La, Bang Rachan, Sing Buri, 16130",
+      "th_full": "หมู่ 4 แม่ลา บางระจัน สิงห์บุรี 16130",
+      "subdistrict": {
+        "th": "แม่ลา",
+        "en": "Mae La",
+        "slug": "mae-la"
+      },
+      "district": {
+        "th": "บางระจัน",
+        "en": "Bang Rachan",
+        "slug": "bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukjai-di-02170205003"
+    }
+  }
+]

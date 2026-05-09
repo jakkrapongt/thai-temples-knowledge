@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05800505001",
+    "name": {
+      "th": "วัดปากเสียว",
+      "en": "Wat Pak Siao"
+    },
+    "address": {
+      "en_full": "Moo 2, Khuan Klang, Phipun, Nakhon Si Thammarat, 80270",
+      "th_full": "หมู่ 2 ควนกลาง พิปูน นครศรีธรรมราช 80270",
+      "subdistrict": {
+        "th": "ควนกลาง",
+        "en": "Khuan Klang",
+        "slug": "khuan-klang"
+      },
+      "district": {
+        "th": "พิปูน",
+        "en": "Phipun",
+        "slug": "phipun"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80270"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pak-siao-05800505001"
+    }
+  }
+]

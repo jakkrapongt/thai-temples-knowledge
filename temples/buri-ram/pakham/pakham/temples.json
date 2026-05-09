@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04311201001",
+    "name": {
+      "th": "วัดโพธิ์ย้อย",
+      "en": "Wat Pho Yoi"
+    },
+    "address": {
+      "en_full": "Moo 2, Pakham, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 2 ปะคำ ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-yoi-04311201001"
+    }
+  },
+  {
+    "id": "04311201002",
+    "name": {
+      "th": "วัดโคกงิ้ว",
+      "en": "Wat Khok Ngio"
+    },
+    "address": {
+      "en_full": "Moo 3, Pakham, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 3 ปะคำ ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-ngio-04311201002"
+    }
+  },
+  {
+    "id": "04311201005",
+    "name": {
+      "th": "วัดทุ่งไผ่",
+      "en": "Wat Ban Thung Phai"
+    },
+    "address": {
+      "en_full": "Moo 5, Pakham, Pakham, Buri Ram, 31220",
+      "th_full": "หมู่ 5 ปะคำ ปะคำ บุรีรัมย์ 31220",
+      "subdistrict": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "district": {
+        "th": "ปะคำ",
+        "en": "Pakham",
+        "slug": "pakham"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thung-phai-04311201005"
+    }
+  }
+]

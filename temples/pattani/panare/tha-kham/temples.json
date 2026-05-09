@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05940402001",
+    "name": {
+      "th": "วัดดิษฐาวาส",
+      "en": "Wat Ditthawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Kham, Panare, Pattani, 94130",
+      "th_full": "หมู่ 3 ท่าข้าม ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ditthawat-05940402001"
+    }
+  },
+  {
+    "id": "05940402002",
+    "name": {
+      "th": "วัดหงสาราม",
+      "en": "Wat Hongsaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kham, Panare, Pattani, 94130",
+      "th_full": "หมู่ 1 ท่าข้าม ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hongsaram-05940402002"
+    }
+  },
+  {
+    "id": "05940402003",
+    "name": {
+      "th": "วัดโพธาราม",
+      "en": "Wat Photharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Kham, Panare, Pattani, 94130",
+      "th_full": "หมู่ 2 ท่าข้าม ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-photharam-05940402003"
+    }
+  }
+]

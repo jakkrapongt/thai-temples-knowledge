@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05901009001",
+    "name": {
+      "th": "วัดวังปริง",
+      "en": "Wat Ban Wang Pring"
+    },
+    "address": {
+      "en_full": "Moo 2, Khao Mi Kiat, Sadao, Songkhla, 90170",
+      "th_full": "หมู่ 2 เขามีเกียรติ สะเดา สงขลา 90170",
+      "subdistrict": {
+        "th": "เขามีเกียรติ",
+        "en": "Khao Mi Kiat",
+        "slug": "khao-mi-kiat"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wang-pring-05901009001"
+    }
+  },
+  {
+    "id": "05901009002",
+    "name": {
+      "th": "วัดเขามีเกียรติ",
+      "en": "Wat Khao Mi Kiat"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Mi Kiat, Sadao, Songkhla, 90170",
+      "th_full": "หมู่ 4 เขามีเกียรติ สะเดา สงขลา 90170",
+      "subdistrict": {
+        "th": "เขามีเกียรติ",
+        "en": "Khao Mi Kiat",
+        "slug": "khao-mi-kiat"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-mi-kiat-05901009002"
+    }
+  },
+  {
+    "id": "05901009003",
+    "name": {
+      "th": "วัดสำนักหว้า",
+      "en": "Wat Samnak Wa"
+    },
+    "address": {
+      "en_full": "2/2, Moo 3, Khao Mi Kiat, Sadao, Songkhla, 90170",
+      "th_full": "2/2 หมู่ 3 สำนักหว้า เขามีเกียรติ สะเดา สงขลา 90170",
+      "subdistrict": {
+        "th": "เขามีเกียรติ",
+        "en": "Khao Mi Kiat",
+        "slug": "khao-mi-kiat"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samnak-wa-05901009003"
+    }
+  }
+]

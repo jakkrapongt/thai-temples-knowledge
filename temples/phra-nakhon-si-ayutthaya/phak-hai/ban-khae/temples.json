@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140803001",
+    "name": {
+      "th": "วัดบ้านแค",
+      "en": "Wat Ban Khae"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Khae, Phak Hai, Phra Nakhon Si Ayutthaya, 13120",
+      "th_full": "หมู่ 6 บ้านแค ผักไห่ พระนครศรีอยุธยา 13120",
+      "subdistrict": {
+        "th": "บ้านแค",
+        "en": "Ban Khae",
+        "slug": "ban-khae"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khae-02140803001"
+    }
+  }
+]

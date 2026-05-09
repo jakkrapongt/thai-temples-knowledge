@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02210108001",
+    "name": {
+      "th": "วัดนาตาขวัญ",
+      "en": "Wat Na Ta Khwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Ta Khwan, Mueang Rayong, Rayong, 21000",
+      "th_full": "หมู่ 1 นาตาขวัญ เมืองระยอง ระยอง 21000",
+      "subdistrict": {
+        "th": "นาตาขวัญ",
+        "en": "Na Ta Khwan",
+        "slug": "na-ta-khwan"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-ta-khwan-02210108001"
+    }
+  },
+  {
+    "id": "02210108002",
+    "name": {
+      "th": "วัดชะวึก",
+      "en": "Wat Chawuek"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Ta Khwan, Mueang Rayong, Rayong, 21000",
+      "th_full": "หมู่ 3 นาตาขวัญ เมืองระยอง ระยอง 21000",
+      "subdistrict": {
+        "th": "นาตาขวัญ",
+        "en": "Na Ta Khwan",
+        "slug": "na-ta-khwan"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chawuek-02210108002"
+    }
+  },
+  {
+    "id": "02210108003",
+    "name": {
+      "th": "วัดเขาวังม่าน",
+      "en": "Wat Khao Wang Man"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Ta Khwan, Mueang Rayong, Rayong, 21000",
+      "th_full": "หมู่ 5 เขาวังม่าน นาตาขวัญ เมืองระยอง ระยอง 21000",
+      "subdistrict": {
+        "th": "นาตาขวัญ",
+        "en": "Na Ta Khwan",
+        "slug": "na-ta-khwan"
+      },
+      "district": {
+        "th": "เมืองระยอง",
+        "en": "Mueang Rayong",
+        "slug": "mueang-rayong"
+      },
+      "province": {
+        "th": "ระยอง",
+        "en": "Rayong",
+        "slug": "rayong",
+        "code": "21"
+      },
+      "postal_code": "21000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-wang-man-02210108003"
+    }
+  }
+]

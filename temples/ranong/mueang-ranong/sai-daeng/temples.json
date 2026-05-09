@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850108001",
+    "name": {
+      "th": "วัดทรายแดงวนาราม",
+      "en": "Wat Sai Daeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Sai Daeng, Mueang Ranong, Ranong, 85130",
+      "th_full": "หมู่ 1 ทรายแดง เมืองระนอง ระนอง 85130",
+      "subdistrict": {
+        "th": "ทรายแดง",
+        "en": "Sai Daeng",
+        "slug": "sai-daeng"
+      },
+      "district": {
+        "th": "เมืองระนอง",
+        "en": "Mueang Ranong",
+        "slug": "mueang-ranong"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-daeng-05850108001"
+    }
+  }
+]

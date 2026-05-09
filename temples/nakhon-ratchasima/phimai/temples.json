@@ -1,0 +1,4331 @@
+[
+  {
+    "id": "04301501001",
+    "name": {
+      "th": "วัดเดิม",
+      "en": "Wat Doem"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doem-04301501001"
+    }
+  },
+  {
+    "id": "04301501002",
+    "name": {
+      "th": "วัดเก่าประตูชัย",
+      "en": "Wat Kao Prathuchai"
+    },
+    "address": {
+      "en_full": "Moo 1, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kao-prathuchai-04301501002"
+    }
+  },
+  {
+    "id": "04301501003",
+    "name": {
+      "th": "วัดใหม่ประตูชัย",
+      "en": "Wat Mai Pratu Chai"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pratu-chai-04301501003"
+    }
+  },
+  {
+    "id": "04301501004",
+    "name": {
+      "th": "วัดสระเพลง",
+      "en": "Wat Sa Phleng"
+    },
+    "address": {
+      "en_full": "Moo 3, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 3 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-phleng-04301501004"
+    }
+  },
+  {
+    "id": "04301501005",
+    "name": {
+      "th": "วัดดอนแซะ",
+      "en": "Wat Ban Don Sae"
+    },
+    "address": {
+      "en_full": "Moo 9, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 9 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-don-sae-04301501005"
+    }
+  },
+  {
+    "id": "04301501006",
+    "name": {
+      "th": "วัดบูรพาพิมล",
+      "en": "Wat Burapha Phion"
+    },
+    "address": {
+      "en_full": "Moo 2, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burapha-phion-04301501006"
+    }
+  },
+  {
+    "id": "04301501007",
+    "name": {
+      "th": "วัดวังหิน",
+      "en": "Wat Non Wang Hin Rattanakan"
+    },
+    "address": {
+      "en_full": "Moo 8, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-wang-hin-rattanakan-04301501007"
+    }
+  },
+  {
+    "id": "04301501008",
+    "name": {
+      "th": "วัดใหม่สามัคคี",
+      "en": "Wat Mai Samakkhi Chakat Ban Chong Kho"
+    },
+    "address": {
+      "en_full": "Moo 7, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 7 ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-samakkhi-chakat-ban-chong-kho-04301501008"
+    }
+  },
+  {
+    "id": "04301502001",
+    "name": {
+      "th": "วัดบ้านซึม",
+      "en": "Wat Ban Suem"
+    },
+    "address": {
+      "en_full": "Moo 5, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 5 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-suem-04301502001"
+    }
+  },
+  {
+    "id": "04301502002",
+    "name": {
+      "th": "วัดบ้านคล้า",
+      "en": "Wat Ban Khla"
+    },
+    "address": {
+      "en_full": "Moo 8, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khla-04301502002"
+    }
+  },
+  {
+    "id": "04301502003",
+    "name": {
+      "th": "วัดมะค่าระเว",
+      "en": "Wat Makha Rawe"
+    },
+    "address": {
+      "en_full": "Moo 12, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 12 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makha-rawe-04301502003"
+    }
+  },
+  {
+    "id": "04301502004",
+    "name": {
+      "th": "วัดสัมฤทธิ์ตะวันออก",
+      "en": "Wat Ban Thung Samrit Tawan Ok"
+    },
+    "address": {
+      "en_full": "Moo 1, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thung-samrit-tawan-ok-04301502004"
+    }
+  },
+  {
+    "id": "04301502005",
+    "name": {
+      "th": "วัดสัมฤทธิ์ตะวันตก",
+      "en": "Wat Ban Thung Samrit Tawan Tok"
+    },
+    "address": {
+      "en_full": "Moo 2, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thung-samrit-tawan-tok-04301502005"
+    }
+  },
+  {
+    "id": "04301502006",
+    "name": {
+      "th": "วัดท่าแดง",
+      "en": "Wat Ban Tha Daeng"
+    },
+    "address": {
+      "en_full": "Moo 10, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tha-daeng-04301502006"
+    }
+  },
+  {
+    "id": "04301502007",
+    "name": {
+      "th": "วัดหัวทำนบ",
+      "en": "Wat Hua Thamnop"
+    },
+    "address": {
+      "en_full": "Moo 15, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 15 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-thamnop-04301502007"
+    }
+  },
+  {
+    "id": "04301502008",
+    "name": {
+      "th": "วัดใหม่โพธิสัตว์",
+      "en": "Wat Mai Phothisat"
+    },
+    "address": {
+      "en_full": "Moo 13, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 13 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-phothisat-04301502008"
+    }
+  },
+  {
+    "id": "04301502009",
+    "name": {
+      "th": "วัดบ้านตาลพัฒนา",
+      "en": "Wat Ban Tan Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 9, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 9 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tan-phatthana-04301502009"
+    }
+  },
+  {
+    "id": "04301502010",
+    "name": {
+      "th": "วัดวังม่วง",
+      "en": "Wat Ban Wang Muang Kham Ta Muk"
+    },
+    "address": {
+      "en_full": "Moo 9, Than Lalot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 9 ธารละหลอด พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ธารละหลอด",
+        "en": "Than Lalot",
+        "slug": "than-lalot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-wang-muang-kham-ta-muk-04301502010"
+    }
+  },
+  {
+    "id": "04301502011",
+    "name": {
+      "th": "วัดป่ารังตลาดเจียบ",
+      "en": "Wat Pa Rang Talat Chiap"
+    },
+    "address": {
+      "en_full": "Moo 15, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 15 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-rang-talat-chiap-04301502011"
+    }
+  },
+  {
+    "id": "04301502012",
+    "name": {
+      "th": "วัดพุทรา",
+      "en": "Wat Ban Phutsa"
+    },
+    "address": {
+      "en_full": "Moo 6, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phutsa-04301502012"
+    }
+  },
+  {
+    "id": "04301502013",
+    "name": {
+      "th": "วัดบวรธรรมสัมฤทธิ์",
+      "en": "Wat Bowon Tham Samrit"
+    },
+    "address": {
+      "en_full": "Moo 4, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bowon-tham-samrit-04301502013"
+    }
+  },
+  {
+    "id": "04301503001",
+    "name": {
+      "th": "วัดหนองจิก",
+      "en": "Wat Nong Chik"
+    },
+    "address": {
+      "en_full": "Moo 9, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 9 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-chik-04301503001"
+    }
+  },
+  {
+    "id": "04301503002",
+    "name": {
+      "th": "วัดตะบอง",
+      "en": "Wat Tabong"
+    },
+    "address": {
+      "en_full": "Moo 1, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tabong-04301503002"
+    }
+  },
+  {
+    "id": "04301503003",
+    "name": {
+      "th": "วัดบรมถาวร",
+      "en": "Wat Borom Thawon"
+    },
+    "address": {
+      "en_full": "Moo 7, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 7 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-borom-thawon-04301503003"
+    }
+  },
+  {
+    "id": "04301503004",
+    "name": {
+      "th": "วัดโนนไม้แดง",
+      "en": "Wat Non Mai Daeng"
+    },
+    "address": {
+      "en_full": "Moo 5, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 5 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-mai-daeng-04301503004"
+    }
+  },
+  {
+    "id": "04301503005",
+    "name": {
+      "th": "วัดหนองปรือ",
+      "en": "Wat Nong Prue"
+    },
+    "address": {
+      "en_full": "Moo 4, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-prue-04301503005"
+    }
+  },
+  {
+    "id": "04301503006",
+    "name": {
+      "th": "วัดบ้านลุงตามัน",
+      "en": "Wat Ban Lung Taman"
+    },
+    "address": {
+      "en_full": "Moo 2, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-lung-taman-04301503006"
+    }
+  },
+  {
+    "id": "04301503007",
+    "name": {
+      "th": "วัดโคกขาม",
+      "en": "Wat Khok Kham"
+    },
+    "address": {
+      "en_full": "Moo 12, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 12 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-kham-04301503007"
+    }
+  },
+  {
+    "id": "04301503008",
+    "name": {
+      "th": "วัดใหม่ประชาราม",
+      "en": "Wat Mai Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 6, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pracharam-04301503008"
+    }
+  },
+  {
+    "id": "04301503009",
+    "name": {
+      "th": "วัดตะเคียนงาม",
+      "en": "Wat Takhian Ngam"
+    },
+    "address": {
+      "en_full": "Moo 19, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 19 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-takhian-ngam-04301503009"
+    }
+  },
+  {
+    "id": "04301503010",
+    "name": {
+      "th": "วัดหนองกรวด",
+      "en": "Wat Nong Krot"
+    },
+    "address": {
+      "en_full": "Moo 16, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 16 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-krot-04301503010"
+    }
+  },
+  {
+    "id": "04301503011",
+    "name": {
+      "th": "วัดหนองบึง",
+      "en": "Wat Nong Bueng"
+    },
+    "address": {
+      "en_full": "Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bueng-04301503011"
+    }
+  },
+  {
+    "id": "04301503012",
+    "name": {
+      "th": "วัดหนองไผ่",
+      "en": "Wat Nong Phai"
+    },
+    "address": {
+      "en_full": "Moo 11, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phai-04301503012"
+    }
+  },
+  {
+    "id": "04301503013",
+    "name": {
+      "th": "วัดทำนบธรรมาราม",
+      "en": "Wat Thamnop Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 18, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 18 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamnop-thammaram-04301503013"
+    }
+  },
+  {
+    "id": "04301503014",
+    "name": {
+      "th": "วัดตะคร้อ",
+      "en": "Wat Ban Samnak Takhro"
+    },
+    "address": {
+      "en_full": "Moo 8, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-samnak-takhro-04301503014"
+    }
+  },
+  {
+    "id": "04301503015",
+    "name": {
+      "th": "วัดหนองฟานสะเดา",
+      "en": "Wat Nong Fan Sadao"
+    },
+    "address": {
+      "en_full": "Moo 27, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 27 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-fan-sadao-04301503015"
+    }
+  },
+  {
+    "id": "04301504001",
+    "name": {
+      "th": "วัดกระเบื้องใหญ่",
+      "en": "Wat Krabueang Yai"
+    },
+    "address": {
+      "en_full": "Moo 4, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krabueang-yai-04301504001"
+    }
+  },
+  {
+    "id": "04301504002",
+    "name": {
+      "th": "วัดตำแย",
+      "en": "Wat Ban Tam Yae"
+    },
+    "address": {
+      "en_full": "Moo 3, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 3 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tam-yae-04301504002"
+    }
+  },
+  {
+    "id": "04301504003",
+    "name": {
+      "th": "วัดบ้านเตย",
+      "en": "Wat Ban Toei"
+    },
+    "address": {
+      "en_full": "Moo 1, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-toei-04301504003"
+    }
+  },
+  {
+    "id": "04301504004",
+    "name": {
+      "th": "วัดกระเบื้องน้อย",
+      "en": "Wat Krabueang Noi"
+    },
+    "address": {
+      "en_full": "Moo 10, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krabueang-noi-04301504004"
+    }
+  },
+  {
+    "id": "04301504005",
+    "name": {
+      "th": "วัดใหม่พัฒนา",
+      "en": "Wat Mai Phatthana Tha Makhuea"
+    },
+    "address": {
+      "en_full": "Moo 7, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 7 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-phatthana-tha-makhuea-04301504005"
+    }
+  },
+  {
+    "id": "04301504006",
+    "name": {
+      "th": "วัดโนนเสว",
+      "en": "Wat Non Seo"
+    },
+    "address": {
+      "en_full": "Moo 11, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-seo-04301504006"
+    }
+  },
+  {
+    "id": "04301504007",
+    "name": {
+      "th": "วัดโนนกระสัง",
+      "en": "Wat Non Krasang"
+    },
+    "address": {
+      "en_full": "Moo 6, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-krasang-04301504007"
+    }
+  },
+  {
+    "id": "04301504008",
+    "name": {
+      "th": "วัดใหม่ทรงธรรม",
+      "en": "Wat Mai Song Tham"
+    },
+    "address": {
+      "en_full": "Moo 8, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-song-tham-04301504008"
+    }
+  },
+  {
+    "id": "04301505001",
+    "name": {
+      "th": "วัดท่าหลวง",
+      "en": "Wat Tha Luang"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 ท่าหลวง ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-luang-04301505001"
+    }
+  },
+  {
+    "id": "04301505002",
+    "name": {
+      "th": "วัดบ้านกล้วย",
+      "en": "Wat Ban Kluai"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 7 ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kluai-04301505002"
+    }
+  },
+  {
+    "id": "04301505003",
+    "name": {
+      "th": "วัดจารย์ตำรา",
+      "en": "Wat Chan Tamra"
+    },
+    "address": {
+      "en_full": "Moo 10, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-tamra-04301505003"
+    }
+  },
+  {
+    "id": "04301505004",
+    "name": {
+      "th": "วัดดงใหญ่",
+      "en": "Wat Dong Yai"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 5 ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-yai-04301505004"
+    }
+  },
+  {
+    "id": "04301505005",
+    "name": {
+      "th": "วัดมะกอก",
+      "en": "Wat Makok"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 5 ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-makok-04301505005"
+    }
+  },
+  {
+    "id": "04301505006",
+    "name": {
+      "th": "วัดศาลา",
+      "en": "Wat Sala Yen"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 3 ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sala-yen-04301505006"
+    }
+  },
+  {
+    "id": "04301505007",
+    "name": {
+      "th": "วัดโนนม่วง",
+      "en": "Wat Non Muang"
+    },
+    "address": {
+      "en_full": "Moo 16, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 16 ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-muang-04301505007"
+    }
+  },
+  {
+    "id": "04301505008",
+    "name": {
+      "th": "วัดสนุ่นงิ้ว",
+      "en": "Wat Sanun Ngio"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanun-ngio-04301505008"
+    }
+  },
+  {
+    "id": "04301506001",
+    "name": {
+      "th": "วัดรังกาใหญ่",
+      "en": "Wat Rangka Yai"
+    },
+    "address": {
+      "en_full": "Moo 8, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rangka-yai-04301506001"
+    }
+  },
+  {
+    "id": "04301506002",
+    "name": {
+      "th": "วัดตะปัน",
+      "en": "Wat Tapan"
+    },
+    "address": {
+      "en_full": "Moo 5, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 5 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tapan-04301506002"
+    }
+  },
+  {
+    "id": "04301506003",
+    "name": {
+      "th": "วัดพุทรา",
+      "en": "Wat Phutra"
+    },
+    "address": {
+      "en_full": "Moo 1, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutra-04301506003"
+    }
+  },
+  {
+    "id": "04301506004",
+    "name": {
+      "th": "วัดใหม่สามัคคี",
+      "en": "Wat Mai Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 3, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 3 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-samakkhi-04301506004"
+    }
+  },
+  {
+    "id": "04301506005",
+    "name": {
+      "th": "วัดพัฒนาราม",
+      "en": "Wat Nong Sai Phatthanaram"
+    },
+    "address": {
+      "en_full": "95, Moo 11, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "95 หมู่ 11 นิคมสามัคคี รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sai-phatthanaram-04301506005"
+    }
+  },
+  {
+    "id": "04301506006",
+    "name": {
+      "th": "วัดใหม่สุนทริการาม",
+      "en": "Wat Mai Sunthri Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 5 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-sunthri-wanaram-04301506006"
+    }
+  },
+  {
+    "id": "04301506007",
+    "name": {
+      "th": "วัดป่าพิมาย",
+      "en": "Wat Pa Phimai"
+    },
+    "address": {
+      "en_full": "Moo 4, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phimai-04301506007"
+    }
+  },
+  {
+    "id": "04301506008",
+    "name": {
+      "th": "วัดวิปัสสนารังกาใหญ่",
+      "en": "Wat Wipatsana Rangka Yai"
+    },
+    "address": {
+      "en_full": "Moo 4, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wipatsana-rangka-yai-04301506008"
+    }
+  },
+  {
+    "id": "04301506011",
+    "name": {
+      "th": "วัดป่านิคมสามัคคีธรรม",
+      "en": "Wat Pa Nikhom Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 11, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nikhom-samakkhi-tham-04301506011"
+    }
+  },
+  {
+    "id": "04301507001",
+    "name": {
+      "th": "วัดบ้านซาด",
+      "en": "Wat Ban Sat"
+    },
+    "address": {
+      "en_full": "Moo 6, Chiwan, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 ชีวาน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ชีวาน",
+        "en": "Chiwan",
+        "slug": "chiwan"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sat-04301507001"
+    }
+  },
+  {
+    "id": "04301507002",
+    "name": {
+      "th": "วัดชีวาน",
+      "en": "Wat Ban Chiwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Chiwan, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 ชีวาน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ชีวาน",
+        "en": "Chiwan",
+        "slug": "chiwan"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-chiwan-04301507002"
+    }
+  },
+  {
+    "id": "04301507003",
+    "name": {
+      "th": "วัดทับควาย",
+      "en": "Wat Ban Thap Khwai"
+    },
+    "address": {
+      "en_full": "Moo 10, Chiwan, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 ชีวาน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ชีวาน",
+        "en": "Chiwan",
+        "slug": "chiwan"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thap-khwai-04301507003"
+    }
+  },
+  {
+    "id": "04301507004",
+    "name": {
+      "th": "วัดดอนเขว้า",
+      "en": "Wat Don Khawao"
+    },
+    "address": {
+      "en_full": "Moo 13, Chiwan, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 13 ชีวาน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ชีวาน",
+        "en": "Chiwan",
+        "slug": "chiwan"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-khawao-04301507004"
+    }
+  },
+  {
+    "id": "04301507005",
+    "name": {
+      "th": "วัดโนนหมัน",
+      "en": "Wat Ban Non Man"
+    },
+    "address": {
+      "en_full": "Moo 3, Chiwan, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 3 ชีวาน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ชีวาน",
+        "en": "Chiwan",
+        "slug": "chiwan"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-man-04301507005"
+    }
+  },
+  {
+    "id": "04301507006",
+    "name": {
+      "th": "วัดป่าสรวงเจริญธรรม",
+      "en": "Wat Pa Suang Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 8, Chiwan, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 ชีวาน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ชีวาน",
+        "en": "Chiwan",
+        "slug": "chiwan"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-suang-charoen-tham-04301507006"
+    }
+  },
+  {
+    "id": "04301507007",
+    "name": {
+      "th": "วัดโนนพะเนียม",
+      "en": "Wat Ban Non Phaniam"
+    },
+    "address": {
+      "en_full": "Moo 4, Chiwan, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 ชีวาน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ชีวาน",
+        "en": "Chiwan",
+        "slug": "chiwan"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-phaniam-04301507007"
+    }
+  },
+  {
+    "id": "04301508001",
+    "name": {
+      "th": "วัดหนองหัวช้าง",
+      "en": "Wat Nong Hua Chang"
+    },
+    "address": {
+      "en_full": "Moo 8, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-hua-chang-04301508001"
+    }
+  },
+  {
+    "id": "04301508002",
+    "name": {
+      "th": "วัดสระนันทวัน",
+      "en": "Wat Sa Nanthawan"
+    },
+    "address": {
+      "en_full": "201, Moo 6, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "201 หมู่ 6 ใหม่ฉมวก นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-nanthawan-04301508002"
+    }
+  },
+  {
+    "id": "04301508003",
+    "name": {
+      "th": "วัดบุญส่งอนุสรณ์",
+      "en": "Wat Bun Song Anuson"
+    },
+    "address": {
+      "en_full": "Moo 4, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-song-anuson-04301508003"
+    }
+  },
+  {
+    "id": "04301508004",
+    "name": {
+      "th": "วัดโนนกระเบื้อง",
+      "en": "Wat Non Krabueang"
+    },
+    "address": {
+      "en_full": "Moo 7, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 7 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-krabueang-04301508004"
+    }
+  },
+  {
+    "id": "04301508005",
+    "name": {
+      "th": "วัดนิคมคณาราม",
+      "en": "Wat Nikhom Khanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-khanaram-04301508005"
+    }
+  },
+  {
+    "id": "04301508006",
+    "name": {
+      "th": "วัดชัยสวรรค์",
+      "en": "Wat Chai Sawan"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 8 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-sawan-04301508006"
+    }
+  },
+  {
+    "id": "04301508007",
+    "name": {
+      "th": "วัดนิคมวุฒิศาสน์",
+      "en": "Wat Nikhom Wutthisat"
+    },
+    "address": {
+      "en_full": "Moo 1, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikhom-wutthisat-04301508007"
+    }
+  },
+  {
+    "id": "04301508008",
+    "name": {
+      "th": "วัดธำรงวนาราม",
+      "en": "Wat Thamrong Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamrong-wanaram-04301508008"
+    }
+  },
+  {
+    "id": "04301508009",
+    "name": {
+      "th": "วัดโพธิ์งาม",
+      "en": "Wat Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 12, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 12 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-ngam-04301508009"
+    }
+  },
+  {
+    "id": "04301508010",
+    "name": {
+      "th": "วัดสะแกงาม",
+      "en": "Wat Sakae Ngam"
+    },
+    "address": {
+      "en_full": "Moo 10, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sakae-ngam-04301508010"
+    }
+  },
+  {
+    "id": "04301508011",
+    "name": {
+      "th": "วัดป่าพิทักษ์ธรรม",
+      "en": "Wat Pa Phithak Tham"
+    },
+    "address": {
+      "en_full": "76, Moo 15, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "76 หมู่ 15 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phithak-tham-04301508011"
+    }
+  },
+  {
+    "id": "04301508018",
+    "name": {
+      "th": "วัดหนองหญ้าขาว",
+      "en": "Wat Nong Ya Khao Khanaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ya-khao-khanaram-04301508018"
+    }
+  },
+  {
+    "id": "04301508019",
+    "name": {
+      "th": "วัดป่าหนองขอน",
+      "en": "Wat Pa Nong Khon"
+    },
+    "address": {
+      "en_full": "Moo 14, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 14 นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-khon-04301508019"
+    }
+  },
+  {
+    "id": "04301509001",
+    "name": {
+      "th": "วัดกะชอน (ราษฎร์สโมสร)",
+      "en": "Wat Kachon (Rat Samoson)"
+    },
+    "address": {
+      "en_full": "68, Moo 1, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "68 หมู่ 1 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kachon-rat-samoson-04301509001"
+    }
+  },
+  {
+    "id": "04301509002",
+    "name": {
+      "th": "วัดตลาดประดู่",
+      "en": "Wat Talat Pradu"
+    },
+    "address": {
+      "en_full": "56, Moo 3, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "56 หมู่ 3 ตลาดประดู่ กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-talat-pradu-04301509002"
+    }
+  },
+  {
+    "id": "04301509003",
+    "name": {
+      "th": "วัดโนนกระเบื้อง",
+      "en": "Wat Non Krabueang"
+    },
+    "address": {
+      "en_full": "Moo 4, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-krabueang-04301509003"
+    }
+  },
+  {
+    "id": "04301509004",
+    "name": {
+      "th": "วัดโนนพุทรา",
+      "en": "Wat Ban Non Phutsa"
+    },
+    "address": {
+      "en_full": "Moo 6, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-phutsa-04301509004"
+    }
+  },
+  {
+    "id": "04301509005",
+    "name": {
+      "th": "วัดดงน้อย",
+      "en": "Wat Ban Dong Noi"
+    },
+    "address": {
+      "en_full": "Moo 2, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-dong-noi-04301509005"
+    }
+  },
+  {
+    "id": "04301509006",
+    "name": {
+      "th": "วัดโนนสำโรง",
+      "en": "Wat Non Samrong"
+    },
+    "address": {
+      "en_full": "Moo 12, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 12 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-samrong-04301509006"
+    }
+  },
+  {
+    "id": "04301509008",
+    "name": {
+      "th": "วัดป่าชาดพัฒนาราม",
+      "en": "Wat Pa Chat Phatthanaram"
+    },
+    "address": {
+      "en_full": "Moo 17, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 17 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chat-phatthanaram-04301509008"
+    }
+  },
+  {
+    "id": "04301509009",
+    "name": {
+      "th": "วัดโนนท่อ",
+      "en": "Wat Non Tho"
+    },
+    "address": {
+      "en_full": "Moo 9, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 9 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-tho-04301509009"
+    }
+  },
+  {
+    "id": "04301509010",
+    "name": {
+      "th": "วัดโนนผักชี",
+      "en": "Wat Non Phak Chi"
+    },
+    "address": {
+      "en_full": "Moo 10, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-phak-chi-04301509010"
+    }
+  },
+  {
+    "id": "04301509011",
+    "name": {
+      "th": "วัดศิริหว้าประชาสรรค์",
+      "en": "Wat Siriwa Prachasan"
+    },
+    "address": {
+      "en_full": "Moo 7, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 7 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siriwa-prachasan-04301509011"
+    }
+  },
+  {
+    "id": "04301509012",
+    "name": {
+      "th": "วัดเมืองบัววนาราม",
+      "en": "Wat Mueang Bua Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Krachon, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 กระชอน พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระชอน",
+        "en": "Krachon",
+        "slug": "krachon"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mueang-bua-wanaram-04301509012"
+    }
+  },
+  {
+    "id": "04301510001",
+    "name": {
+      "th": "วัดโนนโชงโลง",
+      "en": "Wat Non Chong Long"
+    },
+    "address": {
+      "en_full": "Moo 2, Dong Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 ดงใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ดงใหญ่",
+        "en": "Dong Yai",
+        "slug": "dong-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-chong-long-04301510001"
+    }
+  },
+  {
+    "id": "04301510002",
+    "name": {
+      "th": "วัดขามใต้",
+      "en": "Wat Ban Kham Tai"
+    },
+    "address": {
+      "en_full": "Moo 6, Dong Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 ดงใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ดงใหญ่",
+        "en": "Dong Yai",
+        "slug": "dong-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kham-tai-04301510002"
+    }
+  },
+  {
+    "id": "04301511002",
+    "name": {
+      "th": "วัดเกาะวังกลาง",
+      "en": "Wat Ko Wang Klang"
+    },
+    "address": {
+      "en_full": "Moo 12, Than Lalot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 12 ธารละหลอด พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ธารละหลอด",
+        "en": "Than Lalot",
+        "slug": "than-lalot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-wang-klang-04301511002"
+    }
+  },
+  {
+    "id": "04301511003",
+    "name": {
+      "th": "วัดพระธาตุศรีสุมังคล์นววนาราม",
+      "en": "Wat Phra That Si Sumangkhon Nawawanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Than Lalot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 ธารละหลอด พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ธารละหลอด",
+        "en": "Than Lalot",
+        "slug": "than-lalot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-si-sumangkhon-nawawanaram-04301511003"
+    }
+  },
+  {
+    "id": "04301512001",
+    "name": {
+      "th": "วัดบ้านเพชร",
+      "en": "Wat Ban Phoek"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 12 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-phoek-04301512001"
+    }
+  },
+  {
+    "id": "04301512002",
+    "name": {
+      "th": "วัดหนองขาม",
+      "en": "Wat Nong Kham"
+    },
+    "address": {
+      "en_full": "Moo 14, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 14 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kham-04301512002"
+    }
+  },
+  {
+    "id": "04301512003",
+    "name": {
+      "th": "วัดหนองบัวลอย",
+      "en": "Wat Nong Bua Loi"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-loi-04301512003"
+    }
+  },
+  {
+    "id": "04301512004",
+    "name": {
+      "th": "วัดดอนหวาย",
+      "en": "Wat Don Wai"
+    },
+    "address": {
+      "en_full": "Moo 15, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 15 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-wai-04301512004"
+    }
+  },
+  {
+    "id": "04301512005",
+    "name": {
+      "th": "วัดสุขาพิริวนาราม",
+      "en": "Wat Sukha Phiri Wanaram"
+    },
+    "address": {
+      "en_full": "125, Moo 5, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "125 หมู่ 5 หนองบัวคำ หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sukha-phiri-wanaram-04301512005"
+    }
+  },
+  {
+    "id": "04301512006",
+    "name": {
+      "th": "วัดบ้านนาสุทธาวาส",
+      "en": "Wat Sutthawat"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 12 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthawat-04301512006"
+    }
+  },
+  {
+    "id": "04301512007",
+    "name": {
+      "th": "วัดหนองระเวียง",
+      "en": "Wat Nong Rawiang"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 6 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-rawiang-04301512007"
+    }
+  },
+  {
+    "id": "04301512008",
+    "name": {
+      "th": "วัดหนองโสน",
+      "en": "Wat Nong Sano"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-sano-04301512008"
+    }
+  },
+  {
+    "id": "04301512009",
+    "name": {
+      "th": "วัดมาบประดู่",
+      "en": "Wat Map Padu"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 7 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-map-padu-04301512009"
+    }
+  },
+  {
+    "id": "04301512011",
+    "name": {
+      "th": "วัดทรัพย์โพธิ์งาม",
+      "en": "Wat Sap Phothi Ngam"
+    },
+    "address": {
+      "en_full": "Moo 20, Nong Rawiang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 20 หนองระเวียง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "หนองระเวียง",
+        "en": "Nong Rawiang",
+        "slug": "nong-rawiang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-phothi-ngam-04301512011"
+    }
+  },
+  {
+    "id": "04302007012",
+    "name": {
+      "th": "วัดป่าคุณสัมปันนาราม",
+      "en": "Wat Pa Khun Sampannaram"
+    },
+    "address": {
+      "en_full": "Moo 19, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 19 โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khun-sampannaram-04302007012"
+    }
+  },
+  {
+    "id": "62130150001",
+    "name": {
+      "th": "วัดป่าสรวงเทพนิมิต",
+      "en": "Wat Pa Suang Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 11, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 ขี้เหล็ก ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-suang-thep-nimit-62130150001"
+    }
+  },
+  {
+    "id": "63130150001",
+    "name": {
+      "th": "วัดยางละหลอด",
+      "en": "Wat Yang La Lot"
+    },
+    "address": {
+      "en_full": "Moo 2, Than Lalot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 2 ยาง ธารละหลอด พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ธารละหลอด",
+        "en": "Than Lalot",
+        "slug": "than-lalot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yang-la-lot-63130150001"
+    }
+  },
+  {
+    "id": "63230150001",
+    "name": {
+      "th": "วัดป่าคุณากโร",
+      "en": "Wat Pa Khunakaro"
+    },
+    "address": {
+      "en_full": "Moo 4, Bot, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 4 หนองปรือ โบสถ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "โบสถ์",
+        "en": "Bot",
+        "slug": "bot"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khunakaro-63230150001"
+    }
+  },
+  {
+    "id": "63230150002",
+    "name": {
+      "th": "วัดป่าประทีปธรรมาราม",
+      "en": "Wat Pa Prathip Thamma Ram"
+    },
+    "address": {
+      "en_full": "Moo 18, Rang Ka Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 18 รังกาใหญ่ รังกาใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "รังกาใหญ่",
+        "en": "Rang Ka Yai",
+        "slug": "rang-ka-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-prathip-thamma-ram-63230150002"
+    }
+  },
+  {
+    "id": "64130150001",
+    "name": {
+      "th": "วัดป่าศรีสุธรรมา",
+      "en": "Wat Pa Si Suthamma"
+    },
+    "address": {
+      "en_full": "Moo 1, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 เตย กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-suthamma-64130150001"
+    }
+  },
+  {
+    "id": "64130150002",
+    "name": {
+      "th": "วัดป่าท่าหลวง",
+      "en": "Wat Pa Tha Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Luang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 1 ท่าหลวง ท่าหลวง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ท่าหลวง",
+        "en": "Tha Luang",
+        "slug": "tha-luang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-tha-luang-64130150002"
+    }
+  },
+  {
+    "id": "65130150001",
+    "name": {
+      "th": "วัดป่าโพธิวรญาณ",
+      "en": "Wat Pa Pho Worayan"
+    },
+    "address": {
+      "en_full": "Moo 17, Nikhom Sang Ton-eng, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 17 บดินทร์เดชา นิคมสร้างตนเอง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "นิคมสร้างตนเอง",
+        "en": "Nikhom Sang Ton-eng",
+        "slug": "nikhom-sang-ton-eng"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pho-worayan-65130150001"
+    }
+  },
+  {
+    "id": "66230150001",
+    "name": {
+      "th": "วัดป่าสินสมบูรณ์ธรรม",
+      "en": "Wat Pa Sin Sombun Tham"
+    },
+    "address": {
+      "en_full": "Moo 10, Samrit, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 10 สินสมบูรณ์ สัมฤทธิ์ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "สัมฤทธิ์",
+        "en": "Samrit",
+        "slug": "samrit"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sin-sombun-tham-66230150001"
+    }
+  },
+  {
+    "id": "67130150001",
+    "name": {
+      "th": "วัดป่าเจริญธรรม",
+      "en": "Wat Pa Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 11, Nai Mueang, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 11 ขี้เหล็ก ในเมือง พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "ในเมือง",
+        "en": "Nai Mueang",
+        "slug": "nai-mueang"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-charoen-tham-67130150001"
+    }
+  },
+  {
+    "id": "68130150001",
+    "name": {
+      "th": "วัดป่าโพธิ์ศรีแก้ว",
+      "en": "Wat Pa Pho Si Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 9, Krabueang Yai, Phimai, Nakhon Ratchasima, 30110",
+      "th_full": "หมู่ 9 โนนทอง กระเบื้องใหญ่ พิมาย นครราชสีมา 30110",
+      "subdistrict": {
+        "th": "กระเบื้องใหญ่",
+        "en": "Krabueang Yai",
+        "slug": "krabueang-yai"
+      },
+      "district": {
+        "th": "พิมาย",
+        "en": "Phimai",
+        "slug": "phimai"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-pho-si-kaeo-68130150001"
+    }
+  }
+]

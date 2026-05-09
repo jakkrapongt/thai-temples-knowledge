@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02180508001",
+    "name": {
+      "th": "วัดมาติการาม",
+      "en": "Wat Matikaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Krot Phatthana, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 5 ห้วยกรดพัฒนา สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ห้วยกรดพัฒนา",
+        "en": "Huai Krot Phatthana",
+        "slug": "huai-krot-phatthana"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-matikaram-02180508001"
+    }
+  },
+  {
+    "id": "02180508002",
+    "name": {
+      "th": "วัดคลองงิ้ว",
+      "en": "Wat Khlong Ngio"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Krot Phatthana, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 2 ห้วยกรดพัฒนา สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ห้วยกรดพัฒนา",
+        "en": "Huai Krot Phatthana",
+        "slug": "huai-krot-phatthana"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-ngio-02180508002"
+    }
+  },
+  {
+    "id": "02180508003",
+    "name": {
+      "th": "วัดดอนโพธิ์ศรี",
+      "en": "Wat Don Pho Si "
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Krot Phatthana, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 3 ห้วยกรดพัฒนา สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ห้วยกรดพัฒนา",
+        "en": "Huai Krot Phatthana",
+        "slug": "huai-krot-phatthana"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-pho-si-02180508003"
+    }
+  },
+  {
+    "id": "02180508004",
+    "name": {
+      "th": "วัดช่องลม",
+      "en": "Wat Chong Lom"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Krot Phatthana, Sankhaburi, Chai Nat, 17140",
+      "th_full": "หมู่ 4 ห้วยกรดพัฒนา สรรคบุรี ชัยนาท 17140",
+      "subdistrict": {
+        "th": "ห้วยกรดพัฒนา",
+        "en": "Huai Krot Phatthana",
+        "slug": "huai-krot-phatthana"
+      },
+      "district": {
+        "th": "สรรคบุรี",
+        "en": "Sankhaburi",
+        "slug": "sankhaburi"
+      },
+      "province": {
+        "th": "ชัยนาท",
+        "en": "Chai Nat",
+        "slug": "chai-nat",
+        "code": "18"
+      },
+      "postal_code": "17140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chong-lom-02180508004"
+    }
+  }
+]

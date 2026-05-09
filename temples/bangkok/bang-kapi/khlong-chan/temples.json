@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01100601001",
+    "name": {
+      "th": "วัดจันทวงศาราม(กลาง)",
+      "en": "Wat Chan Thong Tharam"
+    },
+    "address": {
+      "en_full": "Khlong Chan, Bang Kapi, Bangkok, 10240",
+      "th_full": "แขวง คลองจั่น เขต บางกะปิ กรุงเทพมหานคร 10240",
+      "subdistrict": {
+        "th": "แขวง คลองจั่น",
+        "en": "Khlong Chan",
+        "slug": "khlong-chan"
+      },
+      "district": {
+        "th": "เขต บางกะปิ",
+        "en": "Bang Kapi",
+        "slug": "bang-kapi"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-thong-tharam-01100601001"
+    }
+  },
+  {
+    "id": "01104501001",
+    "name": {
+      "th": "วัดบึงทองหลาง",
+      "en": "Wat Bueng Thong Lang"
+    },
+    "address": {
+      "en_full": "291, Ladphraw 101 Road, Khlong Chan, Bang Kapi, Bangkok, 10240",
+      "th_full": "291 ถนนลาดพร้าว 101 แขวง คลองจั่น เขต บางกะปิ กรุงเทพมหานคร 10240",
+      "subdistrict": {
+        "th": "แขวง คลองจั่น",
+        "en": "Khlong Chan",
+        "slug": "khlong-chan"
+      },
+      "district": {
+        "th": "เขต บางกะปิ",
+        "en": "Bang Kapi",
+        "slug": "bang-kapi"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-thong-lang-01104501001"
+    }
+  }
+]

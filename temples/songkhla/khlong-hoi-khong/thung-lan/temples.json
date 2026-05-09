@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901602001",
+    "name": {
+      "th": "วัดบางศาลา",
+      "en": "Wat Bang Sala"
+    },
+    "address": {
+      "en_full": "Moo 7, Thung Lan, Khlong Hoi Khong, Songkhla, 90230",
+      "th_full": "หมู่ 7 ทุ่งลาน คลองหอยโข่ง สงขลา 90230",
+      "subdistrict": {
+        "th": "ทุ่งลาน",
+        "en": "Thung Lan",
+        "slug": "thung-lan"
+      },
+      "district": {
+        "th": "คลองหอยโข่ง",
+        "en": "Khlong Hoi Khong",
+        "slug": "khlong-hoi-khong"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sala-05901602001"
+    }
+  },
+  {
+    "id": "05901602002",
+    "name": {
+      "th": "วัดปรางแก้ว",
+      "en": "Wat Prang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 8, Thung Lan, Khlong Hoi Khong, Songkhla, 90230",
+      "th_full": "หมู่ 8 ทุ่งลาน คลองหอยโข่ง สงขลา 90230",
+      "subdistrict": {
+        "th": "ทุ่งลาน",
+        "en": "Thung Lan",
+        "slug": "thung-lan"
+      },
+      "district": {
+        "th": "คลองหอยโข่ง",
+        "en": "Khlong Hoi Khong",
+        "slug": "khlong-hoi-khong"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90230"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prang-kaeo-05901602002"
+    }
+  }
+]

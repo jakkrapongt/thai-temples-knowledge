@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920413001",
+    "name": {
+      "th": "วัดบ้านหน้าลา",
+      "en": "Wat Ban Na La"
+    },
+    "address": {
+      "en_full": "Moo 7, Laem Som, Palian, Trang, 92180",
+      "th_full": "หมู่ 7 แหลมสอม ปะเหลียน ตรัง 92180",
+      "subdistrict": {
+        "th": "แหลมสอม",
+        "en": "Laem Som",
+        "slug": "laem-som"
+      },
+      "district": {
+        "th": "ปะเหลียน",
+        "en": "Palian",
+        "slug": "palian"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-na-la-05920413001"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760618001",
+    "name": {
+      "th": "วัดหนองจอก",
+      "en": "Wat Nong Chok"
+    },
+    "address": {
+      "en_full": "Moo 3, Huay Lueg, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 3 ห้วยลึก บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ห้วยลึก",
+        "en": "Huay Lueg",
+        "slug": "huay-lueg"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-chok-02760618001"
+    }
+  },
+  {
+    "id": "02760618002",
+    "name": {
+      "th": "วัดไก่ฟ้าประชาสรรค์",
+      "en": "Wat Kai Fa Pracha San"
+    },
+    "address": {
+      "en_full": "Moo 4, Huay Lueg, Ban Lat, Phetchaburi, 76150",
+      "th_full": "หมู่ 4 ห้วยลึก บ้านลาด เพชรบุรี 76150",
+      "subdistrict": {
+        "th": "ห้วยลึก",
+        "en": "Huay Lueg",
+        "slug": "huay-lueg"
+      },
+      "district": {
+        "th": "บ้านลาด",
+        "en": "Ban Lat",
+        "slug": "ban-lat"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kai-fa-pracha-san-02760618002"
+    }
+  }
+]

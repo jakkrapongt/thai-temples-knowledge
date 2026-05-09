@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730510001",
+    "name": {
+      "th": "วัดบัวปากท่า",
+      "en": "Wat Bua Pak Tha"
+    },
+    "address": {
+      "en_full": "Moo 3, Ninlaphet, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 3 นิลเพชร บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "นิลเพชร",
+        "en": "Ninlaphet",
+        "slug": "ninlaphet"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-pak-tha-02730510001"
+    }
+  },
+  {
+    "id": "02730510002",
+    "name": {
+      "th": "วัดนิลเพชร",
+      "en": "Wat Nin Phet"
+    },
+    "address": {
+      "en_full": "Moo 5, Ninlaphet, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 5 นิลเพชร บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "นิลเพชร",
+        "en": "Ninlaphet",
+        "slug": "ninlaphet"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nin-phet-02730510002"
+    }
+  }
+]

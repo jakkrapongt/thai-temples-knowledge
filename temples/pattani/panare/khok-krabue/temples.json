@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940407001",
+    "name": {
+      "th": "วัดมหิงษาราม",
+      "en": "Wat Mahingsaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Khok Krabue, Panare, Pattani, 94130",
+      "th_full": "หมู่ 1 คอกกระบือ ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "คอกกระบือ",
+        "en": "Khok Krabue",
+        "slug": "khok-krabue"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mahingsaram-05940407001"
+    }
+  },
+  {
+    "id": "05940407002",
+    "name": {
+      "th": "วัดญาโณทัย",
+      "en": "Wat Ya No Thai"
+    },
+    "address": {
+      "en_full": "Moo 4, Khok Krabue, Panare, Pattani, 94130",
+      "th_full": "หมู่ 4 คอกกระบือ ปะนาเระ ปัตตานี 94130",
+      "subdistrict": {
+        "th": "คอกกระบือ",
+        "en": "Khok Krabue",
+        "slug": "khok-krabue"
+      },
+      "district": {
+        "th": "ปะนาเระ",
+        "en": "Panare",
+        "slug": "panare"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ya-no-thai-05940407002"
+    }
+  }
+]

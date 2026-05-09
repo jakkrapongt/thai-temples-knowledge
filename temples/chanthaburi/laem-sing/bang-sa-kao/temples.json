@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02220606001",
+    "name": {
+      "th": "วัดบางสระเก้า",
+      "en": "Wat Bang Sa Kao"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Sa Kao, Laem Sing, Chanthaburi, 22190",
+      "th_full": "หมู่ 2 บางสระเก้า แหลมสิงห์ จันทบุรี 22190",
+      "subdistrict": {
+        "th": "บางสระเก้า",
+        "en": "Bang Sa Kao",
+        "slug": "bang-sa-kao"
+      },
+      "district": {
+        "th": "แหลมสิงห์",
+        "en": "Laem Sing",
+        "slug": "laem-sing"
+      },
+      "province": {
+        "th": "จันทบุรี",
+        "en": "Chanthaburi",
+        "slug": "chanthaburi",
+        "code": "22"
+      },
+      "postal_code": "22190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sa-kao-02220606001"
+    }
+  }
+]

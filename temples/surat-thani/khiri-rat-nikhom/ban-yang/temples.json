@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05840802001",
+    "name": {
+      "th": "วัดวนาราม",
+      "en": "Wat Som Wang Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Yang, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 6 บ้านยาง คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-som-wang-wanaram-05840802001"
+    }
+  },
+  {
+    "id": "05840802002",
+    "name": {
+      "th": "วัดนิลาราม",
+      "en": "Wat Nilaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Ban Yang, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 9 บ้านยาง คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nilaram-05840802002"
+    }
+  },
+  {
+    "id": "05840802003",
+    "name": {
+      "th": "วัดเสริมนิมิต",
+      "en": "Wat Soem Nimit"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Yang, Khiri Rat Nikhom, Surat Thani, 84180",
+      "th_full": "หมู่ 2 บ้านยาง คีรีรัฐนิคม สุราษฎร์ธานี 84180",
+      "subdistrict": {
+        "th": "บ้านยาง",
+        "en": "Ban Yang",
+        "slug": "ban-yang"
+      },
+      "district": {
+        "th": "คีรีรัฐนิคม",
+        "en": "Khiri Rat Nikhom",
+        "slug": "khiri-rat-nikhom"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-soem-nimit-05840802003"
+    }
+  }
+]

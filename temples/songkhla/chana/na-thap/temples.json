@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05900306001",
+    "name": {
+      "th": "วัดนาเจริญ",
+      "en": "Wat Na Charoen"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Thap, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 6 นาทับ จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "นาทับ",
+        "en": "Na Thap",
+        "slug": "na-thap"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-charoen-05900306001"
+    }
+  }
+]

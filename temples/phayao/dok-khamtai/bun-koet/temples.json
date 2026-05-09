@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03560510001",
+    "name": {
+      "th": "วัดสันกู่แก้ว",
+      "en": "Wat San Ku Kaeo Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 2, Bun Koet, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 2 บุญเกิด ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "บุญเกิด",
+        "en": "Bun Koet",
+        "slug": "bun-koet"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-ku-kaeo-mongkhon-03560510001"
+    }
+  },
+  {
+    "id": "03560510002",
+    "name": {
+      "th": "วัดสันป่าฝาง",
+      "en": "Wat San Pa Fang"
+    },
+    "address": {
+      "en_full": "Moo 2, Bun Koet, Dok Khamtai, Phayao, 56120",
+      "th_full": "หมู่ 2 บุญเกิด ดอกคำใต้ พะเยา 56120",
+      "subdistrict": {
+        "th": "บุญเกิด",
+        "en": "Bun Koet",
+        "slug": "bun-koet"
+      },
+      "district": {
+        "th": "ดอกคำใต้",
+        "en": "Dok Khamtai",
+        "slug": "dok-khamtai"
+      },
+      "province": {
+        "th": "พะเยา",
+        "en": "Phayao",
+        "slug": "phayao",
+        "code": "56"
+      },
+      "postal_code": "56120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-pa-fang-03560510002"
+    }
+  }
+]

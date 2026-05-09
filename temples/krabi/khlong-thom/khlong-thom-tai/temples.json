@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05810401001",
+    "name": {
+      "th": "วัดคลองท่อมใต้",
+      "en": "Wat Khlong Thom"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Thom Tai, Khlong Thom, Krabi, 81120",
+      "th_full": "หมู่ 2 คลองท่อมใต้ คลองท่อม กระบี่ 81120",
+      "subdistrict": {
+        "th": "คลองท่อมใต้",
+        "en": "Khlong Thom Tai",
+        "slug": "khlong-thom-tai"
+      },
+      "district": {
+        "th": "คลองท่อม",
+        "en": "Khlong Thom",
+        "slug": "khlong-thom"
+      },
+      "province": {
+        "th": "กระบี่",
+        "en": "Krabi",
+        "slug": "krabi",
+        "code": "81"
+      },
+      "postal_code": "81120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-thom-05810401001"
+    }
+  }
+]

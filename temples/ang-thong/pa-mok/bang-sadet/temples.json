@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150305001",
+    "name": {
+      "th": "วัดท่าสุทธาวาส",
+      "en": "Wat thasutawas"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Sadet, Pa Mok, Ang Thong, 14130",
+      "th_full": "หมู่ 2 บางเสด็จ ป่าโมก อ่างทอง 14130",
+      "subdistrict": {
+        "th": "บางเสด็จ",
+        "en": "Bang Sadet",
+        "slug": "bang-sadet"
+      },
+      "district": {
+        "th": "ป่าโมก",
+        "en": "Pa Mok",
+        "slug": "pa-mok"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thasutawas-02150305001"
+    }
+  },
+  {
+    "id": "02150305002",
+    "name": {
+      "th": "วัดสระแก้ว",
+      "en": "Wat Sa Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Sadet, Pa Mok, Ang Thong, 14130",
+      "th_full": "หมู่ 3 บางเสด็จ ป่าโมก อ่างทอง 14130",
+      "subdistrict": {
+        "th": "บางเสด็จ",
+        "en": "Bang Sadet",
+        "slug": "bang-sadet"
+      },
+      "district": {
+        "th": "ป่าโมก",
+        "en": "Pa Mok",
+        "slug": "pa-mok"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-02150305002"
+    }
+  }
+]

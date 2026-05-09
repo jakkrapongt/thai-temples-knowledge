@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760110001",
+    "name": {
+      "th": "วัดทองนพคุณ",
+      "en": "Wat Thong Nopphakhun"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Chak, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 4 บางจาก เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-nopphakhun-02760110001"
+    }
+  },
+  {
+    "id": "02760110002",
+    "name": {
+      "th": "วัดเจริญศรีมณีผล",
+      "en": "Wat Charoen Si Mani Phon"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Chak, Mueang Phetchaburi, Phetchaburi, 76000",
+      "th_full": "หมู่ 5 บางจาก เมืองเพชรบุรี เพชรบุรี 76000",
+      "subdistrict": {
+        "th": "บางจาก",
+        "en": "Bang Chak",
+        "slug": "bang-chak"
+      },
+      "district": {
+        "th": "เมืองเพชรบุรี",
+        "en": "Mueang Phetchaburi",
+        "slug": "mueang-phetchaburi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-si-mani-phon-02760110002"
+    }
+  }
+]

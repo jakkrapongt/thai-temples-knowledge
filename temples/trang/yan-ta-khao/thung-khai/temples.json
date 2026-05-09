@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05920307001",
+    "name": {
+      "th": "วัดชัยภูมิสถิตย์",
+      "en": "Wat Chaiyaphum Sathit"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Khai, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 2 ทุ่งค่าย ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "ทุ่งค่าย",
+        "en": "Thung Khai",
+        "slug": "thung-khai"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaiyaphum-sathit-05920307001"
+    }
+  },
+  {
+    "id": "05920307002",
+    "name": {
+      "th": "วัดคลองลำเลียง",
+      "en": "Wat Khlong Lamliang"
+    },
+    "address": {
+      "en_full": "Moo 9, Thung Khai, Yan Ta Khao, Trang, 92140",
+      "th_full": "หมู่ 9 ทุ่งค่าย ย่านตาขาว ตรัง 92140",
+      "subdistrict": {
+        "th": "ทุ่งค่าย",
+        "en": "Thung Khai",
+        "slug": "thung-khai"
+      },
+      "district": {
+        "th": "ย่านตาขาว",
+        "en": "Yan Ta Khao",
+        "slug": "yan-ta-khao"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-lamliang-05920307002"
+    }
+  }
+]

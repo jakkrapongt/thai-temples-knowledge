@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02660507001",
+    "name": {
+      "th": "วัดวังกรด",
+      "en": "Wat Wang Krot"
+    },
+    "address": {
+      "en_full": "Moo 2, Wang Krot, Bang Mun Nak, Phichit, 66120",
+      "th_full": "หมู่ 2 วังกรด บางมูลนาก พิจิตร 66120",
+      "subdistrict": {
+        "th": "วังกรด",
+        "en": "Wang Krot",
+        "slug": "wang-krot"
+      },
+      "district": {
+        "th": "บางมูลนาก",
+        "en": "Bang Mun Nak",
+        "slug": "bang-mun-nak"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-krot-02660507001"
+    }
+  },
+  {
+    "id": "02660507002",
+    "name": {
+      "th": "วัดห้วยเรียงกลาง",
+      "en": "Wat Huai Riang Klang"
+    },
+    "address": {
+      "en_full": "Moo 5, Wang Krot, Bang Mun Nak, Phichit, 66120",
+      "th_full": "หมู่ 5 วังกรด บางมูลนาก พิจิตร 66120",
+      "subdistrict": {
+        "th": "วังกรด",
+        "en": "Wang Krot",
+        "slug": "wang-krot"
+      },
+      "district": {
+        "th": "บางมูลนาก",
+        "en": "Bang Mun Nak",
+        "slug": "bang-mun-nak"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-riang-klang-02660507002"
+    }
+  },
+  {
+    "id": "02660507003",
+    "name": {
+      "th": "วัดห้วยเรียงใต้",
+      "en": "Wat Huai Riang Tai"
+    },
+    "address": {
+      "en_full": "Moo 3, Wang Krot, Bang Mun Nak, Phichit, 66120",
+      "th_full": "หมู่ 3 วังกรด บางมูลนาก พิจิตร 66120",
+      "subdistrict": {
+        "th": "วังกรด",
+        "en": "Wang Krot",
+        "slug": "wang-krot"
+      },
+      "district": {
+        "th": "บางมูลนาก",
+        "en": "Bang Mun Nak",
+        "slug": "bang-mun-nak"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-riang-tai-02660507003"
+    }
+  }
+]

@@ -1,0 +1,594 @@
+[
+  {
+    "id": "05820401001",
+    "name": {
+      "th": "วัดลำธาร",
+      "en": "Wat Lam Than"
+    },
+    "address": {
+      "en_full": "Moo 8, Tham, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 8 ถ้ำ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ถ้ำ",
+        "en": "Tham",
+        "slug": "tham"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-than-05820401001"
+    }
+  },
+  {
+    "id": "05820401002",
+    "name": {
+      "th": "วัดไตรรัตนากร",
+      "en": "Wat Trairattanakon"
+    },
+    "address": {
+      "en_full": "Moo 2, Tham, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 ถ้ำ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ถ้ำ",
+        "en": "Tham",
+        "slug": "tham"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trairattanakon-05820401002"
+    }
+  },
+  {
+    "id": "05820401003",
+    "name": {
+      "th": "วัดราษฎร์สโมสร",
+      "en": "Wat Rat Samosorn"
+    },
+    "address": {
+      "en_full": "Moo 6, Tham, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 6 ถ้ำ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ถ้ำ",
+        "en": "Tham",
+        "slug": "tham"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-samosorn-05820401003"
+    }
+  },
+  {
+    "id": "05820402001",
+    "name": {
+      "th": "วัดสุวรรณคูหา",
+      "en": "Wat Suwan Khuha"
+    },
+    "address": {
+      "en_full": "Moo 2, Krasom, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 กระโสม ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กระโสม",
+        "en": "Krasom",
+        "slug": "krasom"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-khuha-05820402001"
+    }
+  },
+  {
+    "id": "05820402002",
+    "name": {
+      "th": "วัดมาตุคุณาราม",
+      "en": "Wat Matu Khunaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Krasom, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 1 กระโสม ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กระโสม",
+        "en": "Krasom",
+        "slug": "krasom"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-matu-khunaram-05820402002"
+    }
+  },
+  {
+    "id": "05820402003",
+    "name": {
+      "th": "วัดสันติวราราม",
+      "en": "Wat Santi Wararam"
+    },
+    "address": {
+      "en_full": "Moo 4, Krasom, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 4 พรุใหญ่ กระโสม ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กระโสม",
+        "en": "Krasom",
+        "slug": "krasom"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santi-wararam-05820402003"
+    }
+  },
+  {
+    "id": "05820403001",
+    "name": {
+      "th": "วัดศรีรัตนาราม",
+      "en": "Wat Sri Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Kalai, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 7 กะไหล ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กะไหล",
+        "en": "Kalai",
+        "slug": "kalai"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sri-rattanaram-05820403001"
+    }
+  },
+  {
+    "id": "05820403002",
+    "name": {
+      "th": "วัดเจริญรมณาวาส",
+      "en": "Wat Charoen Rommanawat"
+    },
+    "address": {
+      "en_full": "Moo 4, Kalai, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 4 กะไหล ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กะไหล",
+        "en": "Kalai",
+        "slug": "kalai"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-rommanawat-05820403002"
+    }
+  },
+  {
+    "id": "05820403003",
+    "name": {
+      "th": "วัดควนกะไหล",
+      "en": "Wat Khuan Kalai"
+    },
+    "address": {
+      "en_full": "Moo 2, Kalai, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 กะไหล ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กะไหล",
+        "en": "Kalai",
+        "slug": "kalai"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-kalai-05820403003"
+    }
+  },
+  {
+    "id": "05820403004",
+    "name": {
+      "th": "วัดมณีศรีมหาธาตุ",
+      "en": "Wat Mani Si Mahathat"
+    },
+    "address": {
+      "en_full": "Moo 2, Kalai, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 กะไหล ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กะไหล",
+        "en": "Kalai",
+        "slug": "kalai"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mani-si-mahathat-05820403004"
+    }
+  },
+  {
+    "id": "05820404001",
+    "name": {
+      "th": "วัดดิตถาราม",
+      "en": "Wat Dit Tharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Yu, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 2 ท่าอยู่ ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "ท่าอยู่",
+        "en": "Tha Yu",
+        "slug": "tha-yu"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dit-tharam-05820404001"
+    }
+  },
+  {
+    "id": "05820405001",
+    "name": {
+      "th": "วัดนากลาง",
+      "en": "Wat Na Klang"
+    },
+    "address": {
+      "en_full": "Moo 1, Lo Yung, Takua Thung, Phangnga, 82140",
+      "th_full": "หมู่ 1 หล่อยูง ตะกั่วทุ่ง พังงา 82140",
+      "subdistrict": {
+        "th": "หล่อยูง",
+        "en": "Lo Yung",
+        "slug": "lo-yung"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-klang-05820405001"
+    }
+  },
+  {
+    "id": "05820406001",
+    "name": {
+      "th": "วัดไตรมารคสถิต",
+      "en": "Wat Trai Marak Sathit"
+    },
+    "address": {
+      "en_full": "Moo 2, Khok Kloi, Takua Thung, Phangnga, 82140",
+      "th_full": "หมู่ 2 โคกกลอย โคกกลอย ตะกั่วทุ่ง พังงา 82140",
+      "subdistrict": {
+        "th": "โคกกลอย",
+        "en": "Khok Kloi",
+        "slug": "khok-kloi"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-trai-marak-sathit-05820406001"
+    }
+  },
+  {
+    "id": "05820406002",
+    "name": {
+      "th": "วัดดอน",
+      "en": "Wat Don Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Khok Kloi, Takua Thung, Phangnga, 82140",
+      "th_full": "หมู่ 4 โคกกลอย ตะกั่วทุ่ง พังงา 82140",
+      "subdistrict": {
+        "th": "โคกกลอย",
+        "en": "Khok Kloi",
+        "slug": "khok-kloi"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-pho-ngam-05820406002"
+    }
+  },
+  {
+    "id": "05820406003",
+    "name": {
+      "th": "วัดราษฎร์โยธี",
+      "en": "Wat Rat Yothi"
+    },
+    "address": {
+      "en_full": "Moo 9, Khok Kloi, Takua Thung, Phangnga, 82140",
+      "th_full": "หมู่ 9 นากลาง โคกกลอย ตะกั่วทุ่ง พังงา 82140",
+      "subdistrict": {
+        "th": "โคกกลอย",
+        "en": "Khok Kloi",
+        "slug": "khok-kloi"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-yothi-05820406003"
+    }
+  },
+  {
+    "id": "63282040001",
+    "name": {
+      "th": "วัดสวนป่าโพธิ์ธรรม",
+      "en": "Wat Suan Pa Pho Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Kalai, Takua Thung, Phangnga, 82130",
+      "th_full": "หมู่ 6 บางนุ กะไหล ตะกั่วทุ่ง พังงา 82130",
+      "subdistrict": {
+        "th": "กะไหล",
+        "en": "Kalai",
+        "slug": "kalai"
+      },
+      "district": {
+        "th": "ตะกั่วทุ่ง",
+        "en": "Takua Thung",
+        "slug": "takua-thung"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suan-pa-pho-tham-63282040001"
+    }
+  }
+]

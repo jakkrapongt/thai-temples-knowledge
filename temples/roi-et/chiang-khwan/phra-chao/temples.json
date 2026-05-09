@@ -1,0 +1,409 @@
+[
+  {
+    "id": "04450504005",
+    "name": {
+      "th": "วัดป่าวรคุณ",
+      "en": "Wat Pa Worakhun"
+    },
+    "address": {
+      "en_full": "Moo 10, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 10 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-worakhun-04450504005"
+    }
+  },
+  {
+    "id": "04450514001",
+    "name": {
+      "th": "วัดใหญ่พระเจ้า",
+      "en": "Wat Yai Phrachao"
+    },
+    "address": {
+      "en_full": "Moo 8, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 8 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yai-phrachao-04450514001"
+    }
+  },
+  {
+    "id": "04450514002",
+    "name": {
+      "th": "วัดบังบด",
+      "en": "Wat Bang Bot"
+    },
+    "address": {
+      "en_full": "Moo 4, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 4 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-bot-04450514002"
+    }
+  },
+  {
+    "id": "04450514003",
+    "name": {
+      "th": "วัดจอมศรี",
+      "en": "Wat Chom Si"
+    },
+    "address": {
+      "en_full": "Moo 6, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 6 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-si-04450514003"
+    }
+  },
+  {
+    "id": "04450514004",
+    "name": {
+      "th": "วัดเหนือพระเจ้า",
+      "en": "Wat Phra Chao"
+    },
+    "address": {
+      "en_full": "Moo 9, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 9 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-chao-04450514004"
+    }
+  },
+  {
+    "id": "04450514005",
+    "name": {
+      "th": "วัดเหล่าพระเจ้า",
+      "en": "Wat Lao Phrachao"
+    },
+    "address": {
+      "en_full": "Moo 10, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 10 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-phrachao-04450514005"
+    }
+  },
+  {
+    "id": "04450514006",
+    "name": {
+      "th": "วัดหนองปิง",
+      "en": "Wat Nong Ping"
+    },
+    "address": {
+      "en_full": "Moo 6, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 6 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ping-04450514006"
+    }
+  },
+  {
+    "id": "04450514007",
+    "name": {
+      "th": "วัดป่าสุ่มน้อย",
+      "en": "Wat Pa Sum Noi"
+    },
+    "address": {
+      "en_full": "Moo 3, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 3 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sum-noi-04450514007"
+    }
+  },
+  {
+    "id": "04451804001",
+    "name": {
+      "th": "วัดดงพิกุล",
+      "en": "Wat Dong Phikun Tai"
+    },
+    "address": {
+      "en_full": "Moo 11, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 11 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-phikun-tai-04451804001"
+    }
+  },
+  {
+    "id": "04451804009",
+    "name": {
+      "th": "วัดป่าดงยางเครือ",
+      "en": "Wat Pa Dong Yang Khruea"
+    },
+    "address": {
+      "en_full": "Moo 4, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 4 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-dong-yang-khruea-04451804009"
+    }
+  },
+  {
+    "id": "04451804010",
+    "name": {
+      "th": "วัดป่าโชคระดาศรัทธาธรรม",
+      "en": "Wat Pa Chok Rada Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 11, Phra Chao, Chiang Khwan, Roi Et, 45000",
+      "th_full": "หมู่ 11 พระเจ้า เชียงขวัญ ร้อยเอ็ด 45000",
+      "subdistrict": {
+        "th": "พระเจ้า",
+        "en": "Phra Chao",
+        "slug": "phra-chao"
+      },
+      "district": {
+        "th": "เชียงขวัญ",
+        "en": "Chiang Khwan",
+        "slug": "chiang-khwan"
+      },
+      "province": {
+        "th": "ร้อยเอ็ด",
+        "en": "Roi Et",
+        "slug": "roi-et",
+        "code": "45"
+      },
+      "postal_code": "45000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chok-rada-sattha-tham-04451804010"
+    }
+  }
+]

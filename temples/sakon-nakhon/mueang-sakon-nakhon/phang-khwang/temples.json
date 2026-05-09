@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04470113001",
+    "name": {
+      "th": "วัดสุมังคลาราม",
+      "en": "Wat Sumang Khasaram"
+    },
+    "address": {
+      "en_full": "Moo 12, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 12 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sumang-khasaram-04470113001"
+    }
+  },
+  {
+    "id": "04470113002",
+    "name": {
+      "th": "วัดประชานิยม",
+      "en": "Wat Pracha Niyom"
+    },
+    "address": {
+      "en_full": "Moo 10, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 10 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-niyom-04470113002"
+    }
+  },
+  {
+    "id": "04470113003",
+    "name": {
+      "th": "วัดสว่างรัตนาราม",
+      "en": "Wat Sawang Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 4 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-rattanaram-04470113003"
+    }
+  },
+  {
+    "id": "04470113004",
+    "name": {
+      "th": "วัดชัยศรี",
+      "en": "Wat Chai Si"
+    },
+    "address": {
+      "en_full": "Moo 1, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 1 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-si-04470113004"
+    }
+  },
+  {
+    "id": "04470113005",
+    "name": {
+      "th": "วัดสามัคคีธรรม",
+      "en": "Wat Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 3 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhi-tham-04470113005"
+    }
+  },
+  {
+    "id": "04470113006",
+    "name": {
+      "th": "วัดศิริมงคล",
+      "en": "Wat Pa Siroi Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 9, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 9 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-siroi-mongkhon-04470113006"
+    }
+  },
+  {
+    "id": "04470113007",
+    "name": {
+      "th": "วัดป่าสามัคคีธรรม",
+      "en": "Wat Pa Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 11, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 11 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samakkhi-tham-04470113007"
+    }
+  },
+  {
+    "id": "04470113008",
+    "name": {
+      "th": "วัดดอยด่านรัง",
+      "en": "Wat Doi Dan Rang"
+    },
+    "address": {
+      "en_full": "Moo 9, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 9 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doi-dan-rang-04470113008"
+    }
+  },
+  {
+    "id": "04470113009",
+    "name": {
+      "th": "วัดภูดานฮัง",
+      "en": "Wat Phu Danhang"
+    },
+    "address": {
+      "en_full": "Moo 9, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 9 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phu-danhang-04470113009"
+    }
+  },
+  {
+    "id": "04470113010",
+    "name": {
+      "th": "วัดโนนสวรรค์",
+      "en": "Wat Non Sawan"
+    },
+    "address": {
+      "en_full": "Moo 8, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 8 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawan-04470113010"
+    }
+  },
+  {
+    "id": "04470113011",
+    "name": {
+      "th": "วัดทุ่งรวงทอง",
+      "en": "Wat Thung Ruang Thong ( Dong Khum Khao Tai)"
+    },
+    "address": {
+      "en_full": "Moo 14, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 14 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-ruang-thong-dong-khum-khao-tai-04470113011"
+    }
+  },
+  {
+    "id": "04470113014",
+    "name": {
+      "th": "วัดโนนชลประทานรังสฤษฎิ์",
+      "en": "Wat Non Chonprathan Rangsarit"
+    },
+    "address": {
+      "en_full": "Moo 7, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 7 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-chonprathan-rangsarit-04470113014"
+    }
+  },
+  {
+    "id": "04470113015",
+    "name": {
+      "th": "วัดป่าพังขว้างใต้",
+      "en": "Wat Pa Phang Khwang Tai"
+    },
+    "address": {
+      "en_full": "Moo 1, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 1 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-phang-khwang-tai-04470113015"
+    }
+  },
+  {
+    "id": "04470113016",
+    "name": {
+      "th": "วัดโพธิ์ศรีสุธาราม",
+      "en": "Wat Pho Si Sutharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 2 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-sutharam-04470113016"
+    }
+  },
+  {
+    "id": "04470113017",
+    "name": {
+      "th": "วัดอัมพวันจันทราราม",
+      "en": "Wat Amphawan Chanthraram"
+    },
+    "address": {
+      "en_full": "Moo 5, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 5 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-chanthraram-04470113017"
+    }
+  },
+  {
+    "id": "04470113018",
+    "name": {
+      "th": "วัดป่าเจริญธรรมสามัคคี",
+      "en": "Wat Pa Charoen Tham Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 13, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 13 พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-charoen-tham-samakkhi-04470113018"
+    }
+  },
+  {
+    "id": "63147010001",
+    "name": {
+      "th": "วัดดงยอ",
+      "en": "Wat Dong Yo"
+    },
+    "address": {
+      "en_full": "Moo 6, Phang Khwang, Mueang Sakon Nakhon, Sakon Nakhon, 47000",
+      "th_full": "หมู่ 6 ดงยอ พังขว้าง เมืองสกลนคร สกลนคร 47000",
+      "subdistrict": {
+        "th": "พังขว้าง",
+        "en": "Phang Khwang",
+        "slug": "phang-khwang"
+      },
+      "district": {
+        "th": "เมืองสกลนคร",
+        "en": "Mueang Sakon Nakhon",
+        "slug": "mueang-sakon-nakhon"
+      },
+      "province": {
+        "th": "สกลนคร",
+        "en": "Sakon Nakhon",
+        "slug": "sakon-nakhon",
+        "code": "47"
+      },
+      "postal_code": "47000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-yo-63147010001"
+    }
+  }
+]

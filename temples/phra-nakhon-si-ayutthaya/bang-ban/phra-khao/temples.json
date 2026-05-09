@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02140508001",
+    "name": {
+      "th": "วัดพิกุล",
+      "en": "Wat Phikun Sokhan"
+    },
+    "address": {
+      "en_full": "Moo 2, Phra Khao, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 2 พระขาว บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "พระขาว",
+        "en": "Phra Khao",
+        "slug": "phra-khao"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phikun-sokhan-02140508001"
+    }
+  },
+  {
+    "id": "02140508002",
+    "name": {
+      "th": "วัดพระขาว",
+      "en": "Wat Phra Khao"
+    },
+    "address": {
+      "en_full": "Moo 3, Phra Khao, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 3 พระขาว บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "พระขาว",
+        "en": "Phra Khao",
+        "slug": "phra-khao"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-khao-02140508002"
+    }
+  },
+  {
+    "id": "02140508003",
+    "name": {
+      "th": "วัดสันติการาม",
+      "en": "Wat Santi Karam"
+    },
+    "address": {
+      "en_full": "Moo 6, Phra Khao, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 6 พระขาว บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "พระขาว",
+        "en": "Phra Khao",
+        "slug": "phra-khao"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-santi-karam-02140508003"
+    }
+  }
+]

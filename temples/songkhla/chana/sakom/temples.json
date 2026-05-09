@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05900304001",
+    "name": {
+      "th": "วัดสะกอม",
+      "en": "Wat Sakom"
+    },
+    "address": {
+      "en_full": "Moo 2, Sakom, Chana, Songkhla, 90130",
+      "th_full": "หมู่ 2 สะกอม จะนะ สงขลา 90130",
+      "subdistrict": {
+        "th": "สะกอม",
+        "en": "Sakom",
+        "slug": "sakom"
+      },
+      "district": {
+        "th": "จะนะ",
+        "en": "Chana",
+        "slug": "chana"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sakom-05900304001"
+    }
+  }
+]

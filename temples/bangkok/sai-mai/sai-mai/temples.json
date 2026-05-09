@@ -1,0 +1,76 @@
+[
+  {
+    "id": "01104201001",
+    "name": {
+      "th": "วัดหนองใหญ่",
+      "en": "Wat Nong Yai"
+    },
+    "address": {
+      "en_full": "Moo 1, Sai Mai, Sai Mai, Bangkok, 10220",
+      "th_full": "หมู่ 1 แขวง สายไหม เขต สายไหม กรุงเทพมหานคร 10220",
+      "subdistrict": {
+        "th": "แขวง สายไหม",
+        "en": "Sai Mai",
+        "slug": "sai-mai"
+      },
+      "district": {
+        "th": "เขต สายไหม",
+        "en": "Sai Mai",
+        "slug": "sai-mai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yai-01104201001"
+    }
+  },
+  {
+    "id": "01104201002",
+    "name": {
+      "th": "วัดเจริญธรรมาราม",
+      "en": "Wat Charoen Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Sai Mai, Sai Mai, Bangkok, 10220",
+      "th_full": "หมู่ 5 แขวง สายไหม เขต สายไหม กรุงเทพมหานคร 10220",
+      "subdistrict": {
+        "th": "แขวง สายไหม",
+        "en": "Sai Mai",
+        "slug": "sai-mai"
+      },
+      "district": {
+        "th": "เขต สายไหม",
+        "en": "Sai Mai",
+        "slug": "sai-mai"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-thammaram-01104201002"
+    }
+  }
+]

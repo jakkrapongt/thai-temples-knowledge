@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02130710001",
+    "name": {
+      "th": "วัดเชิงท่า",
+      "en": "Wat Choeng Tha"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Krabue, Sam Khok, Pathum Thani, 12160",
+      "th_full": "หมู่ 3 บางกระบือ สามโคก ปทุมธานี 12160",
+      "subdistrict": {
+        "th": "บางกระบือ",
+        "en": "Bang Krabue",
+        "slug": "bang-krabue"
+      },
+      "district": {
+        "th": "สามโคก",
+        "en": "Sam Khok",
+        "slug": "sam-khok"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-choeng-tha-02130710001"
+    }
+  },
+  {
+    "id": "02130710002",
+    "name": {
+      "th": "วัดกร่าง",
+      "en": "Wat Krang"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Krabue, Sam Khok, Pathum Thani, 12160",
+      "th_full": "หมู่ 1 บางกระบือ สามโคก ปทุมธานี 12160",
+      "subdistrict": {
+        "th": "บางกระบือ",
+        "en": "Bang Krabue",
+        "slug": "bang-krabue"
+      },
+      "district": {
+        "th": "สามโคก",
+        "en": "Sam Khok",
+        "slug": "sam-khok"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krang-02130710002"
+    }
+  },
+  {
+    "id": "02130710003",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Krabue, Sam Khok, Pathum Thani, 12160",
+      "th_full": "หมู่ 1 บางกระบือ สามโคก ปทุมธานี 12160",
+      "subdistrict": {
+        "th": "บางกระบือ",
+        "en": "Bang Krabue",
+        "slug": "bang-krabue"
+      },
+      "district": {
+        "th": "สามโคก",
+        "en": "Sam Khok",
+        "slug": "sam-khok"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-02130710003"
+    }
+  },
+  {
+    "id": "02130710004",
+    "name": {
+      "th": "วัดมหิงษาราม",
+      "en": "Wat Mahing Saram"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Krabue, Sam Khok, Pathum Thani, 12160",
+      "th_full": "หมู่ 2 บางกระบือ สามโคก ปทุมธานี 12160",
+      "subdistrict": {
+        "th": "บางกระบือ",
+        "en": "Bang Krabue",
+        "slug": "bang-krabue"
+      },
+      "district": {
+        "th": "สามโคก",
+        "en": "Sam Khok",
+        "slug": "sam-khok"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mahing-saram-02130710004"
+    }
+  }
+]

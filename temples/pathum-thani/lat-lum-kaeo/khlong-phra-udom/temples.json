@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02130505001",
+    "name": {
+      "th": "วัดทองสะอาด",
+      "en": "Wat Thong Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Phra Udom, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "หมู่ 2 คลองพระอุดม ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คลองพระอุดม",
+        "en": "Khlong Phra Udom",
+        "slug": "khlong-phra-udom"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-sa-at-02130505001"
+    }
+  },
+  {
+    "id": "02130505002",
+    "name": {
+      "th": "วัดป่าปทุมรัฐ",
+      "en": "Wat Pathumrat "
+    },
+    "address": {
+      "en_full": "21/13, Moo 7, Khlong Phra Udom, Lat Lum Kaeo, Pathum Thani, 12140",
+      "th_full": "21/13 หมู่ 7 คลองพระอุดม ลาดหลุมแก้ว ปทุมธานี 12140",
+      "subdistrict": {
+        "th": "คลองพระอุดม",
+        "en": "Khlong Phra Udom",
+        "slug": "khlong-phra-udom"
+      },
+      "district": {
+        "th": "ลาดหลุมแก้ว",
+        "en": "Lat Lum Kaeo",
+        "slug": "lat-lum-kaeo"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathumrat-02130505002"
+    }
+  }
+]

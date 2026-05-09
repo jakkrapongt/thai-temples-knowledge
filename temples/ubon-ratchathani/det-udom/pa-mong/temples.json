@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04340721001",
+    "name": {
+      "th": "วัดป่าโมงใหญ่",
+      "en": "Wat Pa Mong Yai"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Mong, Det Udom, Ubon Ratchathani, 34160",
+      "th_full": "หมู่ 1 ป่าโมง เดชอุดม อุบลราชธานี 34160",
+      "subdistrict": {
+        "th": "ป่าโมง",
+        "en": "Pa Mong",
+        "slug": "pa-mong"
+      },
+      "district": {
+        "th": "เดชอุดม",
+        "en": "Det Udom",
+        "slug": "det-udom"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-mong-yai-04340721001"
+    }
+  },
+  {
+    "id": "04340721002",
+    "name": {
+      "th": "วัดคำกลาง",
+      "en": "Wat Ban Kham Klang"
+    },
+    "address": {
+      "en_full": "Moo 5, Pa Mong, Det Udom, Ubon Ratchathani, 34160",
+      "th_full": "หมู่ 5 ป่าโมง เดชอุดม อุบลราชธานี 34160",
+      "subdistrict": {
+        "th": "ป่าโมง",
+        "en": "Pa Mong",
+        "slug": "pa-mong"
+      },
+      "district": {
+        "th": "เดชอุดม",
+        "en": "Det Udom",
+        "slug": "det-udom"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kham-klang-04340721002"
+    }
+  },
+  {
+    "id": "04340721003",
+    "name": {
+      "th": "วัดป่าโมง",
+      "en": "Wat Pa Mong"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Mong, Det Udom, Ubon Ratchathani, 34160",
+      "th_full": "หมู่ 1 ป่าโมง เดชอุดม อุบลราชธานี 34160",
+      "subdistrict": {
+        "th": "ป่าโมง",
+        "en": "Pa Mong",
+        "slug": "pa-mong"
+      },
+      "district": {
+        "th": "เดชอุดม",
+        "en": "Det Udom",
+        "slug": "det-udom"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-mong-04340721003"
+    }
+  }
+]

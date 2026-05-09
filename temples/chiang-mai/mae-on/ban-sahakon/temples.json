@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03501308001",
+    "name": {
+      "th": "วัดถ้ำเมืองออน",
+      "en": "Wat Tham Mueang On"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Sahakon, Mae On, Chiang Mai, 50130",
+      "th_full": "หมู่ 2 บ้านสหกรณ์ แม่ออน เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "บ้านสหกรณ์",
+        "en": "Ban Sahakon",
+        "slug": "ban-sahakon"
+      },
+      "district": {
+        "th": "แม่ออน",
+        "en": "Mae On",
+        "slug": "mae-on"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-mueang-on-03501308001"
+    }
+  },
+  {
+    "id": "03502303001",
+    "name": {
+      "th": "วัดโป่งวนาราม",
+      "en": "Wat Pong Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Ban Sahakon, Mae On, Chiang Mai, 50130",
+      "th_full": "หมู่ 7 บ้านสหกรณ์ แม่ออน เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "บ้านสหกรณ์",
+        "en": "Ban Sahakon",
+        "slug": "ban-sahakon"
+      },
+      "district": {
+        "th": "แม่ออน",
+        "en": "Mae On",
+        "slug": "mae-on"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-wanaram-03502303001"
+    }
+  },
+  {
+    "id": "63150230001",
+    "name": {
+      "th": "วัดดอยโพธิญาณ",
+      "en": "Wat Doi Pho Thiyan"
+    },
+    "address": {
+      "en_full": "Moo 8, Ban Sahakon, Mae On, Chiang Mai, 50130",
+      "th_full": "หมู่ 8 โป่งนก บ้านสหกรณ์ แม่ออน เชียงใหม่ 50130",
+      "subdistrict": {
+        "th": "บ้านสหกรณ์",
+        "en": "Ban Sahakon",
+        "slug": "ban-sahakon"
+      },
+      "district": {
+        "th": "แม่ออน",
+        "en": "Mae On",
+        "slug": "mae-on"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-doi-pho-thiyan-63150230001"
+    }
+  }
+]

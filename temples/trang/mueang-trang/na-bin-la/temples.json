@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05920106001",
+    "name": {
+      "th": "วัดทุ่งหินผุด",
+      "en": "Wat Thung Hin Phut"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Bin La, Mueang Trang, Trang, 92000",
+      "th_full": "หมู่ 1 นาบินหลา เมืองตรัง ตรัง 92000",
+      "subdistrict": {
+        "th": "นาบินหลา",
+        "en": "Na Bin La",
+        "slug": "na-bin-la"
+      },
+      "district": {
+        "th": "เมืองตรัง",
+        "en": "Mueang Trang",
+        "slug": "mueang-trang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-hin-phut-05920106001"
+    }
+  }
+]

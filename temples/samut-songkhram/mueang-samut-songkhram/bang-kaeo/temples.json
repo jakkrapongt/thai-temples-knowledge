@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02750105001",
+    "name": {
+      "th": "วัดเจริญสุนทราราม",
+      "en": "Wat Charoen Sunthraram"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Kaeo, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 5 บางแก้ว เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-sunthraram-02750105001"
+    }
+  },
+  {
+    "id": "02750105002",
+    "name": {
+      "th": "วัดบางแก้ว",
+      "en": "Wat Bang Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 7, Bang Kaeo, Mueang Samut Songkhram, Samut Songkhram, 75000",
+      "th_full": "หมู่ 7 บางแก้ว เมืองสมุทรสงคราม สมุทรสงคราม 75000",
+      "subdistrict": {
+        "th": "บางแก้ว",
+        "en": "Bang Kaeo",
+        "slug": "bang-kaeo"
+      },
+      "district": {
+        "th": "เมืองสมุทรสงคราม",
+        "en": "Mueang Samut Songkhram",
+        "slug": "mueang-samut-songkhram"
+      },
+      "province": {
+        "th": "สมุทรสงคราม",
+        "en": "Samut Songkhram",
+        "slug": "samut-songkhram",
+        "code": "75"
+      },
+      "postal_code": "75000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kaeo-02750105002"
+    }
+  }
+]

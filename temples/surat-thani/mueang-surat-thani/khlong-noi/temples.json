@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05840107001",
+    "name": {
+      "th": "วัดบุญบันเทิง",
+      "en": "Wat Bun Banthoeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Noi, Mueang Surat Thani, Surat Thani, 84000",
+      "th_full": "หมู่ 2 คลองน้อย เมืองสุราษฎร์ธานี สุราษฎร์ธานี 84000",
+      "subdistrict": {
+        "th": "คลองน้อย",
+        "en": "Khlong Noi",
+        "slug": "khlong-noi"
+      },
+      "district": {
+        "th": "เมืองสุราษฎร์ธานี",
+        "en": "Mueang Surat Thani",
+        "slug": "mueang-surat-thani"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bun-banthoeng-05840107001"
+    }
+  },
+  {
+    "id": "05840107002",
+    "name": {
+      "th": "วัดธาราวดี",
+      "en": "Wat Tharawadi"
+    },
+    "address": {
+      "en_full": "Moo 8, Khlong Noi, Mueang Surat Thani, Surat Thani, 84000",
+      "th_full": "หมู่ 8 คลองน้อย เมืองสุราษฎร์ธานี สุราษฎร์ธานี 84000",
+      "subdistrict": {
+        "th": "คลองน้อย",
+        "en": "Khlong Noi",
+        "slug": "khlong-noi"
+      },
+      "district": {
+        "th": "เมืองสุราษฎร์ธานี",
+        "en": "Mueang Surat Thani",
+        "slug": "mueang-surat-thani"
+      },
+      "province": {
+        "th": "สุราษฎร์ธานี",
+        "en": "Surat Thani",
+        "slug": "surat-thani",
+        "code": "84"
+      },
+      "postal_code": "84000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tharawadi-05840107002"
+    }
+  }
+]

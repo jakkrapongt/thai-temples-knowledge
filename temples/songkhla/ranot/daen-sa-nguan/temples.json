@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05900702002",
+    "name": {
+      "th": "วัดบางหลอด(บางหรอด)",
+      "en": "Wat Bang Rot"
+    },
+    "address": {
+      "en_full": "Moo 3, Daen Sa-nguan, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 3 แดนสงวน ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "แดนสงวน",
+        "en": "Daen Sa-nguan",
+        "slug": "daen-sa-nguan"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-rot-05900702002"
+    }
+  },
+  {
+    "id": "05900712001",
+    "name": {
+      "th": "วัดทุ่งสงวน",
+      "en": "Wat Thung Sa-nguan"
+    },
+    "address": {
+      "en_full": "Moo 1, Daen Sa-nguan, Ranot, Songkhla, 90140",
+      "th_full": "หมู่ 1 แดนสงวน ระโนด สงขลา 90140",
+      "subdistrict": {
+        "th": "แดนสงวน",
+        "en": "Daen Sa-nguan",
+        "slug": "daen-sa-nguan"
+      },
+      "district": {
+        "th": "ระโนด",
+        "en": "Ranot",
+        "slug": "ranot"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sa-nguan-05900712001"
+    }
+  }
+]

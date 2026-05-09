@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141215001",
+    "name": {
+      "th": "วัดจรเข้ไล่",
+      "en": "Wat Chorakhe Lai"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Thong, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 2 ดอนทอง เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "ดอนทอง",
+        "en": "Don Thong",
+        "slug": "don-thong"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chorakhe-lai-02141215001"
+    }
+  },
+  {
+    "id": "67214120001",
+    "name": {
+      "th": "วัดป่าใหม่ค่ายเสนา",
+      "en": "Wat Pa Mai Khai Sena"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Thong, Sena, Phra Nakhon Si Ayutthaya, 13110",
+      "th_full": "หมู่ 5 ไผ่ล้อม ดอนทอง เสนา พระนครศรีอยุธยา 13110",
+      "subdistrict": {
+        "th": "ดอนทอง",
+        "en": "Don Thong",
+        "slug": "don-thong"
+      },
+      "district": {
+        "th": "เสนา",
+        "en": "Sena",
+        "slug": "sena"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-mai-khai-sena-67214120001"
+    }
+  }
+]

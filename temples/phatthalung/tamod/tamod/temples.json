@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05930402001",
+    "name": {
+      "th": "วัดตะโหมด",
+      "en": "Wat Tamot"
+    },
+    "address": {
+      "en_full": "Moo 3, Tamod, Tamod, Phatthalung, 93160",
+      "th_full": "หมู่ 3 ตะโหมด ตะโหมด พัทลุง 93160",
+      "subdistrict": {
+        "th": "ตะโหมด",
+        "en": "Tamod",
+        "slug": "tamod"
+      },
+      "district": {
+        "th": "ตะโหมด",
+        "en": "Tamod",
+        "slug": "tamod"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tamot-05930402001"
+    }
+  },
+  {
+    "id": "05930402002",
+    "name": {
+      "th": "วัดโหล๊ะจันกระ",
+      "en": "Wat Lo Chan Kra"
+    },
+    "address": {
+      "en_full": "Moo 6, Tamod, Tamod, Phatthalung, 93160",
+      "th_full": "หมู่ 6 ตะโหมด ตะโหมด พัทลุง 93160",
+      "subdistrict": {
+        "th": "ตะโหมด",
+        "en": "Tamod",
+        "slug": "tamod"
+      },
+      "district": {
+        "th": "ตะโหมด",
+        "en": "Tamod",
+        "slug": "tamod"
+      },
+      "province": {
+        "th": "พัทลุง",
+        "en": "Phatthalung",
+        "slug": "phatthalung",
+        "code": "93"
+      },
+      "postal_code": "93160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lo-chan-kra-05930402002"
+    }
+  }
+]

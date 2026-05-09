@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02700119001",
+    "name": {
+      "th": "วัดธรรมวิโรจน์",
+      "en": "Wat Tham Wirot"
+    },
+    "address": {
+      "en_full": "Moo 5, Phong Sawai, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 5 พงสวาย เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "พงสวาย",
+        "en": "Phong Sawai",
+        "slug": "phong-sawai"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-wirot-02700119001"
+    }
+  },
+  {
+    "id": "02700119002",
+    "name": {
+      "th": "วัดตรีญาติ",
+      "en": "Wat Si Yat"
+    },
+    "address": {
+      "en_full": "Moo 6, Phong Sawai, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 6 พงสวาย เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "พงสวาย",
+        "en": "Phong Sawai",
+        "slug": "phong-sawai"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-yat-02700119002"
+    }
+  },
+  {
+    "id": "02700119003",
+    "name": {
+      "th": "วัดโพธิ์ราษฏร์บูรณะ",
+      "en": "Wat Pho Rat Burana"
+    },
+    "address": {
+      "en_full": "Moo 3, Phong Sawai, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่ 3 พงสวาย เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "พงสวาย",
+        "en": "Phong Sawai",
+        "slug": "phong-sawai"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-rat-burana-02700119003"
+    }
+  },
+  {
+    "id": "02700119004",
+    "name": {
+      "th": "วัดท้ายเมือง",
+      "en": "wat-tai-muang"
+    },
+    "address": {
+      "en_full": "Moo  2, Phong Sawai, Mueang Ratchaburi, Ratchaburi, 70000",
+      "th_full": "หมู่  2 พงสวาย เมืองราชบุรี ราชบุรี 70000",
+      "subdistrict": {
+        "th": "พงสวาย",
+        "en": "Phong Sawai",
+        "slug": "phong-sawai"
+      },
+      "district": {
+        "th": "เมืองราชบุรี",
+        "en": "Mueang Ratchaburi",
+        "slug": "mueang-ratchaburi"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tai-muang-02700119004"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150604001",
+    "name": {
+      "th": "วัดสิทธาราม",
+      "en": "Wat Sit Tharam (Sala ao)"
+    },
+    "address": {
+      "en_full": "Moo 2, Sao Rong Hai, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 2 สาวร้องไห้ วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "สาวร้องไห้",
+        "en": "Sao Rong Hai",
+        "slug": "sao-rong-hai"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sit-tharam-sala-ao-02150604001"
+    }
+  },
+  {
+    "id": "02150604002",
+    "name": {
+      "th": "วัดอินทราวาส",
+      "en": "Wat Inthrawat"
+    },
+    "address": {
+      "en_full": "Moo 7, Sao Rong Hai, Wiset Chai Chan, Ang Thong, 14110",
+      "th_full": "หมู่ 7 สาวร้องไห้ วิเศษชัยชาญ อ่างทอง 14110",
+      "subdistrict": {
+        "th": "สาวร้องไห้",
+        "en": "Sao Rong Hai",
+        "slug": "sao-rong-hai"
+      },
+      "district": {
+        "th": "วิเศษชัยชาญ",
+        "en": "Wiset Chai Chan",
+        "slug": "wiset-chai-chan"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-inthrawat-02150604002"
+    }
+  }
+]

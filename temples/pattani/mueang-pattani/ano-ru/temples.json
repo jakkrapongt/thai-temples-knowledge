@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940102001",
+    "name": {
+      "th": "วัดตานีนรสโมสร",
+      "en": "Wat Tani Nora Samoson"
+    },
+    "address": {
+      "en_full": "Moo 1, Ano Ru, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 อาเนาะรู เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "อาเนาะรู",
+        "en": "Ano Ru",
+        "slug": "ano-ru"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tani-nora-samoson-05940102001"
+    }
+  },
+  {
+    "id": "05940102002",
+    "name": {
+      "th": "วัดนิกรชนาราม",
+      "en": "Wat Nikon Thanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Ano Ru, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 2 อาเนาะรู เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "อาเนาะรู",
+        "en": "Ano Ru",
+        "slug": "ano-ru"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nikon-thanaram-05940102002"
+    }
+  }
+]

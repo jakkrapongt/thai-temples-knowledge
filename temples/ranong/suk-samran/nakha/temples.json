@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05850501001",
+    "name": {
+      "th": "วัดควนไทรงาม",
+      "en": "Wat Khuan Sai Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Nakha, Suk Samran, Ranong, 85120",
+      "th_full": "หมู่ 4 นาคา สุขสำราญ ระนอง 85120",
+      "subdistrict": {
+        "th": "นาคา",
+        "en": "Nakha",
+        "slug": "nakha"
+      },
+      "district": {
+        "th": "สุขสำราญ",
+        "en": "Suk Samran",
+        "slug": "suk-samran"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khuan-sai-ngam-05850501001"
+    }
+  }
+]

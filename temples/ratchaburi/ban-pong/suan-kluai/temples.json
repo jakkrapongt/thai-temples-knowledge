@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700508001",
+    "name": {
+      "th": "วัดอุทุมพรทาราม",
+      "en": "Wat Uthumphon Tharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Suan Kluai, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 1 สวนกล้วย บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "สวนกล้วย",
+        "en": "Suan Kluai",
+        "slug": "suan-kluai"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthumphon-tharam-02700508001"
+    }
+  },
+  {
+    "id": "02700508002",
+    "name": {
+      "th": "วัดหนองหญ้าปล้อง",
+      "en": "Wat Nong Ya Plong"
+    },
+    "address": {
+      "en_full": "Moo 8, Suan Kluai, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 8 สวนกล้วย บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "สวนกล้วย",
+        "en": "Suan Kluai",
+        "slug": "suan-kluai"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ya-plong-02700508002"
+    }
+  },
+  {
+    "id": "02700508003",
+    "name": {
+      "th": "วัดป่าวิมุตยาราม",
+      "en": "Wat Pa Wimuttiyaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Suan Kluai, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 3 สวนกล้วย บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "สวนกล้วย",
+        "en": "Suan Kluai",
+        "slug": "suan-kluai"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-wimuttiyaram-02700508003"
+    }
+  }
+]

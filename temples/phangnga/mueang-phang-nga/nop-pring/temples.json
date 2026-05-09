@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05820102001",
+    "name": {
+      "th": "วัดมะปริง",
+      "en": "Wat Mapring"
+    },
+    "address": {
+      "en_full": "Moo 4, Nop Pring, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 4 นบปริง เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "นบปริง",
+        "en": "Nop Pring",
+        "slug": "nop-pring"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mapring-05820102001"
+    }
+  },
+  {
+    "id": "05820102002",
+    "name": {
+      "th": "วัดชนาธิการาม",
+      "en": "Wat Chana Thikaram"
+    },
+    "address": {
+      "en_full": "Moo 6, Nop Pring, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 6 นบปริง เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "นบปริง",
+        "en": "Nop Pring",
+        "slug": "nop-pring"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chana-thikaram-05820102002"
+    }
+  },
+  {
+    "id": "05820102003",
+    "name": {
+      "th": "วัดอรัญญิกาวาส",
+      "en": "Wat Aranyikaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Nop Pring, Mueang Phang-nga, Phangnga, 82000",
+      "th_full": "หมู่ 7 นบปริง เมืองพังงา พังงา 82000",
+      "subdistrict": {
+        "th": "นบปริง",
+        "en": "Nop Pring",
+        "slug": "nop-pring"
+      },
+      "district": {
+        "th": "เมืองพังงา",
+        "en": "Mueang Phang-nga",
+        "slug": "mueang-phang-nga"
+      },
+      "province": {
+        "th": "พังงา",
+        "en": "Phangnga",
+        "slug": "phangnga",
+        "code": "82"
+      },
+      "postal_code": "82000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aranyikaram-05820102003"
+    }
+  }
+]

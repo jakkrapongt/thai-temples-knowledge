@@ -1,0 +1,187 @@
+[
+  {
+    "id": "01103002001",
+    "name": {
+      "th": "วัดดอนเมือง",
+      "en": "Wat Don Mueang Phra Aram Luang"
+    },
+    "address": {
+      "en_full": "Si Kan, Khet Don Mueang, Bangkok, 10210",
+      "th_full": "แขวง สีกัน เขต ดอนเมือง กรุงเทพมหานคร 10210",
+      "subdistrict": {
+        "th": "แขวง สีกัน",
+        "en": "Si Kan",
+        "slug": "si-kan"
+      },
+      "district": {
+        "th": "เขต ดอนเมือง",
+        "en": "Khet Don Mueang",
+        "slug": "khet-don-mueang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10210"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-mueang-phra-aram-luang-01103002001"
+    }
+  },
+  {
+    "id": "01103602002",
+    "name": {
+      "th": "วัดสีกัน",
+      "en": "Wat Sikan"
+    },
+    "address": {
+      "en_full": "Moo 5, Si Kan, Khet Don Mueang, Bangkok, 10210",
+      "th_full": "หมู่ 5 แขวง สีกัน เขต ดอนเมือง กรุงเทพมหานคร 10210",
+      "subdistrict": {
+        "th": "แขวง สีกัน",
+        "en": "Si Kan",
+        "slug": "si-kan"
+      },
+      "district": {
+        "th": "เขต ดอนเมือง",
+        "en": "Khet Don Mueang",
+        "slug": "khet-don-mueang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sikan-01103602002"
+    }
+  },
+  {
+    "id": "01103602003",
+    "name": {
+      "th": "วัดคลองบ้านใหม่",
+      "en": "Wat Khlong Ban Mai"
+    },
+    "address": {
+      "en_full": "Moo 6, Si Kan, Khet Don Mueang, Bangkok, 10210",
+      "th_full": "หมู่ 6 แขวง สีกัน เขต ดอนเมือง กรุงเทพมหานคร 10210",
+      "subdistrict": {
+        "th": "แขวง สีกัน",
+        "en": "Si Kan",
+        "slug": "si-kan"
+      },
+      "district": {
+        "th": "เขต ดอนเมือง",
+        "en": "Khet Don Mueang",
+        "slug": "khet-don-mueang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-ban-mai-01103602003"
+    }
+  },
+  {
+    "id": "01103602004",
+    "name": {
+      "th": "วัดเทพนิมิตต์",
+      "en": "Wat Thep Nimit"
+    },
+    "address": {
+      "en_full": "Moo 4, Si Kan, Khet Don Mueang, Bangkok, 10210",
+      "th_full": "หมู่ 4 แขวง สีกัน เขต ดอนเมือง กรุงเทพมหานคร 10210",
+      "subdistrict": {
+        "th": "แขวง สีกัน",
+        "en": "Si Kan",
+        "slug": "si-kan"
+      },
+      "district": {
+        "th": "เขต ดอนเมือง",
+        "en": "Khet Don Mueang",
+        "slug": "khet-don-mueang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-01103602004"
+    }
+  },
+  {
+    "id": "01103602005",
+    "name": {
+      "th": "วัดพรหมรังษี",
+      "en": "Wat Phrom Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 5, Si Kan, Khet Don Mueang, Bangkok, 10210",
+      "th_full": "หมู่ 5 แขวง สีกัน เขต ดอนเมือง กรุงเทพมหานคร 10210",
+      "subdistrict": {
+        "th": "แขวง สีกัน",
+        "en": "Si Kan",
+        "slug": "si-kan"
+      },
+      "district": {
+        "th": "เขต ดอนเมือง",
+        "en": "Khet Don Mueang",
+        "slug": "khet-don-mueang"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-rangsi-01103602005"
+    }
+  }
+]

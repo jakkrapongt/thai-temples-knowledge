@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01102202001",
+    "name": {
+      "th": "วัดจันทร์ประดิษฐาราม",
+      "en": "Wat Chan Pradit Tharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Duan, Khet Phasi Charoen, Bangkok, 10160",
+      "th_full": "หมู่ 2 แขวง บางด้วน เขต ภาษีเจริญ กรุงเทพมหานคร 10160",
+      "subdistrict": {
+        "th": "แขวง บางด้วน",
+        "en": "Bang Duan",
+        "slug": "bang-duan"
+      },
+      "district": {
+        "th": "เขต ภาษีเจริญ",
+        "en": "Khet Phasi Charoen",
+        "slug": "khet-phasi-charoen"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-pradit-tharam-01102202001"
+    }
+  }
+]

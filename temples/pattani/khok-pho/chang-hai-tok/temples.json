@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05940204001",
+    "name": {
+      "th": "วัดบันลือคชาวาส",
+      "en": "Wat Banlue Khachawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Chang Hai Tok, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 3 ช้างให้ตก ช้างให้ตก โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "ช้างให้ตก",
+        "en": "Chang Hai Tok",
+        "slug": "chang-hai-tok"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-banlue-khachawat-05940204001"
+    }
+  },
+  {
+    "id": "05940204002",
+    "name": {
+      "th": "วัดมะปรางมัน",
+      "en": "Wat Maprang Man"
+    },
+    "address": {
+      "en_full": "Moo 2, Chang Hai Tok, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 2 มะปรางมัน ช้างให้ตก โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "ช้างให้ตก",
+        "en": "Chang Hai Tok",
+        "slug": "chang-hai-tok"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-maprang-man-05940204002"
+    }
+  },
+  {
+    "id": "05940204003",
+    "name": {
+      "th": "วัดปุหรน",
+      "en": "Wat Pu Ron"
+    },
+    "address": {
+      "en_full": "Moo 4, Chang Hai Tok, Khok Pho, Pattani, 94120",
+      "th_full": "หมู่ 4 ช้างให้ตก โคกโพธิ์ ปัตตานี 94120",
+      "subdistrict": {
+        "th": "ช้างให้ตก",
+        "en": "Chang Hai Tok",
+        "slug": "chang-hai-tok"
+      },
+      "district": {
+        "th": "โคกโพธิ์",
+        "en": "Khok Pho",
+        "slug": "khok-pho"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pu-ron-05940204003"
+    }
+  }
+]

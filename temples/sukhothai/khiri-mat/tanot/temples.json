@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640301001",
+    "name": {
+      "th": "วัดวาลุการาม",
+      "en": "Wat Waru Karam"
+    },
+    "address": {
+      "en_full": "Moo 2, Tanot, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 2 โตนด คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "โตนด",
+        "en": "Tanot",
+        "slug": "tanot"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-waru-karam-03640301001"
+    }
+  },
+  {
+    "id": "03640301002",
+    "name": {
+      "th": "วัดหนองกก",
+      "en": "Wat Nong Kok"
+    },
+    "address": {
+      "en_full": "Moo 6, Tanot, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 6 โตนด คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "โตนด",
+        "en": "Tanot",
+        "slug": "tanot"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-kok-03640301002"
+    }
+  },
+  {
+    "id": "03640301003",
+    "name": {
+      "th": "วัดธรรมปัญญาราม",
+      "en": "Wat Tham Panyaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Tanot, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 7 โตนด คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "โตนด",
+        "en": "Tanot",
+        "slug": "tanot"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-panyaram-03640301003"
+    }
+  }
+]

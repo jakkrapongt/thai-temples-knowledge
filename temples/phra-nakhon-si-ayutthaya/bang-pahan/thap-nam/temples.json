@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140710001",
+    "name": {
+      "th": "วัดศรีภวังค์",
+      "en": "Wat Si Phawang"
+    },
+    "address": {
+      "en_full": "Moo 1, Thap Nam, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 1 ทับน้ำ บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "ทับน้ำ",
+        "en": "Thap Nam",
+        "slug": "thap-nam"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phawang-02140710001"
+    }
+  },
+  {
+    "id": "02140710002",
+    "name": {
+      "th": "วัดผึ่งแดด",
+      "en": "Wat Phueng Daet"
+    },
+    "address": {
+      "en_full": "Moo 4, Thap Nam, Bang Pahan, Phra Nakhon Si Ayutthaya, 13220",
+      "th_full": "หมู่ 4 ทับน้ำ บางปะหัน พระนครศรีอยุธยา 13220",
+      "subdistrict": {
+        "th": "ทับน้ำ",
+        "en": "Thap Nam",
+        "slug": "thap-nam"
+      },
+      "district": {
+        "th": "บางปะหัน",
+        "en": "Bang Pahan",
+        "slug": "bang-pahan"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phueng-daet-02140710002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05830107001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 2, Rawai, Mueang Phuket, Phuket, 83130",
+      "th_full": "หมู่ 2 ราไวย์ เมืองภูเก็ต ภูเก็ต 83130",
+      "subdistrict": {
+        "th": "ราไวย์",
+        "en": "Rawai",
+        "slug": "rawai"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-05830107001"
+    }
+  },
+  {
+    "id": "05830107002",
+    "name": {
+      "th": "วัดในหาน",
+      "en": "Wat Nai Harn"
+    },
+    "address": {
+      "en_full": "Moo 1, Rawai, Mueang Phuket, Phuket, 83130",
+      "th_full": "หมู่ 1 ราไวย์ เมืองภูเก็ต ภูเก็ต 83130",
+      "subdistrict": {
+        "th": "ราไวย์",
+        "en": "Rawai",
+        "slug": "rawai"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nai-harn-05830107002"
+    }
+  },
+  {
+    "id": "67183010001",
+    "name": {
+      "th": "วัดพระบาทเกาะแก้ว",
+      "en": "Wat Phra Bat Ko Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 3, Rawai, Mueang Phuket, Phuket, 83130",
+      "th_full": "หมู่ 3 ราไวย์ ราไวย์ เมืองภูเก็ต ภูเก็ต 83130",
+      "subdistrict": {
+        "th": "ราไวย์",
+        "en": "Rawai",
+        "slug": "rawai"
+      },
+      "district": {
+        "th": "เมืองภูเก็ต",
+        "en": "Mueang Phuket",
+        "slug": "mueang-phuket"
+      },
+      "province": {
+        "th": "ภูเก็ต",
+        "en": "Phuket",
+        "slug": "phuket",
+        "code": "83"
+      },
+      "postal_code": "83130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-bat-ko-kaeo-67183010001"
+    }
+  }
+]

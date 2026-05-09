@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02600405001",
+    "name": {
+      "th": "วัดห้วยถั่วใต้",
+      "en": "Wat Huai Thua Tai"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Thua Tai, Nong Bua, Nakhon Sawan, 60110",
+      "th_full": "หมู่ 2 ห้วยถั่วใต้ หนองบัว นครสวรรค์ 60110",
+      "subdistrict": {
+        "th": "ห้วยถั่วใต้",
+        "en": "Huai Thua Tai",
+        "slug": "huai-thua-tai"
+      },
+      "district": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-thua-tai-02600405001"
+    }
+  },
+  {
+    "id": "02600405002",
+    "name": {
+      "th": "วัดทุ่งตาล",
+      "en": "Wat Thung Tan"
+    },
+    "address": {
+      "en_full": "Moo 5, Huai Thua Tai, Nong Bua, Nakhon Sawan, 60110",
+      "th_full": "หมู่ 5 ห้วยถั่วใต้ หนองบัว นครสวรรค์ 60110",
+      "subdistrict": {
+        "th": "ห้วยถั่วใต้",
+        "en": "Huai Thua Tai",
+        "slug": "huai-thua-tai"
+      },
+      "district": {
+        "th": "หนองบัว",
+        "en": "Nong Bua",
+        "slug": "nong-bua"
+      },
+      "province": {
+        "th": "นครสวรรค์",
+        "en": "Nakhon Sawan",
+        "slug": "nakhon-sawan",
+        "code": "60"
+      },
+      "postal_code": "60110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-tan-02600405002"
+    }
+  }
+]

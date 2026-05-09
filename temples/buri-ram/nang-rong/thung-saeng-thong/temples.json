@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04310426001",
+    "name": {
+      "th": "วัดชุมแสง",
+      "en": "Wat Chumsaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Saeng Thong, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 2 ทุ่งแสงทอง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ทุ่งแสงทอง",
+        "en": "Thung Saeng Thong",
+        "slug": "thung-saeng-thong"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chumsaeng-04310426001"
+    }
+  },
+  {
+    "id": "04310426002",
+    "name": {
+      "th": "วัดหนองกง",
+      "en": "Wat Nong Ling"
+    },
+    "address": {
+      "en_full": "Moo 6, Thung Saeng Thong, Nang Rong, Buri Ram, 31110",
+      "th_full": "หมู่ 6 ทุ่งแสงทอง นางรอง บุรีรัมย์ 31110",
+      "subdistrict": {
+        "th": "ทุ่งแสงทอง",
+        "en": "Thung Saeng Thong",
+        "slug": "thung-saeng-thong"
+      },
+      "district": {
+        "th": "นางรอง",
+        "en": "Nang Rong",
+        "slug": "nang-rong"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ling-04310426002"
+    }
+  }
+]

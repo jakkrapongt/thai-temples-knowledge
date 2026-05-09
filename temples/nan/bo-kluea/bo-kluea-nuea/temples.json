@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03551201001",
+    "name": {
+      "th": "วัดสะว้า",
+      "en": "Wat Sawa"
+    },
+    "address": {
+      "en_full": "Moo 7, Bo Kluea Nuea, Bo Kluea, Nan, 55220",
+      "th_full": "หมู่ 7 บ่อเกลือเหนือ บ่อเกลือ น่าน 55220",
+      "subdistrict": {
+        "th": "บ่อเกลือเหนือ",
+        "en": "Bo Kluea Nuea",
+        "slug": "bo-kluea-nuea"
+      },
+      "district": {
+        "th": "บ่อเกลือ",
+        "en": "Bo Kluea",
+        "slug": "bo-kluea"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawa-03551201001"
+    }
+  },
+  {
+    "id": "03551201002",
+    "name": {
+      "th": "วัดสะปัน",
+      "en": "Wat Ban Sapan"
+    },
+    "address": {
+      "en_full": "Moo 8, Bo Kluea Nuea, Bo Kluea, Nan, 55220",
+      "th_full": "หมู่ 8 บ่อเกลือเหนือ บ่อเกลือ น่าน 55220",
+      "subdistrict": {
+        "th": "บ่อเกลือเหนือ",
+        "en": "Bo Kluea Nuea",
+        "slug": "bo-kluea-nuea"
+      },
+      "district": {
+        "th": "บ่อเกลือ",
+        "en": "Bo Kluea",
+        "slug": "bo-kluea"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-sapan-03551201002"
+    }
+  },
+  {
+    "id": "03551201003",
+    "name": {
+      "th": "วัดบ่อหยวก",
+      "en": "Wat Bo Suak"
+    },
+    "address": {
+      "en_full": "Moo 3, Bo Kluea Nuea, Bo Kluea, Nan, 55220",
+      "th_full": "หมู่ 3 บ่อเกลือเหนือ บ่อเกลือ น่าน 55220",
+      "subdistrict": {
+        "th": "บ่อเกลือเหนือ",
+        "en": "Bo Kluea Nuea",
+        "slug": "bo-kluea-nuea"
+      },
+      "district": {
+        "th": "บ่อเกลือ",
+        "en": "Bo Kluea",
+        "slug": "bo-kluea"
+      },
+      "province": {
+        "th": "น่าน",
+        "en": "Nan",
+        "slug": "nan",
+        "code": "55"
+      },
+      "postal_code": "55220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bo-suak-03551201003"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02191001001",
+    "name": {
+      "th": "วัดเสาไห้",
+      "en": "Wat Sao Hai"
+    },
+    "address": {
+      "en_full": "Moo 4, Sao Hai, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 4 เสาไห้ เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sao-hai-02191001001"
+    }
+  },
+  {
+    "id": "02191001002",
+    "name": {
+      "th": "วัดสูง",
+      "en": "Wat Sung"
+    },
+    "address": {
+      "en_full": "Moo 6, Sao Hai, Sao Hai, Saraburi, 18160",
+      "th_full": "หมู่ 6 เสาไห้ เสาไห้ สระบุรี 18160",
+      "subdistrict": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "district": {
+        "th": "เสาไห้",
+        "en": "Sao Hai",
+        "slug": "sao-hai"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sung-02191001002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02700510001",
+    "name": {
+      "th": "วัดม่วง",
+      "en": "Wat Muang"
+    },
+    "address": {
+      "en_full": "Moo 5, Ban Muang, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 5 บ้านม่วง บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "บ้านม่วง",
+        "en": "Ban Muang",
+        "slug": "ban-muang"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-muang-02700510001"
+    }
+  },
+  {
+    "id": "02700510002",
+    "name": {
+      "th": "วัดบัวงาม",
+      "en": "Wat Bua Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Muang, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 2 บ้านม่วง บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "บ้านม่วง",
+        "en": "Ban Muang",
+        "slug": "ban-muang"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-ngam-02700510002"
+    }
+  },
+  {
+    "id": "02700510003",
+    "name": {
+      "th": "วัดรับน้ำ",
+      "en": "Wat Rap Nam"
+    },
+    "address": {
+      "en_full": "Moo 6, Ban Muang, Ban Pong, Ratchaburi, 70110",
+      "th_full": "หมู่ 6 บ้านม่วง บ้านโป่ง ราชบุรี 70110",
+      "subdistrict": {
+        "th": "บ้านม่วง",
+        "en": "Ban Muang",
+        "slug": "ban-muang"
+      },
+      "district": {
+        "th": "บ้านโป่ง",
+        "en": "Ban Pong",
+        "slug": "ban-pong"
+      },
+      "province": {
+        "th": "ราชบุรี",
+        "en": "Ratchaburi",
+        "slug": "ratchaburi",
+        "code": "70"
+      },
+      "postal_code": "70110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rap-nam-02700510003"
+    }
+  }
+]

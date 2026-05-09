@@ -1,0 +1,224 @@
+[
+  {
+    "id": "04311602001",
+    "name": {
+      "th": "วัดหนองหว้า",
+      "en": "Wat Nong Wa"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Waeng, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 6 สามแวง ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สามแวง",
+        "en": "Sam Waeng",
+        "slug": "sam-waeng"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-wa-04311602001"
+    }
+  },
+  {
+    "id": "04311602002",
+    "name": {
+      "th": "วัดบ้านตาเสา",
+      "en": "Wat Ban Ta Sao"
+    },
+    "address": {
+      "en_full": "Moo 9, Sam Waeng, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 9 สามแวง ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สามแวง",
+        "en": "Sam Waeng",
+        "slug": "sam-waeng"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ta-sao-04311602002"
+    }
+  },
+  {
+    "id": "04311602004",
+    "name": {
+      "th": "วัดป่าเลไลย์",
+      "en": "Wat Pa Lelai"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Waeng, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 2 สามแวง ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สามแวง",
+        "en": "Sam Waeng",
+        "slug": "sam-waeng"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-lelai-04311602004"
+    }
+  },
+  {
+    "id": "04311602005",
+    "name": {
+      "th": "วัดโคกกระเบา",
+      "en": "Wat Khok Krabao"
+    },
+    "address": {
+      "en_full": "50, Moo 9, Sam Waeng, Huai Rat, Buri Ram, 31000",
+      "th_full": "50 หมู่ 9 โคกกระเบา สามแวง ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สามแวง",
+        "en": "Sam Waeng",
+        "slug": "sam-waeng"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-krabao-04311602005"
+    }
+  },
+  {
+    "id": "04312101003",
+    "name": {
+      "th": "วัดโคกเหล็ก",
+      "en": "Wat Ban Khok Lek"
+    },
+    "address": {
+      "en_full": "Moo 5, Sam Waeng, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 5 สามแวง ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สามแวง",
+        "en": "Sam Waeng",
+        "slug": "sam-waeng"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-lek-04312101003"
+    }
+  },
+  {
+    "id": "04312101007",
+    "name": {
+      "th": "วัดโคกเพชร",
+      "en": "Wat Ban Khok Phet"
+    },
+    "address": {
+      "en_full": "Moo 8, Sam Waeng, Huai Rat, Buri Ram, 31000",
+      "th_full": "หมู่ 8 สามแวง ห้วยราช บุรีรัมย์ 31000",
+      "subdistrict": {
+        "th": "สามแวง",
+        "en": "Sam Waeng",
+        "slug": "sam-waeng"
+      },
+      "district": {
+        "th": "ห้วยราช",
+        "en": "Huai Rat",
+        "slug": "huai-rat"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-khok-phet-04312101007"
+    }
+  }
+]

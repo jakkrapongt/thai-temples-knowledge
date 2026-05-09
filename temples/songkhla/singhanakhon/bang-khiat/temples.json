@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05901503001",
+    "name": {
+      "th": "วัดป่าสามัคคีธรรมาราม",
+      "en": "Wat Pa Samakkhi Thammaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khiat, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 2 บางเขียด สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "บางเขียด",
+        "en": "Bang Khiat",
+        "slug": "bang-khiat"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-samakkhi-thammaram-05901503001"
+    }
+  },
+  {
+    "id": "05901510001",
+    "name": {
+      "th": "วัดบางเขียด",
+      "en": "Wat Bang Khiat"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khiat, Singhanakhon, Songkhla, 90330",
+      "th_full": "หมู่ 2 บางเขียด สิงหนคร สงขลา 90330",
+      "subdistrict": {
+        "th": "บางเขียด",
+        "en": "Bang Khiat",
+        "slug": "bang-khiat"
+      },
+      "district": {
+        "th": "สิงหนคร",
+        "en": "Singhanakhon",
+        "slug": "singhanakhon"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90330"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-khiat-05901510001"
+    }
+  }
+]

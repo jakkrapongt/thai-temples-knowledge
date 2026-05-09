@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150705001",
+    "name": {
+      "th": "วัดมงคลธรรมนิมิตต์",
+      "en": "Wat Mongkhontham Nimit"
+    },
+    "address": {
+      "en_full": "Moo 7, Mongkhon Tham Nimit, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 7 มงคลธรรมนิมิต สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "มงคลธรรมนิมิต",
+        "en": "Mongkhon Tham Nimit",
+        "slug": "mongkhon-tham-nimit"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhontham-nimit-02150705001"
+    }
+  },
+  {
+    "id": "02150705002",
+    "name": {
+      "th": "วัดหัวทุ่ง",
+      "en": "Wat Hua Thung"
+    },
+    "address": {
+      "en_full": "Moo 2, Mongkhon Tham Nimit, Samko, Ang Thong, 14160",
+      "th_full": "หมู่ 2 มงคลธรรมนิมิต สามโก้ อ่างทอง 14160",
+      "subdistrict": {
+        "th": "มงคลธรรมนิมิต",
+        "en": "Mongkhon Tham Nimit",
+        "slug": "mongkhon-tham-nimit"
+      },
+      "district": {
+        "th": "สามโก้",
+        "en": "Samko",
+        "slug": "samko"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-thung-02150705002"
+    }
+  }
+]

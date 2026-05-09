@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02200801001",
+    "name": {
+      "th": "วัดจุฑาทิศธรรมสภาราม",
+      "en": "Wat Chutha Thitsatham Sapharama Worawihan"
+    },
+    "address": {
+      "en_full": "Moo 6, Tha Tewatong, Ko Sichang, Chon Buri, 20120",
+      "th_full": "หมู่ 6 ท่าเทววงษ์ เกาะสีชัง ชลบุรี 20120",
+      "subdistrict": {
+        "th": "ท่าเทววงษ์",
+        "en": "Tha Tewatong",
+        "slug": "tha-tewatong"
+      },
+      "district": {
+        "th": "เกาะสีชัง",
+        "en": "Ko Sichang",
+        "slug": "ko-sichang"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20120"
+    },
+    "classification": {
+      "type": "พระอารามหลวง",
+      "type_en": "royal_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chutha-thitsatham-sapharama-worawihan-02200801001"
+    }
+  },
+  {
+    "id": "02200801002",
+    "name": {
+      "th": "วัดถ้ำยายปริก",
+      "en": "Wat Tham Yai Parik"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Tewatong, Ko Sichang, Chon Buri, 20120",
+      "th_full": "หมู่ 2 ท่าเทววงษ์ เกาะสีชัง ชลบุรี 20120",
+      "subdistrict": {
+        "th": "ท่าเทววงษ์",
+        "en": "Tha Tewatong",
+        "slug": "tha-tewatong"
+      },
+      "district": {
+        "th": "เกาะสีชัง",
+        "en": "Ko Sichang",
+        "slug": "ko-sichang"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-yai-parik-02200801002"
+    }
+  }
+]

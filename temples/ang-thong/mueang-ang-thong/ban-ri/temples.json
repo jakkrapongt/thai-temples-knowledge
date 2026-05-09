@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02150112001",
+    "name": {
+      "th": "วัดรุ้ง",
+      "en": "Wat Rung"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Ri, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 2 บ้านรี เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "บ้านรี",
+        "en": "Ban Ri",
+        "slug": "ban-ri"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rung-02150112001"
+    }
+  },
+  {
+    "id": "02150112002",
+    "name": {
+      "th": "วัดกระทุ่มราย",
+      "en": "Wat Krathum Lai"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Ri, Mueang Ang Thong, Ang Thong, 14000",
+      "th_full": "หมู่ 1 บ้านรี เมืองอ่างทอง อ่างทอง 14000",
+      "subdistrict": {
+        "th": "บ้านรี",
+        "en": "Ban Ri",
+        "slug": "ban-ri"
+      },
+      "district": {
+        "th": "เมืองอ่างทอง",
+        "en": "Mueang Ang Thong",
+        "slug": "mueang-ang-thong"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krathum-lai-02150112002"
+    }
+  }
+]

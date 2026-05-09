@@ -1,0 +1,39 @@
+[
+  {
+    "id": "62163050001",
+    "name": {
+      "th": "วัดพระธรรมจาริกสลิดหลวง",
+      "en": "Wat Phrathrrmcharikslidhlwng"
+    },
+    "address": {
+      "en_full": "Moo 2, Mae Song, Tha Song Yang, Tak, 63150",
+      "th_full": "หมู่ 2 แม่สลิดหลวง แม่สอง ท่าสองยาง ตาก 63150",
+      "subdistrict": {
+        "th": "แม่สอง",
+        "en": "Mae Song",
+        "slug": "mae-song"
+      },
+      "district": {
+        "th": "ท่าสองยาง",
+        "en": "Tha Song Yang",
+        "slug": "tha-song-yang"
+      },
+      "province": {
+        "th": "ตาก",
+        "en": "Tak",
+        "slug": "tak",
+        "code": "63"
+      },
+      "postal_code": "63150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrathrrmcharikslidhlwng-62163050001"
+    }
+  }
+]

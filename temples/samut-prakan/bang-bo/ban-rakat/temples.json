@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110202001",
+    "name": {
+      "th": "วัดบางนางเพ็ง",
+      "en": "Wat Bang Nang Phen"
+    },
+    "address": {
+      "en_full": "Moo 2, Ban Rakat, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 2 บ้านระกาศ บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บ้านระกาศ",
+        "en": "Ban Rakat",
+        "slug": "ban-rakat"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-nang-phen-02110202001"
+    }
+  },
+  {
+    "id": "02110202002",
+    "name": {
+      "th": "วัดบ้านระกาศ",
+      "en": "Wat Ban Rakat"
+    },
+    "address": {
+      "en_full": "Moo 3, Ban Rakat, Bang Bo, Samut Prakan, 10560",
+      "th_full": "หมู่ 3 บ้านระกาศ บางบ่อ สมุทรปราการ 10560",
+      "subdistrict": {
+        "th": "บ้านระกาศ",
+        "en": "Ban Rakat",
+        "slug": "ban-rakat"
+      },
+      "district": {
+        "th": "บางบ่อ",
+        "en": "Bang Bo",
+        "slug": "bang-bo"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10560"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rakat-02110202002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02760203001",
+    "name": {
+      "th": "วัดกุฎิ",
+      "en": "Wat Kuti"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Khem, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 4 บางเค็ม เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "บางเค็ม",
+        "en": "Bang Khem",
+        "slug": "bang-khem"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kuti-02760203001"
+    }
+  },
+  {
+    "id": "02760203002",
+    "name": {
+      "th": "วัดโพธิ์งาม",
+      "en": "Wat Pho Ngam"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Khem, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 2 บางเค็ม เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "บางเค็ม",
+        "en": "Bang Khem",
+        "slug": "bang-khem"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-ngam-02760203002"
+    }
+  },
+  {
+    "id": "02760203003",
+    "name": {
+      "th": "วัดบ้านกล้วย",
+      "en": "Wat Ban Kluai"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Khem, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 1 บางเค็ม เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "บางเค็ม",
+        "en": "Bang Khem",
+        "slug": "bang-khem"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-kluai-02760203003"
+    }
+  }
+]

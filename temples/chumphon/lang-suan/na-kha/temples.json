@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860404001",
+    "name": {
+      "th": "วัดนพคุณ",
+      "en": "Wat Nphkhun"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Kha, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 4 นาขา หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "นาขา",
+        "en": "Na Kha",
+        "slug": "na-kha"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nphkhun-05860404001"
+    }
+  },
+  {
+    "id": "05860404002",
+    "name": {
+      "th": "วัดในเหมือง",
+      "en": "Wat Nai Mueang"
+    },
+    "address": {
+      "en_full": "Moo 11, Na Kha, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 11 นาขา หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "นาขา",
+        "en": "Na Kha",
+        "slug": "na-kha"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nai-mueang-05860404002"
+    }
+  },
+  {
+    "id": "05860404004",
+    "name": {
+      "th": "วัดดอนวาส",
+      "en": "Wat Don Wat"
+    },
+    "address": {
+      "en_full": "Moo 9, Na Kha, Lang Suan, Chumphon, 86110",
+      "th_full": "หมู่ 9 นาขา หลังสวน ชุมพร 86110",
+      "subdistrict": {
+        "th": "นาขา",
+        "en": "Na Kha",
+        "slug": "na-kha"
+      },
+      "district": {
+        "th": "หลังสวน",
+        "en": "Lang Suan",
+        "slug": "lang-suan"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-wat-05860404004"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02710611001",
+    "name": {
+      "th": "วัดท่าตะคร้อ",
+      "en": "Wat Tha Takhro"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Takhro, Tha Muang, Kanchanaburi, 71130",
+      "th_full": "หมู่ 1 ท่าตะคร้อ ท่าม่วง กาญจนบุรี 71130",
+      "subdistrict": {
+        "th": "ท่าตะคร้อ",
+        "en": "Tha Takhro",
+        "slug": "tha-takhro"
+      },
+      "district": {
+        "th": "ท่าม่วง",
+        "en": "Tha Muang",
+        "slug": "tha-muang"
+      },
+      "province": {
+        "th": "กาญจนบุรี",
+        "en": "Kanchanaburi",
+        "slug": "kanchanaburi",
+        "code": "71"
+      },
+      "postal_code": "71130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-takhro-02710611001"
+    }
+  }
+]

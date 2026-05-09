@@ -1,0 +1,113 @@
+[
+  {
+    "id": "05860804001",
+    "name": {
+      "th": "วัดมุจลินทาราม",
+      "en": "Wat Mutchalin Tha Ram"
+    },
+    "address": {
+      "en_full": "Moo 1, Chong Mai Kaeo, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 1 ช่องไม้แก้ว ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ช่องไม้แก้ว",
+        "en": "Chong Mai Kaeo",
+        "slug": "chong-mai-kaeo"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mutchalin-tha-ram-05860804001"
+    }
+  },
+  {
+    "id": "05860804002",
+    "name": {
+      "th": "วัดผุสดีภูผาราม",
+      "en": "Wat Phutsadi Phupharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Chong Mai Kaeo, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 2 ช่องไม้แก้ว ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ช่องไม้แก้ว",
+        "en": "Chong Mai Kaeo",
+        "slug": "chong-mai-kaeo"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phutsadi-phupharam-05860804002"
+    }
+  },
+  {
+    "id": "05860804003",
+    "name": {
+      "th": "วัดแก้วเทพคีรีวงกรด",
+      "en": "Wat Kaeo Thap Khiri Wongkot"
+    },
+    "address": {
+      "en_full": "Moo 4, Chong Mai Kaeo, Thung Tako, Chumphon, 86220",
+      "th_full": "หมู่ 4 ช่องไม้แก้ว ทุ่งตะโก ชุมพร 86220",
+      "subdistrict": {
+        "th": "ช่องไม้แก้ว",
+        "en": "Chong Mai Kaeo",
+        "slug": "chong-mai-kaeo"
+      },
+      "district": {
+        "th": "ทุ่งตะโก",
+        "en": "Thung Tako",
+        "slug": "thung-tako"
+      },
+      "province": {
+        "th": "ชุมพร",
+        "en": "Chumphon",
+        "slug": "chumphon",
+        "code": "86"
+      },
+      "postal_code": "86220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-thap-khiri-wongkot-05860804003"
+    }
+  }
+]

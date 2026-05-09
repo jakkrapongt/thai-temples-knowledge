@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02730506001",
+    "name": {
+      "th": "วัดบางไผ่นารถ",
+      "en": "Wat Bang Phai Nat"
+    },
+    "address": {
+      "en_full": "Moo 6, Bang Sai Pa, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 6 บางไทรป่า บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "บางไทรป่า",
+        "en": "Bang Sai Pa",
+        "slug": "bang-sai-pa"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phai-nat-02730506001"
+    }
+  },
+  {
+    "id": "02730506002",
+    "name": {
+      "th": "วัดชุมนุมศรัทธา",
+      "en": "Wat Chumnum Sattha"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Sai Pa, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 2 บางไทรป่า บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "บางไทรป่า",
+        "en": "Bang Sai Pa",
+        "slug": "bang-sai-pa"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chumnum-sattha-02730506002"
+    }
+  },
+  {
+    "id": "02730506003",
+    "name": {
+      "th": "วัดผาสุการาม",
+      "en": "Wat Pha Sukaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Sai Pa, Bang Len, Nakhon Pathom, 73130",
+      "th_full": "หมู่ 2 บางไทรป่า บางเลน นครปฐม 73130",
+      "subdistrict": {
+        "th": "บางไทรป่า",
+        "en": "Bang Sai Pa",
+        "slug": "bang-sai-pa"
+      },
+      "district": {
+        "th": "บางเลน",
+        "en": "Bang Len",
+        "slug": "bang-len"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-sukaram-02730506003"
+    }
+  }
+]

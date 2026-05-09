@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02200506001",
+    "name": {
+      "th": "วัดโคกขี้หนอน",
+      "en": "Wat Khok Khi Non"
+    },
+    "address": {
+      "en_full": "Moo 3, Khok Khi Non, Phan Thong, Chon Buri, 20160",
+      "th_full": "หมู่ 3 โคกขี้หนอน พานทอง ชลบุรี 20160",
+      "subdistrict": {
+        "th": "โคกขี้หนอน",
+        "en": "Khok Khi Non",
+        "slug": "khok-khi-non"
+      },
+      "district": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-khi-non-02200506001"
+    }
+  }
+]

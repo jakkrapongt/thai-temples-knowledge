@@ -1,0 +1,631 @@
+[
+  {
+    "id": "03570105001",
+    "name": {
+      "th": "วัดทรายมูล",
+      "en": "wattasaimoon"
+    },
+    "address": {
+      "en_full": "Moo 3, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 3 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wattasaimoon-03570105001"
+    }
+  },
+  {
+    "id": "03570105002",
+    "name": {
+      "th": "วัดเกษแก้ว",
+      "en": "Wat Khao Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 19, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 19 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kaeo-03570105002"
+    }
+  },
+  {
+    "id": "03570105003",
+    "name": {
+      "th": "วัดโล๊ะป่าห้า",
+      "en": "Wat Lo Pa Ha"
+    },
+    "address": {
+      "en_full": "Moo 7, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 7 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lo-pa-ha-03570105003"
+    }
+  },
+  {
+    "id": "03570105004",
+    "name": {
+      "th": "วัดศรีส้มสุก",
+      "en": "Wat Si Som Suk"
+    },
+    "address": {
+      "en_full": "Moo 5, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 5 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-som-suk-03570105004"
+    }
+  },
+  {
+    "id": "03570105005",
+    "name": {
+      "th": "วัดทุ่งต้อม",
+      "en": "Wat Thung Tom"
+    },
+    "address": {
+      "en_full": "Moo 6, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 6 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-tom-03570105005"
+    }
+  },
+  {
+    "id": "03570105006",
+    "name": {
+      "th": "วัดสันต้นแฟน",
+      "en": "Wat San Ton Faen"
+    },
+    "address": {
+      "en_full": "Moo 4, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 4 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-ton-faen-03570105006"
+    }
+  },
+  {
+    "id": "03570105007",
+    "name": {
+      "th": "วัดเทวานิมิต",
+      "en": "Wat Thewa Nimit"
+    },
+    "address": {
+      "en_full": "Moo 12, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 12 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thewa-nimit-03570105007"
+    }
+  },
+  {
+    "id": "03570105008",
+    "name": {
+      "th": "วัดประชาร่วมมิตร",
+      "en": "Wat Pracha Ruam Mit"
+    },
+    "address": {
+      "en_full": "Moo 10, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 10 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-ruam-mit-03570105008"
+    }
+  },
+  {
+    "id": "03570105009",
+    "name": {
+      "th": "วัดแสงพระธาตุ",
+      "en": "Wat Saeng Phra That"
+    },
+    "address": {
+      "en_full": "Moo 16, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 16 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-phra-that-03570105009"
+    }
+  },
+  {
+    "id": "03570105010",
+    "name": {
+      "th": "วัดห้วยอ้มใหม่",
+      "en": "Wat Huai Om Mai"
+    },
+    "address": {
+      "en_full": "Moo 9, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 9 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-om-mai-03570105010"
+    }
+  },
+  {
+    "id": "03570105011",
+    "name": {
+      "th": "วัดห้วยอ้ม",
+      "en": "Wat Huai Om"
+    },
+    "address": {
+      "en_full": "Moo 8, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 8 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-om-03570105011"
+    }
+  },
+  {
+    "id": "03570105012",
+    "name": {
+      "th": "วัดหนองบัวแดง",
+      "en": "Wat Nong Bua Daeng"
+    },
+    "address": {
+      "en_full": "Moo 15, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 15 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-bua-daeng-03570105012"
+    }
+  },
+  {
+    "id": "03570105016",
+    "name": {
+      "th": "วัดป่ามหามงคล",
+      "en": "Wat Pa Maha Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 20, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 20 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-maha-mongkhon-03570105016"
+    }
+  },
+  {
+    "id": "03570105017",
+    "name": {
+      "th": "วัดพระธาตุกู่แก้วดอยงาม",
+      "en": "Wat Phra That Ku Kaeo Doi Ngam"
+    },
+    "address": {
+      "en_full": "Moo 15, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 15 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-ku-kaeo-doi-ngam-03570105017"
+    }
+  },
+  {
+    "id": "03570105018",
+    "name": {
+      "th": "วัดสันม่วงทอง",
+      "en": "Wat San Muang Thong"
+    },
+    "address": {
+      "en_full": "Moo 14, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 14 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-muang-thong-03570105018"
+    }
+  },
+  {
+    "id": "03570105019",
+    "name": {
+      "th": "วัดเวียงกลาง",
+      "en": "Wat Wiang Klang"
+    },
+    "address": {
+      "en_full": "Moo 21, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 21 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wiang-klang-03570105019"
+    }
+  },
+  {
+    "id": "03570105020",
+    "name": {
+      "th": "วัดราษฎร์นิมิต",
+      "en": "Wat Rat Nimit"
+    },
+    "address": {
+      "en_full": "Moo 13, Mae Khao Tom, Mueang Chiang Rai, Chiang Rai, 57100",
+      "th_full": "หมู่ 13 แม่ข้าวต้ม เมืองเชียงราย เชียงราย 57100",
+      "subdistrict": {
+        "th": "แม่ข้าวต้ม",
+        "en": "Mae Khao Tom",
+        "slug": "mae-khao-tom"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57100"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-nimit-03570105020"
+    }
+  }
+]

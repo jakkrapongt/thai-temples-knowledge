@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940711001",
+    "name": {
+      "th": "วัดทุ่งคล้า",
+      "en": "Wat Thung Khla"
+    },
+    "address": {
+      "en_full": "Moo 1, Thung Khla, Sai Buri, Pattani, 94190",
+      "th_full": "หมู่ 1 ทุ่งคล้า สายบุรี ปัตตานี 94190",
+      "subdistrict": {
+        "th": "ทุ่งคล้า",
+        "en": "Thung Khla",
+        "slug": "thung-khla"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-khla-05940711001"
+    }
+  },
+  {
+    "id": "63194070001",
+    "name": {
+      "th": "วัดเตราะปลิง",
+      "en": "Wat Tro Ping"
+    },
+    "address": {
+      "en_full": "Moo 4, Thung Khla, Sai Buri, Pattani, 94190",
+      "th_full": "หมู่ 4 เตราะปลิง ทุ่งคล้า สายบุรี ปัตตานี 94190",
+      "subdistrict": {
+        "th": "ทุ่งคล้า",
+        "en": "Thung Khla",
+        "slug": "thung-khla"
+      },
+      "district": {
+        "th": "สายบุรี",
+        "en": "Sai Buri",
+        "slug": "sai-buri"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tro-ping-63194070001"
+    }
+  }
+]

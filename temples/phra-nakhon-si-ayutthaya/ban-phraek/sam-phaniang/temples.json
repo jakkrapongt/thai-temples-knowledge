@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02141603001",
+    "name": {
+      "th": "วัดหลวงพ่อเขียว",
+      "en": "Wat Luang Pho Khao"
+    },
+    "address": {
+      "en_full": "Moo 2, Sam Phaniang, Ban Phraek, Phra Nakhon Si Ayutthaya, 13240",
+      "th_full": "หมู่ 2 สำพะเนียง บ้านแพรก พระนครศรีอยุธยา 13240",
+      "subdistrict": {
+        "th": "สำพะเนียง",
+        "en": "Sam Phaniang",
+        "slug": "sam-phaniang"
+      },
+      "district": {
+        "th": "บ้านแพรก",
+        "en": "Ban Phraek",
+        "slug": "ban-phraek"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-pho-khao-02141603001"
+    }
+  },
+  {
+    "id": "02141603002",
+    "name": {
+      "th": "วัดสำพะเนียง",
+      "en": "Wat Sam Phraniang"
+    },
+    "address": {
+      "en_full": "Moo 6, Sam Phaniang, Ban Phraek, Phra Nakhon Si Ayutthaya, 13240",
+      "th_full": "หมู่ 6 สำพะเนียง บ้านแพรก พระนครศรีอยุธยา 13240",
+      "subdistrict": {
+        "th": "สำพะเนียง",
+        "en": "Sam Phaniang",
+        "slug": "sam-phaniang"
+      },
+      "district": {
+        "th": "บ้านแพรก",
+        "en": "Ban Phraek",
+        "slug": "ban-phraek"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-phraniang-02141603002"
+    }
+  }
+]

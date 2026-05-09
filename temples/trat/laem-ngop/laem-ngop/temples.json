@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02230501001",
+    "name": {
+      "th": "วัดแหลมมะขาม",
+      "en": "Wat Laem Makham"
+    },
+    "address": {
+      "en_full": "Moo 3, Laem Ngop, Laem Ngop, Trat, 23120",
+      "th_full": "หมู่ 3 แหลมงอบ แหลมงอบ ตราด 23120",
+      "subdistrict": {
+        "th": "แหลมงอบ",
+        "en": "Laem Ngop",
+        "slug": "laem-ngop"
+      },
+      "district": {
+        "th": "แหลมงอบ",
+        "en": "Laem Ngop",
+        "slug": "laem-ngop"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-makham-02230501001"
+    }
+  },
+  {
+    "id": "02230501002",
+    "name": {
+      "th": "วัดแหลมงอบ",
+      "en": "Wat Laem Ngop"
+    },
+    "address": {
+      "en_full": "Moo 1, Laem Ngop, Laem Ngop, Trat, 23120",
+      "th_full": "หมู่ 1 แหลมงอบ แหลมงอบ ตราด 23120",
+      "subdistrict": {
+        "th": "แหลมงอบ",
+        "en": "Laem Ngop",
+        "slug": "laem-ngop"
+      },
+      "district": {
+        "th": "แหลมงอบ",
+        "en": "Laem Ngop",
+        "slug": "laem-ngop"
+      },
+      "province": {
+        "th": "ตราด",
+        "en": "Trat",
+        "slug": "trat",
+        "code": "23"
+      },
+      "postal_code": "23120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-laem-ngop-02230501002"
+    }
+  }
+]

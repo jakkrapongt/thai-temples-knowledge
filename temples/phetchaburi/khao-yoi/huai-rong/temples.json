@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02760208001",
+    "name": {
+      "th": "วัดห้วยโรง",
+      "en": "Wat Huai Rong"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Rong, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 1 ห้วยโรง เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "ห้วยโรง",
+        "en": "Huai Rong",
+        "slug": "huai-rong"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-rong-02760208001"
+    }
+  },
+  {
+    "id": "02760208002",
+    "name": {
+      "th": "วัดกาจับศรัทธาธรรม",
+      "en": "Wat Ka Chap Sattha Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Rong, Khao Yoi, Phetchaburi, 76140",
+      "th_full": "หมู่ 3 ห้วยโรง เขาย้อย เพชรบุรี 76140",
+      "subdistrict": {
+        "th": "ห้วยโรง",
+        "en": "Huai Rong",
+        "slug": "huai-rong"
+      },
+      "district": {
+        "th": "เขาย้อย",
+        "en": "Khao Yoi",
+        "slug": "khao-yoi"
+      },
+      "province": {
+        "th": "เพชรบุรี",
+        "en": "Phetchaburi",
+        "slug": "phetchaburi",
+        "code": "76"
+      },
+      "postal_code": "76140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ka-chap-sattha-tham-02760208002"
+    }
+  }
+]

@@ -1,0 +1,594 @@
+[
+  {
+    "id": "02660804001",
+    "name": {
+      "th": "วัดท้ายทุ่ง",
+      "en": "Wat Thai Thung"
+    },
+    "address": {
+      "en_full": "Moo 1, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 1 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thai-thung-02660804001"
+    }
+  },
+  {
+    "id": "02660804002",
+    "name": {
+      "th": "วัดศรีเบญจคาลัย",
+      "en": "Wat Benchakhalai (Wat Bang Khen)"
+    },
+    "address": {
+      "en_full": "Moo 3, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 3 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-benchakhalai-wat-bang-khen-02660804002"
+    }
+  },
+  {
+    "id": "02660804003",
+    "name": {
+      "th": "วัดศรีชันจนาราม",
+      "en": "Wat Si Chan Chanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 5 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chan-chanaram-02660804003"
+    }
+  },
+  {
+    "id": "02660804004",
+    "name": {
+      "th": "วัดเขาดิน",
+      "en": "Wat Khao Din"
+    },
+    "address": {
+      "en_full": "Moo 6, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 6 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-din-02660804004"
+    }
+  },
+  {
+    "id": "02660804005",
+    "name": {
+      "th": "วัดศรีพรหมประสิทธิ์",
+      "en": "Sriphomprasit Bhudist Temple"
+    },
+    "address": {
+      "en_full": "Moo 7, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 7 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/sriphomprasit-bhudist-temple-02660804005"
+    }
+  },
+  {
+    "id": "02660804006",
+    "name": {
+      "th": "วัดโคกกระถิน",
+      "en": "Wat Khok Krathin"
+    },
+    "address": {
+      "en_full": "Moo 10, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 10 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-krathin-02660804006"
+    }
+  },
+  {
+    "id": "02660804007",
+    "name": {
+      "th": "วัดนวลศรีสิทธาราม",
+      "en": "Wat Nuan Si Sittharam"
+    },
+    "address": {
+      "en_full": "Moo 9, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 9 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nuan-si-sittharam-02660804007"
+    }
+  },
+  {
+    "id": "02660804008",
+    "name": {
+      "th": "วัดศรีคีรีพรตวิทยาราม",
+      "en": "Wat Si Khiri Phon Phot Witthayaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 8 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-khiri-phon-phot-witthayaram-02660804008"
+    }
+  },
+  {
+    "id": "02660804009",
+    "name": {
+      "th": "วัดน้ำเคือง",
+      "en": "Wat Nam Khueang"
+    },
+    "address": {
+      "en_full": "Moo 13, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 13 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-khueang-02660804009"
+    }
+  },
+  {
+    "id": "02660804010",
+    "name": {
+      "th": "วัดศรีสุทธาวาส",
+      "en": "Wat Si Sutthawat"
+    },
+    "address": {
+      "en_full": "Moo 11, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 11 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sutthawat-02660804010"
+    }
+  },
+  {
+    "id": "02660804011",
+    "name": {
+      "th": "วัดโคกสะอาด",
+      "en": "Wat Khok Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 17, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 17 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sa-at-02660804011"
+    }
+  },
+  {
+    "id": "02660804012",
+    "name": {
+      "th": "วัดคลองห้วยหลัว",
+      "en": "Wat Khlong Huai Lua"
+    },
+    "address": {
+      "en_full": "Moo 14, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 14 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-huai-lua-02660804012"
+    }
+  },
+  {
+    "id": "02660804013",
+    "name": {
+      "th": "วัดคายน้อย",
+      "en": "Wat Khai Noi"
+    },
+    "address": {
+      "en_full": "Moo 12, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 12 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khai-noi-02660804013"
+    }
+  },
+  {
+    "id": "02660804014",
+    "name": {
+      "th": "วัดหนองคอม",
+      "en": "Wat Nong Khom"
+    },
+    "address": {
+      "en_full": "Moo 15, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 15 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-khom-02660804014"
+    }
+  },
+  {
+    "id": "02660804015",
+    "name": {
+      "th": "วัดเนินม่วงรัตนาราม",
+      "en": "Wat Noen Muang"
+    },
+    "address": {
+      "en_full": "Moo 16, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 16 ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-muang-02660804015"
+    }
+  },
+  {
+    "id": "64266080001",
+    "name": {
+      "th": "วัดป่าน่าบัณฑิต",
+      "en": "Wat Pa Na Bandit"
+    },
+    "address": {
+      "en_full": "Moo 18, Tai Toong, Thap Khlo, Phichit, 66150",
+      "th_full": "หมู่ 18 ไดอีเผือกเหนือ ท้ายทุ่ง ทับคล้อ พิจิตร 66150",
+      "subdistrict": {
+        "th": "ท้ายทุ่ง",
+        "en": "Tai Toong",
+        "slug": "tai-toong"
+      },
+      "district": {
+        "th": "ทับคล้อ",
+        "en": "Thap Khlo",
+        "slug": "thap-khlo"
+      },
+      "province": {
+        "th": "พิจิตร",
+        "en": "Phichit",
+        "slug": "phichit",
+        "code": "66"
+      },
+      "postal_code": "66150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-na-bandit-64266080001"
+    }
+  }
+]

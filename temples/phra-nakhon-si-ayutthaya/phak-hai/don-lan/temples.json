@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02140807001",
+    "name": {
+      "th": "วัดดอนลาน",
+      "en": "Wat Don Lan"
+    },
+    "address": {
+      "en_full": "Moo 2, Don Lan, Phak Hai, Phra Nakhon Si Ayutthaya, 13280",
+      "th_full": "หมู่ 2 ดอนลาน ดอนลาน ผักไห่ พระนครศรีอยุธยา 13280",
+      "subdistrict": {
+        "th": "ดอนลาน",
+        "en": "Don Lan",
+        "slug": "don-lan"
+      },
+      "district": {
+        "th": "ผักไห่",
+        "en": "Phak Hai",
+        "slug": "phak-hai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13280"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-lan-02140807001"
+    }
+  }
+]

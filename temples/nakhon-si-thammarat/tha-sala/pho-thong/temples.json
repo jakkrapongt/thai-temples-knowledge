@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05800813001",
+    "name": {
+      "th": "วัดบนถนน",
+      "en": "Wat Bon Thanon"
+    },
+    "address": {
+      "en_full": "Moo 2, Pho Thong, Tha Sala, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 2 โพธิ์ทอง ท่าศาลา นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bon-thanon-05800813001"
+    }
+  },
+  {
+    "id": "64180080001",
+    "name": {
+      "th": "วัดสระประดิษฐ์",
+      "en": "Wat Sa Pradit"
+    },
+    "address": {
+      "en_full": "Moo 8, Pho Thong, Tha Sala, Nakhon Si Thammarat, 80160",
+      "th_full": "หมู่ 8 โพธิ์ทอง ท่าศาลา นครศรีธรรมราช 80160",
+      "subdistrict": {
+        "th": "โพธิ์ทอง",
+        "en": "Pho Thong",
+        "slug": "pho-thong"
+      },
+      "district": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "province": {
+        "th": "นครศรีธรรมราช",
+        "en": "Nakhon Si Thammarat",
+        "slug": "nakhon-si-thammarat",
+        "code": "80"
+      },
+      "postal_code": "80160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-pradit-64180080001"
+    }
+  }
+]

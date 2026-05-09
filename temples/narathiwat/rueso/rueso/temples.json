@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05960601001",
+    "name": {
+      "th": "วัดทรายทอง",
+      "en": "Wat Sai Thong"
+    },
+    "address": {
+      "en_full": "Moo 6, Rueso, Rueso, Narathiwat, 96150",
+      "th_full": "หมู่ 6 บากง รือเสาะ รือเสาะ นราธิวาส 96150",
+      "subdistrict": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "district": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-thong-05960601001"
+    }
+  },
+  {
+    "id": "05960601002",
+    "name": {
+      "th": "วัดราษฎร์สโมสร",
+      "en": "Wat Rat Samoson"
+    },
+    "address": {
+      "en_full": "Moo 2, Rueso, Rueso, Narathiwat, 96150",
+      "th_full": "หมู่ 2 ยะบะ รือเสาะ รือเสาะ นราธิวาส 96150",
+      "subdistrict": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "district": {
+        "th": "รือเสาะ",
+        "en": "Rueso",
+        "slug": "rueso"
+      },
+      "province": {
+        "th": "นราธิวาส",
+        "en": "Narathiwat",
+        "slug": "narathiwat",
+        "code": "96"
+      },
+      "postal_code": "96150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-samoson-05960601002"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "64194030001",
+    "name": {
+      "th": "วัดโคกสมานประชาราม",
+      "en": "Wat Khok Saman Pracharam"
+    },
+    "address": {
+      "en_full": "19, Moo 2, Dato, Nong Chik, Pattani, 94170",
+      "th_full": "19 หมู่ 2 โคกหมัก ดาโต๊ะ หนองจิก ปัตตานี 94170",
+      "subdistrict": {
+        "th": "ดาโต๊ะ",
+        "en": "Dato",
+        "slug": "dato"
+      },
+      "district": {
+        "th": "หนองจิก",
+        "en": "Nong Chik",
+        "slug": "nong-chik"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-saman-pracharam-64194030001"
+    }
+  }
+]

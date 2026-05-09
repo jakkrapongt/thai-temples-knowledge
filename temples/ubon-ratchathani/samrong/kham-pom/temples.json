@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04342201005",
+    "name": {
+      "th": "วัดโนนแคน",
+      "en": "Wat Ban Non Khaen"
+    },
+    "address": {
+      "en_full": "Moo 3, Kham Pom, Samrong, Ubon Ratchathani, 34360",
+      "th_full": "หมู่ 3 ขามป้อม สำโรง อุบลราชธานี 34360",
+      "subdistrict": {
+        "th": "ขามป้อม",
+        "en": "Kham Pom",
+        "slug": "kham-pom"
+      },
+      "district": {
+        "th": "สำโรง",
+        "en": "Samrong",
+        "slug": "samrong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34360"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-non-khaen-04342201005"
+    }
+  },
+  {
+    "id": "04342209001",
+    "name": {
+      "th": "วัดขามป้อม",
+      "en": "Wat Kham Pom"
+    },
+    "address": {
+      "en_full": "Moo 1, Kham Pom, Samrong, Ubon Ratchathani, 34360",
+      "th_full": "หมู่ 1 ขามป้อม สำโรง อุบลราชธานี 34360",
+      "subdistrict": {
+        "th": "ขามป้อม",
+        "en": "Kham Pom",
+        "slug": "kham-pom"
+      },
+      "district": {
+        "th": "สำโรง",
+        "en": "Samrong",
+        "slug": "samrong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34360"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-pom-04342209001"
+    }
+  },
+  {
+    "id": "64134220002",
+    "name": {
+      "th": "วัดโปร่งสนามม้า",
+      "en": "Wat Prong Sanam Ma"
+    },
+    "address": {
+      "en_full": "Moo 8, Kham Pom, Samrong, Ubon Ratchathani, 34360",
+      "th_full": "หมู่ 8 สนามม้า ขามป้อม สำโรง อุบลราชธานี 34360",
+      "subdistrict": {
+        "th": "ขามป้อม",
+        "en": "Kham Pom",
+        "slug": "kham-pom"
+      },
+      "district": {
+        "th": "สำโรง",
+        "en": "Samrong",
+        "slug": "samrong"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34360"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prong-sanam-ma-64134220002"
+    }
+  }
+]

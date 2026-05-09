@@ -1,0 +1,742 @@
+[
+  {
+    "id": "03620301001",
+    "name": {
+      "th": "วัดมอเศรษฐี",
+      "en": "Wat Mo Setthi"
+    },
+    "address": {
+      "en_full": "Moo 10, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 10 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-setthi-03620301001"
+    }
+  },
+  {
+    "id": "03620301002",
+    "name": {
+      "th": "วัดไพรสณฑ์รัตนาราม",
+      "en": "Wat Phraison Rattanaram"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 3 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phraison-rattanaram-03620301002"
+    }
+  },
+  {
+    "id": "03620301003",
+    "name": {
+      "th": "วัดคลองน้ำไหลกลาง",
+      "en": "Wat Khlong Nam Lai"
+    },
+    "address": {
+      "en_full": "Moo 2, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 2 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-nam-lai-03620301003"
+    }
+  },
+  {
+    "id": "03620301004",
+    "name": {
+      "th": "วัดท่าช้าง",
+      "en": "Wat Tha Chang"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 4 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-chang-03620301004"
+    }
+  },
+  {
+    "id": "03620301005",
+    "name": {
+      "th": "วัดแม่สอด",
+      "en": "Wat Mae Sot"
+    },
+    "address": {
+      "en_full": "Moo 3, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 3 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mae-sot-03620301005"
+    }
+  },
+  {
+    "id": "03620301006",
+    "name": {
+      "th": "วัดมอสังเวียน",
+      "en": "Wat Mo Sang Wian"
+    },
+    "address": {
+      "en_full": "Moo 4, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 4 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mo-sang-wian-03620301006"
+    }
+  },
+  {
+    "id": "03620301007",
+    "name": {
+      "th": "วัดศรีสัจธรรม",
+      "en": "Wat Si Satchatham"
+    },
+    "address": {
+      "en_full": "Moo 11, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 11 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-satchatham-03620301007"
+    }
+  },
+  {
+    "id": "03620301008",
+    "name": {
+      "th": "วัดบึงหล่ม",
+      "en": "Wat Bueng Lom Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 6 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bueng-lom-phatthana-03620301008"
+    }
+  },
+  {
+    "id": "03620301009",
+    "name": {
+      "th": "วัดคีรีศรีเจริญธรรม",
+      "en": "Wat Khiri Si Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 24, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 24 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khiri-si-charoen-tham-03620301009"
+    }
+  },
+  {
+    "id": "03620301010",
+    "name": {
+      "th": "วัดทุ่งหญ้าคา",
+      "en": "Wat Thung Ya Kha"
+    },
+    "address": {
+      "en_full": "Moo 12, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 12 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-ya-kha-03620301010"
+    }
+  },
+  {
+    "id": "03620301011",
+    "name": {
+      "th": "วัดสุขสำราญ",
+      "en": "Wat Suk Samran"
+    },
+    "address": {
+      "en_full": "Moo 23, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 23 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suk-samran-03620301011"
+    }
+  },
+  {
+    "id": "03620301012",
+    "name": {
+      "th": "วัดเทพหัสดินทร์",
+      "en": "Wat Thep Hatsadin"
+    },
+    "address": {
+      "en_full": "Moo 18, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 18 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-hatsadin-03620301012"
+    }
+  },
+  {
+    "id": "03620301013",
+    "name": {
+      "th": "วัดรวงผึ้งพัฒนา",
+      "en": "Wat Ruang Phueng Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 17, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 17 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ruang-phueng-phatthana-03620301013"
+    }
+  },
+  {
+    "id": "03620301015",
+    "name": {
+      "th": "วัดคลองหัวแหวน",
+      "en": "Wat Khlong Hua Waen"
+    },
+    "address": {
+      "en_full": "Moo 13, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 13 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-hua-waen-03620301015"
+    }
+  },
+  {
+    "id": "03620301016",
+    "name": {
+      "th": "วัดป่าบึงหล่ม",
+      "en": "Wat Pa Bueng Lom"
+    },
+    "address": {
+      "en_full": "Moo 6, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 6 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-bueng-lom-03620301016"
+    }
+  },
+  {
+    "id": "03620301017",
+    "name": {
+      "th": "วัดเทพนิมิตมงคล",
+      "en": "Wat Thep Nimit Mongkhon"
+    },
+    "address": {
+      "en_full": "Moo 9, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 9 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-mongkhon-03620301017"
+    }
+  },
+  {
+    "id": "03620301018",
+    "name": {
+      "th": "วัดคลองใหญ่ใต้",
+      "en": "Wat Khlong Yai Tai"
+    },
+    "address": {
+      "en_full": "Moo 7, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 7 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-yai-tai-03620301018"
+    }
+  },
+  {
+    "id": "03620301019",
+    "name": {
+      "th": "วัดเจริญสุข",
+      "en": "Wat Charoen Suk"
+    },
+    "address": {
+      "en_full": "Moo 5, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 5 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-suk-03620301019"
+    }
+  },
+  {
+    "id": "03620301020",
+    "name": {
+      "th": "วัดใหม่วงค์เจริญอินทราราม",
+      "en": "Wat Aihmwngkhechriyinthraram"
+    },
+    "address": {
+      "en_full": "Moo 20, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 20 คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-aihmwngkhechriyinthraram-03620301020"
+    }
+  },
+  {
+    "id": "68262030001",
+    "name": {
+      "th": "วัดป่าเขาน้อยมอแดง",
+      "en": "Wat Pa Khao Noi Mo Daeng"
+    },
+    "address": {
+      "en_full": "Moo 24, Khlong Nam Lai, Khlong Lan, Kamphaeng Phet, 62180",
+      "th_full": "หมู่ 24 คลองใหญ่ใหม่ คลองน้ำไหล คลองลาน กำแพงเพชร 62180",
+      "subdistrict": {
+        "th": "คลองน้ำไหล",
+        "en": "Khlong Nam Lai",
+        "slug": "khlong-nam-lai"
+      },
+      "district": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan",
+        "slug": "khlong-lan"
+      },
+      "province": {
+        "th": "กำแพงเพชร",
+        "en": "Kamphaeng Phet",
+        "slug": "kamphaeng-phet",
+        "code": "62"
+      },
+      "postal_code": "62180"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khao-noi-mo-daeng-68262030001"
+    }
+  }
+]

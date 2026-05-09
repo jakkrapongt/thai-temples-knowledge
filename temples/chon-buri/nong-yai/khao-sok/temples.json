@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200305001",
+    "name": {
+      "th": "วัดเขาซก",
+      "en": "Wat Khao Sok"
+    },
+    "address": {
+      "en_full": "Moo 1, Khao Sok, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 1 เขาซก หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "เขาซก",
+        "en": "Khao Sok",
+        "slug": "khao-sok"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-sok-02200305001"
+    }
+  },
+  {
+    "id": "02200305002",
+    "name": {
+      "th": "วัดคลองสิบแปด",
+      "en": "Wat Khlong Sip Paet"
+    },
+    "address": {
+      "en_full": "Moo 4, Khao Sok, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 4 เขาซก หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "เขาซก",
+        "en": "Khao Sok",
+        "slug": "khao-sok"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-sip-paet-02200305002"
+    }
+  },
+  {
+    "id": "68120030001",
+    "name": {
+      "th": "วัดอรรถาราม",
+      "en": "Wat Attha Ram"
+    },
+    "address": {
+      "en_full": "Moo 3, Khao Sok, Nong Yai, Chon Buri, 20190",
+      "th_full": "หมู่ 3 บึงสามง่าม เขาซก หนองใหญ่ ชลบุรี 20190",
+      "subdistrict": {
+        "th": "เขาซก",
+        "en": "Khao Sok",
+        "slug": "khao-sok"
+      },
+      "district": {
+        "th": "หนองใหญ่",
+        "en": "Nong Yai",
+        "slug": "nong-yai"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-attha-ram-68120030001"
+    }
+  }
+]

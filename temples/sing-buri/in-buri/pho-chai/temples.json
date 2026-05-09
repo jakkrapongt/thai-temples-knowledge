@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02170610001",
+    "name": {
+      "th": "วัดสองพี่น้อง",
+      "en": "Wat Song Phi Nong"
+    },
+    "address": {
+      "en_full": "Moo 2, Pho Chai, In Buri, Sing Buri, 16110",
+      "th_full": "หมู่ 2 โพธิ์ชัย อินทร์บุรี สิงห์บุรี 16110",
+      "subdistrict": {
+        "th": "โพธิ์ชัย",
+        "en": "Pho Chai",
+        "slug": "pho-chai"
+      },
+      "district": {
+        "th": "อินทร์บุรี",
+        "en": "In Buri",
+        "slug": "in-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-phi-nong-02170610001"
+    }
+  },
+  {
+    "id": "02170610002",
+    "name": {
+      "th": "วัดกระทุ่มปี่",
+      "en": "Wat Krathum Pi"
+    },
+    "address": {
+      "en_full": "Moo 1, Pho Chai, In Buri, Sing Buri, 16110",
+      "th_full": "หมู่ 1 โพธิ์ชัย อินทร์บุรี สิงห์บุรี 16110",
+      "subdistrict": {
+        "th": "โพธิ์ชัย",
+        "en": "Pho Chai",
+        "slug": "pho-chai"
+      },
+      "district": {
+        "th": "อินทร์บุรี",
+        "en": "In Buri",
+        "slug": "in-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krathum-pi-02170610002"
+    }
+  },
+  {
+    "id": "02170610003",
+    "name": {
+      "th": "วัดลำพระยาวิเวกธรรม",
+      "en": "Wat Lam Phraya Wiwek Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Pho Chai, In Buri, Sing Buri, 16110",
+      "th_full": "หมู่ 7 โพธิ์ชัย อินทร์บุรี สิงห์บุรี 16110",
+      "subdistrict": {
+        "th": "โพธิ์ชัย",
+        "en": "Pho Chai",
+        "slug": "pho-chai"
+      },
+      "district": {
+        "th": "อินทร์บุรี",
+        "en": "In Buri",
+        "slug": "in-buri"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-phraya-wiwek-tham-02170610003"
+    }
+  }
+]

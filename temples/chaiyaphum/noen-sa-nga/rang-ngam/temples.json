@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04361504001",
+    "name": {
+      "th": "วัดโฆสิตาราม",
+      "en": "Wat Khositaram"
+    },
+    "address": {
+      "en_full": "Moo 1, Rang Ngam, Noen Sa-nga, Chaiyaphum, 36130",
+      "th_full": "หมู่ 1 รังงาม เนินสง่า ชัยภูมิ 36130",
+      "subdistrict": {
+        "th": "รังงาม",
+        "en": "Rang Ngam",
+        "slug": "rang-ngam"
+      },
+      "district": {
+        "th": "เนินสง่า",
+        "en": "Noen Sa-nga",
+        "slug": "noen-sa-nga"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khositaram-04361504001"
+    }
+  },
+  {
+    "id": "04361504003",
+    "name": {
+      "th": "วัดรังงาม",
+      "en": "Wat Rang Ngam"
+    },
+    "address": {
+      "en_full": "Moo 4, Rang Ngam, Noen Sa-nga, Chaiyaphum, 36130",
+      "th_full": "หมู่ 4 รังงาม เนินสง่า ชัยภูมิ 36130",
+      "subdistrict": {
+        "th": "รังงาม",
+        "en": "Rang Ngam",
+        "slug": "rang-ngam"
+      },
+      "district": {
+        "th": "เนินสง่า",
+        "en": "Noen Sa-nga",
+        "slug": "noen-sa-nga"
+      },
+      "province": {
+        "th": "ชัยภูมิ",
+        "en": "Chaiyaphum",
+        "slug": "chaiyaphum",
+        "code": "36"
+      },
+      "postal_code": "36130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rang-ngam-04361504003"
+    }
+  }
+]

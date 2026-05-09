@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200510001",
+    "name": {
+      "th": "วัดเกาะลอย",
+      "en": "Wat Ko Loi"
+    },
+    "address": {
+      "en_full": "Moo 1, Ko Loi, Phan Thong, Chon Buri, 20160",
+      "th_full": "หมู่ 1 เกาะลอย พานทอง ชลบุรี 20160",
+      "subdistrict": {
+        "th": "เกาะลอย",
+        "en": "Ko Loi",
+        "slug": "ko-loi"
+      },
+      "district": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-loi-02200510001"
+    }
+  },
+  {
+    "id": "02200510002",
+    "name": {
+      "th": "วัดหนองอ้อ",
+      "en": "Wat Nong O"
+    },
+    "address": {
+      "en_full": "Moo 6, Ko Loi, Phan Thong, Chon Buri, 20160",
+      "th_full": "หมู่ 6 เกาะลอย พานทอง ชลบุรี 20160",
+      "subdistrict": {
+        "th": "เกาะลอย",
+        "en": "Ko Loi",
+        "slug": "ko-loi"
+      },
+      "district": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-o-02200510002"
+    }
+  },
+  {
+    "id": "02200510003",
+    "name": {
+      "th": "วัดยุคลราษฎร์สามัคคี",
+      "en": "Wat Yukhon Rat Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 4, Ko Loi, Phan Thong, Chon Buri, 20160",
+      "th_full": "หมู่ 4 เกาะลอย พานทอง ชลบุรี 20160",
+      "subdistrict": {
+        "th": "เกาะลอย",
+        "en": "Ko Loi",
+        "slug": "ko-loi"
+      },
+      "district": {
+        "th": "พานทอง",
+        "en": "Phan Thong",
+        "slug": "phan-thong"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-yukhon-rat-samakkhi-02200510003"
+    }
+  }
+]

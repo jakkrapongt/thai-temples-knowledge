@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240501001",
+    "name": {
+      "th": "วัดสนามจันทร์",
+      "en": "Wat Sanam Chan"
+    },
+    "address": {
+      "en_full": "Moo 1, Ban Pho, Ban Pho, Chachoengsao, 24140",
+      "th_full": "หมู่ 1 บ้านโพธิ์ บ้านโพธิ์ ฉะเชิงเทรา 24140",
+      "subdistrict": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "district": {
+        "th": "บ้านโพธิ์",
+        "en": "Ban Pho",
+        "slug": "ban-pho"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sanam-chan-02240501001"
+    }
+  }
+]

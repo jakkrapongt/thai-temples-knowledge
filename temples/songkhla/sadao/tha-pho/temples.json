@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05901006001",
+    "name": {
+      "th": "วัดสองพี่น้อง",
+      "en": "Wat Song Phi Nong"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Pho, Sadao, Songkhla, 90170",
+      "th_full": "หมู่ 7 ท่าโพธิ์ สะเดา สงขลา 90170",
+      "subdistrict": {
+        "th": "ท่าโพธิ์",
+        "en": "Tha Pho",
+        "slug": "tha-pho"
+      },
+      "district": {
+        "th": "สะเดา",
+        "en": "Sadao",
+        "slug": "sadao"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90170"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-phi-nong-05901006001"
+    }
+  }
+]

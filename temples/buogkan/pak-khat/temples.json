@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "04380502001",
+    "name": {
+      "th": "วัดป่าโคกก่อง",
+      "en": "Wat Pa Khok Kong"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 3 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-khok-kong-04380502001"
+    }
+  },
+  {
+    "id": "04380506001",
+    "name": {
+      "th": "วัดป่าชัยเจริญ",
+      "en": "Wat Pa Chai Charoen"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Dong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 6 นาดง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นาดง",
+        "en": "Na Dong",
+        "slug": "na-dong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-chai-charoen-04380506001"
+    }
+  },
+  {
+    "id": "04431001001",
+    "name": {
+      "th": "วัดโพธิ์ศรีสร้อย",
+      "en": "Wat Pho Si Soi"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 2 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-soi-04431001001"
+    }
+  },
+  {
+    "id": "04431001002",
+    "name": {
+      "th": "วัดสว่างอุทิศ",
+      "en": "Wat Sawang Uthit"
+    },
+    "address": {
+      "en_full": "Moo 1, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 1 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-uthit-04431001002"
+    }
+  },
+  {
+    "id": "04431001003",
+    "name": {
+      "th": "วัดมงคลชัยราม",
+      "en": "Wat Mongkhon Chaiyaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 7 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mongkhon-chaiyaram-04431001003"
+    }
+  },
+  {
+    "id": "04431001004",
+    "name": {
+      "th": "วัดถ้ำจ้องวนาราม",
+      "en": "Wat Tham Chong Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 8, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 8 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-chong-wanaram-04431001004"
+    }
+  },
+  {
+    "id": "04431001005",
+    "name": {
+      "th": "วัดสระแก้ว",
+      "en": "Wat Sa Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 12, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 12 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-kaeo-04431001005"
+    }
+  },
+  {
+    "id": "04431001006",
+    "name": {
+      "th": "วัดสามัคคีธรรม",
+      "en": "Wat Dan Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 9, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 9 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dan-samakkhi-04431001006"
+    }
+  },
+  {
+    "id": "04431001007",
+    "name": {
+      "th": "วัดสุทธิวนาราม",
+      "en": "Wat Sutthi Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 11 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sutthi-wanaram-04431001007"
+    }
+  },
+  {
+    "id": "04431001008",
+    "name": {
+      "th": "วัดป่าราษฎร์อินแปลง",
+      "en": "Wat Pa Rat Inplaeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 2 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-rat-inplaeng-04431001008"
+    }
+  },
+  {
+    "id": "04431001009",
+    "name": {
+      "th": "วัดเกษตรสมบูรณ์",
+      "en": "Wat Kaset Sombun"
+    },
+    "address": {
+      "en_full": "Moo 6, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 6 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaset-sombun-04431001009"
+    }
+  },
+  {
+    "id": "04431001014",
+    "name": {
+      "th": "วัดห้วยไม้ซอด",
+      "en": "Wat Huai Mai Sot"
+    },
+    "address": {
+      "en_full": "Moo 9, Pak Khat, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 9 ปากคาด ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-huai-mai-sot-04431001014"
+    }
+  },
+  {
+    "id": "04431002001",
+    "name": {
+      "th": "วัดจอมสว่าง",
+      "en": "Wat Chom Sawang"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 2 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-sawang-04431002001"
+    }
+  },
+  {
+    "id": "04431002002",
+    "name": {
+      "th": "วัดศรีบุญเรือง",
+      "en": "SRIBOOMREANG  TAMPLE"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 4 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/sriboomreang-tample-04431002002"
+    }
+  },
+  {
+    "id": "04431002003",
+    "name": {
+      "th": "วัดโคกสะอาด",
+      "en": "Wat Khok Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 3 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sa-at-04431002003"
+    }
+  },
+  {
+    "id": "04431002004",
+    "name": {
+      "th": "วัดบูรพาประชาอุทิศ",
+      "en": "Wat Burapha Pracha Uthit"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 8 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-burapha-pracha-uthit-04431002004"
+    }
+  },
+  {
+    "id": "04431002005",
+    "name": {
+      "th": "วัดไพรสณฑ์",
+      "en": "Wat Phon Son"
+    },
+    "address": {
+      "en_full": "Moo 1, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 1 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-son-04431002005"
+    }
+  },
+  {
+    "id": "04431002006",
+    "name": {
+      "th": "วัดทรายสุพรวนาราม",
+      "en": "Wat Sai Suporn Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 9 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sai-suporn-wanaram-04431002006"
+    }
+  },
+  {
+    "id": "04431002007",
+    "name": {
+      "th": "วัดสพานมูลเพชร",
+      "en": "Wat Saphan Mun Phet"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 10 หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saphan-mun-phet-04431002007"
+    }
+  },
+  {
+    "id": "04431003001",
+    "name": {
+      "th": "วัดจอมแจ้ง",
+      "en": "Wat Chom Chaeng"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 4 นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-chaeng-04431003001"
+    }
+  },
+  {
+    "id": "04431003002",
+    "name": {
+      "th": "วัดศรีชมชื่น",
+      "en": "Wat Si Chom Chuen"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 1 นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-chom-chuen-04431003002"
+    }
+  },
+  {
+    "id": "04431003003",
+    "name": {
+      "th": "วัดปทุมวาปี",
+      "en": "Wat Pathum Wapi"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 2 นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pathum-wapi-04431003003"
+    }
+  },
+  {
+    "id": "04431003004",
+    "name": {
+      "th": "วัดโนนสะอาด",
+      "en": "Wat Non Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 5 นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sa-at-04431003004"
+    }
+  },
+  {
+    "id": "04431003005",
+    "name": {
+      "th": "วัดท่าไทรวนาวาส",
+      "en": "Wat Tha Sai Wanawat"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 3 นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-sai-wanawat-04431003005"
+    }
+  },
+  {
+    "id": "04431003006",
+    "name": {
+      "th": "วัดสว่างพัฒนา",
+      "en": "Wat Sawang Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 6 นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-phatthana-04431003006"
+    }
+  },
+  {
+    "id": "04431003007",
+    "name": {
+      "th": "วัดถ้ำพระวนาราม",
+      "en": "Wat Pa Tham Phra Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 4 นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-tham-phra-wanaram-04431003007"
+    }
+  },
+  {
+    "id": "04431004001",
+    "name": {
+      "th": "วัดสว่างอารมณ์",
+      "en": "Wat Sawang Arom"
+    },
+    "address": {
+      "en_full": "Moo 1, Non Sila, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 1 โนนศิลา ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-arom-04431004001"
+    }
+  },
+  {
+    "id": "04431004002",
+    "name": {
+      "th": "วัดสามัคคพรสวรรค์",
+      "en": "Wat Samakkhon Phonsawan"
+    },
+    "address": {
+      "en_full": "Moo 8, Non Sila, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 8 โนนศิลา ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samakkhon-phonsawan-04431004002"
+    }
+  },
+  {
+    "id": "04431004003",
+    "name": {
+      "th": "วัดพิมพ์นิวาสวนาราม",
+      "en": "Wat Phim Niwat Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Non Sila, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 9 โนนศิลา ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phim-niwat-wanaram-04431004003"
+    }
+  },
+  {
+    "id": "04431004004",
+    "name": {
+      "th": "วัดเทพนิมิตบังบด",
+      "en": "Wat Thep Nimit Bangdon"
+    },
+    "address": {
+      "en_full": "Moo 7, Non Sila, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 7 โนนศิลา ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-nimit-bangdon-04431004004"
+    }
+  },
+  {
+    "id": "04431004005",
+    "name": {
+      "th": "วัดโพธิ์",
+      "en": "Wat Tha Pho"
+    },
+    "address": {
+      "en_full": "Moo 10, Non Sila, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 10 โนนศิลา ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-pho-04431004005"
+    }
+  },
+  {
+    "id": "04431004006",
+    "name": {
+      "th": "วัดไตรภูมิวนาราม",
+      "en": "Wat Traiphumi Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 7, Non Sila, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 7 โนนศิลา ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-traiphumi-wanaram-04431004006"
+    }
+  },
+  {
+    "id": "04431005001",
+    "name": {
+      "th": "วัดเทพศิริสามัคคีธรรม",
+      "en": "Wat Thepsiri Samakkhi Tham"
+    },
+    "address": {
+      "en_full": "Moo 6, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 6 สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thepsiri-samakkhi-tham-04431005001"
+    }
+  },
+  {
+    "id": "04431005002",
+    "name": {
+      "th": "วัดสว่างมีชัย",
+      "en": "Wat Sawang Mi Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 1 สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sawang-mi-chai-04431005002"
+    }
+  },
+  {
+    "id": "04431005003",
+    "name": {
+      "th": "วัดทุ่งสว่างท่าวารี",
+      "en": "Wat Thung Sawang Tha Wari"
+    },
+    "address": {
+      "en_full": "Moo 4, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 4 สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-tha-wari-04431005003"
+    }
+  },
+  {
+    "id": "04431005004",
+    "name": {
+      "th": "วัดรุ่งอรุณศิริสว่าง",
+      "en": "Wat Rung Arun Siri Sawang"
+    },
+    "address": {
+      "en_full": "Moo 7, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 7 สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rung-arun-siri-sawang-04431005004"
+    }
+  },
+  {
+    "id": "04431005005",
+    "name": {
+      "th": "วัดขันแก้วสุทธาราม",
+      "en": "Wat Khan Kaeo Suttharam"
+    },
+    "address": {
+      "en_full": "Moo 8, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 8 สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khan-kaeo-suttharam-04431005005"
+    }
+  },
+  {
+    "id": "04431005006",
+    "name": {
+      "th": "วัดศิลาคำ",
+      "en": "Wat Sila Kham"
+    },
+    "address": {
+      "en_full": "Moo 3, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 3 สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sila-kham-04431005006"
+    }
+  },
+  {
+    "id": "04431005007",
+    "name": {
+      "th": "วัดสอนราษฎร์สามัคคี",
+      "en": "Wat Son Rat Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 5, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 5 สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-son-rat-samakkhi-04431005007"
+    }
+  },
+  {
+    "id": "04431006001",
+    "name": {
+      "th": "วัดคามวัน",
+      "en": "Wat Khamwan"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Dong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 1 นาดง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นาดง",
+        "en": "Na Dong",
+        "slug": "na-dong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khamwan-04431006001"
+    }
+  },
+  {
+    "id": "04431006002",
+    "name": {
+      "th": "วัดสันติราษฎร์โพนงาม",
+      "en": "Wat Phon Ngam"
+    },
+    "address": {
+      "en_full": "Moo 3, Na Dong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 3 นาดง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นาดง",
+        "en": "Na Dong",
+        "slug": "na-dong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phon-ngam-04431006002"
+    }
+  },
+  {
+    "id": "04431006003",
+    "name": {
+      "th": "วัดประชาสามัคคี",
+      "en": "Wat Pa Thewa Nimit Pracha Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Dong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 5 นาดง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นาดง",
+        "en": "Na Dong",
+        "slug": "na-dong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thewa-nimit-pracha-samakkhi-04431006003"
+    }
+  },
+  {
+    "id": "04431006004",
+    "name": {
+      "th": "วัดใหม่บูรพาสุการาม",
+      "en": "Wat Mai Burapha Sukaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Dong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 4 นาดง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นาดง",
+        "en": "Na Dong",
+        "slug": "na-dong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-burapha-sukaram-04431006004"
+    }
+  },
+  {
+    "id": "04431006005",
+    "name": {
+      "th": "วัดโนนสำราญ",
+      "en": "Wat Non Sombun"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Dong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 2 นาดง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นาดง",
+        "en": "Na Dong",
+        "slug": "na-dong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sombun-04431006005"
+    }
+  },
+  {
+    "id": "63138050001",
+    "name": {
+      "th": "วัดโนนสวรรค์วนาราม",
+      "en": "Wat Non Sawan Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 4, Na Dong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 4 นาดงน้อย นาดง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นาดง",
+        "en": "Na Dong",
+        "slug": "na-dong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sawan-wanaram-63138050001"
+    }
+  },
+  {
+    "id": "63238050001",
+    "name": {
+      "th": "วัดป่าธรรมบทศรัทธาราม",
+      "en": "Wat Pa Thambot Sattharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Na Kang, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 5 ศรีวิไล นากั้ง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "นากั้ง",
+        "en": "Na Kang",
+        "slug": "na-kang"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thambot-sattharam-63238050001"
+    }
+  },
+  {
+    "id": "65138050001",
+    "name": {
+      "th": "วัดศรีเจริญธรรม",
+      "en": "Wat Si Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 11 ห้วยแคน หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-charoen-tham-65138050001"
+    }
+  },
+  {
+    "id": "65138050002",
+    "name": {
+      "th": "วัดเจริญพรวนาราม",
+      "en": "Wat Charoen Phon Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Yong, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 2 โสกแวง หนองยอง ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "หนองยอง",
+        "en": "Nong Yong",
+        "slug": "nong-yong"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-phon-wanaram-65138050002"
+    }
+  },
+  {
+    "id": "66238050001",
+    "name": {
+      "th": "วัดป่าธรรมเสถียร",
+      "en": "Wat Pa Tham Sathian"
+    },
+    "address": {
+      "en_full": "Moo 7, Non Sila, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 7 โนนเสถียร โนนศิลา ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "โนนศิลา",
+        "en": "Non Sila",
+        "slug": "non-sila"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-tham-sathian-66238050001"
+    }
+  },
+  {
+    "id": "67138050001",
+    "name": {
+      "th": "วัดโนนบุญมีวนาราม",
+      "en": "Wat Non Bunmi Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 2, Som Sanuk, Pak Khat, Buogkan, 38190",
+      "th_full": "หมู่ 2 โนนบุญมี สมสนุก ปากคาด บึงกาฬ 38190",
+      "subdistrict": {
+        "th": "สมสนุก",
+        "en": "Som Sanuk",
+        "slug": "som-sanuk"
+      },
+      "district": {
+        "th": "ปากคาด",
+        "en": "Pak Khat",
+        "slug": "pak-khat"
+      },
+      "province": {
+        "th": "บึงกาฬ",
+        "en": "Buogkan",
+        "slug": "buogkan",
+        "code": "38"
+      },
+      "postal_code": "38190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-bunmi-wanaram-67138050001"
+    }
+  }
+]

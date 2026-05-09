@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02200608001",
+    "name": {
+      "th": "วัดโบสถ์",
+      "en": "Wat Bot"
+    },
+    "address": {
+      "en_full": "Moo 6, Wat Bot, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 6 วัดโบสถ์ พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bot-02200608001"
+    }
+  },
+  {
+    "id": "02200608002",
+    "name": {
+      "th": "วัดดอนทอง",
+      "en": "Wat Don Thong"
+    },
+    "address": {
+      "en_full": "Moo 3, Wat Bot, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 3 วัดโบสถ์ พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-thong-02200608002"
+    }
+  },
+  {
+    "id": "02200608003",
+    "name": {
+      "th": "วัดอุทกเขปสีมาราม",
+      "en": "Wat Uthokkhep Simaram (Nam)"
+    },
+    "address": {
+      "en_full": "Moo 4, Wat Bot, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 4 วัดโบสถ์ พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uthokkhep-simaram-nam-02200608003"
+    }
+  },
+  {
+    "id": "02200608004",
+    "name": {
+      "th": "วัดโคกพุทธา",
+      "en": "Wat Khok Phutsa"
+    },
+    "address": {
+      "en_full": "Moo 8, Wat Bot, Phanat Nikhom, Chon Buri, 20140",
+      "th_full": "หมู่ 8 วัดโบสถ์ พนัสนิคม ชลบุรี 20140",
+      "subdistrict": {
+        "th": "วัดโบสถ์",
+        "en": "Wat Bot",
+        "slug": "wat-bot"
+      },
+      "district": {
+        "th": "พนัสนิคม",
+        "en": "Phanat Nikhom",
+        "slug": "phanat-nikhom"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-phutsa-02200608004"
+    }
+  }
+]

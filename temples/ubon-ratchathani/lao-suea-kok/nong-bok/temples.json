@@ -1,0 +1,483 @@
+[
+  {
+    "id": "04342304002",
+    "name": {
+      "th": "วัดหนองบก",
+      "en": "Wat Ban Nong Buap"
+    },
+    "address": {
+      "en_full": "Moo 3, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 3 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-nong-buap-04342304002"
+    }
+  },
+  {
+    "id": "04342304004",
+    "name": {
+      "th": "วัดสระสมิง",
+      "en": "Wat Sa Saming"
+    },
+    "address": {
+      "en_full": "Moo 5, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 5 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sa-saming-04342304004"
+    }
+  },
+  {
+    "id": "04343104001",
+    "name": {
+      "th": "วัดแต้เก่า",
+      "en": "Wat Ban Tae Kao"
+    },
+    "address": {
+      "en_full": "Moo 7, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 7 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-tae-kao-04343104001"
+    }
+  },
+  {
+    "id": "04343104002",
+    "name": {
+      "th": "วัดแต้ใหม่",
+      "en": "Wat Tae Mai"
+    },
+    "address": {
+      "en_full": "Moo 2, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 2 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tae-mai-04343104002"
+    }
+  },
+  {
+    "id": "04343104003",
+    "name": {
+      "th": "วัดนาขมิ้น",
+      "en": "Wat Na Khamin"
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 6 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khamin-04343104003"
+    }
+  },
+  {
+    "id": "04343104004",
+    "name": {
+      "th": "วัดบ้านดูน",
+      "en": "Wat Ban Duan"
+    },
+    "address": {
+      "en_full": "Moo 4, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 4 ดูน หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-duan-04343104004"
+    }
+  },
+  {
+    "id": "04343104005",
+    "name": {
+      "th": "วัดป่าคำไฮน้อย",
+      "en": "Wat Pa Kham Hai Noi"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 8 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kham-hai-noi-04343104005"
+    }
+  },
+  {
+    "id": "04343104006",
+    "name": {
+      "th": "วัดดอนสะแบง",
+      "en": "Wat Don Sabaeng"
+    },
+    "address": {
+      "en_full": "Moo 12, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 12 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-sabaeng-04343104006"
+    }
+  },
+  {
+    "id": "04343104007",
+    "name": {
+      "th": "วัดป่าธรรมโกศล",
+      "en": "Wat Pa Thammakoson"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 10 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thammakoson-04343104007"
+    }
+  },
+  {
+    "id": "04343104008",
+    "name": {
+      "th": "วัดเหล่าหนองผือสุวรรณาราม",
+      "en": "Wat Lao Nong Phue Suwannaram"
+    },
+    "address": {
+      "en_full": "Moo 11, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 11 หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-nong-phue-suwannaram-04343104008"
+    }
+  },
+  {
+    "id": "63134310001",
+    "name": {
+      "th": "วัดโสธาราม",
+      "en": "Wat Sotharam"
+    },
+    "address": {
+      "en_full": "Moo 13, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 13 ดูนเหนือ หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sotharam-63134310001"
+    }
+  },
+  {
+    "id": "65134310003",
+    "name": {
+      "th": "วัดเหนือนาแหลมทอง",
+      "en": "Wat Nuea Na Laem Thong"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 9 แต้น้อยนาแหลมทอง หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nuea-na-laem-thong-65134310003"
+    }
+  },
+  {
+    "id": "66134310001",
+    "name": {
+      "th": "วัดป่าดอนสวรรค์",
+      "en": "Wat Pa Non Sawan"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Bok, Lao Suea Kok, Ubon Ratchathani, 34000",
+      "th_full": "หมู่ 10 ทุ่งคำแต้ หนองบก เหล่าเสือโก้ก อุบลราชธานี 34000",
+      "subdistrict": {
+        "th": "หนองบก",
+        "en": "Nong Bok",
+        "slug": "nong-bok"
+      },
+      "district": {
+        "th": "เหล่าเสือโก้ก",
+        "en": "Lao Suea Kok",
+        "slug": "lao-suea-kok"
+      },
+      "province": {
+        "th": "อุบลราชธานี",
+        "en": "Ubon Ratchathani",
+        "slug": "ubon-ratchathani",
+        "code": "34"
+      },
+      "postal_code": "34000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-non-sawan-66134310001"
+    }
+  }
+]

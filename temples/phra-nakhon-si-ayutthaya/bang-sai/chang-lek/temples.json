@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140409001",
+    "name": {
+      "th": "วัดช่างเหล็ก",
+      "en": "Wat Chang Lek"
+    },
+    "address": {
+      "en_full": "Moo 1, Chang Lek, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 1 ช้างใหญ่ ช่างเหล็ก บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ช่างเหล็ก",
+        "en": "Chang Lek",
+        "slug": "chang-lek"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chang-lek-02140409001"
+    }
+  },
+  {
+    "id": "02140409002",
+    "name": {
+      "th": "วัดศิริสุขาราม",
+      "en": "Wat Siri Sukharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Chang Lek, Bang Sai, Phra Nakhon Si Ayutthaya, 13190",
+      "th_full": "หมู่ 4 ช่างเหล็ก บางไทร พระนครศรีอยุธยา 13190",
+      "subdistrict": {
+        "th": "ช่างเหล็ก",
+        "en": "Chang Lek",
+        "slug": "chang-lek"
+      },
+      "district": {
+        "th": "บางไทร",
+        "en": "Bang Sai",
+        "slug": "bang-sai"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13190"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-sukharam-02140409002"
+    }
+  }
+]

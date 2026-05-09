@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640304001",
+    "name": {
+      "th": "วัดสามพวง",
+      "en": "Wat Sam Phuang"
+    },
+    "address": {
+      "en_full": "Moo 3, Sam Phuang, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 3 สามพวง คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "สามพวง",
+        "en": "Sam Phuang",
+        "slug": "sam-phuang"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sam-phuang-03640304001"
+    }
+  },
+  {
+    "id": "03640304002",
+    "name": {
+      "th": "วัดวังกร่าง",
+      "en": "Wat Wang Krang"
+    },
+    "address": {
+      "en_full": "109, Moo 4, Sam Phuang, Khiri Mat, Sukhothai, 64160",
+      "th_full": "109 หมู่ 4 วังกร่าง สามพวง คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "สามพวง",
+        "en": "Sam Phuang",
+        "slug": "sam-phuang"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-krang-03640304002"
+    }
+  },
+  {
+    "id": "03640304003",
+    "name": {
+      "th": "วัดหนองแหวน",
+      "en": "Wat Nong Waen"
+    },
+    "address": {
+      "en_full": "Moo 12, Sam Phuang, Khiri Mat, Sukhothai, 64160",
+      "th_full": "หมู่ 12 สามพวง คีรีมาศ สุโขทัย 64160",
+      "subdistrict": {
+        "th": "สามพวง",
+        "en": "Sam Phuang",
+        "slug": "sam-phuang"
+      },
+      "district": {
+        "th": "คีรีมาศ",
+        "en": "Khiri Mat",
+        "slug": "khiri-mat"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-waen-03640304003"
+    }
+  }
+]

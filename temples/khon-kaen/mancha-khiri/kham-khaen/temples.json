@@ -1,0 +1,409 @@
+[
+  {
+    "id": "04401705001",
+    "name": {
+      "th": "วัดคำแคนเหนือ",
+      "en": "Wat Kham Khaen Nuea"
+    },
+    "address": {
+      "en_full": "Moo 2, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 2 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-khaen-nuea-04401705001"
+    }
+  },
+  {
+    "id": "04401705002",
+    "name": {
+      "th": "วัดชมภูคำ",
+      "en": "Wat Chomphu Kham"
+    },
+    "address": {
+      "en_full": "Moo 10, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 10 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chomphu-kham-04401705002"
+    }
+  },
+  {
+    "id": "04401705003",
+    "name": {
+      "th": "วัดศรีสุข",
+      "en": "Wat Si Suk"
+    },
+    "address": {
+      "en_full": "Moo 9, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 9 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-suk-04401705003"
+    }
+  },
+  {
+    "id": "04401705004",
+    "name": {
+      "th": "วัดชมภู",
+      "en": "Wat Chomphu"
+    },
+    "address": {
+      "en_full": "Moo 8, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 8 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chomphu-04401705004"
+    }
+  },
+  {
+    "id": "04401705005",
+    "name": {
+      "th": "วัดศรีสุมังคล์",
+      "en": "Wat Si Sumang"
+    },
+    "address": {
+      "en_full": "Moo 7, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 7 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sumang-04401705005"
+    }
+  },
+  {
+    "id": "04401705006",
+    "name": {
+      "th": "วัดศรีสิทธิ์",
+      "en": "Wat Si Sit"
+    },
+    "address": {
+      "en_full": "Moo 6, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 6 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sit-04401705006"
+    }
+  },
+  {
+    "id": "04401705007",
+    "name": {
+      "th": "วัดศรีสว่าง",
+      "en": "Wat Si Sawang"
+    },
+    "address": {
+      "en_full": "Moo 5, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 5 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sawang-04401705007"
+    }
+  },
+  {
+    "id": "04401705008",
+    "name": {
+      "th": "วัดคำมูล",
+      "en": "Wat Kham Mun"
+    },
+    "address": {
+      "en_full": "Moo 21, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 21 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kham-mun-04401705008"
+    }
+  },
+  {
+    "id": "04401705009",
+    "name": {
+      "th": "วัดแก้วพวงมาลัย",
+      "en": "Wat Kaeo Phuang Malai"
+    },
+    "address": {
+      "en_full": "Moo 4, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 4 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kaeo-phuang-malai-04401705009"
+    }
+  },
+  {
+    "id": "04401705010",
+    "name": {
+      "th": "วัดไชโย",
+      "en": "Wat Chaiyo"
+    },
+    "address": {
+      "en_full": "Moo 2, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 2 คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chaiyo-04401705010"
+    }
+  },
+  {
+    "id": "66240170001",
+    "name": {
+      "th": "วัดป่าคำแคนใต้",
+      "en": "Wat Pa Kham Khaen Tai"
+    },
+    "address": {
+      "en_full": "Moo 12, Kham Khaen, Mancha Khiri, Khon Kaen, 40160",
+      "th_full": "หมู่ 12 คำแคนใต้ คำแคน มัญจาคีรี ขอนแก่น 40160",
+      "subdistrict": {
+        "th": "คำแคน",
+        "en": "Kham Khaen",
+        "slug": "kham-khaen"
+      },
+      "district": {
+        "th": "มัญจาคีรี",
+        "en": "Mancha Khiri",
+        "slug": "mancha-khiri"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-kham-khaen-tai-66240170001"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "66192020001",
+    "name": {
+      "th": "วัดกันตังใต้",
+      "en": "Wat Kantang Tai"
+    },
+    "address": {
+      "en_full": "Moo 6, Kantang Tai, Kantang, Trang, 92110",
+      "th_full": "หมู่ 6 กันตังใต้ กันตังใต้ กันตัง ตรัง 92110",
+      "subdistrict": {
+        "th": "กันตังใต้",
+        "en": "Kantang Tai",
+        "slug": "kantang-tai"
+      },
+      "district": {
+        "th": "กันตัง",
+        "en": "Kantang",
+        "slug": "kantang"
+      },
+      "province": {
+        "th": "ตรัง",
+        "en": "Trang",
+        "slug": "trang",
+        "code": "92"
+      },
+      "postal_code": "92110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kantang-tai-66192020001"
+    }
+  }
+]

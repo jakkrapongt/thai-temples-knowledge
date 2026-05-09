@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02200107001",
+    "name": {
+      "th": "วัดนาเขื่อน",
+      "en": "Wat Na Khuean"
+    },
+    "address": {
+      "en_full": "Moo 6, Na Pa, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 6 นาป่า เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "นาป่า",
+        "en": "Na Pa",
+        "slug": "na-pa"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-khuean-02200107001"
+    }
+  },
+  {
+    "id": "02200107002",
+    "name": {
+      "th": "วัดราษฎร์สโมสร",
+      "en": "Wat Rat Samoson"
+    },
+    "address": {
+      "en_full": "Moo 11, Na Pa, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 11 นาป่า เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "นาป่า",
+        "en": "Na Pa",
+        "slug": "na-pa"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-samoson-02200107002"
+    }
+  },
+  {
+    "id": "02200107003",
+    "name": {
+      "th": "วัดท้องคุ้ง",
+      "en": "Wat Thong Khung"
+    },
+    "address": {
+      "en_full": "Moo 2, Na Pa, Mueang Chon Buri, Chon Buri, 20000",
+      "th_full": "หมู่ 2 นาป่า เมืองชลบุรี ชลบุรี 20000",
+      "subdistrict": {
+        "th": "นาป่า",
+        "en": "Na Pa",
+        "slug": "na-pa"
+      },
+      "district": {
+        "th": "เมืองชลบุรี",
+        "en": "Mueang Chon Buri",
+        "slug": "mueang-chon-buri"
+      },
+      "province": {
+        "th": "ชลบุรี",
+        "en": "Chon Buri",
+        "slug": "chon-buri",
+        "code": "20"
+      },
+      "postal_code": "20000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thong-khung-02200107003"
+    }
+  }
+]

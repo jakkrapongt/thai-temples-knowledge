@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04310718001",
+    "name": {
+      "th": "วัดโคกเกลา",
+      "en": "watKhokKlao"
+    },
+    "address": {
+      "en_full": "Moo 5, Khok Makham, Prakhon Chai, Buri Ram, 31140",
+      "th_full": "หมู่ 5 โคกมะขาม ประโคนชัย บุรีรัมย์ 31140",
+      "subdistrict": {
+        "th": "โคกมะขาม",
+        "en": "Khok Makham",
+        "slug": "khok-makham"
+      },
+      "district": {
+        "th": "ประโคนชัย",
+        "en": "Prakhon Chai",
+        "slug": "prakhon-chai"
+      },
+      "province": {
+        "th": "บุรีรัมย์",
+        "en": "Buri Ram",
+        "slug": "buri-ram",
+        "code": "31"
+      },
+      "postal_code": "31140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/watkhokklao-04310718001"
+    }
+  }
+]

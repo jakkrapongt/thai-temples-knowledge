@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05910301001",
+    "name": {
+      "th": "วัดราษฎร์ประดิษฐาราม",
+      "en": "Wat Ras Pradistharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Thung Nui, Khuan Kalong, Satun, 91130",
+      "th_full": "หมู่ 2 ทุ่งนุ้ย ควนกาหลง สตูล 91130",
+      "subdistrict": {
+        "th": "ทุ่งนุ้ย",
+        "en": "Thung Nui",
+        "slug": "thung-nui"
+      },
+      "district": {
+        "th": "ควนกาหลง",
+        "en": "Khuan Kalong",
+        "slug": "khuan-kalong"
+      },
+      "province": {
+        "th": "สตูล",
+        "en": "Satun",
+        "slug": "satun",
+        "code": "91"
+      },
+      "postal_code": "91130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ras-pradistharam-05910301001"
+    }
+  }
+]

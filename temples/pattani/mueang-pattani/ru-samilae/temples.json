@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05940110001",
+    "name": {
+      "th": "วัดหลักเมือง",
+      "en": "Wat Lak Mueang"
+    },
+    "address": {
+      "en_full": "Moo 1, Ru Samilae, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 รูสะมิแล เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "รูสะมิแล",
+        "en": "Ru Samilae",
+        "slug": "ru-samilae"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lak-mueang-05940110001"
+    }
+  },
+  {
+    "id": "05940110002",
+    "name": {
+      "th": "วัดขจรประชาราม",
+      "en": "Wat Khachon Pracharam"
+    },
+    "address": {
+      "en_full": "Moo 1, Ru Samilae, Mueang Pattani, Pattani, 94000",
+      "th_full": "หมู่ 1 รูสะมิแล เมืองปัตตานี ปัตตานี 94000",
+      "subdistrict": {
+        "th": "รูสะมิแล",
+        "en": "Ru Samilae",
+        "slug": "ru-samilae"
+      },
+      "district": {
+        "th": "เมืองปัตตานี",
+        "en": "Mueang Pattani",
+        "slug": "mueang-pattani"
+      },
+      "province": {
+        "th": "ปัตตานี",
+        "en": "Pattani",
+        "slug": "pattani",
+        "code": "94"
+      },
+      "postal_code": "94000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khachon-pracharam-05940110002"
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02150203001",
+    "name": {
+      "th": "วัดชัยสิทธาราม",
+      "en": "Wat Chai Sittharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Chaiyarit, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 5 ชัยฤทธิ์ ชัยฤทธิ์ ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "ชัยฤทธิ์",
+        "en": "Chaiyarit",
+        "slug": "chaiyarit"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-sittharam-02150203001"
+    }
+  },
+  {
+    "id": "02150203002",
+    "name": {
+      "th": "วัดนางเล่ว",
+      "en": "Wat Nang Leo"
+    },
+    "address": {
+      "en_full": "Moo 4, Chaiyarit, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 4 ชัยฤทธิ์ ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "ชัยฤทธิ์",
+        "en": "Chaiyarit",
+        "slug": "chaiyarit"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nang-leo-02150203002"
+    }
+  },
+  {
+    "id": "02150203003",
+    "name": {
+      "th": "วัดบางศาลา",
+      "en": "Wat Bang Sala"
+    },
+    "address": {
+      "en_full": "Moo 1, Chaiyarit, Chaiyo, Ang Thong, 14140",
+      "th_full": "หมู่ 1 ชัยฤทธิ์ ไชโย อ่างทอง 14140",
+      "subdistrict": {
+        "th": "ชัยฤทธิ์",
+        "en": "Chaiyarit",
+        "slug": "chaiyarit"
+      },
+      "district": {
+        "th": "ไชโย",
+        "en": "Chaiyo",
+        "slug": "chaiyo"
+      },
+      "province": {
+        "th": "อ่างทอง",
+        "en": "Ang Thong",
+        "slug": "ang-thong",
+        "code": "15"
+      },
+      "postal_code": "14140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-sala-02150203003"
+    }
+  }
+]

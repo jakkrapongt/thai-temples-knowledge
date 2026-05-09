@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02140504001",
+    "name": {
+      "th": "วัดไผ่ล้อม",
+      "en": "Wat Phai Lom"
+    },
+    "address": {
+      "en_full": "Moo 4, Saphan Thai, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 4 สะพานไทย บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "สะพานไทย",
+        "en": "Saphan Thai",
+        "slug": "saphan-thai"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phai-lom-02140504001"
+    }
+  },
+  {
+    "id": "02140504002",
+    "name": {
+      "th": "วัดกำแพงแก้ว",
+      "en": "Wat Kamphaeng Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 1, Saphan Thai, Bang Ban, Phra Nakhon Si Ayutthaya, 13250",
+      "th_full": "หมู่ 1 สะพานไทย บางบาล พระนครศรีอยุธยา 13250",
+      "subdistrict": {
+        "th": "สะพานไทย",
+        "en": "Saphan Thai",
+        "slug": "saphan-thai"
+      },
+      "district": {
+        "th": "บางบาล",
+        "en": "Bang Ban",
+        "slug": "bang-ban"
+      },
+      "province": {
+        "th": "พระนครศรีอยุธยา",
+        "en": "Phra Nakhon Si Ayutthaya",
+        "slug": "phra-nakhon-si-ayutthaya",
+        "code": "14"
+      },
+      "postal_code": "13250"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kamphaeng-kaeo-02140504002"
+    }
+  }
+]

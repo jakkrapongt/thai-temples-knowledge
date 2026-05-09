@@ -1,0 +1,150 @@
+[
+  {
+    "id": "03500112001",
+    "name": {
+      "th": "วัดศรีบัวเงิน",
+      "en": "Wat Si Bua Ngoen"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Sala, Mueang Chiang Mai, Chiang Mai, 50000",
+      "th_full": "หมู่ 2 ท่าศาลา เมืองเชียงใหม่ เชียงใหม่ 50000",
+      "subdistrict": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-bua-ngoen-03500112001"
+    }
+  },
+  {
+    "id": "03500112002",
+    "name": {
+      "th": "วัดดอนจั่น",
+      "en": "Wat Don Chan"
+    },
+    "address": {
+      "en_full": "Moo 4, Tha Sala, Mueang Chiang Mai, Chiang Mai, 50000",
+      "th_full": "หมู่ 4 ท่าศาลา เมืองเชียงใหม่ เชียงใหม่ 50000",
+      "subdistrict": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-chan-03500112002"
+    }
+  },
+  {
+    "id": "03500112003",
+    "name": {
+      "th": "วัดบวกครกหลวง",
+      "en": "Wat Buak Khrok Luang"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Sala, Mueang Chiang Mai, Chiang Mai, 50000",
+      "th_full": "หมู่ 1 ท่าศาลา เมืองเชียงใหม่ เชียงใหม่ 50000",
+      "subdistrict": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-buak-khrok-luang-03500112003"
+    }
+  },
+  {
+    "id": "63150010001",
+    "name": {
+      "th": "วัดหนองบวกส้ม",
+      "en": "Wat Nong Buak Som"
+    },
+    "address": {
+      "en_full": "Tha Sala, Mueang Chiang Mai, Chiang Mai, 50000",
+      "th_full": "ต้นขาม ท่าศาลา เมืองเชียงใหม่ เชียงใหม่ 50000",
+      "subdistrict": {
+        "th": "ท่าศาลา",
+        "en": "Tha Sala",
+        "slug": "tha-sala"
+      },
+      "district": {
+        "th": "เมืองเชียงใหม่",
+        "en": "Mueang Chiang Mai",
+        "slug": "mueang-chiang-mai"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-buak-som-63150010001"
+    }
+  }
+]

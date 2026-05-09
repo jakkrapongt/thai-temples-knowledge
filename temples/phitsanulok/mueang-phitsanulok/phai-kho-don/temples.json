@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03650113005",
+    "name": {
+      "th": "วัดหลวงพ่อแดง",
+      "en": "Wat Luang Pho Daeng"
+    },
+    "address": {
+      "en_full": "Moo 2, Phai Kho Don, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 2 ไผ่ขอดอน เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ไผ่ขอดอน",
+        "en": "Phai Kho Don",
+        "slug": "phai-kho-don"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-luang-pho-daeng-03650113005"
+    }
+  },
+  {
+    "id": "03650119001",
+    "name": {
+      "th": "วัดสุวรรณประดิษฐ์",
+      "en": "Wat Suwan Pradit"
+    },
+    "address": {
+      "en_full": "Moo 4, Phai Kho Don, Mueang Phitsanulok, Phitsanulok, 65000",
+      "th_full": "หมู่ 4 ไผ่ขอดอน เมืองพิษณุโลก พิษณุโลก 65000",
+      "subdistrict": {
+        "th": "ไผ่ขอดอน",
+        "en": "Phai Kho Don",
+        "slug": "phai-kho-don"
+      },
+      "district": {
+        "th": "เมืองพิษณุโลก",
+        "en": "Mueang Phitsanulok",
+        "slug": "mueang-phitsanulok"
+      },
+      "province": {
+        "th": "พิษณุโลก",
+        "en": "Phitsanulok",
+        "slug": "phitsanulok",
+        "code": "65"
+      },
+      "postal_code": "65000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-pradit-03650119001"
+    }
+  }
+]

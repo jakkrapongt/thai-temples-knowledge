@@ -1,0 +1,39 @@
+[
+  {
+    "id": "03580704001",
+    "name": {
+      "th": "วัดนาปู่ป้อม",
+      "en": "Wat Na Pu Pom"
+    },
+    "address": {
+      "en_full": "Moo 1, Na Pu Pom, Pang Mapha, Mae Hong Son, 58150",
+      "th_full": "หมู่ 1 นาปู่ป้อม ปางมะผ้า แม่ฮ่องสอน 58150",
+      "subdistrict": {
+        "th": "นาปู่ป้อม",
+        "en": "Na Pu Pom",
+        "slug": "na-pu-pom"
+      },
+      "district": {
+        "th": "ปางมะผ้า",
+        "en": "Pang Mapha",
+        "slug": "pang-mapha"
+      },
+      "province": {
+        "th": "แม่ฮ่องสอน",
+        "en": "Mae Hong Son",
+        "slug": "mae-hong-son",
+        "code": "58"
+      },
+      "postal_code": "58150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-pu-pom-03580704001"
+    }
+  }
+]

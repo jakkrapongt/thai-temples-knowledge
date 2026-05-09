@@ -1,0 +1,76 @@
+[
+  {
+    "id": "05850401001",
+    "name": {
+      "th": "วัดจันทาราม",
+      "en": "Wat Chan Tharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Nam Chuet, Kra Buri, Ranong, 85110",
+      "th_full": "หมู่ 2 น้ำจืด กระบุรี ระนอง 85110",
+      "subdistrict": {
+        "th": "น้ำจืด",
+        "en": "Nam Chuet",
+        "slug": "nam-chuet"
+      },
+      "district": {
+        "th": "กระบุรี",
+        "en": "Kra Buri",
+        "slug": "kra-buri"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chan-tharam-05850401001"
+    }
+  },
+  {
+    "id": "05850401003",
+    "name": {
+      "th": "วัดป่าปลายคลอง",
+      "en": "Wat Pa Plai Khlong"
+    },
+    "address": {
+      "en_full": "Moo 1, Nam Chuet, Kra Buri, Ranong, 85110",
+      "th_full": "หมู่ 1 น้ำจืด กระบุรี ระนอง 85110",
+      "subdistrict": {
+        "th": "น้ำจืด",
+        "en": "Nam Chuet",
+        "slug": "nam-chuet"
+      },
+      "district": {
+        "th": "กระบุรี",
+        "en": "Kra Buri",
+        "slug": "kra-buri"
+      },
+      "province": {
+        "th": "ระนอง",
+        "en": "Ranong",
+        "slug": "ranong",
+        "code": "85"
+      },
+      "postal_code": "85110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-plai-khlong-05850401003"
+    }
+  }
+]

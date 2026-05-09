@@ -1,0 +1,631 @@
+[
+  {
+    "id": "03570113001",
+    "name": {
+      "th": "วัดต้นก๊อ",
+      "en": "Wat Ton Ko"
+    },
+    "address": {
+      "en_full": "Moo 4, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 4 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ton-ko-03570113001"
+    }
+  },
+  {
+    "id": "03570113002",
+    "name": {
+      "th": "วัดเขาแก้วดับภัย",
+      "en": "Wat Khao Kaeo Dap Phai"
+    },
+    "address": {
+      "en_full": "Moo 1, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 1 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khao-kaeo-dap-phai-03570113002"
+    }
+  },
+  {
+    "id": "03570113003",
+    "name": {
+      "th": "วัดศรีพิงชัย",
+      "en": "Wat Si Phing Chai"
+    },
+    "address": {
+      "en_full": "Moo 3, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 3 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-phing-chai-03570113003"
+    }
+  },
+  {
+    "id": "03570113004",
+    "name": {
+      "th": "วัดสันต้นเปา",
+      "en": "Wat San Ton Pao"
+    },
+    "address": {
+      "en_full": "Moo 14, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 14 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-san-ton-pao-03570113004"
+    }
+  },
+  {
+    "id": "03570113005",
+    "name": {
+      "th": "วัดศรีศักดาราม",
+      "en": "Wat Si Sakdaram"
+    },
+    "address": {
+      "en_full": "200, Moo 13, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "200 หมู่ 13 สันป่าเหียง ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-sakdaram-03570113005"
+    }
+  },
+  {
+    "id": "03570113006",
+    "name": {
+      "th": "วัดร่องเบ้อใน",
+      "en": "Wat Rong Boe Nai"
+    },
+    "address": {
+      "en_full": "Moo 9, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 9 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-boe-nai-03570113006"
+    }
+  },
+  {
+    "id": "03570113007",
+    "name": {
+      "th": "วัดศรีดงชัย",
+      "en": "Wat Si Dong Chai"
+    },
+    "address": {
+      "en_full": "Moo 11, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 11 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-dong-chai-03570113007"
+    }
+  },
+  {
+    "id": "03570113008",
+    "name": {
+      "th": "วัดดงป่าเหมี้ยง",
+      "en": "Wat Dong Pa Miang"
+    },
+    "address": {
+      "en_full": "Moo 10, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 10 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-pa-miang-03570113008"
+    }
+  },
+  {
+    "id": "03570113009",
+    "name": {
+      "th": "วัดศรีดอนชุม",
+      "en": "Wat Si Don Ngam"
+    },
+    "address": {
+      "en_full": "Moo 21, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 21 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-si-don-ngam-03570113009"
+    }
+  },
+  {
+    "id": "03570113010",
+    "name": {
+      "th": "วัดเกษมสุข",
+      "en": "Wat Kasem Suk"
+    },
+    "address": {
+      "en_full": "Moo 6, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 6 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kasem-suk-03570113010"
+    }
+  },
+  {
+    "id": "03570113011",
+    "name": {
+      "th": "วัดร่องปลาขาว",
+      "en": "Wat Rong Pla Khao"
+    },
+    "address": {
+      "en_full": "Moo 7, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 7 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-pla-khao-03570113011"
+    }
+  },
+  {
+    "id": "03570113012",
+    "name": {
+      "th": "วัดบ้านร้อง",
+      "en": "Wat Ban Rong"
+    },
+    "address": {
+      "en_full": "Moo 12, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 12 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-rong-03570113012"
+    }
+  },
+  {
+    "id": "03570113013",
+    "name": {
+      "th": "วัดร่องเผียว",
+      "en": "Wat Rong Phiao"
+    },
+    "address": {
+      "en_full": "Moo 8, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 8 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rong-phiao-03570113013"
+    }
+  },
+  {
+    "id": "03570113014",
+    "name": {
+      "th": "วัดโป่งขาม",
+      "en": "Wat Pong Kham"
+    },
+    "address": {
+      "en_full": "Moo 16, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 16 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-kham-03570113014"
+    }
+  },
+  {
+    "id": "03570113015",
+    "name": {
+      "th": "วัดดงมะผาง",
+      "en": "Wat Dong Maphang"
+    },
+    "address": {
+      "en_full": "Moo 20, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 20 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-maphang-03570113015"
+    }
+  },
+  {
+    "id": "03570113018",
+    "name": {
+      "th": "วัดพระธาตุสันกู่",
+      "en": "Wat Phra That San Ku"
+    },
+    "address": {
+      "en_full": "Moo 2, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 2 ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phra-that-san-ku-03570113018"
+    }
+  },
+  {
+    "id": "68157010001",
+    "name": {
+      "th": "วัดไร่เชิญตะวัน",
+      "en": "Wat Rai Cherntawan"
+    },
+    "address": {
+      "en_full": "Moo 25, Huai Sak, Mueang Chiang Rai, Chiang Rai, 57000",
+      "th_full": "หมู่ 25 ใหม่สันป่าเหียง ห้วยสัก เมืองเชียงราย เชียงราย 57000",
+      "subdistrict": {
+        "th": "ห้วยสัก",
+        "en": "Huai Sak",
+        "slug": "huai-sak"
+      },
+      "district": {
+        "th": "เมืองเชียงราย",
+        "en": "Mueang Chiang Rai",
+        "slug": "mueang-chiang-rai"
+      },
+      "province": {
+        "th": "เชียงราย",
+        "en": "Chiang Rai",
+        "slug": "chiang-rai",
+        "code": "57"
+      },
+      "postal_code": "57000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rai-cherntawan-68157010001"
+    }
+  }
+]

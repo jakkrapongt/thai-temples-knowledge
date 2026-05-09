@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05901108001",
+    "name": {
+      "th": "วัดเจริญราษฎร์",
+      "en": "Wat Charoen Rat"
+    },
+    "address": {
+      "en_full": "Moo 5, Chalung, Hat Yai, Songkhla, 90110",
+      "th_full": "หมู่ 5 ฉลุง หาดใหญ่ สงขลา 90110",
+      "subdistrict": {
+        "th": "ฉลุง",
+        "en": "Chalung",
+        "slug": "chalung"
+      },
+      "district": {
+        "th": "หาดใหญ่",
+        "en": "Hat Yai",
+        "slug": "hat-yai"
+      },
+      "province": {
+        "th": "สงขลา",
+        "en": "Songkhla",
+        "slug": "songkhla",
+        "code": "90"
+      },
+      "postal_code": "90110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-charoen-rat-05901108001"
+    }
+  }
+]

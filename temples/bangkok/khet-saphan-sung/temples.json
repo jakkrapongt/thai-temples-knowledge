@@ -1,0 +1,39 @@
+[
+  {
+    "id": "01104401001",
+    "name": {
+      "th": "วัดลาดบัวขาว",
+      "en": "WatLatBuaKhao (Ratchayotha)"
+    },
+    "address": {
+      "en_full": "Moo 9, Sapan Sung, Khet Saphan Sung, Bangkok, 10240",
+      "th_full": "หมู่ 9 แขวง สะพานสูง เขต สะพานสูง กรุงเทพมหานคร 10240",
+      "subdistrict": {
+        "th": "แขวง สะพานสูง",
+        "en": "Sapan Sung",
+        "slug": "sapan-sung"
+      },
+      "district": {
+        "th": "เขต สะพานสูง",
+        "en": "Khet Saphan Sung",
+        "slug": "khet-saphan-sung"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/watlatbuakhao-ratchayotha-01104401001"
+    }
+  }
+]

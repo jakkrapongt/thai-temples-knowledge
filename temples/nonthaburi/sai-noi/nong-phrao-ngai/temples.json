@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02120503001",
+    "name": {
+      "th": "วัดเพรางาย",
+      "en": "Wat Phrao Ngai "
+    },
+    "address": {
+      "en_full": "Moo 6, Nong Phrao Ngai, Sai Noi, Nonthaburi, 11150",
+      "th_full": "หมู่ 6 หนองเพรางาย ไทรน้อย นนทบุรี 11150",
+      "subdistrict": {
+        "th": "หนองเพรางาย",
+        "en": "Nong Phrao Ngai",
+        "slug": "nong-phrao-ngai"
+      },
+      "district": {
+        "th": "ไทรน้อย",
+        "en": "Sai Noi",
+        "slug": "sai-noi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrao-ngai-02120503001"
+    }
+  },
+  {
+    "id": "02120503002",
+    "name": {
+      "th": "วัดเสนีวงศ์",
+      "en": "Wat Seni Wong"
+    },
+    "address": {
+      "en_full": "Moo 9, Nong Phrao Ngai, Sai Noi, Nonthaburi, 11150",
+      "th_full": "หมู่ 9 หนองเพรางาย ไทรน้อย นนทบุรี 11150",
+      "subdistrict": {
+        "th": "หนองเพรางาย",
+        "en": "Nong Phrao Ngai",
+        "slug": "nong-phrao-ngai"
+      },
+      "district": {
+        "th": "ไทรน้อย",
+        "en": "Sai Noi",
+        "slug": "sai-noi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-seni-wong-02120503002"
+    }
+  },
+  {
+    "id": "02120503003",
+    "name": {
+      "th": "วัดอ่วมอ่องประชานฤมิต",
+      "en": "Wat Uam Ong Pracha Naruemit"
+    },
+    "address": {
+      "en_full": "Moo 10, Nong Phrao Ngai, Sai Noi, Nonthaburi, 11150",
+      "th_full": "หมู่ 10 หนองเพรางาย ไทรน้อย นนทบุรี 11150",
+      "subdistrict": {
+        "th": "หนองเพรางาย",
+        "en": "Nong Phrao Ngai",
+        "slug": "nong-phrao-ngai"
+      },
+      "district": {
+        "th": "ไทรน้อย",
+        "en": "Sai Noi",
+        "slug": "sai-noi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-uam-ong-pracha-naruemit-02120503003"
+    }
+  }
+]

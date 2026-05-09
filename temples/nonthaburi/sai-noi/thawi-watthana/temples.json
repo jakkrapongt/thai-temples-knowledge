@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02120507001",
+    "name": {
+      "th": "วัดมะสง",
+      "en": "Wat Masong"
+    },
+    "address": {
+      "en_full": "Moo 6, Thawi Watthana, Sai Noi, Nonthaburi, 11150",
+      "th_full": "หมู่ 6 ทวีวัฒนา ไทรน้อย นนทบุรี 11150",
+      "subdistrict": {
+        "th": "ทวีวัฒนา",
+        "en": "Thawi Watthana",
+        "slug": "thawi-watthana"
+      },
+      "district": {
+        "th": "ไทรน้อย",
+        "en": "Sai Noi",
+        "slug": "sai-noi"
+      },
+      "province": {
+        "th": "นนทบุรี",
+        "en": "Nonthaburi",
+        "slug": "nonthaburi",
+        "code": "12"
+      },
+      "postal_code": "11150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-masong-02120507001"
+    }
+  }
+]

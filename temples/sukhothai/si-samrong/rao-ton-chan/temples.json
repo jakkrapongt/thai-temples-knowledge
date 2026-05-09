@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03640606002",
+    "name": {
+      "th": "วัดราวต้นจันทน์",
+      "en": "Wat Rao Ton Chan"
+    },
+    "address": {
+      "en_full": "Moo 4, Rao Ton Chan, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 4 ราวต้นจันทร์ ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "ราวต้นจันทร์",
+        "en": "Rao Ton Chan",
+        "slug": "rao-ton-chan"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rao-ton-chan-03640606002"
+    }
+  },
+  {
+    "id": "03640613001",
+    "name": {
+      "th": "วัดขุนตาลด",
+      "en": "Wat Khun Tan (Wat Wang Mit)"
+    },
+    "address": {
+      "en_full": "Moo 6, Rao Ton Chan, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 6 ราวต้นจันทร์ ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "ราวต้นจันทร์",
+        "en": "Rao Ton Chan",
+        "slug": "rao-ton-chan"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khun-tan-wat-wang-mit-03640613001"
+    }
+  },
+  {
+    "id": "03640613002",
+    "name": {
+      "th": "วัดสิริมานนท์",
+      "en": "Wat Siri Manon"
+    },
+    "address": {
+      "en_full": "Moo 7, Rao Ton Chan, Si Samrong, Sukhothai, 64120",
+      "th_full": "หมู่ 7 ราวต้นจันทร์ ศรีสำโรง สุโขทัย 64120",
+      "subdistrict": {
+        "th": "ราวต้นจันทร์",
+        "en": "Rao Ton Chan",
+        "slug": "rao-ton-chan"
+      },
+      "district": {
+        "th": "ศรีสำโรง",
+        "en": "Si Samrong",
+        "slug": "si-samrong"
+      },
+      "province": {
+        "th": "สุโขทัย",
+        "en": "Sukhothai",
+        "slug": "sukhothai",
+        "code": "64"
+      },
+      "postal_code": "64120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-manon-03640613002"
+    }
+  }
+]

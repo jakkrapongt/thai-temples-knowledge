@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02110410001",
+    "name": {
+      "th": "วัดบางน้ำผึ้งใน",
+      "en": "Wat Bang Nam Phueng Nai"
+    },
+    "address": {
+      "en_full": "Moo 10, Bang Namphueng, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 10 บางน้ำผึ้ง พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางน้ำผึ้ง",
+        "en": "Bang Namphueng",
+        "slug": "bang-namphueng"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-nam-phueng-nai-02110410001"
+    }
+  },
+  {
+    "id": "02110410002",
+    "name": {
+      "th": "วัดบางน้ำผึ้งนอก",
+      "en": "Wat Bang Nam Phueng Nok"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Namphueng, Phra Pradaeng, Samut Prakan, 10130",
+      "th_full": "หมู่ 1 บางน้ำผึ้ง พระประแดง สมุทรปราการ 10130",
+      "subdistrict": {
+        "th": "บางน้ำผึ้ง",
+        "en": "Bang Namphueng",
+        "slug": "bang-namphueng"
+      },
+      "district": {
+        "th": "พระประแดง",
+        "en": "Phra Pradaeng",
+        "slug": "phra-pradaeng"
+      },
+      "province": {
+        "th": "สมุทรปราการ",
+        "en": "Samut Prakan",
+        "slug": "samut-prakan",
+        "code": "11"
+      },
+      "postal_code": "10130"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-nam-phueng-nok-02110410002"
+    }
+  }
+]

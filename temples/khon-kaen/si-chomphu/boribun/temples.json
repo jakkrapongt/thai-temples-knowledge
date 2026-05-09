@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04400601002",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 3, Boribun, Si Chomphu, Khon Kaen, 40220",
+      "th_full": "หมู่ 3 บริบูรณ์ สีชมพู ขอนแก่น 40220",
+      "subdistrict": {
+        "th": "บริบูรณ์",
+        "en": "Boribun",
+        "slug": "boribun"
+      },
+      "district": {
+        "th": "สีชมพู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04400601002"
+    }
+  },
+  {
+    "id": "04400608002",
+    "name": {
+      "th": "วัดบริบูรณ์",
+      "en": "Wat Boribun"
+    },
+    "address": {
+      "en_full": "Moo 1, Boribun, Si Chomphu, Khon Kaen, 40220",
+      "th_full": "หมู่ 1 บริบูรณ์ สีชมพู ขอนแก่น 40220",
+      "subdistrict": {
+        "th": "บริบูรณ์",
+        "en": "Boribun",
+        "slug": "boribun"
+      },
+      "district": {
+        "th": "สีชมพู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-boribun-04400608002"
+    }
+  },
+  {
+    "id": "68140060002",
+    "name": {
+      "th": "วัดถ้ำพระธาตุเกษแก้ว",
+      "en": "Wat Tham Phra That Ket Kaeo"
+    },
+    "address": {
+      "en_full": "Moo 11, Boribun, Si Chomphu, Khon Kaen, 40220",
+      "th_full": "หมู่ 11 ผาสุก บริบูรณ์ สีชมพู ขอนแก่น 40220",
+      "subdistrict": {
+        "th": "บริบูรณ์",
+        "en": "Boribun",
+        "slug": "boribun"
+      },
+      "district": {
+        "th": "สีชมพู",
+        "en": "Si Chomphu",
+        "slug": "si-chomphu"
+      },
+      "province": {
+        "th": "ขอนแก่น",
+        "en": "Khon Kaen",
+        "slug": "khon-kaen",
+        "code": "40"
+      },
+      "postal_code": "40220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-phra-that-ket-kaeo-68140060002"
+    }
+  }
+]

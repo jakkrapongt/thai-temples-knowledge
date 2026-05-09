@@ -1,0 +1,113 @@
+[
+  {
+    "id": "04301609001",
+    "name": {
+      "th": "วัดชัยราษฎร์ประดิษฐ์",
+      "en": "Wat Chai Rat Pradit"
+    },
+    "address": {
+      "en_full": "188, Moo 1, Tako, Huai Thalaeng, Nakhon Ratchasima, 30240",
+      "th_full": "188 หมู่ 1 ตะโก ตะโก ห้วยแถลง นครราชสีมา 30240",
+      "subdistrict": {
+        "th": "ตะโก",
+        "en": "Tako",
+        "slug": "tako"
+      },
+      "district": {
+        "th": "ห้วยแถลง",
+        "en": "Huai Thalaeng",
+        "slug": "huai-thalaeng"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chai-rat-pradit-04301609001"
+    }
+  },
+  {
+    "id": "04301609002",
+    "name": {
+      "th": "วัดหนองไผ่",
+      "en": "Wat Nong Phai"
+    },
+    "address": {
+      "en_full": "Moo 6, Tako, Huai Thalaeng, Nakhon Ratchasima, 30240",
+      "th_full": "หมู่ 6 ตะโก ห้วยแถลง นครราชสีมา 30240",
+      "subdistrict": {
+        "th": "ตะโก",
+        "en": "Tako",
+        "slug": "tako"
+      },
+      "district": {
+        "th": "ห้วยแถลง",
+        "en": "Huai Thalaeng",
+        "slug": "huai-thalaeng"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-phai-04301609002"
+    }
+  },
+  {
+    "id": "04301609003",
+    "name": {
+      "th": "วัดโคกซาง",
+      "en": "Wat Khok Sang"
+    },
+    "address": {
+      "en_full": "Moo 3, Tako, Huai Thalaeng, Nakhon Ratchasima, 30240",
+      "th_full": "หมู่ 3 ตะโก ห้วยแถลง นครราชสีมา 30240",
+      "subdistrict": {
+        "th": "ตะโก",
+        "en": "Tako",
+        "slug": "tako"
+      },
+      "district": {
+        "th": "ห้วยแถลง",
+        "en": "Huai Thalaeng",
+        "slug": "huai-thalaeng"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30240"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khok-sang-04301609003"
+    }
+  }
+]

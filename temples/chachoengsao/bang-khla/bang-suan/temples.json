@@ -1,0 +1,39 @@
+[
+  {
+    "id": "02240204001",
+    "name": {
+      "th": "วัดใหม่บางคล้า",
+      "en": "Wat Mai Bang Khla"
+    },
+    "address": {
+      "en_full": "Moo 1, Bang Suan, Bang Khla, Chachoengsao, 24110",
+      "th_full": "หมู่ 1 บางสวน บางคล้า ฉะเชิงเทรา 24110",
+      "subdistrict": {
+        "th": "บางสวน",
+        "en": "Bang Suan",
+        "slug": "bang-suan"
+      },
+      "district": {
+        "th": "บางคล้า",
+        "en": "Bang Khla",
+        "slug": "bang-khla"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-bang-khla-02240204001"
+    }
+  }
+]

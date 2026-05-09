@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02190701001",
+    "name": {
+      "th": "วัดดอนพุด",
+      "en": "Wat Don Phut"
+    },
+    "address": {
+      "en_full": "Moo 5, Don Phut, Don Phut, Saraburi, 18210",
+      "th_full": "หมู่ 5 ดอนพุด ดอนพุด สระบุรี 18210",
+      "subdistrict": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "district": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-don-phut-02190701001"
+    }
+  },
+  {
+    "id": "02190701002",
+    "name": {
+      "th": "วัดหนองกะทะ",
+      "en": "Wat Nong Katha"
+    },
+    "address": {
+      "en_full": "Moo 1, Don Phut, Don Phut, Saraburi, 18210",
+      "th_full": "หมู่ 1 ดอนพุด ดอนพุด สระบุรี 18210",
+      "subdistrict": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "district": {
+        "th": "ดอนพุด",
+        "en": "Don Phut",
+        "slug": "don-phut"
+      },
+      "province": {
+        "th": "สระบุรี",
+        "en": "Saraburi",
+        "slug": "saraburi",
+        "code": "19"
+      },
+      "postal_code": "18210"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-katha-02190701002"
+    }
+  }
+]

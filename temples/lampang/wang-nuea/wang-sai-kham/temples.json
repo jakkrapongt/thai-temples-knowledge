@@ -1,0 +1,76 @@
+[
+  {
+    "id": "03520703002",
+    "name": {
+      "th": "วัดทุ่งฮี",
+      "en": "Wat Ban Thung Hi Si Lom"
+    },
+    "address": {
+      "en_full": "Moo 1, Wang Sai Kham, Wang Nuea, Lampang, 52140",
+      "th_full": "หมู่ 1 วังทรายคำ วังเหนือ ลำปาง 52140",
+      "subdistrict": {
+        "th": "วังทรายคำ",
+        "en": "Wang Sai Kham",
+        "slug": "wang-sai-kham"
+      },
+      "district": {
+        "th": "วังเหนือ",
+        "en": "Wang Nuea",
+        "slug": "wang-nuea"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-thung-hi-si-lom-03520703002"
+    }
+  },
+  {
+    "id": "03520703003",
+    "name": {
+      "th": "วัดบ้านก่อ",
+      "en": "Wat Ban Ko"
+    },
+    "address": {
+      "en_full": "Moo 6, Wang Sai Kham, Wang Nuea, Lampang, 52140",
+      "th_full": "หมู่ 6 วังทรายคำ วังเหนือ ลำปาง 52140",
+      "subdistrict": {
+        "th": "วังทรายคำ",
+        "en": "Wang Sai Kham",
+        "slug": "wang-sai-kham"
+      },
+      "district": {
+        "th": "วังเหนือ",
+        "en": "Wang Nuea",
+        "slug": "wang-nuea"
+      },
+      "province": {
+        "th": "ลำปาง",
+        "en": "Lampang",
+        "slug": "lampang",
+        "code": "52"
+      },
+      "postal_code": "52140"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ban-ko-03520703003"
+    }
+  }
+]

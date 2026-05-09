@@ -1,0 +1,816 @@
+[
+  {
+    "id": "02240802001",
+    "name": {
+      "th": "วัดชำป่างาม",
+      "en": "Wat Cham Pangam"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 8 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-cham-pangam-02240802001"
+    }
+  },
+  {
+    "id": "02240802002",
+    "name": {
+      "th": "วัดท้าวอู่ไท",
+      "en": "Wat Thao U Thai"
+    },
+    "address": {
+      "en_full": "Moo 3, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 3 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thao-u-thai-02240802002"
+    }
+  },
+  {
+    "id": "02240802003",
+    "name": {
+      "th": "วัดกระบกเตี้ย",
+      "en": "Wat Krabok Tia"
+    },
+    "address": {
+      "en_full": "Moo 5, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 5 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-krabok-tia-02240802003"
+    }
+  },
+  {
+    "id": "02240802004",
+    "name": {
+      "th": "วัดหินแร่",
+      "en": "Wat Hin Rae"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 7 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hin-rae-02240802004"
+    }
+  },
+  {
+    "id": "02240802005",
+    "name": {
+      "th": "วัดสุ่งเจริญ",
+      "en": "Wat Sung Charoen"
+    },
+    "address": {
+      "en_full": "Moo 9, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 9 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sung-charoen-02240802005"
+    }
+  },
+  {
+    "id": "02240802006",
+    "name": {
+      "th": "วัดโป่งเจริญ",
+      "en": "Wat Pong Charoen"
+    },
+    "address": {
+      "en_full": "Moo 12, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 12 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pong-charoen-02240802006"
+    }
+  },
+  {
+    "id": "02240802007",
+    "name": {
+      "th": "วัดเนินสว่างพัฒนา",
+      "en": "Wat Noen Sawang Phatthana"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 2 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sawang-phatthana-02240802007"
+    }
+  },
+  {
+    "id": "02240802008",
+    "name": {
+      "th": "วัดนายาว",
+      "en": "Wat Na Yao"
+    },
+    "address": {
+      "en_full": "Moo 15, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 15 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-yao-02240802008"
+    }
+  },
+  {
+    "id": "02240802009",
+    "name": {
+      "th": "วัดหนองกระทิง",
+      "en": "Wat Nong Krathing"
+    },
+    "address": {
+      "en_full": "Moo 12, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 12 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-krathing-02240802009"
+    }
+  },
+  {
+    "id": "02240802010",
+    "name": {
+      "th": "วัดหนองตานาค",
+      "en": "Wat Nong Ta Nak"
+    },
+    "address": {
+      "en_full": "Moo 17, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 17 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-ta-nak-02240802010"
+    }
+  },
+  {
+    "id": "02240802011",
+    "name": {
+      "th": "วัดทุ่งเหียง",
+      "en": "Wat Thung Hiang"
+    },
+    "address": {
+      "en_full": "Moo 18, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 18 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-hiang-02240802011"
+    }
+  },
+  {
+    "id": "02240802012",
+    "name": {
+      "th": "วัดทุ่งส่อหงษา",
+      "en": "Wat Thung So Hongsa"
+    },
+    "address": {
+      "en_full": "Moo 11, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 11 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-so-hongsa-02240802012"
+    }
+  },
+  {
+    "id": "02240802014",
+    "name": {
+      "th": "วัดโปร่งเกตุ",
+      "en": "Wat Prong Ket"
+    },
+    "address": {
+      "en_full": "Moo 10, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 10 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prong-ket-02240802014"
+    }
+  },
+  {
+    "id": "02240802015",
+    "name": {
+      "th": "วัดคลองเตย",
+      "en": "Wat Khlong Toei"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 7 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-toei-02240802015"
+    }
+  },
+  {
+    "id": "02240802016",
+    "name": {
+      "th": "วัดนางาม",
+      "en": "Wat Nangam"
+    },
+    "address": {
+      "en_full": "Moo 19, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 19 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nangam-02240802016"
+    }
+  },
+  {
+    "id": "02240802025",
+    "name": {
+      "th": "วัดโนนสะอาด",
+      "en": "Wat Non Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 11, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 11 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-sa-at-02240802025"
+    }
+  },
+  {
+    "id": "02240802026",
+    "name": {
+      "th": "วัดนาอิสาน",
+      "en": "Wat Na Isan"
+    },
+    "address": {
+      "en_full": "Moo 16, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 16 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-na-isan-02240802026"
+    }
+  },
+  {
+    "id": "02240802027",
+    "name": {
+      "th": "วัดแสงธรรมวนาราม",
+      "en": "Wat Saeng Tham Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 15, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 15 ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-saeng-tham-wanaram-02240802027"
+    }
+  },
+  {
+    "id": "63124080001",
+    "name": {
+      "th": "วัดป่าแปลงพยอม",
+      "en": "Wat Pa Plaeng Phayom"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 1 ท่ากระดาน ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-plaeng-phayom-63124080001"
+    }
+  },
+  {
+    "id": "65224080001",
+    "name": {
+      "th": "วัดป่าทุ่งหัวช้าง",
+      "en": "Wat Pa Thung Hua Chang"
+    },
+    "address": {
+      "en_full": "Moo 22, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 22 หินแร่เก่า ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-thung-hua-chang-65224080001"
+    }
+  },
+  {
+    "id": "67124080001",
+    "name": {
+      "th": "วัดคลองพวา",
+      "en": "Wat Khlong Khwang"
+    },
+    "address": {
+      "en_full": "Moo 18, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 18 ทุ่งเหียง ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-khlong-khwang-67124080001"
+    }
+  },
+  {
+    "id": "67224080001",
+    "name": {
+      "th": "วัดป่าหนองสาหร่าย",
+      "en": "Wat Pa Nong Sarai"
+    },
+    "address": {
+      "en_full": "Moo 18, Tha Kradan, Sanam Chai Khet, Chachoengsao, 24160",
+      "th_full": "หมู่ 18 ทุ่งเหียง ท่ากระดาน สนามชัยเขต ฉะเชิงเทรา 24160",
+      "subdistrict": {
+        "th": "ท่ากระดาน",
+        "en": "Tha Kradan",
+        "slug": "tha-kradan"
+      },
+      "district": {
+        "th": "สนามชัยเขต",
+        "en": "Sanam Chai Khet",
+        "slug": "sanam-chai-khet"
+      },
+      "province": {
+        "th": "ฉะเชิงเทรา",
+        "en": "Chachoengsao",
+        "slug": "chachoengsao",
+        "code": "24"
+      },
+      "postal_code": "24160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-nong-sarai-67224080001"
+    }
+  }
+]

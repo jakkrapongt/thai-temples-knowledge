@@ -1,0 +1,113 @@
+[
+  {
+    "id": "03500505001",
+    "name": {
+      "th": "วัดป่าฝาง",
+      "en": "Pafang Catholic Center"
+    },
+    "address": {
+      "en_full": "Moo 4, Sa-nga Ban, Doi Saket, Chiang Mai, 50220",
+      "th_full": "หมู่ 4 สง่าบ้าน ดอยสะเก็ด เชียงใหม่ 50220",
+      "subdistrict": {
+        "th": "สง่าบ้าน",
+        "en": "Sa-nga Ban",
+        "slug": "sa-nga-ban"
+      },
+      "district": {
+        "th": "ดอยสะเก็ด",
+        "en": "Doi Saket",
+        "slug": "doi-saket"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/pafang-catholic-center-03500505001"
+    }
+  },
+  {
+    "id": "03500505002",
+    "name": {
+      "th": "วัดดอกแดง",
+      "en": "Wat Dok Daeng"
+    },
+    "address": {
+      "en_full": "Moo 1, Sa-nga Ban, Doi Saket, Chiang Mai, 50220",
+      "th_full": "หมู่ 1 สง่าบ้าน ดอยสะเก็ด เชียงใหม่ 50220",
+      "subdistrict": {
+        "th": "สง่าบ้าน",
+        "en": "Sa-nga Ban",
+        "slug": "sa-nga-ban"
+      },
+      "district": {
+        "th": "ดอยสะเก็ด",
+        "en": "Doi Saket",
+        "slug": "doi-saket"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dok-daeng-03500505002"
+    }
+  },
+  {
+    "id": "03500505003",
+    "name": {
+      "th": "วัดสุวรรณฉิมพลี",
+      "en": "Wat Suwan Chimphi"
+    },
+    "address": {
+      "en_full": "Moo 3, Sa-nga Ban, Doi Saket, Chiang Mai, 50220",
+      "th_full": "หมู่ 3 สง่าบ้าน ดอยสะเก็ด เชียงใหม่ 50220",
+      "subdistrict": {
+        "th": "สง่าบ้าน",
+        "en": "Sa-nga Ban",
+        "slug": "sa-nga-ban"
+      },
+      "district": {
+        "th": "ดอยสะเก็ด",
+        "en": "Doi Saket",
+        "slug": "doi-saket"
+      },
+      "province": {
+        "th": "เชียงใหม่",
+        "en": "Chiang Mai",
+        "slug": "chiang-mai",
+        "code": "50"
+      },
+      "postal_code": "50220"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suwan-chimphi-03500505003"
+    }
+  }
+]

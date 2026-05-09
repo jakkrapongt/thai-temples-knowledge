@@ -1,0 +1,631 @@
+[
+  {
+    "id": "04410402001",
+    "name": {
+      "th": "วัดโพธิ์ศรีคุณเมือง",
+      "en": "Wat Pho Si Khun Mueang"
+    },
+    "address": {
+      "en_full": "Moo 2, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 2 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-si-khun-mueang-04410402001"
+    }
+  },
+  {
+    "id": "04410402002",
+    "name": {
+      "th": "วัดโพธิ์ชัย",
+      "en": "Wat Pho Chai"
+    },
+    "address": {
+      "en_full": "Moo 1, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 1 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pho-chai-04410402002"
+    }
+  },
+  {
+    "id": "04410402003",
+    "name": {
+      "th": "วัดลำดวนสุริยาวาส",
+      "en": "Wat Lam Duan Suriyawat"
+    },
+    "address": {
+      "en_full": "Moo 7, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 7 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lam-duan-suriyawat-04410402003"
+    }
+  },
+  {
+    "id": "04410402004",
+    "name": {
+      "th": "วัดจอมแจ้งศรีบุญเรือง",
+      "en": "Wat Chom Chaeng Si Bun Rueang"
+    },
+    "address": {
+      "en_full": "Moo 8, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 8 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-chaeng-si-bun-rueang-04410402004"
+    }
+  },
+  {
+    "id": "04410402005",
+    "name": {
+      "th": "วัดเกียรติไพบูลย์",
+      "en": "Wat Kiat Phaibun"
+    },
+    "address": {
+      "en_full": "Moo 14, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 14 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kiat-phaibun-04410402005"
+    }
+  },
+  {
+    "id": "04410402006",
+    "name": {
+      "th": "วัดพิศิษฏ์ภมราราม",
+      "en": "Wat Phisit Phamararam"
+    },
+    "address": {
+      "en_full": "Moo 3, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 3 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phisit-phamararam-04410402006"
+    }
+  },
+  {
+    "id": "04410402007",
+    "name": {
+      "th": "วัดสุทัศน์",
+      "en": "Wat Suthat"
+    },
+    "address": {
+      "en_full": "Moo 12, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 12 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suthat-04410402007"
+    }
+  },
+  {
+    "id": "04410402008",
+    "name": {
+      "th": "วัดจอมศรี",
+      "en": "Wat Chom Si"
+    },
+    "address": {
+      "en_full": "Moo 16, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 16 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-chom-si-04410402008"
+    }
+  },
+  {
+    "id": "04410402009",
+    "name": {
+      "th": "วัดสมณวิหาร",
+      "en": "Wat Samana Wihan"
+    },
+    "address": {
+      "en_full": "Moo 6, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 6 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samana-wihan-04410402009"
+    }
+  },
+  {
+    "id": "04410402010",
+    "name": {
+      "th": "วัดศรีวัฒนาวาปี",
+      "en": "Wat Pa Si Watthana Wapi"
+    },
+    "address": {
+      "en_full": "Moo 14, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 14 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-si-watthana-wapi-04410402010"
+    }
+  },
+  {
+    "id": "04410402011",
+    "name": {
+      "th": "วัดป่าอุดมสามัคคี",
+      "en": "Wat Pa Udom Samakkhi"
+    },
+    "address": {
+      "en_full": "Moo 16, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 16 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-udom-samakkhi-04410402011"
+    }
+  },
+  {
+    "id": "04410402012",
+    "name": {
+      "th": "วัดราษจันทาราม",
+      "en": "Wat Rat Chan Tharam"
+    },
+    "address": {
+      "en_full": "Moo 10, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 10 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-chan-tharam-04410402012"
+    }
+  },
+  {
+    "id": "04410402018",
+    "name": {
+      "th": "วัดป่าสาระธรรม",
+      "en": "Wat Pa Sara Tham"
+    },
+    "address": {
+      "en_full": "Moo 3, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 3 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-sara-tham-04410402018"
+    }
+  },
+  {
+    "id": "04410402019",
+    "name": {
+      "th": "วัดป่าทรงธรรม",
+      "en": "Wat Pa Song Tham"
+    },
+    "address": {
+      "en_full": "Moo 7, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 7 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-song-tham-04410402019"
+    }
+  },
+  {
+    "id": "04410402020",
+    "name": {
+      "th": "วัดราสีสุนทราวาส",
+      "en": "Wat Rasi Sunthrawat"
+    },
+    "address": {
+      "en_full": "Moo 11, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 11 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rasi-sunthrawat-04410402020"
+    }
+  },
+  {
+    "id": "04410402021",
+    "name": {
+      "th": "วัดทุ่งสว่างวนาราม",
+      "en": "Wat Thung Sawang Wanaram"
+    },
+    "address": {
+      "en_full": "Moo 5, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 5 พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thung-sawang-wanaram-04410402021"
+    }
+  },
+  {
+    "id": "66241040001",
+    "name": {
+      "th": "วัดป่าเวฬุธรรม",
+      "en": "Wat Pa Welu Tham"
+    },
+    "address": {
+      "en_full": "Moo 19, Phan Don, Kumphawapi, Udon Thani, 41370",
+      "th_full": "หมู่ 19 ผือ พันดอน กุมภวาปี อุดรธานี 41370",
+      "subdistrict": {
+        "th": "พันดอน",
+        "en": "Phan Don",
+        "slug": "phan-don"
+      },
+      "district": {
+        "th": "กุมภวาปี",
+        "en": "Kumphawapi",
+        "slug": "kumphawapi"
+      },
+      "province": {
+        "th": "อุดรธานี",
+        "en": "Udon Thani",
+        "slug": "udon-thani",
+        "code": "41"
+      },
+      "postal_code": "41370"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-welu-tham-66241040001"
+    }
+  }
+]

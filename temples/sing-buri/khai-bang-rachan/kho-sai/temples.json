@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02170305001",
+    "name": {
+      "th": "วัดวังกะจับ",
+      "en": "Wat Wang Krachap"
+    },
+    "address": {
+      "en_full": "Moo 1, Kho Sai, Khai Bang Rachan, Sing Buri, 16150",
+      "th_full": "หมู่ 1 คอทราย ค่ายบางระจัน สิงห์บุรี 16150",
+      "subdistrict": {
+        "th": "คอทราย",
+        "en": "Kho Sai",
+        "slug": "kho-sai"
+      },
+      "district": {
+        "th": "ค่ายบางระจัน",
+        "en": "Khai Bang Rachan",
+        "slug": "khai-bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-krachap-02170305001"
+    }
+  },
+  {
+    "id": "02170305002",
+    "name": {
+      "th": "วัดตะโกรวม",
+      "en": "Wat Tako Ruam"
+    },
+    "address": {
+      "en_full": "Moo 4, Kho Sai, Khai Bang Rachan, Sing Buri, 16150",
+      "th_full": "หมู่ 4 คอทราย ค่ายบางระจัน สิงห์บุรี 16150",
+      "subdistrict": {
+        "th": "คอทราย",
+        "en": "Kho Sai",
+        "slug": "kho-sai"
+      },
+      "district": {
+        "th": "ค่ายบางระจัน",
+        "en": "Khai Bang Rachan",
+        "slug": "khai-bang-rachan"
+      },
+      "province": {
+        "th": "สิงห์บุรี",
+        "en": "Sing Buri",
+        "slug": "sing-buri",
+        "code": "17"
+      },
+      "postal_code": "16150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tako-ruam-02170305002"
+    }
+  }
+]

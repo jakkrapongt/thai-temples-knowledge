@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02610106001",
+    "name": {
+      "th": "วัดอัมพวัน",
+      "en": "Wat Amphawan"
+    },
+    "address": {
+      "en_full": "Moo 3, Ko Thepho, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 3 เกาะเทโพ เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "เกาะเทโพ",
+        "en": "Ko Thepho",
+        "slug": "ko-thepho"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-amphawan-02610106001"
+    }
+  },
+  {
+    "id": "02610106002",
+    "name": {
+      "th": "วัดเกาะสวรรค์",
+      "en": "Wat Ko Sawan"
+    },
+    "address": {
+      "en_full": "Moo 6, Ko Thepho, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 6 เกาะเทโพ เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "เกาะเทโพ",
+        "en": "Ko Thepho",
+        "slug": "ko-thepho"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-sawan-02610106002"
+    }
+  },
+  {
+    "id": "02610106003",
+    "name": {
+      "th": "วัดเกาะเทโพ",
+      "en": "Wat Ko The Pho"
+    },
+    "address": {
+      "en_full": "Moo 4, Ko Thepho, Mueang Uthai Thani, Uthai Thani, 61000",
+      "th_full": "หมู่ 4 เกาะเทโพ เมืองอุทัยธานี อุทัยธานี 61000",
+      "subdistrict": {
+        "th": "เกาะเทโพ",
+        "en": "Ko Thepho",
+        "slug": "ko-thepho"
+      },
+      "district": {
+        "th": "เมืองอุทัยธานี",
+        "en": "Mueang Uthai Thani",
+        "slug": "mueang-uthai-thani"
+      },
+      "province": {
+        "th": "อุทัยธานี",
+        "en": "Uthai Thani",
+        "slug": "uthai-thani",
+        "code": "61"
+      },
+      "postal_code": "61000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-ko-the-pho-02610106003"
+    }
+  }
+]

@@ -1,0 +1,668 @@
+[
+  {
+    "id": "04302102002",
+    "name": {
+      "th": "วัดพรหมปกาสิต",
+      "en": "Wat Phrom Pakasit"
+    },
+    "address": {
+      "en_full": "Moo 10, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 10 พรหมปกาสิต พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-pakasit-04302102002"
+    }
+  },
+  {
+    "id": "04302102003",
+    "name": {
+      "th": "วัดนิเทศธรรม(นิเทศธรรมรสาราม)",
+      "en": "Wat Nithet Tham (Nithet Thamrasaram)"
+    },
+    "address": {
+      "en_full": "300, Moo 13, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "300 หมู่ 13 พญาเย็น พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nithet-tham-nithet-thamrasaram-04302102003"
+    }
+  },
+  {
+    "id": "04302112001",
+    "name": {
+      "th": "วัดสองพี่น้อง",
+      "en": "Wat Song Phi Nong"
+    },
+    "address": {
+      "en_full": "Moo 8, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 8 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-song-phi-nong-04302112001"
+    }
+  },
+  {
+    "id": "04302112002",
+    "name": {
+      "th": "วัดหัวโกรก",
+      "en": "Wat Hua Krok"
+    },
+    "address": {
+      "en_full": "Moo 7, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 7 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-krok-04302112002"
+    }
+  },
+  {
+    "id": "04302112003",
+    "name": {
+      "th": "วัดหนองยาง",
+      "en": "Wat Nong Yang"
+    },
+    "address": {
+      "en_full": "Moo 3, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 3 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-yang-04302112003"
+    }
+  },
+  {
+    "id": "04302112004",
+    "name": {
+      "th": "วัดโศกน้อย",
+      "en": "Wat Sok Noi"
+    },
+    "address": {
+      "en_full": "Moo 5, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 5 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sok-noi-04302112004"
+    }
+  },
+  {
+    "id": "04302112005",
+    "name": {
+      "th": "วัดซับใต้",
+      "en": "Wat Sap Tai"
+    },
+    "address": {
+      "en_full": "Moo 6, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 6 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sap-tai-04302112005"
+    }
+  },
+  {
+    "id": "04302112006",
+    "name": {
+      "th": "วัดถนนโค้ง",
+      "en": "Wat Thanon Khong"
+    },
+    "address": {
+      "en_full": "Moo 8, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 8 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thanon-khong-04302112006"
+    }
+  },
+  {
+    "id": "04302112007",
+    "name": {
+      "th": "วัดโนนกระโดน",
+      "en": "Wat Non Kradon"
+    },
+    "address": {
+      "en_full": "Moo 4, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 4 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-non-kradon-04302112007"
+    }
+  },
+  {
+    "id": "04302112008",
+    "name": {
+      "th": "วัดหัวป้าง",
+      "en": "Wat Hua Pang"
+    },
+    "address": {
+      "en_full": "Moo 2, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 2 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-pang-04302112008"
+    }
+  },
+  {
+    "id": "04302112009",
+    "name": {
+      "th": "วัดผ่านศึกอนุกูล",
+      "en": "Wat Phan Suek Anukun"
+    },
+    "address": {
+      "en_full": "Moo 11, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 11 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phan-suek-anukun-04302112009"
+    }
+  },
+  {
+    "id": "04302112010",
+    "name": {
+      "th": "วัดบุญฤทธิ์",
+      "en": "Wat Bunyarit"
+    },
+    "address": {
+      "en_full": "Moo 3, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 3 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunyarit-04302112010"
+    }
+  },
+  {
+    "id": "04302112011",
+    "name": {
+      "th": "วัดน้ำพุ",
+      "en": "Wat Nam Phu"
+    },
+    "address": {
+      "en_full": "13, Moo 1, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "13 หมู่ 1 น้ำพุ พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nam-phu-04302112011"
+    }
+  },
+  {
+    "id": "04302112012",
+    "name": {
+      "th": "วัดถ้ำอุดมสุข",
+      "en": "Wat Tham Udom Suk"
+    },
+    "address": {
+      "en_full": "Moo 11, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 11 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tham-udom-suk-04302112012"
+    }
+  },
+  {
+    "id": "04302112013",
+    "name": {
+      "th": "วัดวังเพิ่ม",
+      "en": "Wat Wang Phoem"
+    },
+    "address": {
+      "en_full": "Moo 5, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 5 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-wang-phoem-04302112013"
+    }
+  },
+  {
+    "id": "04302112014",
+    "name": {
+      "th": "วัดพญาเย็นพุทธาราม",
+      "en": "Wat Phaya Yen Phuttharam"
+    },
+    "address": {
+      "en_full": "Moo 10, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 10 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phaya-yen-phuttharam-04302112014"
+    }
+  },
+  {
+    "id": "04302112015",
+    "name": {
+      "th": "วัดดงพญาเย็นภาวนาราม",
+      "en": "Wat Dong Phaya Yen Phawana Ram"
+    },
+    "address": {
+      "en_full": "Moo 1, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 1 พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-dong-phaya-yen-phawana-ram-04302112015"
+    }
+  },
+  {
+    "id": "62130210001",
+    "name": {
+      "th": "วัดโพธิธรรมบรรพต",
+      "en": "Wat Phothi Tham Banphot"
+    },
+    "address": {
+      "en_full": "Moo 9, Phaya Yen, Pak Chong, Nakhon Ratchasima, 30320",
+      "th_full": "หมู่ 9 โสกลึกพัฒนา พญาเย็น ปากช่อง นครราชสีมา 30320",
+      "subdistrict": {
+        "th": "พญาเย็น",
+        "en": "Phaya Yen",
+        "slug": "phaya-yen"
+      },
+      "district": {
+        "th": "ปากช่อง",
+        "en": "Pak Chong",
+        "slug": "pak-chong"
+      },
+      "province": {
+        "th": "นครราชสีมา",
+        "en": "Nakhon Ratchasima",
+        "slug": "nakhon-ratchasima",
+        "code": "30"
+      },
+      "postal_code": "30320"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phothi-tham-banphot-62130210001"
+    }
+  }
+]

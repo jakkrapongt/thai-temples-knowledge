@@ -1,0 +1,594 @@
+[
+  {
+    "id": "01102105001",
+    "name": {
+      "th": "วัดหัวกระบือ",
+      "en": "Wat Hua Krabue"
+    },
+    "address": {
+      "en_full": "Moo 7, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 7 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hua-krabue-01102105001"
+    }
+  },
+  {
+    "id": "01102105002",
+    "name": {
+      "th": "วัดท่าข้าม",
+      "en": "Wat Tha Kham"
+    },
+    "address": {
+      "en_full": "1, Moo 4, Soi namayngamechriy 18, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "1 หมู่ 4 ซอยอนามัยงามเจริญ 18 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-tha-kham-01102105002"
+    }
+  },
+  {
+    "id": "01102105003",
+    "name": {
+      "th": "วัดประชาบำรุง",
+      "en": "Wat Pracha Bamrung"
+    },
+    "address": {
+      "en_full": "Moo 9, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 9 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pracha-bamrung-01102105003"
+    }
+  },
+  {
+    "id": "01102105004",
+    "name": {
+      "th": "วัดบัวผัน",
+      "en": "Wat Bua Phan"
+    },
+    "address": {
+      "en_full": "Moo 2, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 2 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bua-phan-01102105004"
+    }
+  },
+  {
+    "id": "01102105005",
+    "name": {
+      "th": "วัดเลา",
+      "en": "Wat Lao"
+    },
+    "address": {
+      "en_full": "40, Soi phraramthi 2 sy 51, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "40 ซอยพระรามที่ 2 ซอย 51 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-lao-01102105005"
+    }
+  },
+  {
+    "id": "01102105006",
+    "name": {
+      "th": "วัดธรรมคุณาราม",
+      "en": "Wat Thamma Khunaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 9 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thamma-khunaram-01102105006"
+    }
+  },
+  {
+    "id": "01102105007",
+    "name": {
+      "th": "วัดปทีปพลีผล",
+      "en": "Wat Patip Phali Phon"
+    },
+    "address": {
+      "en_full": "Moo 8, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 8 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-patip-phali-phon-01102105007"
+    }
+  },
+  {
+    "id": "01102105008",
+    "name": {
+      "th": "วัดกก",
+      "en": "Wat Kok"
+    },
+    "address": {
+      "en_full": "Moo 1, Tha Kham, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 1 แขวง ท่าข้าม เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง ท่าข้าม",
+        "en": "Tha Kham",
+        "slug": "tha-kham"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kok-01102105008"
+    }
+  },
+  {
+    "id": "01102107001",
+    "name": {
+      "th": "วัดกำแพง",
+      "en": "Wat Kamphaeng"
+    },
+    "address": {
+      "en_full": "Moo 6, Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 6 แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-kamphaeng-01102107001"
+    }
+  },
+  {
+    "id": "01102107002",
+    "name": {
+      "th": "วัดแสมดำ",
+      "en": "Wat Samae Dam"
+    },
+    "address": {
+      "en_full": "Moo 3, Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 3 แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-samae-dam-01102107002"
+    }
+  },
+  {
+    "id": "01102107003",
+    "name": {
+      "th": "วัดบางกระดี่",
+      "en": "Wat Bang Kradi"
+    },
+    "address": {
+      "en_full": "Moo 8, Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 8 แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-kradi-01102107003"
+    }
+  },
+  {
+    "id": "01102107004",
+    "name": {
+      "th": "วัดสะแกงาม",
+      "en": "Wat Sakae Ngam"
+    },
+    "address": {
+      "en_full": "Moo 1, Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 1 แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-sakae-ngam-01102107004"
+    }
+  },
+  {
+    "id": "01102107005",
+    "name": {
+      "th": "วัดพรหมรังษี",
+      "en": "Wat Phrom Rangsi"
+    },
+    "address": {
+      "en_full": "Moo 4, Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 4 แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-phrom-rangsi-01102107005"
+    }
+  },
+  {
+    "id": "01102107006",
+    "name": {
+      "th": "วัดสุธรรมวดี",
+      "en": "Wat Suthamawadi"
+    },
+    "address": {
+      "en_full": "Moo 1, Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 1 แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suthamawadi-01102107006"
+    }
+  },
+  {
+    "id": "01102107007",
+    "name": {
+      "th": "วัดแทนวันดีสุขาราม",
+      "en": "Wat Thaen Wan Di Sukharam"
+    },
+    "address": {
+      "en_full": "Moo 4, Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "หมู่ 4 แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thaen-wan-di-sukharam-01102107007"
+    }
+  },
+  {
+    "id": "01102107008",
+    "name": {
+      "th": "วัดแทนวันดีเจริญสุข",
+      "en": "Wat Thaen Wandi"
+    },
+    "address": {
+      "en_full": "Samae Dam, Bang Khun Thian, Bangkok, 10150",
+      "th_full": "แขวง แสมดำ เขต บางขุนเทียน กรุงเทพมหานคร 10150",
+      "subdistrict": {
+        "th": "แขวง แสมดำ",
+        "en": "Samae Dam",
+        "slug": "samae-dam"
+      },
+      "district": {
+        "th": "เขต บางขุนเทียน",
+        "en": "Bang Khun Thian",
+        "slug": "bang-khun-thian"
+      },
+      "province": {
+        "th": "กรุงเทพมหานคร",
+        "en": "Bangkok",
+        "slug": "bangkok",
+        "code": "10"
+      },
+      "postal_code": "10150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thaen-wandi-01102107008"
+    }
+  }
+]

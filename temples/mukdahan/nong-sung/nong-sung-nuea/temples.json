@@ -1,0 +1,39 @@
+[
+  {
+    "id": "04490706001",
+    "name": {
+      "th": "วัดกลางสนาม",
+      "en": "Wat Pa Klang Sanam"
+    },
+    "address": {
+      "en_full": "Moo 8, Nong Sung Nuea, Nong Sung, Mukdahan, 49160",
+      "th_full": "หมู่ 8 หนองสูงเหนือ หนองสูง มุกดาหาร 49160",
+      "subdistrict": {
+        "th": "หนองสูงเหนือ",
+        "en": "Nong Sung Nuea",
+        "slug": "nong-sung-nuea"
+      },
+      "district": {
+        "th": "หนองสูง",
+        "en": "Nong Sung",
+        "slug": "nong-sung"
+      },
+      "province": {
+        "th": "มุกดาหาร",
+        "en": "Mukdahan",
+        "slug": "mukdahan",
+        "code": "49"
+      },
+      "postal_code": "49160"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "ธรรมยุต",
+      "denomination_en": "dhammayuttika_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pa-klang-sanam-04490706001"
+    }
+  }
+]

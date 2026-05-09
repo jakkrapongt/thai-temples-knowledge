@@ -1,0 +1,76 @@
+[
+  {
+    "id": "04460512001",
+    "name": {
+      "th": "วัดอุปถัมภ์โพธารามกุดค้าว",
+      "en": "Wat Upatham Pho Tharam Kut Khao"
+    },
+    "address": {
+      "en_full": "Moo 3, Kut Khao, Kuchinarai, Kalasin, 46110",
+      "th_full": "หมู่ 3 กุดค้าว กุฉินารายณ์ กาฬสินธุ์ 46110",
+      "subdistrict": {
+        "th": "กุดค้าว",
+        "en": "Kut Khao",
+        "slug": "kut-khao"
+      },
+      "district": {
+        "th": "กุฉินารายณ์",
+        "en": "Kuchinarai",
+        "slug": "kuchinarai"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-upatham-pho-tharam-kut-khao-04460512001"
+    }
+  },
+  {
+    "id": "04460512002",
+    "name": {
+      "th": "วัดศิริมงคลธรรมหนองโง้ง",
+      "en": "Wat Siri Mongkhon Tham Nong Ngong"
+    },
+    "address": {
+      "en_full": "Moo 5, Kut Khao, Kuchinarai, Kalasin, 46110",
+      "th_full": "หมู่ 5 กุดค้าว กุฉินารายณ์ กาฬสินธุ์ 46110",
+      "subdistrict": {
+        "th": "กุดค้าว",
+        "en": "Kut Khao",
+        "slug": "kut-khao"
+      },
+      "district": {
+        "th": "กุฉินารายณ์",
+        "en": "Kuchinarai",
+        "slug": "kuchinarai"
+      },
+      "province": {
+        "th": "กาฬสินธุ์",
+        "en": "Kalasin",
+        "slug": "kalasin",
+        "code": "46"
+      },
+      "postal_code": "46110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-siri-mongkhon-tham-nong-ngong-04460512002"
+    }
+  }
+]

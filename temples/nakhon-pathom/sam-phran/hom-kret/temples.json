@@ -1,0 +1,76 @@
+[
+  {
+    "id": "02730603001",
+    "name": {
+      "th": "วัดหอมเกร็ด",
+      "en": "Wat Hom Kret"
+    },
+    "address": {
+      "en_full": "Moo 4, Hom Kret, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 4 หอมเกร็ด สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "หอมเกร็ด",
+        "en": "Hom Kret",
+        "slug": "hom-kret"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-hom-kret-02730603001"
+    }
+  },
+  {
+    "id": "02730603002",
+    "name": {
+      "th": "วัดมหาสวัสดิ์นาคพุฒาราม",
+      "en": "Wat Mahasawat Nak Phuttharam"
+    },
+    "address": {
+      "en_full": "Moo 2, Hom Kret, Sam Phran, Nakhon Pathom, 73110",
+      "th_full": "หมู่ 2 หอมเกร็ด สามพราน นครปฐม 73110",
+      "subdistrict": {
+        "th": "หอมเกร็ด",
+        "en": "Hom Kret",
+        "slug": "hom-kret"
+      },
+      "district": {
+        "th": "สามพราน",
+        "en": "Sam Phran",
+        "slug": "sam-phran"
+      },
+      "province": {
+        "th": "นครปฐม",
+        "en": "Nakhon Pathom",
+        "slug": "nakhon-pathom",
+        "code": "73"
+      },
+      "postal_code": "73110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mahasawat-nak-phuttharam-02730603002"
+    }
+  }
+]

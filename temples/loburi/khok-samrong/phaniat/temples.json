@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02160308001",
+    "name": {
+      "th": "วัดราชบรรทม",
+      "en": "Wat Rat Banthom"
+    },
+    "address": {
+      "en_full": "Moo 2, Phaniat, Khok Samrong, Loburi, 15120",
+      "th_full": "หมู่ 2 เพนียด โคกสำโรง ลพบุรี 15120",
+      "subdistrict": {
+        "th": "เพนียด",
+        "en": "Phaniat",
+        "slug": "phaniat"
+      },
+      "district": {
+        "th": "โคกสำโรง",
+        "en": "Khok Samrong",
+        "slug": "khok-samrong"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-rat-banthom-02160308001"
+    }
+  },
+  {
+    "id": "02160308002",
+    "name": {
+      "th": "วัดนกเขาเปล้า",
+      "en": "Wat Nok Khao Plao"
+    },
+    "address": {
+      "en_full": "Moo 4, Phaniat, Khok Samrong, Loburi, 15120",
+      "th_full": "หมู่ 4 เพนียด โคกสำโรง ลพบุรี 15120",
+      "subdistrict": {
+        "th": "เพนียด",
+        "en": "Phaniat",
+        "slug": "phaniat"
+      },
+      "district": {
+        "th": "โคกสำโรง",
+        "en": "Khok Samrong",
+        "slug": "khok-samrong"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nok-khao-plao-02160308002"
+    }
+  },
+  {
+    "id": "02160308003",
+    "name": {
+      "th": "วัดหนองปล้อง",
+      "en": "Wat Nong plong"
+    },
+    "address": {
+      "en_full": "Moo 6, Phaniat, Khok Samrong, Loburi, 15120",
+      "th_full": "หมู่ 6 เพนียด โคกสำโรง ลพบุรี 15120",
+      "subdistrict": {
+        "th": "เพนียด",
+        "en": "Phaniat",
+        "slug": "phaniat"
+      },
+      "district": {
+        "th": "โคกสำโรง",
+        "en": "Khok Samrong",
+        "slug": "khok-samrong"
+      },
+      "province": {
+        "th": "ลพบุรี",
+        "en": "Loburi",
+        "slug": "loburi",
+        "code": "16"
+      },
+      "postal_code": "15120"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nong-plong-02160308003"
+    }
+  }
+]

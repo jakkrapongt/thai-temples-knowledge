@@ -1,0 +1,150 @@
+[
+  {
+    "id": "02260308001",
+    "name": {
+      "th": "วัดหนองเคี่ยม",
+      "en": "Wat Nongkhiam"
+    },
+    "address": {
+      "en_full": "Moo 1, Pa Kha, Ban Na, Nakhon Nayok, 26110",
+      "th_full": "หมู่ 1 ป่าขะ บ้านนา นครนายก 26110",
+      "subdistrict": {
+        "th": "ป่าขะ",
+        "en": "Pa Kha",
+        "slug": "pa-kha"
+      },
+      "district": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-nongkhiam-02260308001"
+    }
+  },
+  {
+    "id": "02260308002",
+    "name": {
+      "th": "วัดป่าขะ",
+      "en": "Wat Pha Kha"
+    },
+    "address": {
+      "en_full": "Moo 3, Pa Kha, Ban Na, Nakhon Nayok, 26110",
+      "th_full": "หมู่ 3 ป่าขะ บ้านนา นครนายก 26110",
+      "subdistrict": {
+        "th": "ป่าขะ",
+        "en": "Pa Kha",
+        "slug": "pa-kha"
+      },
+      "district": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-pha-kha-02260308002"
+    }
+  },
+  {
+    "id": "02260308003",
+    "name": {
+      "th": "วัดเนินสะอาด",
+      "en": "Wat Noen Sa-at"
+    },
+    "address": {
+      "en_full": "Moo 11, Pa Kha, Ban Na, Nakhon Nayok, 26110",
+      "th_full": "หมู่ 11 ป่าขะ บ้านนา นครนายก 26110",
+      "subdistrict": {
+        "th": "ป่าขะ",
+        "en": "Pa Kha",
+        "slug": "pa-kha"
+      },
+      "district": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-noen-sa-at-02260308003"
+    }
+  },
+  {
+    "id": "02260308006",
+    "name": {
+      "th": "วัดสุเทพเจริญธรรม",
+      "en": "Wat Suthep Charoen Tham"
+    },
+    "address": {
+      "en_full": "Moo 2, Pa Kha, Ban Na, Nakhon Nayok, 26110",
+      "th_full": "หมู่ 2 ป่าขะ บ้านนา นครนายก 26110",
+      "subdistrict": {
+        "th": "ป่าขะ",
+        "en": "Pa Kha",
+        "slug": "pa-kha"
+      },
+      "district": {
+        "th": "บ้านนา",
+        "en": "Ban Na",
+        "slug": "ban-na"
+      },
+      "province": {
+        "th": "นครนายก",
+        "en": "Nakhon Nayok",
+        "slug": "nakhon-nayok",
+        "code": "26"
+      },
+      "postal_code": "26110"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-suthep-charoen-tham-02260308006"
+    }
+  }
+]

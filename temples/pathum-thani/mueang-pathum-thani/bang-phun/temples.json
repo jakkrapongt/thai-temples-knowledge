@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02130111001",
+    "name": {
+      "th": "วัดบางพูน",
+      "en": "Wat Bang Phun"
+    },
+    "address": {
+      "en_full": "Moo 4, Bang Phun, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 4 บางพูน เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บางพูน",
+        "en": "Bang Phun",
+        "slug": "bang-phun"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bang-phun-02130111001"
+    }
+  },
+  {
+    "id": "02130111002",
+    "name": {
+      "th": "วัดเปรมประชา",
+      "en": "Wat Prem Pracha"
+    },
+    "address": {
+      "en_full": "Moo 2, Bang Phun, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 2 บางพูน เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บางพูน",
+        "en": "Bang Phun",
+        "slug": "bang-phun"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-prem-pracha-02130111002"
+    }
+  },
+  {
+    "id": "02130111003",
+    "name": {
+      "th": "วัดบุญชื่นชู",
+      "en": "Wat Bunchuen Chu"
+    },
+    "address": {
+      "en_full": "Moo 3, Bang Phun, Mueang Pathum Thani, Pathum Thani, 12000",
+      "th_full": "หมู่ 3 บางพูน เมืองปทุมธานี ปทุมธานี 12000",
+      "subdistrict": {
+        "th": "บางพูน",
+        "en": "Bang Phun",
+        "slug": "bang-phun"
+      },
+      "district": {
+        "th": "เมืองปทุมธานี",
+        "en": "Mueang Pathum Thani",
+        "slug": "mueang-pathum-thani"
+      },
+      "province": {
+        "th": "ปทุมธานี",
+        "en": "Pathum Thani",
+        "slug": "pathum-thani",
+        "code": "13"
+      },
+      "postal_code": "12000"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-bunchuen-chu-02130111003"
+    }
+  }
+]

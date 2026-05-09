@@ -1,0 +1,113 @@
+[
+  {
+    "id": "02250604001",
+    "name": {
+      "th": "วัดอินทาราม",
+      "en": "Wat Intharam"
+    },
+    "address": {
+      "en_full": "Moo 5, Bang Yang, Ban Sang, Prachin Buri, 25150",
+      "th_full": "หมู่ 5 บางยาง บ้านสร้าง ปราจีนบุรี 25150",
+      "subdistrict": {
+        "th": "บางยาง",
+        "en": "Bang Yang",
+        "slug": "bang-yang"
+      },
+      "district": {
+        "th": "บ้านสร้าง",
+        "en": "Ban Sang",
+        "slug": "ban-sang"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-intharam-02250604001"
+    }
+  },
+  {
+    "id": "02250604002",
+    "name": {
+      "th": "วัดใหม่โพธิ์เย็น",
+      "en": "Wat Mai Pho Yen"
+    },
+    "address": {
+      "en_full": "Moo 11, Bang Yang, Ban Sang, Prachin Buri, 25150",
+      "th_full": "หมู่ 11 บางยาง บ้านสร้าง ปราจีนบุรี 25150",
+      "subdistrict": {
+        "th": "บางยาง",
+        "en": "Bang Yang",
+        "slug": "bang-yang"
+      },
+      "district": {
+        "th": "บ้านสร้าง",
+        "en": "Ban Sang",
+        "slug": "ban-sang"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-mai-pho-yen-02250604002"
+    }
+  },
+  {
+    "id": "02250604003",
+    "name": {
+      "th": "วัดเทพพิทักษ์บุญญาราม",
+      "en": "Wat Thep Phithak Bunyaram"
+    },
+    "address": {
+      "en_full": "Moo 9, Bang Yang, Ban Sang, Prachin Buri, 25150",
+      "th_full": "หมู่ 9 บางยาง บ้านสร้าง ปราจีนบุรี 25150",
+      "subdistrict": {
+        "th": "บางยาง",
+        "en": "Bang Yang",
+        "slug": "bang-yang"
+      },
+      "district": {
+        "th": "บ้านสร้าง",
+        "en": "Ban Sang",
+        "slug": "ban-sang"
+      },
+      "province": {
+        "th": "ปราจีนบุรี",
+        "en": "Prachin Buri",
+        "slug": "prachin-buri",
+        "code": "25"
+      },
+      "postal_code": "25150"
+    },
+    "classification": {
+      "type": "วัดราษฎร์",
+      "type_en": "common_temple",
+      "denomination": "มหานิกาย",
+      "denomination_en": "maha_nikaya"
+    },
+    "source": {
+      "url": "https://wat-thai.org/temple/wat-thep-phithak-bunyaram-02250604003"
+    }
+  }
+]
